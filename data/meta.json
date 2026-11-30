@@ -15,7 +15,7 @@
         270,
         530,
         1010,
-        1340
+        1160
       ],
       "descTemplate": "최대 체력 {perLevel:signed}"
     },
@@ -31,7 +31,7 @@
         250,
         620,
         890,
-        1720
+        1390
       ],
       "descTemplate": "모든 피해 {perLevel:signedPct}"
     },
@@ -46,7 +46,7 @@
         144,
         430,
         1030,
-        1620
+        1470
       ],
       "descTemplate": "방어력 {perLevel:signed}"
     },
@@ -61,8 +61,8 @@
         100,
         260,
         552,
-        1090,
-        1700
+        1220,
+        1420
       ],
       "descTemplate": "이동 속도 {perLevel:signedMeterPerSec}"
     },
@@ -78,7 +78,7 @@
         224,
         490,
         940,
-        1504
+        1340
       ],
       "descTemplate": "흡수 범위 {perLevel:signedMeter}"
     },
@@ -93,8 +93,8 @@
         104,
         282,
         602,
-        1120,
-        1860
+        1250,
+        1650
       ],
       "descTemplate": "경험 획득 {perLevel:signedPct}"
     },
@@ -110,7 +110,7 @@
         244,
         540,
         992,
-        1664
+        1410
       ],
       "descTemplate": "은자 획득 {perLevel:signedPct}"
     },
@@ -125,7 +125,7 @@
         120,
         260,
         672,
-        1380
+        1120
       ],
       "descTemplate": "초당 체력 재생 {perLevel:signed}"
     },
@@ -139,8 +139,8 @@
       "costs": [
         144,
         384,
-        864,
-        1664
+        895,
+        1450
       ],
       "descTemplate": "재사용 대기 {perLevel:signedPct}"
     },
@@ -155,8 +155,8 @@
         112,
         300,
         630,
-        1160,
-        1984
+        1270,
+        2050
       ],
       "descTemplate": "무공 범위 {perLevel:signedPct}"
     },
@@ -171,7 +171,7 @@
         104,
         272,
         592,
-        1200
+        1090
       ],
       "descTemplate": "투사체 속도 {perLevel:signedPct}"
     },
@@ -186,7 +186,7 @@
         122,
         320,
         704,
-        1280,
+        1380,
         2180
       ],
       "descTemplate": "치명타 확률 {perLevel:signedPct}"
@@ -213,7 +213,7 @@
       "maxLevel": 1,
       "perLevel": 1,
       "costs": [
-        1540
+        1360
       ],
       "descTemplate": "레벨업 카드 새로고침 횟수 {perLevel:signed}회"
     },
@@ -227,7 +227,7 @@
       "costs": [
         120,
         340,
-        950
+        780
       ],
       "descTemplate": "판당 제외 {perLevel:signed}회"
     },
@@ -240,8 +240,8 @@
       "perLevel": 1,
       "costs": [
         250,
-        864,
-        1792
+        935,
+        1600
       ],
       "descTemplate": "시작 레벨 {perLevel:signed}"
     },
@@ -254,8 +254,8 @@
       "maxLevel": 3,
       "perLevel": 0.1,
       "costs": [
-        1130,
-        2050,
+        1200,
+        2100,
         3200
       ]
     },
@@ -1674,5 +1674,5 @@
       "offerWeight": 0.12
     }
   ],
-  "build": "20261201-073630-02426b"
+  "build": "20261201-080930-5c3eb5"
 }

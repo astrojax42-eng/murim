@@ -2,7 +2,7 @@
   "upgrades": [
     {
       "id": "hp",
-      "name": "단전 강화",
+      "name": "최대 체력",
       "desc": "최대 체력 +16",
       "stat": "maxHp",
       "maxLevel": 5,
@@ -18,7 +18,7 @@
     },
     {
       "id": "might",
-      "name": "내공 증진",
+      "name": "공격력",
       "desc": "모든 피해 +6%",
       "stat": "might",
       "maxLevel": 5,
@@ -34,7 +34,7 @@
     },
     {
       "id": "armor",
-      "name": "금강 호체",
+      "name": "방어력",
       "desc": "방어력 +1",
       "stat": "armor",
       "maxLevel": 4,
@@ -49,7 +49,7 @@
     },
     {
       "id": "speed",
-      "name": "신법 단련",
+      "name": "이동 속도",
       "desc": "이동 속도 +0.11m/초",
       "stat": "moveSpeed",
       "maxLevel": 5,
@@ -65,7 +65,7 @@
     },
     {
       "id": "pickup",
-      "name": "흡성 공력",
+      "name": "구슬 획득 범위",
       "desc": "흡수 범위 +0.14m",
       "stat": "pickup",
       "maxLevel": 5,
@@ -81,7 +81,7 @@
     },
     {
       "id": "growth",
-      "name": "깨달음",
+      "name": "경험치 획득",
       "desc": "경험 획득 +7%",
       "stat": "growth",
       "maxLevel": 5,
@@ -97,7 +97,7 @@
     },
     {
       "id": "greed",
-      "name": "행상 수완",
+      "name": "은자 획득",
       "desc": "은자 획득 +12%",
       "stat": "greed",
       "maxLevel": 5,
@@ -113,7 +113,7 @@
     },
     {
       "id": "regen",
-      "name": "운기 회복",
+      "name": "체력 재생",
       "desc": "초당 체력 재생 +0.04",
       "stat": "regen",
       "maxLevel": 4,
@@ -128,7 +128,7 @@
     },
     {
       "id": "cooldown",
-      "name": "쾌수 수련",
+      "name": "재사용 단축",
       "desc": "재사용 대기 -3.5%",
       "stat": "cooldown",
       "maxLevel": 4,
@@ -143,7 +143,7 @@
     },
     {
       "id": "area",
-      "name": "기운 확장",
+      "name": "스킬 범위",
       "desc": "무공 범위 +5.5%",
       "stat": "area",
       "maxLevel": 5,
@@ -159,7 +159,7 @@
     },
     {
       "id": "projSpeed",
-      "name": "질풍 투척",
+      "name": "투사체 속도",
       "desc": "투사체 속도 +9%",
       "stat": "projSpeed",
       "maxLevel": 4,
@@ -174,7 +174,7 @@
     },
     {
       "id": "crit",
-      "name": "급소 간파",
+      "name": "치명타 확률",
       "desc": "치명타 확률 +3.5%",
       "stat": "critChance",
       "maxLevel": 5,
@@ -190,7 +190,7 @@
     },
     {
       "id": "revival",
-      "name": "기사회생",
+      "name": "부활 (기사회생)",
       "desc": "판당 부활 +1회",
       "stat": "revival",
       "maxLevel": 3,
@@ -204,7 +204,7 @@
     },
     {
       "id": "reroll",
-      "name": "혜안",
+      "name": "카드 새로고침",
       "desc": "레벨업 카드 새로고침 횟수 +1회",
       "stat": "reroll",
       "maxLevel": 1,
@@ -216,7 +216,7 @@
     },
     {
       "id": "banish",
-      "name": "비급 제외",
+      "name": "카드 제외",
       "desc": "판당 제외 +1회",
       "stat": "banish",
       "maxLevel": 3,
@@ -230,7 +230,7 @@
     },
     {
       "id": "startLevel",
-      "name": "입문 선행",
+      "name": "시작 레벨",
       "desc": "시작 레벨 +1",
       "stat": "startLevel",
       "maxLevel": 3,
@@ -244,7 +244,7 @@
     },
     {
       "id": "ultCharge",
-      "name": "내공 응축",
+      "name": "절초 충전 속도",
       "desc": "절초 충전 속도 +10%",
       "descTemplate": "절초 충전 속도 {perLevel:signedPct}",
       "stat": "ultCharge",
@@ -258,7 +258,7 @@
     },
     {
       "id": "ultMaxBars",
-      "name": "절초 확장",
+      "name": "절초 최대 칸",
       "desc": "절초 최대 칸 +1칸",
       "descTemplate": "절초 최대 칸 {perLevel:signed}칸",
       "stat": "ultMaxBars",
@@ -544,33 +544,33 @@
   },
   "ultGauge": {
     "maxGauge": 100,
-    "perSecond": 1.1,
-    "perNormalKill": 0.24,
-    "perEliteKill": 12,
-    "minIntervalSec": 8,
+    "perSecond": 0.55,
+    "perNormalKill": 0.06,
+    "perEliteKill": 8,
+    "minIntervalSec": 32,
     "threeBar": {
       "maxBars": 3,
       "maxBarsWithTraining": 4,
       "gaugePerBar": 33.34,
       "mobWaveBarTargetSec": [
-        8,
-        12
+        12,
+        15
       ],
       "bossBarTargetSec": [
-        12,
-        18
+        15,
+        20
       ],
-      "minBarIntervalSec": 8,
-      "perSecond": 1.8,
-      "perNormalKill": 1.35,
-      "perEliteKill": 18,
-      "perCombo25": 5,
-      "perNearMiss": 9,
-      "perDamageTaken": 0.55,
-      "perBossOpenHit": 1.2,
+      "minBarIntervalSec": 12,
+      "perSecond": 1.3,
+      "perNormalKill": 0.17,
+      "perEliteKill": 12,
+      "perCombo25": 3,
+      "perNearMiss": 7,
+      "perDamageTaken": 0.4,
+      "perBossOpenHit": 0.85,
       "ultOrbGauge": 16.67,
       "stageGapSec": 0.25,
-      "stage1InvulnSec": 0.2,
+      "stage1InvulnSec": 0.25,
       "stage2InvulnSec": 0.6,
       "stage2HealPercent": 0.03,
       "full3BarChainBonus": 0.18,
@@ -582,10 +582,13 @@
       "targetUltBossDmgSharePct": [
         25,
         35
-      ]
+      ],
+      "bossPerSecond": 2.45,
+      "bossPerNormalKill": 0.18,
+      "perBossHit": 0.35
     },
-    "perBossHit": 0.3,
-    "perBossDamage100": 0.8
+    "perBossHit": 0.18,
+    "perBossDamage100": 0.35
   },
   "levelUpWeights": {
     "upgradePoolChance": 0.6,
@@ -698,7 +701,7 @@
     "ultGaugeGain": 0,
     "purebloodOwnSectOnly": true,
     "soloMaxWeaponLevel": 8,
-    "note": "독행은 수치 보너스가 없으며, 무공 카드에 본문 무공 5종만 등장하고 최고 성급이 8성까지 열린다.",
+    "note": "혼자 출전하면 내 문파 스킬 5종만 나오며 최고 성급이 8성까지 열립니다.",
     "soloLevel78BonusPerLevel": 0.05
   },
   "companion": {
@@ -781,7 +784,7 @@
         "shieldSlowBonus": 0.15,
         "reflectDamageBonus": 0.12
       },
-      "desc": "금종조 보호막이 켜진 동안 음양진 감속 효과 +15%, 반사 피해 +12%가 합산됩니다."
+      "desc": "금종조 보호막이 켜진 동안 음양진 둔화 +15%, 반사 피해 +12%"
     },
     {
       "id": "res_petal_frost",
@@ -799,7 +802,7 @@
         "freezeStacksAdd": 1,
         "damageBonus": 0.12
       },
-      "desc": "낙화 폭발이 운룡보 구역 적에게 빙결 중첩 +1과 추가 피해 +12%를 합산합니다."
+      "desc": "낙화 폭발이 운룡보 구역 적에게 빙결 중첩 +1, 추가 피해 +12%"
     },
     {
       "id": "res_begging_array",
@@ -817,7 +820,7 @@
         "dumplingHealBonus": 0.15,
         "insideDamageBonus": 0.1
       },
-      "desc": "검진 안에서 만두 회복량 +15%, 진 안 공격 피해 +10%가 합산됩니다."
+      "desc": "검진 안에서 만두 회복 +15%, 진 안 공격 피해 +10%"
     },
     {
       "id": "res_buddha_weakpoint",
@@ -835,7 +838,7 @@
         "killStackAdd": 1,
         "weakpointDamageBonus": 0.12
       },
-      "desc": "약점 표식 적 처치 시 불광 중첩 +1, 약점 추가 피해 +12%가 합산됩니다."
+      "desc": "약점 표식 적 처치 시 불광 중첩 +1, 약점 추가 피해 +12%"
     },
     {
       "id": "res_blood_whirlwind",
@@ -852,11 +855,11 @@
       "effects": {
         "pullDamageBonus": 0.12
       },
-      "desc": "회오리에 끌려온 적에게 잃은 체력 비례 추가 피해 +12%가 합산됩니다."
+      "desc": "회오리에 끌려온 적에게 잃은 체력 비례 추가 피해 +12%"
     }
   ],
   "damageFormula": {
-    "oneLine": "최종 피해 = 기본 피해(무공 레벨 포함) × (1 + 증가 합계) × 치명타 × 적 약화(상한 +50%)",
+    "oneLine": "최종 위력 = 기본 위력 × (1 + 보너스 합) × 치명타 × 적 약화",
     "mode": "additive",
     "additiveBonusCap": 3,
     "vulnBonusCap": 0.5,
@@ -868,7 +871,7 @@
     "additiveSources": [
       "수련장 공격 증가 (+%)",
       "심법 피해 증가 (+%)",
-      "본문 무공 친화 (+50%)",
+      "내 문파 스킬 (+50%)",
       "독행·동행 보너스 (+%)",
       "절기 공명 (+10~15%)",
       "연계 마무리 (+40%)",
@@ -880,10 +883,11 @@
       "시작 무공 잡졸 특화 (+45%)"
     ],
     "multiplicativeSources": [
-      "치명타 배수 (상한 2.5배)",
-      "적 약화 vuln 합계 (상한 +50%)"
+      "치명타 배수 (최대 2.5배)",
+      "적 약화 (최대 +50%)"
     ],
-    "attackSpeedBonusCap": 0.6
+    "attackSpeedBonusCap": 0.6,
+    "ultMaxSingleHitBossHpRatio": 0.22
   },
   "qiChargeNames": {
     "gather": "운기",
@@ -953,7 +957,7 @@
       "effects": {
         "bleedTargetDamageBonus": 0.12
       },
-      "desc": "매화흔이 쌓인 적에게 일검분화 피해 +12%가 합산됩니다."
+      "desc": "매화흔이 쌓인 적에게 일검분화 피해 +12%"
     },
     {
       "id": "intra_shaolin",
@@ -967,7 +971,7 @@
       "effects": {
         "shieldWaveDamageBonus": 0.15
       },
-      "desc": "금종조 보호막 유지 중 대비주파 피해 +15%가 합산됩니다."
+      "desc": "금종조 보호막 유지 중 대비주파 피해 +15%"
     },
     {
       "id": "intra_gaibang",
@@ -981,7 +985,7 @@
       "effects": {
         "burnOverlapDamageBonus": 0.12
       },
-      "desc": "불 장판이 겹친 구역의 적에게 화염 피해 +12%가 합산됩니다."
+      "desc": "불 장판이 겹친 구역의 적에게 화염 피해 +12%"
     },
     {
       "id": "intra_wudang",
@@ -995,7 +999,7 @@
       "effects": {
         "insideOrbitDamageBonus": 0.12
       },
-      "desc": "무극연화 문양 안에서 태극검 궤도 피해 +12%가 합산됩니다."
+      "desc": "무극연화 문양 안에서 태극검 궤도 피해 +12%"
     },
     {
       "id": "intra_emei",
@@ -1009,7 +1013,7 @@
       "effects": {
         "shieldAuraDamageBonus": 0.12
       },
-      "desc": "불광 보호막 보유 중 청심종음과 연화우 피해 +12%가 합산됩니다."
+      "desc": "불광 보호막 보유 중 청심종음과 연화우 피해 +12%"
     },
     {
       "id": "intra_zhongnan",
@@ -1023,7 +1027,7 @@
       "effects": {
         "insideStarFallDamageBonus": 0.15
       },
-      "desc": "검진 안의 적에게 칠성낙검 피해 +15%가 합산됩니다."
+      "desc": "검진 안의 적에게 칠성낙검 피해 +15%"
     },
     {
       "id": "intra_qingcheng",
@@ -1037,7 +1041,7 @@
       "effects": {
         "vortexPierceDamageBonus": 0.14
       },
-      "desc": "회오리 안의 적에게 질풍일점 피해 +14%가 합산됩니다."
+      "desc": "회오리 안의 적에게 질풍일점 피해 +14%"
     },
     {
       "id": "intra_diancang",
@@ -1051,7 +1055,7 @@
       "effects": {
         "markedSnipeDamageBonus": 0.15
       },
-      "desc": "간파 표식이 쌓인 적에게 일점천공 피해 +15%가 합산됩니다."
+      "desc": "간파 표식이 쌓인 적에게 일점천공 피해 +15%"
     },
     {
       "id": "intra_kongtong",
@@ -1065,7 +1069,7 @@
       "effects": {
         "lowHpQuakeDamageBonus": 0.15
       },
-      "desc": "체력이 60% 이하일 때 붕산답보 피해 +15%가 합산됩니다."
+      "desc": "체력이 60% 이하일 때 붕산답보 피해 +15%"
     },
     {
       "id": "intra_kunlun",
@@ -1079,7 +1083,7 @@
       "effects": {
         "frostTrailSpearBonus": 0.14
       },
-      "desc": "운룡보 궤적 위의 적에게 빙룡창 피해 +14%가 합산됩니다."
+      "desc": "운룡보 궤적 위의 적에게 빙룡창 피해 +14%"
     }
   ],
   "bossFight": {
@@ -1181,14 +1185,14 @@
       "evolutionReady": "오의 각성 직전",
       "evolutionOneStep": "오의까지 한 걸음",
       "needAttackWeapon": "공격 무공이 모자라다",
-      "ownSectAffinity": "본문 무공 위력 150%",
+      "ownSectAffinity": "내 문파 스킬 위력 150%",
       "resonanceMatch": "공명이 맺힌다",
       "lowHpDefense": "체력이 위태롭다",
       "bossSoonSingleTarget": "마두가 가깝다",
       "needAoeClear": "광역 무공이 비었다",
       "slotsFullDeepen": "칸이 찼다 — 깊게 파라",
       "starterUpgradeEarly": "주력 무공을 키워라",
-      "evoPairPassive": "오의 짝 심법"
+      "evoPairPassive": "오의 짝 보조 스킬"
     }
   },
   "healPaths": {
@@ -1249,7 +1253,19 @@
       "cooldownSec": 3,
       "burst1Radius": 4.4,
       "burst2Radius": 6.2,
-      "burstVsMinionBonus": 0.5
+      "burstVsMinionBonus": 0.5,
+      "chargeTime": 1.2,
+      "decayTime": 0.4,
+      "minDashBurstRatio": 0.5,
+      "anticipationSec": 0.15,
+      "burstRadius": 3,
+      "burstMult": 1.5,
+      "burstKnockback": 2,
+      "nextHitMult": 1.3,
+      "stage2Time": 1.5,
+      "stage2Radius": 4.2,
+      "stage2Mult": 2.5,
+      "cooldown": 3.5
     },
     "finisher": {
       "slowSec": 0.25,
@@ -1654,6 +1670,5 @@
       "bossDamageBonus": 0.25,
       "offerWeight": 0.12
     }
-  ],
-  "build": "20261130-211600-3ebbc0"
+  ]
 }

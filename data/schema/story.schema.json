@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StoryData",
+  "type": "object",
+  "required": ["version", "tagline", "acts", "chapters"],
+  "properties": {
+    "version": { "type": "string", "minLength": 1 },
+    "tagline": { "type": "string", "minLength": 1 },
+    "acts": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["act", "title", "chapters", "summary"],
+        "properties": {
+          "act": { "type": "integer", "minimum": 1, "maximum": 3 },
+          "title": { "type": "string", "minLength": 1 },
+          "chapters": { "type": "array", "items": { "type": "string" } },
+          "summary": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "chapters": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "id",
+          "act",
+          "title",
+          "featuredSect",
+          "summary",
+          "introCuts",
+          "sectSpecialIntro",
+          "sectOpenings",
+          "midBosses",
+          "boss",
+          "outroCuts",
+          "defeatLines"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "act": { "type": "integer", "minimum": 1, "maximum": 3 },
+          "title": { "type": "string" },
+          "featuredSect": { "type": "string" },
+          "summary": { "type": "string" },
+          "introCuts": { "type": "array", "minItems": 3, "maxItems": 3 },
+          "sectSpecialIntro": {
+            "type": "object",
+            "required": ["sect", "speaker", "lines"]
+          },
+          "sectOpenings": { "type": "object", "minProperties": 10 },
+          "midBosses": { "type": "array", "minItems": 2, "maxItems": 2 },
+          "boss": {
+            "type": "object",
+            "required": ["enemyId", "name", "title", "introCut", "phase2Line", "phase3Line", "deathLines"]
+          },
+          "outroCuts": { "type": "array", "minItems": 2, "maxItems": 2 },
+          "defeatLines": { "type": "array", "minItems": 3, "maxItems": 3 }
+        }
+      }
+    },
+    "endings": { "type": "object" },
+    "characters": { "type": "object" },
+    "allies": { "type": "object" },
+    "antagonists": { "type": "object" }
+  }
+}

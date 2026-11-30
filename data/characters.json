@@ -1044,7 +1044,7 @@
       "rank5": {
         "rank": "초절정",
         "name": "전광 잔영",
-        "desc": "이동 속도 +6%, 질주 피해 상한 +15%",
+        "desc": "이동 속도 +6%, 질주 최대 피해 +15%",
         "effect": {
           "type": "speedAndRunCap",
           "moveSpeedMult": 1.06,

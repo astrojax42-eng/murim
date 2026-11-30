@@ -225,27 +225,27 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 2.62,
+          "perSec": 3.01,
           "hpMult": 0.78,
-          "cap": 108
+          "cap": 124
         },
         {
           "enemy": "bomber",
-          "perSec": 0.37,
+          "perSec": 0.43,
           "hpMult": 0.63,
-          "cap": 82
+          "cap": 94
         },
         {
           "enemy": "shield",
-          "perSec": 0.33,
+          "perSec": 0.38,
           "hpMult": 0.68,
-          "cap": 82
+          "cap": 94
         },
         {
           "enemy": "jiangshi",
-          "perSec": 1.06,
+          "perSec": 1.22,
           "hpMult": 0.64,
-          "cap": 108
+          "cap": 124
         }
       ]
     },
@@ -290,27 +290,27 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.17,
+          "perSec": 5.95,
           "hpMult": 2.16,
-          "cap": 177
+          "cap": 204
         },
         {
           "enemy": "bomber",
-          "perSec": 0.7,
+          "perSec": 0.8,
           "hpMult": 1.74,
-          "cap": 133
+          "cap": 153
         },
         {
           "enemy": "shield",
-          "perSec": 0.64,
+          "perSec": 0.74,
           "hpMult": 1.88,
-          "cap": 133
+          "cap": 153
         },
         {
           "enemy": "jiangshi",
-          "perSec": 2.1,
+          "perSec": 2.42,
           "hpMult": 1.78,
-          "cap": 177
+          "cap": 204
         }
       ]
     },
@@ -328,27 +328,27 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 4.76,
+          "perSec": 5.47,
           "hpMult": 1.67,
-          "cap": 212
+          "cap": 244
         },
         {
           "enemy": "bomber",
-          "perSec": 0.65,
+          "perSec": 0.75,
           "hpMult": 1.35,
-          "cap": 159
+          "cap": 183
         },
         {
           "enemy": "shield",
-          "perSec": 0.59,
+          "perSec": 0.68,
           "hpMult": 1.46,
-          "cap": 159
+          "cap": 183
         },
         {
           "enemy": "jiangshi",
-          "perSec": 1.92,
+          "perSec": 2.21,
           "hpMult": 1.39,
-          "cap": 212
+          "cap": 244
         }
       ]
     },
@@ -366,33 +366,33 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.87,
+          "perSec": 6.75,
           "hpMult": 5.54,
-          "cap": 230
+          "cap": 265
         },
         {
           "enemy": "shield",
-          "perSec": 0.86,
+          "perSec": 0.99,
           "hpMult": 4.42,
-          "cap": 173
+          "cap": 199
         },
         {
           "enemy": "bomber",
-          "perSec": 0.74,
+          "perSec": 0.85,
           "hpMult": 4.05,
-          "cap": 173
+          "cap": 199
         },
         {
           "enemy": "jiangshi",
-          "perSec": 2.44,
+          "perSec": 2.81,
           "hpMult": 4.79,
-          "cap": 230
+          "cap": 265
         },
         {
           "enemy": "shaman",
-          "perSec": 0.41,
+          "perSec": 0.47,
           "hpMult": 3.94,
-          "cap": 173
+          "cap": 199
         }
       ]
     },
@@ -437,33 +437,33 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 6.46,
+          "perSec": 7.43,
           "hpMult": 5.4,
-          "cap": 290
+          "cap": 334
         },
         {
           "enemy": "shield",
-          "perSec": 0.91,
+          "perSec": 1.05,
           "hpMult": 4.33,
-          "cap": 217
+          "cap": 250
         },
         {
           "enemy": "bomber",
-          "perSec": 0.79,
+          "perSec": 0.91,
           "hpMult": 3.96,
-          "cap": 217
+          "cap": 250
         },
         {
           "enemy": "jiangshi",
-          "perSec": 2.69,
+          "perSec": 3.09,
           "hpMult": 4.68,
-          "cap": 290
+          "cap": 334
         },
         {
           "enemy": "shaman",
-          "perSec": 0.43,
+          "perSec": 0.49,
           "hpMult": 3.84,
-          "cap": 217
+          "cap": 250
         }
       ]
     },
@@ -481,33 +481,33 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.82,
+          "perSec": 6.69,
           "hpMult": 6.13,
-          "cap": 285
+          "cap": 328
         },
         {
           "enemy": "shield",
-          "perSec": 0.84,
+          "perSec": 0.97,
           "hpMult": 4.69,
-          "cap": 214
+          "cap": 246
         },
         {
           "enemy": "bomber",
-          "perSec": 0.68,
+          "perSec": 0.78,
           "hpMult": 4.5,
-          "cap": 214
+          "cap": 246
         },
         {
           "enemy": "jiangshi",
-          "perSec": 2.5,
+          "perSec": 2.88,
           "hpMult": 5.17,
-          "cap": 285
+          "cap": 328
         },
         {
           "enemy": "shaman",
-          "perSec": 0.43,
+          "perSec": 0.49,
           "hpMult": 4.02,
-          "cap": 214
+          "cap": 246
         }
       ]
     },
@@ -552,39 +552,39 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.85,
+          "perSec": 6.73,
           "hpMult": 10.54,
-          "cap": 320
+          "cap": 368
         },
         {
           "enemy": "shield",
-          "perSec": 1.05,
+          "perSec": 1.21,
           "hpMult": 8.06,
-          "cap": 261
+          "cap": 300
         },
         {
           "enemy": "bomber",
-          "perSec": 0.8,
+          "perSec": 0.92,
           "hpMult": 7.7,
-          "cap": 261
+          "cap": 300
         },
         {
           "enemy": "jiangshi",
-          "perSec": 2.37,
+          "perSec": 2.73,
           "hpMult": 8.65,
-          "cap": 320
+          "cap": 368
         },
         {
           "enemy": "assassin",
-          "perSec": 0.81,
+          "perSec": 0.93,
           "hpMult": 7.23,
-          "cap": 261
+          "cap": 300
         },
         {
           "enemy": "shaman",
-          "perSec": 0.53,
+          "perSec": 0.61,
           "hpMult": 6.76,
-          "cap": 261
+          "cap": 300
         }
       ]
     }

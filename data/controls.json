@@ -13,7 +13,7 @@
     "rightClickMaxMovePx": 14,
     "sensitivityMultipliers": {
       "low": 1.35,
-      "normal": 1.0,
+      "normal": 1,
       "high": 0.72
     },
     "pcLeftDrag": true,
@@ -38,20 +38,29 @@
     "decayTime": 0.4,
     "minDashBurstRatio": 0.5,
     "anticipationSec": 0.15,
-    "burstRadius": 3.2,
-    "burstMult": 1.8,
+    "burstRadius": 3,
+    "burstMult": 1.5,
     "burstKnockback": 2.2,
     "nextHitMult": 1.35,
     "stage2Time": 1.5,
-    "stage2Radius": 4.5,
-    "stage2Mult": 3.0,
-    "cooldown": 3.0,
+    "stage2Radius": 4.2,
+    "stage2Mult": 2.5,
+    "cooldown": 3.5,
     "note": "멈춰 서면 발밑 고리 게이지가 차오르며, 100% 후 이동/경공 시 1단 분출(3.2m x1.8), 1.5초 더 모으면 2단 자동 분출(4.5m x3.0). 50% 이상에서 경공 시 즉시 비례 분출."
   },
   "actions": {
     "move": {
       "label": "이동",
-      "keyboardCodes": ["KeyW", "KeyA", "KeyS", "KeyD", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"],
+      "keyboardCodes": [
+        "KeyW",
+        "KeyA",
+        "KeyS",
+        "KeyD",
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
       "keyboardDisplay": "WASD / 방향키",
       "mouse": "화면 누른 채 천천히 끌기(가상 조이스틱)",
       "touch": "화면 아무 곳이나 누른 채 끌기",
@@ -59,7 +68,11 @@
     },
     "dash": {
       "label": "경공 (회피)",
-      "keyboardCodes": ["Space", "ShiftLeft", "ShiftRight"],
+      "keyboardCodes": [
+        "Space",
+        "ShiftLeft",
+        "ShiftRight"
+      ],
       "keyboardDisplay": "Space / Shift",
       "mouse": "왼쪽·오른쪽 단추로 빠르게 끌기 (방향 경공) · 가운데 단추",
       "touch": "화면을 원하는 방향으로 빠르게 쓸어넘기기 · 우측 하단 경공 단추",
@@ -67,7 +80,12 @@
     },
     "ultimate": {
       "label": "절초 (필살기)",
-      "keyboardCodes": ["KeyE", "KeyQ", "Enter", "NumpadEnter"],
+      "keyboardCodes": [
+        "KeyE",
+        "KeyQ",
+        "Enter",
+        "NumpadEnter"
+      ],
       "keyboardDisplay": "E / Q / Enter",
       "mouse": "오른쪽 단추 짧게 클릭",
       "touch": "우측 하단 절초 단추",
@@ -75,7 +93,10 @@
     },
     "pause": {
       "label": "일시정지 / 재개",
-      "keyboardCodes": ["Escape", "KeyP"],
+      "keyboardCodes": [
+        "Escape",
+        "KeyP"
+      ],
       "keyboardDisplay": "Esc / P",
       "mouse": "우측 상단 일시정지 단추",
       "touch": "우측 상단 일시정지 단추",
@@ -83,7 +104,12 @@
     },
     "levelUpPick": {
       "label": "레벨업 무공 빠른 선택",
-      "keyboardCodes": ["Digit1", "Digit2", "Digit3", "Digit4"],
+      "keyboardCodes": [
+        "Digit1",
+        "Digit2",
+        "Digit3",
+        "Digit4"
+      ],
       "keyboardDisplay": "1 · 2 · 3 · 4",
       "mouse": "카드 클릭",
       "touch": "카드 터치",
@@ -91,7 +117,9 @@
     },
     "reroll": {
       "label": "레벨업 다시 뽑기",
-      "keyboardCodes": ["KeyR"],
+      "keyboardCodes": [
+        "KeyR"
+      ],
       "keyboardDisplay": "R",
       "mouse": "다시 뽑기 단추 클릭",
       "touch": "다시 뽑기 단추 터치",

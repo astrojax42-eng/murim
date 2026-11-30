@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TournamentData",
+  "type": "object",
+  "required": ["version", "bracket", "pvpScaling", "masters", "aiTiers", "rewards"],
+  "properties": {
+    "version": { "type": "string", "minLength": 1 },
+    "bracket": {
+      "type": "object",
+      "required": ["size", "rounds", "arenaRadius", "roundDurationSec", "overtimeSec", "overtimeDamageMult", "fixedSkillLevel", "sectSkillsPickCount", "commonSkillsPickCount", "swapBetweenRounds", "tiebreakers"],
+      "properties": {
+        "size": { "type": "integer", "minimum": 8, "maximum": 8 },
+        "rounds": { "type": "array", "minItems": 3, "maxItems": 3 },
+        "arenaRadius": { "type": "number", "minimum": 5, "maximum": 16 },
+        "roundDurationSec": { "type": "integer", "minimum": 30, "maximum": 180 },
+        "overtimeSec": { "type": "integer", "minimum": 5, "maximum": 60 },
+        "overtimeDamageMult": { "type": "number", "minimum": 1 },
+        "fixedSkillLevel": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "sectSkillsPickCount": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "commonSkillsPickCount": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "swapBetweenRounds": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "tiebreakers": { "type": "array", "minItems": 3 }
+      }
+    },
+    "pvpScaling": {
+      "type": "object",
+      "required": [
+        "hpMult",
+        "moveSpeedMult",
+        "healMult",
+        "primaryCombo12Mult",
+        "primaryCombo3Mult",
+        "skillDamageMult",
+        "orbitMaxHitsPerSec",
+        "chargeStage1Mult",
+        "chargeStage2Mult",
+        "ultimateMaxHpRatio",
+        "maxSingleHitHpRatio",
+        "dashCooldownSec",
+        "dashInvulnSec",
+        "dashDistance",
+        "ccDurationMult",
+        "ccReImmunitySec",
+        "ultChargePerSec",
+        "ultChargeOnHit",
+        "ultChargeOnDamaged",
+        "ultChargeOnNearMiss"
+      ]
+    },
+    "masters": {
+      "type": "object",
+      "minProperties": 10,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["sectId", "name", "title", "introLine", "winLine", "loseLine", "styleDesc", "skills", "aiVector"],
+        "properties": {
+          "sectId": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "introLine": { "type": "string", "minLength": 1 },
+          "winLine": { "type": "string", "minLength": 1 },
+          "loseLine": { "type": "string", "minLength": 1 },
+          "styleDesc": { "type": "string", "minLength": 1 },
+          "skills": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string" } },
+          "aiVector": {
+            "type": "object",
+            "required": ["preferredDist", "aggression", "dodgeWeight", "chargeWeight", "ultHpThreshold"]
+          }
+        }
+      }
+    },
+    "aiTiers": {
+      "type": "object",
+      "required": ["qf", "sf", "final"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "roundName", "difficultyLabel", "reactionDelaySec", "dodgeChance", "dodgeErrChance", "aiTelegraphSec", "dashUseRate", "chargeUseRate", "ultTelegraphSec"]
+      }
+    },
+    "rewards": {
+      "type": "object",
+      "required": ["qfExit", "sfExit", "runnerUp", "champion", "dailyFirstWinBonus", "streakMilestones"]
+    }
+  }
+}

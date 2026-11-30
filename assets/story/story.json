@@ -511,5 +511,32 @@
     ],
     "kb": 185.2,
     "source": "story_ending_2_a.png"
+  },
+  "ending_3": {
+    "file": "ending_3.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 218.2,
+    "source": "story_ending_3_a.png"
+  },
+  "ending_4": {
+    "file": "ending_4.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 240.9,
+    "source": "story_ending_4_a.png"
+  },
+  "ending_5": {
+    "file": "ending_5.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 230.2,
+    "source": "story_ending_5_a.png"
   }
 }

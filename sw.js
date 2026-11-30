@@ -1,5 +1,6 @@
-/* E1_23 Offline-Capable Subpath-Safe PWA Service Worker (구파일방: 혈월의 밤) */
-const CACHE_NAME = 'gupa-survivors-11301451';
+/* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
+const BUILD_VERSION = "20261130-152557-82b513";
+const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 const CORE_SHELL = [
   './',
@@ -14,7 +15,15 @@ const CORE_SHELL = [
   './data/enemies.json',
   './data/meta.json',
   './data/texts.ko.json',
+  './data/stages/ch01.json',
+  './data/audio.json',
+  './data/controls.json',
 ];
+
+function canonicalUrl(rawUrl) {
+  const u = new URL(rawUrl, self.location.href);
+  return u.origin + u.pathname;
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -23,7 +32,9 @@ self.addEventListener('install', (event) => {
       for (const u of CORE_SHELL) {
         try {
           const res = await fetch(u, { cache: 'no-cache' });
-          if (res && res.ok) await cache.put(u, res);
+          if (res && res.ok) {
+            await cache.put(canonicalUrl(u), res);
+          }
         } catch {
           // Skip transient network error cleanly during install
         }
@@ -41,6 +52,12 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    void self.skipWaiting();
+  }
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -50,39 +67,92 @@ self.addEventListener('fetch', (event) => {
   if (!url.pathname.startsWith(SCOPE_PREFIX)) return;
   if (url.searchParams.has('nosw')) return;
 
-  const isNavOrManifest =
-    req.mode === 'navigate' ||
-    url.pathname.endsWith('/') ||
-    url.pathname.endsWith('/index.html') ||
-    url.pathname.endsWith('/manifest.json') ||
-    url.pathname.endsWith('/VERSION.txt');
+  const relPath = url.pathname.slice(SCOPE_PREFIX.length);
 
-  if (isNavOrManifest) {
+  // Never cache sw.js, version.json, or VERSION.txt — always hit network directly (no-store)
+  if (relPath === 'sw.js') return;
+  if (relPath === 'VERSION.txt' || relPath === 'version.json') {
+    event.respondWith(fetch(req, { cache: 'no-store' }));
+    return;
+  }
+
+  const isNavOrHtml =
+    req.mode === 'navigate' ||
+    relPath === '' ||
+    relPath === 'index.html' ||
+    relPath === 'manifest.webmanifest';
+
+  const isDataOrManifest =
+    (relPath.startsWith('data/') && relPath.endsWith('.json')) ||
+    relPath === 'assets/manifest.json' ||
+    relPath === 'assets/audio/manifest.json';
+
+  // 1) Network-First (cache only on network failure / offline): HTML, data/*.json, manifests
+  if (isNavOrHtml || isDataOrManifest) {
+    const key = canonicalUrl(url.href);
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-cache' })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
-            caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+            caches.open(CACHE_NAME).then((c) => c.put(key, copy)).catch(() => {});
           }
           return res;
         })
-        .catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html')))
+        .catch(async () => {
+          const cache = await caches.open(CACHE_NAME);
+          const hit =
+            (await cache.match(key)) ||
+            (await cache.match(req, { ignoreSearch: true })) ||
+            (isNavOrHtml ? (await cache.match(canonicalUrl('./index.html'))) || (await cache.match(canonicalUrl('./'))) : undefined);
+          if (hit) return hit;
+          return new Response('', { status: 503, statusText: 'Offline' });
+        })
     );
     return;
   }
 
-  // Static assets, hashed bundles, and data JSONs: Cache-First with network fallback (zero duplicate fetch storm!)
-  event.respondWith(
-    caches.match(req).then((cached) => {
-      if (cached) return cached;
-      return fetch(req).then((res) => {
+  // 2) Cache-First ONLY for immutable Vite content-hashed JS/CSS bundles (assets/*-<hash>.js|css)
+  const isHashedBundle = /^assets\/[^/]+-[A-Za-z0-9_-]{6,}\.(js|css)$/i.test(relPath);
+  if (isHashedBundle) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async (cache) => {
+        const cached = await cache.match(req);
+        if (cached) return cached;
+        const res = await fetch(req);
         if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+          cache.put(req, res.clone()).catch(() => {});
         }
         return res;
-      });
+      })
+    );
+    return;
+  }
+
+  // 3) Fixed-name assets (sprites, portraits, story, icons, env, audio): Stale-While-Revalidate + ?v= query busting
+  event.respondWith(
+    caches.open(CACHE_NAME).then(async (cache) => {
+      const exactCached = await cache.match(req.url);
+      const networkFetch = fetch(req, { cache: 'no-cache' })
+        .then((res) => {
+          if (res && res.ok) {
+            cache.put(req.url, res.clone()).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => null);
+
+      if (exactCached) {
+        event.waitUntil(networkFetch);
+        return exactCached;
+      }
+
+      const fresh = await networkFetch;
+      if (fresh) return fresh;
+
+      const offlineFallback = await cache.match(req, { ignoreSearch: true });
+      if (offlineFallback) return offlineFallback;
+      return new Response('', { status: 503, statusText: 'Offline' });
     })
   );
 });

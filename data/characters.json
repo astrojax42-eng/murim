@@ -11,7 +11,7 @@
     "color": "#e58aa5",
     "secondaryColor": "#2d2932",
     "stats": {
-      "maxHp": 86,
+      "maxHp": 88,
       "moveSpeed": 3.2,
       "critChance": 0.15,
       "pickup": 2.1
@@ -522,7 +522,7 @@
     "color": "#2fa89c",
     "secondaryColor": "#222629",
     "stats": {
-      "maxHp": 98,
+      "maxHp": 92,
       "moveSpeed": 3.2,
       "summonDurationMult": 1.25,
       "pickup": 2.1

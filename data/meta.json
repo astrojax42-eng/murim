@@ -574,5 +574,6 @@
     "lungeDurationSec": 0.12,
     "earlyLungeDist": 0.42,
     "archerLeadFactor": 0.45
-  }
+  },
+  "build": "20261130-152557-82b513"
 }

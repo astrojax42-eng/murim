@@ -818,7 +818,7 @@
       "hpMult": 1.15
     },
     {
-      "at": 180,
+      "at": 360,
       "enemy": "miniboss_ch11_a",
       "count": 1,
       "hpMult": 1,
@@ -837,7 +837,7 @@
       "hpMult": 1.55
     },
     {
-      "at": 390,
+      "at": 780,
       "enemy": "miniboss_ch11_b",
       "count": 1,
       "hpMult": 1,
@@ -1001,14 +1001,14 @@
   "damageMult": 2,
   "midBosses": [
     {
-      "at": 180,
+      "at": 360,
       "enemy": "miniboss_ch11_a",
       "hpMult": 1,
       "spawnRateMult": 0.6,
       "reward": "chest_ult_wipe"
     },
     {
-      "at": 390,
+      "at": 780,
       "enemy": "miniboss_ch11_b",
       "hpMult": 1,
       "spawnRateMult": 0.6,

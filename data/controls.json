@@ -20,6 +20,21 @@
     "pcRightDrag": true,
     "note": "모바일·PC 빠른 쓸어넘기기 경공 기준 (화면 짧은 변의 8% 이상·250ms 이내, 민감도 3단계)"
   },
+  "qiCharge": {
+    "chargeTime": 1.2,
+    "decayTime": 0.4,
+    "minDashBurstRatio": 0.5,
+    "anticipationSec": 0.15,
+    "burstRadius": 3.2,
+    "burstMult": 1.8,
+    "burstKnockback": 2.2,
+    "nextHitMult": 1.35,
+    "stage2Time": 1.5,
+    "stage2Radius": 4.5,
+    "stage2Mult": 3.0,
+    "cooldown": 3.0,
+    "note": "멈춰 서면 발밑 고리 게이지가 차오르며, 100% 후 이동/경공 시 1단 분출(3.2m x1.8), 1.5초 더 모으면 2단 자동 분출(4.5m x3.0). 50% 이상에서 경공 시 즉시 비례 분출."
+  },
   "actions": {
     "move": {
       "label": "이동",

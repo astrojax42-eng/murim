@@ -205,5 +205,23 @@
     ],
     "kb": 22.1,
     "source": "story_ch10_1_a.png"
+  },
+  "ch11_1": {
+    "file": "ch11_1.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 232.6,
+    "source": "story_ch11_1_a.png"
+  },
+  "ch11_thumb": {
+    "file": "ch11_thumb.webp",
+    "size": [
+      360,
+      200
+    ],
+    "kb": 20.5,
+    "source": "story_ch11_1_a.png"
   }
 }

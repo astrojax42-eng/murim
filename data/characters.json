@@ -11,7 +11,7 @@
     "color": "#e58aa5",
     "secondaryColor": "#2d2932",
     "stats": {
-      "maxHp": 100,
+      "maxHp": 82,
       "moveSpeed": 3.2,
       "critChance": 0.15,
       "pickup": 2.1
@@ -98,7 +98,8 @@
       "stage": "ch01",
       "costumeId": "huashan_alt",
       "name": "설매 도복"
-    }
+    },
+    "companionDesc": "적 처치 시 매화 꽃잎이 흩날려 주위에 60% 위력 연쇄 피해를 준다"
   },
   "shaolin": {
     "id": "shaolin",
@@ -112,9 +113,9 @@
     "color": "#e09a42",
     "secondaryColor": "#8d4c1c",
     "stats": {
-      "maxHp": 112,
+      "maxHp": 92,
       "moveSpeed": 3,
-      "damageTakenMult": 0.9,
+      "damageTakenMult": 0.92,
       "pickup": 2.1
     },
     "startSkill": "arhatStaff",
@@ -200,7 +201,8 @@
       "stage": "ch03",
       "costumeId": "shaolin_alt",
       "name": "금강 가사"
-    }
+    },
+    "companionDesc": "일정 시간마다 피격 한 번을 막아 내고 60% 충격파로 주위를 밀어낸다"
   },
   "gaibang": {
     "id": "gaibang",
@@ -214,7 +216,7 @@
     "color": "#7ab356",
     "secondaryColor": "#7a5a3a",
     "stats": {
-      "maxHp": 118,
+      "maxHp": 96,
       "moveSpeed": 3.2,
       "luck": 1.05,
       "greed": 1.15,
@@ -300,7 +302,8 @@
       "stage": "ch02",
       "costumeId": "gaibang_alt",
       "name": "야행 취의"
-    }
+    },
+    "companionDesc": "전장에서 얻는 은자와 회복 만두가 함께 늘어난다"
   },
   "wudang": {
     "id": "wudang",
@@ -314,7 +317,7 @@
     "color": "#e8eef5",
     "secondaryColor": "#2c4875",
     "stats": {
-      "maxHp": 104,
+      "maxHp": 98,
       "moveSpeed": 3.2,
       "cooldown": 0.92,
       "duration": 1.15,
@@ -403,7 +406,8 @@
       "stage": "ch04",
       "costumeId": "wudang_alt",
       "name": "성신 도포"
-    }
+    },
+    "companionDesc": "주기적으로 태극 진을 펼쳐 적을 늦추고 60% 위력으로 투사체를 튕겨 낸다"
   },
   "emei": {
     "id": "emei",
@@ -417,7 +421,7 @@
     "color": "#c59be8",
     "secondaryColor": "#d0d7e0",
     "stats": {
-      "maxHp": 118,
+      "maxHp": 98,
       "moveSpeed": 3.2,
       "pickup": 2.1
     },
@@ -503,7 +507,8 @@
       "stage": "ch05",
       "costumeId": "emei_alt",
       "name": "백련 검복"
-    }
+    },
+    "companionDesc": "일정 처치마다 60% 위력으로 체력을 회복하고 보호막을 두른다"
   },
   "zhongnan": {
     "id": "zhongnan",
@@ -517,7 +522,7 @@
     "color": "#2fa89c",
     "secondaryColor": "#222629",
     "stats": {
-      "maxHp": 116,
+      "maxHp": 100,
       "moveSpeed": 3.2,
       "summonDurationMult": 1.25,
       "pickup": 2.1
@@ -605,7 +610,8 @@
       "stage": "ch06",
       "costumeId": "zhongnan_alt",
       "name": "현청 진복"
-    }
+    },
+    "companionDesc": "진영 안에 머물거나 합격할 때 60% 위력으로 피해와 방어가 함께 오른다"
   },
   "qingcheng": {
     "id": "qingcheng",
@@ -619,7 +625,7 @@
     "color": "#4fd1a5",
     "secondaryColor": "#f0f5f2",
     "stats": {
-      "maxHp": 100,
+      "maxHp": 86,
       "moveSpeed": 3.2,
       "projSpeed": 1.15,
       "pickup": 2.52
@@ -706,7 +712,8 @@
       "stage": "ch07",
       "costumeId": "qingcheng_alt",
       "name": "취죽 풍의"
-    }
+    },
+    "companionDesc": "주기적으로 적을 끌어모으는 60% 위력 청풍 회오리를 일으킨다"
   },
   "diancang": {
     "id": "diancang",
@@ -720,7 +727,7 @@
     "color": "#d96236",
     "secondaryColor": "#1e3054",
     "stats": {
-      "maxHp": 116,
+      "maxHp": 100,
       "moveSpeed": 3.2,
       "eliteDamageMult": 1.25,
       "pickup": 2.1
@@ -808,7 +815,8 @@
       "stage": "ch08",
       "costumeId": "diancang_alt",
       "name": "낙조 검복"
-    }
+    },
+    "companionDesc": "같은 적을 거듭 맞힐수록 60% 비율로 약점 피해가 쌓인다"
   },
   "kongtong": {
     "id": "kongtong",
@@ -822,7 +830,7 @@
     "color": "#9c2c2c",
     "secondaryColor": "#b87333",
     "stats": {
-      "maxHp": 112,
+      "maxHp": 90,
       "moveSpeed": 3.2,
       "pickup": 2.1,
       "armor": 0.5
@@ -910,7 +918,8 @@
       "stage": "ch09",
       "costumeId": "kongtong_alt",
       "name": "적철 무복"
-    }
+    },
+    "companionDesc": "잃은 체력에 비례해 60% 비율로 공격력과 공격 속도가 오른다"
   },
   "kunlun": {
     "id": "kunlun",
@@ -924,7 +933,7 @@
     "color": "#63c5f0",
     "secondaryColor": "#e3ecf2",
     "stats": {
-      "maxHp": 85,
+      "maxHp": 90,
       "moveSpeed": 3.6,
       "stillDamagePenalty": 0.2,
       "pickup": 2.1
@@ -1011,6 +1020,7 @@
       "stage": "ch10",
       "costumeId": "kunlun_alt",
       "name": "빙설 운의"
-    }
+    },
+    "companionDesc": "경공으로 스쳐 간 자리에 60% 위력 빙결 뇌전 장판을 남긴다"
   }
 }

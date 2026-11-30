@@ -4,16 +4,16 @@
     "kind": "weapon",
     "owner": "huashan",
     "name": "매화검",
-    "desc": "바라보는 쪽 부채꼴(175도)을 빠르게 베어 매화흔 출혈을 남깁니다.",
+    "desc": "바라보는 쪽 부채꼴(205도)을 빠르게 베어 매화흔 출혈을 남깁니다.",
     "icon": "plumSword",
     "behavior": "fan",
     "maxLevel": 6,
     "base": {
-      "damage": 39,
+      "damage": 52,
       "cooldown": 0.66,
-      "arc": 175,
-      "range": 3.1,
-      "knockback": 0.72,
+      "arc": 205,
+      "range": 3.45,
+      "knockback": 0.85,
       "color": "#f29cb8",
       "hitstop": 0.03
     },
@@ -62,15 +62,15 @@
     "kind": "weapon",
     "owner": "shaolin",
     "name": "나한봉",
-    "desc": "몸 주위 사방(2.85m)을 크게 휩쓸어 적을 밀쳐냅니다.",
+    "desc": "몸 주위 사방(2.8m)을 크게 휩쓸어 적을 밀쳐냅니다.",
     "icon": "arhatStaff",
     "behavior": "nova",
     "maxLevel": 6,
     "base": {
-      "damage": 38,
-      "cooldown": 1.22,
-      "radius": 2.85,
-      "knockback": 1.85,
+      "damage": 62,
+      "cooldown": 1.15,
+      "radius": 2.8,
+      "knockback": 1.22,
       "color": "#f0ae4a",
       "hitstop": 0.05
     },
@@ -88,7 +88,7 @@
       },
       {
         "radius": 0.16,
-        "knockback": 0.15
+        "knockback": 0.05
       },
       {
         "damage": 1.8,
@@ -114,15 +114,15 @@
     "behavior": "comboZone",
     "maxLevel": 6,
     "base": {
-      "damage": 34,
+      "damage": 50,
       "cooldown": 0.92,
-      "range": 2.75,
-      "arc": 130,
-      "knockback": 1.5,
+      "range": 3.15,
+      "arc": 168,
+      "knockback": 1.2,
       "comboEvery": 4,
       "comboZoneRadius": 2.45,
       "comboZoneDuration": 2.4,
-      "comboZoneDps": 20,
+      "comboZoneDps": 30,
       "color": "#91c967",
       "hitstop": 0.045
     },
@@ -162,16 +162,16 @@
     "kind": "weapon",
     "owner": "wudang",
     "name": "태극검",
-    "desc": "검기 3개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다.",
+    "desc": "검기 4개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다.",
     "icon": "taijiSword",
     "behavior": "orbit",
     "maxLevel": 6,
     "base": {
-      "damage": 36,
+      "damage": 64,
       "cooldown": 0.3,
-      "count": 3,
-      "radius": 1.9,
-      "speed": 3.6,
+      "count": 4,
+      "radius": 2.38,
+      "speed": 4.3,
       "knockback": 0.68,
       "color": "#cfe2ff",
       "hitstop": 0.024
@@ -212,15 +212,15 @@
     "kind": "weapon",
     "owner": "emei",
     "name": "금정자",
-    "desc": "금정자 3발을 날려 주변 적으로 5번 튕깁니다.",
+    "desc": "금정자 3발을 날려 주변 적으로 4번 튕깁니다.",
     "icon": "goldenNeedle",
     "behavior": "bounce",
     "maxLevel": 6,
     "base": {
-      "damage": 46,
+      "damage": 40,
       "cooldown": 0.74,
       "count": 3,
-      "bounces": 5,
+      "bounces": 4,
       "bounceDecay": 0.88,
       "speed": 11.2,
       "radius": 0.21,
@@ -269,11 +269,11 @@
     "behavior": "summon",
     "maxLevel": 6,
     "base": {
-      "damage": 33,
+      "damage": 27,
       "cooldown": 2.45,
       "radius": 2.55,
       "duration": 8,
-      "maxActive": 3,
+      "maxActive": 2,
       "tickInterval": 0.65,
       "color": "#45d1c3",
       "knockback": 0.55,
@@ -315,15 +315,15 @@
     "kind": "weapon",
     "owner": "qingcheng",
     "name": "청풍인",
-    "desc": "바람 칼날 4장이 조준 방향으로 5.4m 나갔다가 돌아오며 관통합니다.",
+    "desc": "바람 칼날 2장이 조준 방향으로 4m 나갔다가 돌아오며 관통합니다.",
     "icon": "azureWindBlade",
     "behavior": "boomerang",
     "maxLevel": 6,
     "base": {
-      "damage": 36,
-      "cooldown": 0.58,
-      "count": 4,
-      "range": 5.4,
+      "damage": 25,
+      "cooldown": 0.64,
+      "count": 2,
+      "range": 4,
       "speed": 13.5,
       "knockback": 0.62,
       "color": "#5ef2be",
@@ -372,13 +372,13 @@
     "behavior": "projectile",
     "maxLevel": 6,
     "base": {
-      "damage": 50,
-      "cooldown": 0.74,
+      "damage": 42,
+      "cooldown": 0.72,
       "count": 2,
       "pierce": 99,
       "speed": 22,
-      "radius": 0.62,
-      "knockback": 0.55,
+      "radius": 0.82,
+      "knockback": 0.78,
       "bossDamageMult": 1.35,
       "color": "#ff8552",
       "hitstop": 0.052
@@ -419,20 +419,20 @@
     "kind": "weapon",
     "owner": "kongtong",
     "name": "파심권",
-    "desc": "짧고 빠른 권격을 내지르고 7타째에 체력 3을 써 3.4m 폭발을 일으킵니다.",
+    "desc": "짧고 빠른 권격을 내지르고 7타째에 체력 2을 써 3.4m 폭발을 일으킵니다.",
     "icon": "heartBreakerFist",
     "behavior": "fan",
     "maxLevel": 6,
     "base": {
-      "damage": 46,
-      "cooldown": 0.82,
-      "arc": 128,
-      "range": 2.45,
-      "knockback": 1.65,
+      "damage": 48,
+      "cooldown": 0.76,
+      "arc": 155,
+      "range": 2.8,
+      "knockback": 1.25,
       "comboEvery": 7,
-      "hpCost": 3,
+      "hpCost": 2,
       "explodeRadius": 3.4,
-      "explodeDamage": 68,
+      "explodeDamage": 54,
       "color": "#d64545",
       "bossDamageMult": 1.25,
       "hitstop": 0.055
@@ -474,14 +474,14 @@
     "kind": "weapon",
     "owner": "kunlun",
     "name": "섬전참",
-    "desc": "이동 방향으로 번개 직선 베기 3줄기를 날립니다. 달릴수록 강해집니다.",
+    "desc": "이동 방향으로 번개 직선 베기 2줄기를 날립니다. 달릴수록 강해집니다.",
     "icon": "lightningSlash",
     "behavior": "projectile",
     "maxLevel": 6,
     "base": {
-      "damage": 39,
-      "cooldown": 0.78,
-      "count": 3,
+      "damage": 36,
+      "cooldown": 0.82,
+      "count": 2,
       "pierce": 99,
       "speed": 18,
       "radius": 0.56,
@@ -565,15 +565,15 @@
     "kind": "sect",
     "owner": "shaolin",
     "name": "금종조",
-    "desc": "38초마다 다음 피격 한 번을 무효로 하고 주변 2.3m의 적을 밀쳐냅니다.",
+    "desc": "48초마다 다음 피격 한 번을 무효로 하고 주변 1.9m의 적을 밀쳐냅니다.",
     "icon": "goldenBell",
     "unlockLevel": 10,
     "trigger": "shieldPeriodic",
     "maxLevel": 5,
     "base": {
-      "cooldown": 38,
-      "radius": 2.3,
-      "knockback": 1.6,
+      "cooldown": 48,
+      "radius": 1.9,
+      "knockback": 1,
       "damage": 14,
       "color": "#ffd966"
     },
@@ -639,7 +639,7 @@
     "kind": "sect",
     "owner": "wudang",
     "name": "양의진",
-    "desc": "8.4초마다 발밑에 2.3초 태극 장판을 펼쳐 적을 30% 느리게 하고 투사체를 되돌립니다.",
+    "desc": "8.8초마다 발밑에 1.3초 태극 장판을 펼쳐 적을 30% 느리게 하고 투사체를 되돌립니다.",
     "icon": "yinYangField",
     "unlockLevel": 10,
     "trigger": "periodicZone",
@@ -647,8 +647,8 @@
     "maxLevel": 5,
     "base": {
       "damage": 6,
-      "cooldown": 8.4,
-      "duration": 2.3,
+      "cooldown": 8.8,
+      "duration": 1.3,
       "radius": 2.1,
       "tickInterval": 0.5,
       "slowFactor": 0.3,
@@ -658,19 +658,19 @@
     "levels": [
       {},
       {
-        "duration": 0.5,
+        "duration": 0.23,
         "damage": 2
       },
       {
         "radius": 0.3,
-        "cooldown": -0.8
+        "cooldown": -0.48
       },
       {
-        "duration": 0.5,
+        "duration": 0.23,
         "slowFactor": 0.08
       },
       {
-        "cooldown": -0.8,
+        "cooldown": -0.48,
         "radius": 0.4,
         "damage": 4
       }
@@ -689,15 +689,15 @@
     "kind": "sect",
     "owner": "emei",
     "name": "불광",
-    "desc": "적 65마리를 쓰러뜨릴 때마다 체력 1를 회복하고 초과분은 최대 14 보호막이 됩니다.",
+    "desc": "적 55마리를 쓰러뜨릴 때마다 체력 1를 회복하고 초과분은 최대 12 보호막이 됩니다.",
     "icon": "buddhaLight",
     "unlockLevel": 10,
     "trigger": "killHealShield",
     "maxLevel": 5,
     "base": {
-      "comboEvery": 65,
+      "comboEvery": 55,
       "healFlat": 1,
-      "shieldMax": 14,
+      "shieldMax": 12,
       "color": "#e4c2ff"
     },
     "levels": [
@@ -970,7 +970,7 @@
       "cooldown": 0.82,
       "arc": 130,
       "range": 4.4,
-      "knockback": 2.4,
+      "knockback": 1.65,
       "color": "#8ad8ff",
       "hitstop": 0.045
     },
@@ -989,7 +989,7 @@
       },
       {
         "range": 0.55,
-        "knockback": 0.4
+        "knockback": 0.1
       },
       {
         "damage": 11,
@@ -1114,7 +1114,7 @@
       "cooldown": 1.08,
       "count": 2,
       "radius": 1.65,
-      "stunDuration": 0.24,
+      "stunDuration": 0.14,
       "color": "#ffe86b",
       "hitstop": 0.026,
       "knockback": 0.3
@@ -1254,13 +1254,13 @@
     "id": "frostPalm",
     "kind": "weapon",
     "name": "빙백장",
-    "desc": "부채꼴 냉기를 뿜어 둔화시키고 3번 맞으면 빙결시킵니다.",
+    "desc": "부채꼴 냉기를 뿜어 둔화시키고 4번 맞으면 빙결시킵니다.",
     "icon": "frostPalm",
     "behavior": "fan",
     "maxLevel": 6,
     "base": {
-      "damage": 18,
-      "cooldown": 1.2,
+      "damage": 26,
+      "cooldown": 1.45,
       "arc": 120,
       "range": 3.45,
       "knockback": 0.7,
@@ -1277,8 +1277,8 @@
         "range": 0.42
       },
       {
-        "damage": 6,
-        "cooldown": -0.09
+        "damage": 7,
+        "cooldown": -0.1
       },
       {
         "arc": 18,
@@ -1292,11 +1292,11 @@
     "onHit": [
       {
         "status": "slow",
-        "duration": 2.4,
-        "value": 0.35,
-        "triggerStacks": 3,
+        "duration": 1.2,
+        "value": 0.25,
+        "triggerStacks": 4,
         "triggerStatus": "freeze",
-        "triggerDuration": 1
+        "triggerDuration": 0.7
       }
     ],
     "evolve": {
@@ -1376,40 +1376,40 @@
     "id": "lionRoar",
     "kind": "weapon",
     "name": "사자후",
-    "desc": "주기적으로 넓은 충격파(5.6m)를 내질러 적을 밀쳐내고 0.55초 기절시킵니다.",
+    "desc": "주기적으로 넓은 충격파(4.4m)를 내질러 적을 밀쳐내고 0.4초 기절시킵니다.",
     "icon": "lionRoar",
     "behavior": "nova",
     "maxLevel": 6,
     "base": {
-      "damage": 52,
-      "cooldown": 3.1,
-      "radius": 5.6,
-      "knockback": 2.9,
-      "stunDuration": 0.55,
+      "damage": 78,
+      "cooldown": 6.4,
+      "radius": 4.4,
+      "knockback": 1.9,
+      "stunDuration": 0.4,
       "color": "#ffe07d",
       "hitstop": 0.055
     },
     "levels": [
       {},
       {
-        "damage": 6,
-        "cooldown": -0.48
+        "damage": 12,
+        "cooldown": -0.35
       },
       {
-        "radius": 0.65,
-        "stunDuration": 0.14
+        "radius": 0.35,
+        "stunDuration": 0.08
       },
       {
-        "damage": 8,
-        "cooldown": -0.55
+        "damage": 16,
+        "cooldown": -0.4
       },
       {
-        "radius": 0.75,
-        "stunDuration": 0.18
+        "radius": 0.35,
+        "stunDuration": 0.1
       },
       {
-        "damage": 14,
-        "cooldown": -0.65
+        "damage": 22,
+        "cooldown": -0.45
       }
     ],
     "unlock": {
@@ -1439,7 +1439,7 @@
       "length": 6.2,
       "width": 1.38,
       "count": 1,
-      "knockback": 1.9,
+      "knockback": 1.55,
       "color": "#ffba6b",
       "hitstop": 0.042
     },
@@ -1729,7 +1729,7 @@
     "fromPassive": "swiftBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 52,
+      "damage": 62,
       "cooldown": 0.68,
       "arc": 360,
       "range": 3.15,
@@ -1764,10 +1764,10 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 52,
-      "cooldown": 1.15,
-      "radius": 3.15,
-      "knockback": 2.2,
+      "damage": 64,
+      "cooldown": 1.24,
+      "radius": 2.94,
+      "knockback": 1.32,
       "waves": 3,
       "explodeDamage": 18,
       "explodeRadius": 1.25,
@@ -1790,7 +1790,7 @@
     "fromPassive": "fate",
     "maxLevel": 1,
     "base": {
-      "damage": 42,
+      "damage": 54,
       "cooldown": 0.76,
       "range": 2.95,
       "arc": 134,
@@ -1800,7 +1800,7 @@
       "comboZoneDuration": 3,
       "comboZoneDps": 30,
       "color": "#ff9642",
-      "bossDamageMult": 1.32,
+      "bossDamageMult": 1.45,
       "hitstop": 0.048
     },
     "descTemplate": "매 타격마다 술병이 날아가며 {base.comboZoneDuration:sec} 불길 장판이 넓게 타오릅니다."
@@ -1817,7 +1817,7 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 122,
+      "damage": 152,
       "cooldown": 0.42,
       "count": 6,
       "radius": 2.62,
@@ -1843,7 +1843,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 104,
+      "damage": 168,
       "cooldown": 0.72,
       "count": 4,
       "bounces": 6,
@@ -1869,7 +1869,7 @@
     "fromPassive": "longevity",
     "maxLevel": 1,
     "base": {
-      "damage": 35,
+      "damage": 58,
       "cooldown": 2.2,
       "radius": 2.05,
       "duration": 12.5,
@@ -1888,16 +1888,16 @@
     "kind": "evolution",
     "owner": "qingcheng",
     "name": "대선풍",
-    "desc": "6장의 바람 칼날과 회오리가 합쳐져 화면을 누비는 태풍이 됩니다.",
+    "desc": "4장의 바람 칼날과 회오리가 합쳐져 화면을 누비는 태풍이 됩니다.",
     "icon": "greatTyphoon",
     "behavior": "boomerang",
     "fromWeapon": "azureWindBlade",
     "fromPassive": "absorb",
     "maxLevel": 1,
     "base": {
-      "damage": 88,
+      "damage": 68,
       "cooldown": 0.5,
-      "count": 6,
+      "count": 4,
       "range": 5,
       "speed": 12,
       "pullForce": 2.1,
@@ -1920,14 +1920,14 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 104,
-      "cooldown": 0.7,
+      "damage": 195,
+      "cooldown": 0.6,
       "count": 4,
       "pierce": 99,
       "speed": 22,
       "radius": 0.46,
       "arc": 52,
-      "knockback": 0.88,
+      "knockback": 1.25,
       "bossDamageMult": 1.5,
       "color": "#ff9e52",
       "hitstop": 0.055
@@ -1939,22 +1939,22 @@
     "kind": "evolution",
     "owner": "kongtong",
     "name": "칠상 파천",
-    "desc": "7타 폭발이 연쇄로 3번 터지며 피해의 0.4%를 회복합니다.",
+    "desc": "7타 폭발이 연쇄로 3번 터지며 피해의 0.2%를 회복합니다.",
     "icon": "sevenInjuriesShatter",
     "behavior": "fan",
     "fromWeapon": "heartBreakerFist",
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 165,
+      "damage": 118,
       "cooldown": 0.6,
       "arc": 140,
       "range": 2.75,
       "knockback": 1.9,
       "hpCost": 1,
-      "lifesteal": 0.004,
+      "lifesteal": 0.002,
       "explodeRadius": 3.6,
-      "explodeDamage": 118,
+      "explodeDamage": 92,
       "color": "#ff4d4d",
       "comboEvery": 7,
       "waves": 3,
@@ -1975,7 +1975,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 142,
+      "damage": 148,
       "cooldown": 0.72,
       "count": 4,
       "pierce": 99,
@@ -2028,7 +2028,7 @@
       "cooldown": 0.82,
       "arc": 135,
       "range": 5,
-      "knockback": 2.6,
+      "knockback": 1.95,
       "explodeDamage": 36,
       "explodeRadius": 2.4,
       "color": "#69cfff",
@@ -2096,7 +2096,7 @@
       "count": 5,
       "radius": 2.05,
       "chainCount": 2,
-      "stunDuration": 0.24,
+      "stunDuration": 0.2,
       "color": "#fff066",
       "hitstop": 0.032,
       "knockback": 0.4
@@ -2162,12 +2162,12 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 48,
-      "cooldown": 0.98,
+      "damage": 64,
+      "cooldown": 1.2,
       "arc": 150,
       "range": 4.3,
       "knockback": 0.75,
-      "explodeDamage": 29,
+      "explodeDamage": 40,
       "explodeRadius": 1.9,
       "color": "#9cf5ff",
       "hitstop": 0.036
@@ -2175,11 +2175,11 @@
     "onHit": [
       {
         "status": "slow",
-        "duration": 3,
-        "value": 0.45,
-        "triggerStacks": 2,
+        "duration": 1.5,
+        "value": 0.32,
+        "triggerStacks": 3,
         "triggerStatus": "freeze",
-        "triggerDuration": 1.4
+        "triggerDuration": 0.8
       }
     ],
     "descTemplate": "광범위 냉기({base.range:m})로 적을 얼리고 얼어붙은 적이 깨지며 폭발합니다."
@@ -2220,18 +2220,18 @@
     "id": "heavenDragonRoar",
     "kind": "evolution",
     "name": "천룡후",
-    "desc": "화면을 뒤흔드는 포효(6.8m)로 적을 0.85초 기절시키고 약화시킵니다.",
+    "desc": "화면을 뒤흔드는 포효(5.4m)로 적을 0.68초 기절시키고 약화시킵니다.",
     "icon": "heavenDragonRoar",
     "behavior": "nova",
     "fromWeapon": "lionRoar",
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 68,
-      "cooldown": 3.4,
-      "radius": 6.8,
-      "knockback": 3.2,
-      "stunDuration": 0.85,
+      "damage": 135,
+      "cooldown": 6,
+      "radius": 5.4,
+      "knockback": 2.2,
+      "stunDuration": 0.68,
       "color": "#fff08a",
       "hitstop": 0.065
     },
@@ -2260,7 +2260,7 @@
       "length": 10.8,
       "width": 1.85,
       "count": 3,
-      "knockback": 2.2,
+      "knockback": 1.85,
       "color": "#ff9638",
       "hitstop": 0.048
     },

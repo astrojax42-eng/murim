@@ -3,111 +3,111 @@
     {
       "id": "hp",
       "name": "단전 강화",
-      "desc": "최대 체력 +7",
+      "desc": "최대 체력 +16",
       "stat": "maxHp",
       "maxLevel": 5,
-      "perLevel": 7,
+      "perLevel": 16,
       "costs": [
-        130,
-        290,
-        335,
-        365,
-        420
+        140,
+        380,
+        820,
+        1550,
+        2600
       ],
       "descTemplate": "최대 체력 {perLevel:signed}"
     },
     {
       "id": "might",
       "name": "내공 증진",
-      "desc": "모든 피해 +4.2%",
+      "desc": "모든 피해 +6%",
       "stat": "might",
       "maxLevel": 5,
-      "perLevel": 0.042,
+      "perLevel": 0.06,
       "costs": [
-        165,
-        360,
-        410,
-        430,
-        490
+        160,
+        440,
+        960,
+        1800,
+        3000
       ],
       "descTemplate": "모든 피해 {perLevel:signedPct}"
     },
     {
       "id": "armor",
       "name": "금강 호체",
-      "desc": "방어력 +0.5",
+      "desc": "방어력 +1",
       "stat": "armor",
       "maxLevel": 4,
-      "perLevel": 0.5,
+      "perLevel": 1,
       "costs": [
-        375,
-        525,
-        560,
-        595
+        220,
+        620,
+        1450,
+        2800
       ],
       "descTemplate": "방어력 {perLevel:signed}"
     },
     {
       "id": "speed",
       "name": "신법 단련",
-      "desc": "이동 속도 +0.09m/초",
+      "desc": "이동 속도 +0.11m/초",
       "stat": "moveSpeed",
       "maxLevel": 5,
-      "perLevel": 0.09,
+      "perLevel": 0.11,
       "costs": [
-        145,
-        325,
-        360,
-        385,
-        440
+        150,
+        400,
+        860,
+        1600,
+        2650
       ],
       "descTemplate": "이동 속도 {perLevel:signedMeterPerSec}"
     },
     {
       "id": "pickup",
       "name": "흡성 공력",
-      "desc": "흡수 범위 +0.11m",
+      "desc": "흡수 범위 +0.14m",
       "stat": "pickup",
       "maxLevel": 5,
-      "perLevel": 0.11,
+      "perLevel": 0.14,
       "costs": [
         130,
-        290,
-        325,
-        345,
-        385
+        350,
+        760,
+        1400,
+        2350
       ],
       "descTemplate": "흡수 범위 {perLevel:signedMeter}"
     },
     {
       "id": "growth",
       "name": "깨달음",
-      "desc": "경험 획득 +5%",
+      "desc": "경험 획득 +7%",
       "stat": "growth",
       "maxLevel": 5,
-      "perLevel": 0.05,
+      "perLevel": 0.07,
       "costs": [
-        165,
-        380,
-        435,
+        160,
         440,
-        505
+        940,
+        1750,
+        2900
       ],
       "descTemplate": "경험 획득 {perLevel:signedPct}"
     },
     {
       "id": "greed",
       "name": "행상 수완",
-      "desc": "은자 획득 +10%",
+      "desc": "은자 획득 +12%",
       "stat": "greed",
       "maxLevel": 5,
-      "perLevel": 0.1,
+      "perLevel": 0.12,
       "costs": [
-        145,
-        345,
-        390,
-        400,
-        460
+        140,
+        380,
+        840,
+        1550,
+        2600
       ],
       "descTemplate": "은자 획득 {perLevel:signedPct}"
     },
@@ -117,74 +117,74 @@
       "desc": "초당 체력 재생 +0.01",
       "stat": "regen",
       "maxLevel": 4,
-      "perLevel": 0.005,
+      "perLevel": 0.01,
       "costs": [
         180,
-        425,
-        485,
-        500
+        480,
+        1050,
+        2000
       ],
       "descTemplate": "초당 체력 재생 {perLevel:signed}"
     },
     {
       "id": "cooldown",
       "name": "쾌수 수련",
-      "desc": "재사용 대기 -2.5%",
+      "desc": "재사용 대기 -3.5%",
       "stat": "cooldown",
       "maxLevel": 4,
-      "perLevel": -0.025,
+      "perLevel": -0.035,
       "costs": [
-        210,
-        490,
-        525,
-        555
+        220,
+        600,
+        1350,
+        2600
       ],
       "descTemplate": "재사용 대기 {perLevel:signedPct}"
     },
     {
       "id": "area",
       "name": "기운 확장",
-      "desc": "무공 범위 +4.2%",
+      "desc": "무공 범위 +5.5%",
       "stat": "area",
       "maxLevel": 5,
-      "perLevel": 0.042,
+      "perLevel": 0.055,
       "costs": [
-        180,
-        390,
-        435,
-        450,
-        515
+        170,
+        460,
+        980,
+        1850,
+        3100
       ],
       "descTemplate": "무공 범위 {perLevel:signedPct}"
     },
     {
       "id": "projSpeed",
       "name": "질풍 투척",
-      "desc": "투사체 속도 +8%",
+      "desc": "투사체 속도 +9%",
       "stat": "projSpeed",
       "maxLevel": 4,
-      "perLevel": 0.08,
+      "perLevel": 0.09,
       "costs": [
         160,
-        350,
-        390,
-        395
+        420,
+        920,
+        1750
       ],
       "descTemplate": "투사체 속도 {perLevel:signedPct}"
     },
     {
       "id": "crit",
       "name": "급소 간파",
-      "desc": "치명타 확률 +3%",
+      "desc": "치명타 확률 +3.5%",
       "stat": "critChance",
       "maxLevel": 5,
-      "perLevel": 0.03,
+      "perLevel": 0.035,
       "costs": [
-        195,
-        430,
-        485,
-        495,
-        565
+        190,
+        500,
+        1100,
+        2050,
+        3400
       ],
       "descTemplate": "치명타 확률 {perLevel:signedPct}"
     },
@@ -196,9 +196,9 @@
       "maxLevel": 3,
       "perLevel": 1,
       "costs": [
-        625,
-        1060,
-        1195
+        900,
+        2200,
+        3900
       ],
       "descTemplate": "판당 부활 {perLevel:signed}회"
     },
@@ -210,10 +210,10 @@
       "maxLevel": 4,
       "perLevel": 1,
       "costs": [
-        230,
-        505,
-        545,
-        585
+        200,
+        540,
+        1200,
+        2300
       ],
       "descTemplate": "판당 재추첨 {perLevel:signed}회"
     },
@@ -225,9 +225,9 @@
       "maxLevel": 3,
       "perLevel": 1,
       "costs": [
-        175,
-        390,
-        510
+        180,
+        520,
+        1250
       ],
       "descTemplate": "판당 제외 {perLevel:signed}회"
     },
@@ -239,9 +239,9 @@
       "maxLevel": 3,
       "perLevel": 1,
       "costs": [
-        310,
-        650,
-        825
+        450,
+        1350,
+        2800
       ],
       "descTemplate": "시작 레벨 {perLevel:signed}"
     }
@@ -516,12 +516,56 @@
   ],
   "dropRates": {
     "goldChance": 0.036,
-    "dumplingChance": 0.0016,
+    "dumplingChance": 0.0017,
     "magnetChance": 0.028,
     "firecrackerChance": 0.009,
     "redOrbChance": 0.06,
     "earlyDumplingMult": 1,
     "earlyDumplingSec": 180,
     "dumplingHealPercent": 0.25
+  },
+  "combatTiming": {
+    "meleeWindupSec": 0.55,
+    "meleeCooldownSec": 1.2,
+    "playerInvulnSec": 0.5,
+    "minDamageRatio": 0.3,
+    "stageDamagePerChapter": 0.1,
+    "reapproachWindupSec": 0.3,
+    "windupResetMinPush": 1.6,
+    "eliteKbResistMin": 0.7,
+    "bossKbResistMin": 0.9,
+    "stunImmunityAfterStunSec": 2,
+    "eliteStunMult": 0.5,
+    "bossStunImmune": true,
+    "lungeDistance": 1.2,
+    "lungeTime": 0.16,
+    "contactDamageMult": 0,
+    "contactInterval": 0.8,
+    "spawnAheadBias": 0,
+    "wolfSpeedMult": 1.05,
+    "archerLeadFactor": 0.45
+  },
+  "solo": {
+    "greed": 0.25,
+    "growth": 0.1,
+    "ultGaugeGain": 0.15,
+    "goldBonus": 0.25,
+    "xpBonus": 0.1,
+    "ultChargeBonus": 0.15
+  },
+  "companion": {
+    "skillScale": 0.6,
+    "intervalSec": 180,
+    "durationSec": 6,
+    "soloBonus": {
+      "greed": 0.25,
+      "growth": 0.1,
+      "ultGaugeGain": 0.15
+    }
+  },
+  "defeatReward": {
+    "minBaseSilver": 110,
+    "perSurviveSec": 0.45,
+    "perKill": 0.08
   }
 }

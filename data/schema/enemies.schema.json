@@ -138,6 +138,31 @@
         "type": "number",
         "minimum": 0.1,
         "maximum": 5
+      },
+      "meleeWindup": {
+        "type": "number",
+        "minimum": 0.1,
+        "maximum": 2
+      },
+      "title": {
+        "type": "string"
+      },
+      "tint": {
+        "type": "string"
+      },
+      "auraColor": {
+        "type": "string"
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 3
+      },
+      "isMidBoss": {
+        "type": "boolean"
+      },
+      "stunImmune": {
+        "type": "boolean"
       }
     }
   }

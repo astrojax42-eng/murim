@@ -14,34 +14,34 @@
   },
   "bgm": {
     "bgm_title": {
-      "volume": 1.0,
+      "volume": 1,
       "where": "타이틀 · 문파 선택 · 수련장 · 도감 화면"
     },
     "bgm_battle_a": {
-      "volume": 1.0,
+      "volume": 1,
       "where": "1 · 3 · 4 · 5 · 7 · 8장 일반 전투"
     },
     "bgm_battle_b": {
-      "volume": 1.0,
+      "volume": 1,
       "where": "2 · 6 · 9 · 10장 일반 전투"
     },
     "bgm_boss": {
-      "volume": 1.0,
+      "volume": 1,
       "where": "정예 출현 · 1~10장 마두(보스) 결전"
     },
     "bgm_final": {
-      "volume": 1.0,
+      "volume": 1,
       "where": "11장 혈월 봉인지 20분 최종 결전"
     },
     "bgm_result": {
-      "volume": 1.0,
+      "volume": 1,
       "where": "승리 · 패배 정산 및 엔딩 화면"
     }
   },
   "sfx": {
     "sfx_hit_blade": {
       "volume": 0.72,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 72,
@@ -49,7 +49,7 @@
     },
     "sfx_hit_blunt": {
       "volume": 0.78,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 78,
@@ -57,7 +57,7 @@
     },
     "sfx_hit_fist": {
       "volume": 0.92,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 74,
@@ -65,7 +65,7 @@
     },
     "sfx_hit_throw": {
       "volume": 1.05,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 68,
@@ -73,7 +73,7 @@
     },
     "sfx_hit_fire": {
       "volume": 0.72,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 88,
@@ -81,7 +81,7 @@
     },
     "sfx_hit_ice": {
       "volume": 1.15,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 88,
@@ -89,7 +89,7 @@
     },
     "sfx_hit_crit": {
       "volume": 0.76,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.05,
       "maxSimultaneous": 2,
       "cooldownMs": 78,
@@ -97,7 +97,7 @@
     },
     "sfx_swing_blade": {
       "volume": 0.56,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 118,
@@ -105,7 +105,7 @@
     },
     "sfx_swing_blunt": {
       "volume": 0.54,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 125,
@@ -113,7 +113,7 @@
     },
     "sfx_swing_throw": {
       "volume": 0.82,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.06,
       "maxSimultaneous": 2,
       "cooldownMs": 105,
@@ -121,7 +121,7 @@
     },
     "sfx_kill_normal": {
       "volume": 0.64,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.05,
       "maxSimultaneous": 2,
       "cooldownMs": 96,
@@ -129,7 +129,7 @@
     },
     "sfx_kill_elite": {
       "volume": 0.85,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.03,
       "maxSimultaneous": 2,
       "cooldownMs": 120,
@@ -137,7 +137,7 @@
     },
     "sfx_pickup_xp": {
       "volume": 0.76,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 2,
       "cooldownMs": 56,
@@ -145,7 +145,7 @@
     },
     "sfx_pickup_silver": {
       "volume": 0.92,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.04,
       "maxSimultaneous": 2,
       "cooldownMs": 64,
@@ -153,7 +153,7 @@
     },
     "sfx_pickup_heal": {
       "volume": 0.9,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.03,
       "maxSimultaneous": 2,
       "cooldownMs": 75,
@@ -161,7 +161,7 @@
     },
     "sfx_dash": {
       "volume": 0.72,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.05,
       "maxSimultaneous": 2,
       "cooldownMs": 120,
@@ -169,7 +169,7 @@
     },
     "sfx_ultimate_cast": {
       "volume": 0.84,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 300,
@@ -177,7 +177,7 @@
     },
     "sfx_evolve_awaken": {
       "volume": 0.92,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 300,
@@ -185,7 +185,7 @@
     },
     "sfx_level_up": {
       "volume": 0.82,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 180,
@@ -193,7 +193,7 @@
     },
     "sfx_player_hit": {
       "volume": 0.92,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.04,
       "maxSimultaneous": 2,
       "cooldownMs": 110,
@@ -201,7 +201,7 @@
     },
     "sfx_revive": {
       "volume": 1.05,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 400,
@@ -209,7 +209,7 @@
     },
     "sfx_danger_warn": {
       "volume": 1.32,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 300,
@@ -217,7 +217,7 @@
     },
     "sfx_elite_spawn": {
       "volume": 0.88,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 300,
@@ -225,7 +225,7 @@
     },
     "sfx_boss_spawn": {
       "volume": 0.72,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.01,
       "maxSimultaneous": 1,
       "cooldownMs": 500,
@@ -233,7 +233,7 @@
     },
     "sfx_boss_enrage": {
       "volume": 0.78,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 400,
@@ -241,7 +241,7 @@
     },
     "sfx_boss_kill": {
       "volume": 1.05,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.01,
       "maxSimultaneous": 1,
       "cooldownMs": 500,
@@ -249,7 +249,7 @@
     },
     "sfx_chest_open": {
       "volume": 1.15,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 200,
@@ -257,7 +257,7 @@
     },
     "sfx_event_start": {
       "volume": 0.82,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 250,
@@ -265,7 +265,7 @@
     },
     "sfx_event_success": {
       "volume": 1.15,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 250,
@@ -273,7 +273,7 @@
     },
     "sfx_event_fail": {
       "volume": 0.62,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.02,
       "maxSimultaneous": 1,
       "cooldownMs": 250,
@@ -281,7 +281,7 @@
     },
     "sfx_joint_strike": {
       "volume": 0.92,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.03,
       "maxSimultaneous": 1,
       "cooldownMs": 250,
@@ -289,7 +289,7 @@
     },
     "sfx_mass_kill": {
       "volume": 0.66,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.04,
       "maxSimultaneous": 1,
       "cooldownMs": 220,
@@ -297,7 +297,7 @@
     },
     "sfx_victory": {
       "volume": 0.85,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.01,
       "maxSimultaneous": 1,
       "cooldownMs": 500,
@@ -305,7 +305,7 @@
     },
     "sfx_defeat": {
       "volume": 0.72,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.01,
       "maxSimultaneous": 1,
       "cooldownMs": 500,
@@ -313,7 +313,7 @@
     },
     "sfx_ui_click": {
       "volume": 0.78,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.04,
       "maxSimultaneous": 2,
       "cooldownMs": 45,
@@ -321,7 +321,7 @@
     },
     "sfx_ui_confirm": {
       "volume": 1.25,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.03,
       "maxSimultaneous": 2,
       "cooldownMs": 60,
@@ -329,11 +329,633 @@
     },
     "sfx_ui_cancel": {
       "volume": 1.35,
-      "pitchBase": 1.0,
+      "pitchBase": 1,
       "pitchSpread": 0.03,
       "maxSimultaneous": 2,
       "cooldownMs": 60,
       "where": "창 닫기·뒤로 가기·취소"
+    },
+    "sfx_thunder_strike": {
+      "volume": 0.72,
+      "pitchBase": 1,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 140,
+      "where": "낙뢰부·구천 응뢰·섬전참·뇌룡 구천·운룡 팔전 번개 타격 (실음원 mp3)",
+      "maxDurationSec": 0.54,
+      "fadeOutSec": 0.1
+    },
+    "sfx_poison_hiss": {
+      "volume": 0.26,
+      "pitchBase": 1,
+      "pitchSpread": 0.05,
+      "maxSimultaneous": 1,
+      "cooldownMs": 550,
+      "where": "독무·만독 장기 아주 작은 독기 쉿 소리 (0.5초 이상 간격, 실음원 mp3)",
+      "maxDurationSec": 0.45,
+      "fadeOutSec": 0.12
+    },
+    "sfx_wind_blade": {
+      "volume": 0.62,
+      "pitchBase": 1,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 120,
+      "where": "청풍인·대선풍·잔영·분광 착영·선풍 가벼운 바람 칼날 (실음원 mp3)",
+      "maxDurationSec": 0.44,
+      "fadeOutSec": 0.09
+    },
+    "sfx_lion_roar": {
+      "volume": 0.74,
+      "pitchBase": 1,
+      "pitchSpread": 0.04,
+      "maxSimultaneous": 1,
+      "cooldownMs": 240,
+      "where": "사자후·천룡후·용음 파천장 기공 포효 (실음원 mp3)",
+      "maxDurationSec": 0.68,
+      "fadeOutSec": 0.14
+    },
+    "sfx_fire_explode": {
+      "volume": 0.72,
+      "pitchBase": 1,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 180,
+      "where": "화탄·업화·낙일 화염 폭발 (실음원 mp3)",
+      "maxDurationSec": 0.54,
+      "fadeOutSec": 0.1
+    },
+    "sfx_metal_graze": {
+      "volume": 0.64,
+      "pitchBase": 1,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 135,
+      "where": "어검·어검 만리·태극검·태극혜검·검진 얇은 금속 스침 (실음원 mp3)",
+      "maxDurationSec": 0.36,
+      "fadeOutSec": 0.08
+    },
+    "sfx_qi_hum": {
+      "volume": 0.24,
+      "pitchBase": 1,
+      "pitchSpread": 0.03,
+      "maxSimultaneous": 1,
+      "cooldownMs": 700,
+      "where": "호신강기·금강불괴·금종조·양의진 아주 작은 낮은 기운 웅 주기적 1회 (실음원 mp3)",
+      "maxDurationSec": 0.58,
+      "fadeOutSec": 0.14
+    },
+    "sfx_palm_blast": {
+      "volume": 0.78,
+      "pitchBase": 1,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 130,
+      "where": "장풍·벽력장 장력 파동 발사 (실음원 mp3)",
+      "maxDurationSec": 0.4,
+      "fadeOutSec": 0.08
+    },
+    "sfx_heartbeat_low": {
+      "volume": 0.72,
+      "pitchBase": 1,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 520,
+      "where": "빈사 상태(체력 15% 미만) 저음 심장 박동 (실음원 mp3)",
+      "maxDurationSec": 0.68,
+      "fadeOutSec": 0.1
+    }
+  },
+  "skills": {
+    "plumSword": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "arhatStaff": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.6,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "drunkStaff": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "taijiSword": {
+      "cast": null,
+      "hit": "sfx_metal_graze",
+      "volume": 0.42,
+      "perFrameLimit": 1,
+      "cooldownMs": 145
+    },
+    "goldenNeedle": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.48,
+      "perFrameLimit": 1,
+      "cooldownMs": 95
+    },
+    "swordArray": {
+      "cast": "sfx_metal_graze",
+      "hit": "sfx_metal_graze",
+      "volume": 0.46,
+      "perFrameLimit": 1,
+      "cooldownMs": 160
+    },
+    "azureWindBlade": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 125
+    },
+    "sunPiercer": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "heartBreakerFist": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_fist",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 105
+    },
+    "lightningSlash": {
+      "cast": "sfx_thunder_strike",
+      "hit": "sfx_hit_ice",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "fallingPetals": {
+      "cast": null,
+      "hit": "sfx_wind_blade",
+      "volume": 0.34,
+      "perFrameLimit": 1,
+      "cooldownMs": 200
+    },
+    "goldenBell": {
+      "cast": "sfx_qi_hum",
+      "hit": null,
+      "volume": 0.3,
+      "perFrameLimit": 1,
+      "cooldownMs": 700,
+      "isDot": true
+    },
+    "begging": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "yinYangField": {
+      "cast": "sfx_qi_hum",
+      "hit": null,
+      "volume": 0.28,
+      "perFrameLimit": 1,
+      "cooldownMs": 700,
+      "isDot": true
+    },
+    "buddhaLight": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "arrayEye": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "whirlwind": {
+      "cast": "sfx_wind_blade",
+      "hit": null,
+      "volume": 0.3,
+      "perFrameLimit": 1,
+      "cooldownMs": 550,
+      "isDot": true
+    },
+    "weakpointSight": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "reverseBlood": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "cloudDragonStep": {
+      "cast": "sfx_thunder_strike",
+      "hit": null,
+      "volume": 0.32,
+      "perFrameLimit": 1,
+      "cooldownMs": 520,
+      "isDot": true
+    },
+    "flyingDagger": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.46,
+      "perFrameLimit": 1,
+      "cooldownMs": 95
+    },
+    "palmWind": {
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_hit_fire",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "guardAura": {
+      "cast": "sfx_qi_hum",
+      "hit": null,
+      "volume": 0.28,
+      "perFrameLimit": 1,
+      "cooldownMs": 700,
+      "isDot": true
+    },
+    "swordOrbit": {
+      "cast": null,
+      "hit": "sfx_metal_graze",
+      "volume": 0.42,
+      "perFrameLimit": 1,
+      "cooldownMs": 145
+    },
+    "thunderTalisman": {
+      "cast": "sfx_thunder_strike",
+      "hit": "sfx_thunder_strike",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 150
+    },
+    "fireBomb": {
+      "cast": "sfx_fire_explode",
+      "hit": "sfx_hit_fire",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 220,
+      "isDot": true
+    },
+    "chainDart": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.48,
+      "perFrameLimit": 1,
+      "cooldownMs": 85
+    },
+    "frostPalm": {
+      "cast": "sfx_hit_ice",
+      "hit": "sfx_hit_ice",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "poisonMist": {
+      "cast": "sfx_poison_hiss",
+      "hit": null,
+      "volume": 0.22,
+      "perFrameLimit": 1,
+      "cooldownMs": 550,
+      "isDot": true
+    },
+    "lionRoar": {
+      "cast": "sfx_lion_roar",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 240
+    },
+    "fistGale": {
+      "cast": "sfx_hit_fist",
+      "hit": "sfx_hit_fist",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "afterimage": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.38,
+      "perFrameLimit": 1,
+      "cooldownMs": 150
+    },
+    "innerPower": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "lightStep": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "ironShirt": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "meditation": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "absorb": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "swiftBlade": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "heavyBlade": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "chain": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "longevity": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "fate": {
+      "cast": null,
+      "hit": null,
+      "volume": 0,
+      "perFrameLimit": 0,
+      "cooldownMs": 0
+    },
+    "plum24": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 105
+    },
+    "dharma18": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.64,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "drunk8": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "taijiComet": {
+      "cast": null,
+      "hit": "sfx_metal_graze",
+      "volume": 0.46,
+      "perFrameLimit": 1,
+      "cooldownMs": 135
+    },
+    "thousandNeedles": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 90
+    },
+    "bigDipperArray": {
+      "cast": "sfx_metal_graze",
+      "hit": "sfx_metal_graze",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 150
+    },
+    "greatTyphoon": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 125
+    },
+    "nineSunsPierce": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.6,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "sevenInjuriesShatter": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_fist",
+      "volume": 0.64,
+      "perFrameLimit": 1,
+      "cooldownMs": 105
+    },
+    "thunderDragon": {
+      "cast": "sfx_thunder_strike",
+      "hit": "sfx_hit_ice",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "thousandDaggers": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 90
+    },
+    "thunderPalm": {
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_thunder_strike",
+      "volume": 0.6,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "diamondBody": {
+      "cast": "sfx_qi_hum",
+      "hit": null,
+      "volume": 0.3,
+      "perFrameLimit": 1,
+      "cooldownMs": 680,
+      "isDot": true
+    },
+    "flyingSwordTenK": {
+      "cast": null,
+      "hit": "sfx_metal_graze",
+      "volume": 0.46,
+      "perFrameLimit": 1,
+      "cooldownMs": 135
+    },
+    "nineHeavenThunder": {
+      "cast": "sfx_thunder_strike",
+      "hit": "sfx_thunder_strike",
+      "volume": 0.64,
+      "perFrameLimit": 1,
+      "cooldownMs": 150
+    },
+    "karmaFire": {
+      "cast": "sfx_fire_explode",
+      "hit": "sfx_hit_fire",
+      "volume": 0.6,
+      "perFrameLimit": 1,
+      "cooldownMs": 220,
+      "isDot": true
+    },
+    "skyNet": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 85
+    },
+    "glacierPalm": {
+      "cast": "sfx_hit_ice",
+      "hit": "sfx_hit_ice",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "miasmaCloud": {
+      "cast": "sfx_poison_hiss",
+      "hit": null,
+      "volume": 0.24,
+      "perFrameLimit": 1,
+      "cooldownMs": 550,
+      "isDot": true
+    },
+    "heavenDragonRoar": {
+      "cast": "sfx_lion_roar",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.66,
+      "perFrameLimit": 1,
+      "cooldownMs": 240
+    },
+    "hundredStepFist": {
+      "cast": "sfx_hit_fist",
+      "hit": "sfx_hit_fist",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "splitShadow": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.42,
+      "perFrameLimit": 1,
+      "cooldownMs": 140
+    },
+    "petalStorm": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_wind_blade",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 200
+    },
+    "goldenPalm": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.64,
+      "perFrameLimit": 1,
+      "cooldownMs": 220
+    },
+    "dragonRoarPalm": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_lion_roar",
+      "volume": 0.66,
+      "perFrameLimit": 1,
+      "cooldownMs": 220
+    },
+    "wujiVortex": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_qi_hum",
+      "volume": 0.46,
+      "perFrameLimit": 1,
+      "cooldownMs": 500,
+      "isDot": true
+    },
+    "buddhaRadiance": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_qi_hum",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 260
+    },
+    "myriadSwords": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_metal_graze",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 180
+    },
+    "windThunderRing": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_wind_blade",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 220,
+      "isDot": true
+    },
+    "settingSunBeam": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_fire_explode",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 220
+    },
+    "bloodFrenzy": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_hit_fist",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 200
+    },
+    "eightDragonFlash": {
+      "cast": "sfx_ultimate_cast",
+      "hit": "sfx_thunder_strike",
+      "volume": 0.64,
+      "perFrameLimit": 1,
+      "cooldownMs": 180
     }
   }
 }

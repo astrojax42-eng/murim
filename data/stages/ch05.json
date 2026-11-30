@@ -3,8 +3,8 @@
   "name": "아미 금정",
   "order": 5,
   "sect": "emei",
-  "duration": 720,
-  "bossAt": 720,
+  "duration": 600,
+  "bossAt": 600,
   "bossHpMult": 1,
   "map": "emeiSummit",
   "boss": "boss_poisonmatron",
@@ -111,9 +111,9 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 2.02,
+          "perSec": 1.65,
           "hpMult": 0.31,
-          "cap": 34
+          "cap": 30
         }
       ]
     },
@@ -132,15 +132,15 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 3.31,
+          "perSec": 1.91,
           "hpMult": 0.31,
-          "cap": 70
+          "cap": 51
         },
         {
           "enemy": "wolf",
-          "perSec": 1.45,
+          "perSec": 0.64,
           "hpMult": 0.27,
-          "cap": 42
+          "cap": 23
         }
       ]
     },
@@ -159,7 +159,7 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 3.95,
+          "perSec": 1.91,
           "hpMult": 0.69,
           "cap": 62
         },
@@ -179,7 +179,7 @@
     },
     {
       "from": 90,
-      "to": 180,
+      "to": 163,
       "theme": "본격 공세 — 대군 집결",
       "spawnPattern": "allAround",
       "formationChance": 0.05,
@@ -192,27 +192,27 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 8.21,
-          "hpMult": 0.84,
+          "perSec": 7.06,
+          "hpMult": 0.64,
           "cap": 82
         },
         {
           "enemy": "poisoner",
-          "perSec": 2.82,
-          "hpMult": 0.69,
+          "perSec": 2.43,
+          "hpMult": 0.52,
           "cap": 48
         },
         {
           "enemy": "archer",
-          "perSec": 1.31,
-          "hpMult": 0.69,
+          "perSec": 1.13,
+          "hpMult": 0.52,
           "cap": 28
         }
       ]
     },
     {
-      "from": 180,
-      "to": 200,
+      "from": 163,
+      "to": 179,
       "theme": "3분 정예 출현",
       "formationChance": 0.05,
       "formation": {
@@ -224,33 +224,33 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.82,
-          "hpMult": 4.07,
+          "perSec": 4.6,
+          "hpMult": 2.76,
           "cap": 94
         },
         {
           "enemy": "poisoner",
-          "perSec": 0.73,
-          "hpMult": 3.08,
+          "perSec": 0.58,
+          "hpMult": 2.08,
           "cap": 71
         },
         {
           "enemy": "wolf",
-          "perSec": 3.81,
-          "hpMult": 3.43,
+          "perSec": 3.02,
+          "hpMult": 2.33,
           "cap": 94
         },
         {
           "enemy": "archer",
-          "perSec": 0.57,
-          "hpMult": 2.98,
+          "perSec": 0.45,
+          "hpMult": 2.02,
           "cap": 71
         }
       ]
     },
     {
-      "from": 200,
-      "to": 210,
+      "from": 179,
+      "to": 187,
       "theme": "3분 정예 후 숨 고르기",
       "breather": true,
       "formationChance": 0,
@@ -263,21 +263,21 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 4.16,
-          "hpMult": 1.62,
+          "perSec": 3.29,
+          "hpMult": 1.09,
           "cap": 82
         },
         {
           "enemy": "wolf",
-          "perSec": 2.28,
-          "hpMult": 1.48,
+          "perSec": 1.8,
+          "hpMult": 1,
           "cap": 82
         }
       ]
     },
     {
-      "from": 210,
-      "to": 300,
+      "from": 187,
+      "to": 260,
       "theme": "3분 독무 포위 행진",
       "formationChance": 0.06,
       "formation": {
@@ -289,33 +289,33 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 6.42,
-          "hpMult": 4.36,
+          "perSec": 5.07,
+          "hpMult": 2.95,
           "cap": 154
         },
         {
           "enemy": "poisoner",
-          "perSec": 0.78,
-          "hpMult": 3.29,
+          "perSec": 0.61,
+          "hpMult": 2.23,
           "cap": 116
         },
         {
           "enemy": "wolf",
-          "perSec": 4.2,
-          "hpMult": 3.69,
+          "perSec": 3.31,
+          "hpMult": 2.49,
           "cap": 154
         },
         {
           "enemy": "archer",
-          "perSec": 0.62,
-          "hpMult": 3.2,
+          "perSec": 0.49,
+          "hpMult": 2.17,
           "cap": 116
         }
       ]
     },
     {
-      "from": 300,
-      "to": 360,
+      "from": 260,
+      "to": 309,
       "theme": "3분 독무 포위 행진 — 파도 고조",
       "formationChance": 0.06,
       "formation": {
@@ -327,33 +327,33 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 6.72,
-          "hpMult": 4.85,
+          "perSec": 5.31,
+          "hpMult": 3.28,
           "cap": 184
         },
         {
           "enemy": "poisoner",
-          "perSec": 0.82,
-          "hpMult": 3.66,
+          "perSec": 0.65,
+          "hpMult": 2.48,
           "cap": 138
         },
         {
           "enemy": "wolf",
-          "perSec": 4.39,
-          "hpMult": 4.09,
+          "perSec": 3.47,
+          "hpMult": 2.77,
           "cap": 184
         },
         {
           "enemy": "archer",
-          "perSec": 0.64,
-          "hpMult": 3.56,
+          "perSec": 0.5,
+          "hpMult": 2.41,
           "cap": 138
         }
       ]
     },
     {
-      "from": 360,
-      "to": 385,
+      "from": 309,
+      "to": 329,
       "theme": "6분 정예·수호 사건 교전",
       "formationChance": 0.05,
       "formation": {
@@ -365,39 +365,39 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 8.27,
-          "hpMult": 15.69,
+          "perSec": 6.53,
+          "hpMult": 10.62,
           "cap": 200
         },
         {
           "enemy": "poisoner",
-          "perSec": 1.11,
-          "hpMult": 11.51,
+          "perSec": 0.87,
+          "hpMult": 7.8,
           "cap": 150
         },
         {
           "enemy": "jiangshi",
-          "perSec": 2.87,
-          "hpMult": 13.25,
+          "perSec": 2.27,
+          "hpMult": 8.96,
           "cap": 200
         },
         {
           "enemy": "archer",
-          "perSec": 0.82,
-          "hpMult": 11.16,
+          "perSec": 0.65,
+          "hpMult": 7.55,
           "cap": 150
         },
         {
           "enemy": "shaman",
-          "perSec": 0.49,
-          "hpMult": 10.81,
+          "perSec": 0.39,
+          "hpMult": 7.32,
           "cap": 150
         }
       ]
     },
     {
-      "from": 385,
-      "to": 395,
+      "from": 329,
+      "to": 337,
       "theme": "6분 정예 후 숨 고르기",
       "breather": true,
       "formationChance": 0,
@@ -410,21 +410,21 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 4.95,
-          "hpMult": 5.58,
+          "perSec": 3.91,
+          "hpMult": 3.77,
           "cap": 165
         },
         {
           "enemy": "wolf",
-          "perSec": 2.77,
-          "hpMult": 4.88,
+          "perSec": 2.19,
+          "hpMult": 3.3,
           "cap": 165
         }
       ]
     },
     {
-      "from": 395,
-      "to": 540,
+      "from": 337,
+      "to": 454,
       "theme": "6분 독안개·원거리 협공",
       "formationChance": 0.07,
       "formation": {
@@ -436,39 +436,39 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 9.1,
-          "hpMult": 15.3,
+          "perSec": 7.19,
+          "hpMult": 10.36,
           "cap": 252
         },
         {
           "enemy": "poisoner",
-          "perSec": 1.18,
-          "hpMult": 11.23,
+          "perSec": 0.93,
+          "hpMult": 7.59,
           "cap": 189
         },
         {
           "enemy": "jiangshi",
-          "perSec": 3.16,
-          "hpMult": 12.92,
+          "perSec": 2.49,
+          "hpMult": 8.74,
           "cap": 252
         },
         {
           "enemy": "archer",
-          "perSec": 0.87,
-          "hpMult": 10.88,
+          "perSec": 0.69,
+          "hpMult": 7.37,
           "cap": 189
         },
         {
           "enemy": "shaman",
-          "perSec": 0.53,
-          "hpMult": 10.54,
+          "perSec": 0.42,
+          "hpMult": 7.13,
           "cap": 189
         }
       ]
     },
     {
-      "from": 540,
-      "to": 570,
+      "from": 454,
+      "to": 479,
       "theme": "9분 쌍정예 공세",
       "formationChance": 0.05,
       "formation": {
@@ -480,39 +480,39 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 8,
-          "hpMult": 17.09,
+          "perSec": 6.32,
+          "hpMult": 11.57,
           "cap": 248
         },
         {
           "enemy": "poisoner",
-          "perSec": 1.11,
-          "hpMult": 12.47,
+          "perSec": 0.87,
+          "hpMult": 8.44,
           "cap": 186
         },
         {
           "enemy": "shield",
-          "perSec": 1.09,
-          "hpMult": 12.75,
+          "perSec": 0.86,
+          "hpMult": 8.63,
           "cap": 186
         },
         {
           "enemy": "assassin",
-          "perSec": 0.9,
-          "hpMult": 11.94,
+          "perSec": 0.71,
+          "hpMult": 8.07,
           "cap": 186
         },
         {
           "enemy": "shaman",
-          "perSec": 0.54,
-          "hpMult": 11.12,
+          "perSec": 0.42,
+          "hpMult": 7.53,
           "cap": 186
         }
       ]
     },
     {
-      "from": 570,
-      "to": 580,
+      "from": 479,
+      "to": 487,
       "theme": "9분 쌍정예 후 숨 고르기",
       "breather": true,
       "formationChance": 0,
@@ -525,21 +525,21 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.45,
-          "hpMult": 8.14,
+          "perSec": 4.3,
+          "hpMult": 5.51,
           "cap": 205
         },
         {
           "enemy": "wolf",
-          "perSec": 3.07,
-          "hpMult": 7.21,
+          "perSec": 2.42,
+          "hpMult": 4.88,
           "cap": 205
         }
       ]
     },
     {
-      "from": 580,
-      "to": 720,
+      "from": 487,
+      "to": 600,
       "theme": "9분 금정 만독 총공세",
       "formationChance": 0.07,
       "formation": {
@@ -551,38 +551,38 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 8.24,
-          "hpMult": 29.55,
+          "perSec": 6.51,
+          "hpMult": 20,
           "cap": 302
         },
         {
           "enemy": "poisoner",
-          "perSec": 1.4,
-          "hpMult": 21.15,
+          "perSec": 1.1,
+          "hpMult": 14.31,
           "cap": 227
         },
         {
           "enemy": "wolf",
-          "perSec": 4.91,
-          "hpMult": 25.86,
+          "perSec": 3.87,
+          "hpMult": 17.5,
           "cap": 302
         },
         {
           "enemy": "shield",
-          "perSec": 1.4,
-          "hpMult": 22.16,
+          "perSec": 1.1,
+          "hpMult": 14.99,
           "cap": 227
         },
         {
           "enemy": "assassin",
-          "perSec": 1.15,
-          "hpMult": 20.48,
+          "perSec": 0.91,
+          "hpMult": 13.85,
           "cap": 227
         },
         {
           "enemy": "shaman",
-          "perSec": 0.71,
-          "hpMult": 18.81,
+          "perSec": 0.56,
+          "hpMult": 12.73,
           "cap": 227
         }
       ]
@@ -590,45 +590,88 @@
   ],
   "elites": [
     {
-      "at": 180,
+      "at": 75,
       "enemy": "elite_ch05_a",
       "count": 1,
       "hpMult": 1
     },
     {
-      "at": 360,
+      "at": 130,
       "enemy": "elite_ch05_b",
       "count": 1,
-      "hpMult": 1
+      "hpMult": 1.15
     },
     {
-      "at": 540,
-      "enemy": "elite_ch05_c",
+      "at": 180,
+      "enemy": "miniboss_ch05_a",
       "count": 1,
-      "hpMult": 1
+      "hpMult": 1,
+      "isMidBoss": true
     },
     {
-      "at": 552,
+      "at": 255,
       "enemy": "elite_ch05_c",
       "count": 1,
-      "hpMult": 0.95
+      "hpMult": 1.35
+    },
+    {
+      "at": 320,
+      "enemy": "elite_ch05_a",
+      "count": 1,
+      "hpMult": 1.55
+    },
+    {
+      "at": 390,
+      "enemy": "miniboss_ch05_b",
+      "count": 1,
+      "hpMult": 1,
+      "isMidBoss": true
+    },
+    {
+      "at": 460,
+      "enemy": "elite_ch05_b",
+      "count": 1,
+      "hpMult": 1.8
+    },
+    {
+      "at": 525,
+      "enemy": "elite_ch05_c",
+      "count": 1,
+      "hpMult": 2
     }
   ],
   "events": [
     {
-      "at": 240,
+      "at": 200,
       "type": "ally",
       "duration": 45,
       "radius": 2.5,
       "reward": "ally_companion"
     },
     {
-      "at": 480,
+      "at": 400,
       "type": "beacon",
       "duration": 38,
       "hp": 3150,
       "radius": 1.4,
       "reward": "chest_and_wipe"
+    }
+  ],
+  "damageMult": 1.4,
+  "midBosses": [
+    {
+      "at": 180,
+      "enemy": "miniboss_ch05_a",
+      "hpMult": 1,
+      "spawnRateMult": 0.6,
+      "reward": "chest_ult_wipe"
+    },
+    {
+      "at": 390,
+      "enemy": "miniboss_ch05_b",
+      "hpMult": 1,
+      "spawnRateMult": 0.6,
+      "reward": "chest_ult_wipe"
     }
   ]
 }

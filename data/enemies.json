@@ -3,8 +3,8 @@
     "id": "grunt",
     "name": "혈천 마졸",
     "hp": 315,
-    "speed": 1.35,
-    "damage": 1.3,
+    "speed": 1.06,
+    "damage": 6,
     "radius": 0.32,
     "xp": 2,
     "ai": "chase",
@@ -18,14 +18,15 @@
     "goldChance": 0.04,
     "goldAmount": 5,
     "knockbackResistance": 0.1,
-    "attackCooldown": 1.4
+    "attackCooldown": 1.2,
+    "meleeWindup": 0.55
   },
   "wolf": {
     "id": "wolf",
     "name": "혈랑",
     "hp": 240,
-    "speed": 2.35,
-    "damage": 1.4,
+    "speed": 1.78,
+    "damage": 5,
     "radius": 0.28,
     "xp": 2,
     "ai": "chase",
@@ -39,14 +40,15 @@
     "goldChance": 0.03,
     "goldAmount": 5,
     "knockbackResistance": 0,
-    "attackCooldown": 1.1
+    "attackCooldown": 1.2,
+    "meleeWindup": 0.55
   },
   "jiangshi": {
     "id": "jiangshi",
     "name": "강시",
     "hp": 850,
     "speed": 1.35,
-    "damage": 9.8,
+    "damage": 12,
     "radius": 0.38,
     "xp": 10,
     "ai": "hop",
@@ -59,14 +61,16 @@
     "xpOrb": "blue",
     "goldChance": 0.07,
     "goldAmount": 6,
-    "knockbackResistance": 0.55
+    "knockbackResistance": 0.55,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "archer": {
     "id": "archer",
     "name": "귀궁수",
     "hp": 390,
     "speed": 1.55,
-    "damage": 9.4,
+    "damage": 10,
     "radius": 0.32,
     "xp": 6,
     "ai": "ranged",
@@ -91,7 +95,7 @@
     "name": "화약병",
     "hp": 365,
     "speed": 2.35,
-    "damage": 12.6,
+    "damage": 14,
     "radius": 0.33,
     "xp": 6,
     "ai": "bomber",
@@ -113,7 +117,7 @@
     "name": "철갑 방패병",
     "hp": 1350,
     "speed": 1.3,
-    "damage": 8.6,
+    "damage": 10,
     "radius": 0.44,
     "xp": 14,
     "ai": "shield",
@@ -127,14 +131,16 @@
     "xpOrb": "red",
     "goldChance": 0.1,
     "goldAmount": 8,
-    "knockbackResistance": 0.75
+    "knockbackResistance": 0.75,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "assassin": {
     "id": "assassin",
     "name": "혈의 자객",
     "hp": 660,
     "speed": 2.45,
-    "damage": 9.8,
+    "damage": 10,
     "radius": 0.3,
     "xp": 12,
     "ai": "assassin",
@@ -148,16 +154,17 @@
     "goldChance": 0.1,
     "goldAmount": 8,
     "attackRange": 4.6,
-    "attackCooldown": 2.5,
+    "attackCooldown": 1.2,
     "telegraphTime": 0.55,
-    "knockbackResistance": 0.05
+    "knockbackResistance": 0.05,
+    "meleeWindup": 0.55
   },
   "shaman": {
     "id": "shaman",
     "name": "주술사",
     "hp": 1040,
     "speed": 1.38,
-    "damage": 10,
+    "damage": 11,
     "radius": 0.38,
     "xp": 16,
     "ai": "shaman",
@@ -184,7 +191,7 @@
     "name": "독인",
     "hp": 860,
     "speed": 1.5,
-    "damage": 9.4,
+    "damage": 10,
     "radius": 0.36,
     "xp": 12,
     "ai": "poisoner",
@@ -201,14 +208,16 @@
     "deathZoneRadius": 1.6,
     "deathZoneDuration": 3,
     "deathZoneDps": 11,
-    "knockbackResistance": 0.15
+    "knockbackResistance": 0.15,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch01_a": {
     "id": "elite_ch01_a",
     "name": "혈풍 대장",
     "hp": 580,
     "speed": 1.9,
-    "damage": 11,
+    "damage": 18,
     "radius": 0.62,
     "xp": 40,
     "ai": "elite",
@@ -245,14 +254,16 @@
         "speed": 7.2
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch01_b": {
     "id": "elite_ch01_b",
     "name": "철갑 강시왕",
     "hp": 1350,
     "speed": 1.55,
-    "damage": 20,
+    "damage": 19,
     "radius": 0.68,
     "xp": 40,
     "ai": "elite",
@@ -287,14 +298,16 @@
         "speed": 11
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch01_c": {
     "id": "elite_ch01_c",
     "name": "혈천 쌍도귀",
     "hp": 1250,
     "speed": 2.1,
-    "damage": 13,
+    "damage": 19,
     "radius": 0.65,
     "xp": 40,
     "ai": "elite",
@@ -331,14 +344,16 @@
         "speed": 7.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch02_a": {
     "id": "elite_ch02_a",
     "name": "암시장 살수두목",
     "hp": 720,
     "speed": 2.15,
-    "damage": 15,
+    "damage": 19,
     "radius": 0.6,
     "xp": 42,
     "ai": "elite",
@@ -375,14 +390,16 @@
         "speed": 8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch02_b": {
     "id": "elite_ch02_b",
     "name": "가면 화약사",
     "hp": 1480,
     "speed": 1.75,
-    "damage": 17,
+    "damage": 19,
     "radius": 0.64,
     "xp": 45,
     "ai": "elite",
@@ -417,14 +434,16 @@
         "speed": 7.4
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch02_c": {
     "id": "elite_ch02_c",
     "name": "야차 쌍면객",
     "hp": 1400,
     "speed": 2.2,
-    "damage": 12,
+    "damage": 20,
     "radius": 0.66,
     "xp": 48,
     "ai": "elite",
@@ -460,14 +479,16 @@
         "speed": 15
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch03_a": {
     "id": "elite_ch03_a",
     "name": "철퇴 파문승",
     "hp": 840,
     "speed": 1.6,
-    "damage": 17,
+    "damage": 19,
     "radius": 0.68,
     "xp": 45,
     "ai": "elite",
@@ -502,14 +523,16 @@
         "speed": 11.5
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch03_b": {
     "id": "elite_ch03_b",
     "name": "혈종 구리강시",
     "hp": 1680,
     "speed": 1.45,
-    "damage": 19,
+    "damage": 20,
     "radius": 0.72,
     "xp": 48,
     "ai": "elite",
@@ -543,14 +566,16 @@
         "radius": 2.9
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch03_c": {
     "id": "elite_ch03_c",
     "name": "적혈 도끼장수",
     "hp": 1550,
     "speed": 1.85,
-    "damage": 12,
+    "damage": 21,
     "radius": 0.72,
     "xp": 52,
     "ai": "elite",
@@ -587,14 +612,16 @@
         "speed": 7.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch04_a": {
     "id": "elite_ch04_a",
     "name": "혈검 타락도사",
     "hp": 900,
     "speed": 1.9,
-    "damage": 17,
+    "damage": 20,
     "radius": 0.62,
     "xp": 48,
     "ai": "elite",
@@ -631,14 +658,16 @@
         "speed": 14.5
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch04_b": {
     "id": "elite_ch04_b",
     "name": "음기 주술사장",
     "hp": 1750,
     "speed": 1.7,
-    "damage": 18,
+    "damage": 21,
     "radius": 0.66,
     "xp": 50,
     "ai": "elite",
@@ -674,14 +703,16 @@
         "speed": 6.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch04_c": {
     "id": "elite_ch04_c",
     "name": "양기 거검수",
     "hp": 1700,
     "speed": 2.05,
-    "damage": 13,
+    "damage": 21,
     "radius": 0.7,
     "xp": 55,
     "ai": "elite",
@@ -716,14 +747,16 @@
         "radius": 3.2
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "boss_blackwind": {
     "id": "boss_blackwind",
     "name": "흑풍도객",
-    "hp": 49000,
+    "hp": 48000,
     "speed": 2.05,
-    "damage": 20,
+    "damage": 24,
     "radius": 0.95,
     "xp": 120,
     "ai": "boss",
@@ -748,59 +781,74 @@
     },
     "patterns": [
       {
-        "id": "chargeSlash",
-        "name": "일직선 돌진 베기",
+        "id": "boss_blackwind_p1",
         "type": "chargeSlash",
-        "cooldown": 4.2,
-        "telegraph": 0.78,
-        "damage": 32,
-        "range": 7,
-        "width": 1.55,
-        "speed": 14
+        "damage": 24,
+        "telegraph": 0.72,
+        "cooldown": 4.4,
+        "recovery": 2,
+        "range": 9
       },
       {
-        "id": "spinRing",
-        "name": "제자리 회전 베기",
+        "id": "boss_blackwind_p2",
         "type": "spinRing",
-        "cooldown": 5,
-        "telegraph": 0.88,
-        "damage": 30,
-        "radius": 4.3,
-        "innerSafeRadius": 1.7
+        "damage": 22,
+        "telegraph": 0.78,
+        "cooldown": 5.2,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "bladeFan",
-        "name": "칼바람 다섯 갈래",
+        "id": "boss_blackwind_p3",
         "type": "bladeFan",
-        "cooldown": 4.1,
+        "damage": 18,
         "telegraph": 0.68,
-        "damage": 21,
-        "count": 5,
-        "spreadDeg": 68,
-        "speed": 7.8
+        "cooldown": 4.6,
+        "recovery": 2,
+        "count": 6
       },
       {
-        "id": "summonEnrage",
-        "name": "혈천 무리 소환과 분노",
-        "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.8,
+        "id": "boss_blackwind_p4",
+        "type": "lineVolley",
         "damage": 20,
-        "radius": 3.8,
-        "summonEnemy": "grunt",
-        "summonCount": 30,
-        "hpThreshold": 0.5,
-        "once": true
+        "telegraph": 0.75,
+        "cooldown": 5.6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "range": 9,
+        "count": 6
+      },
+      {
+        "id": "boss_blackwind_p5",
+        "type": "summonEnrage",
+        "damage": 18,
+        "telegraph": 0.85,
+        "cooldown": 9.5,
+        "recovery": 2,
+        "hpThreshold": 0.65
+      },
+      {
+        "id": "boss_blackwind_p6",
+        "type": "chargeSlash",
+        "damage": 28,
+        "telegraph": 0.9,
+        "cooldown": 6.5,
+        "recovery": 2,
+        "name": "흑풍 삼연참",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "range": 9
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_thousandface": {
     "id": "boss_thousandface",
     "name": "천면귀",
-    "hp": 55000,
+    "hp": 58000,
     "speed": 2.3,
-    "damage": 17,
+    "damage": 25,
     "radius": 0.9,
     "xp": 150,
     "ai": "boss",
@@ -825,59 +873,71 @@
     },
     "patterns": [
       {
-        "id": "phantomDash",
-        "name": "환영 기습 돌진",
-        "type": "chargeSlash",
-        "cooldown": 3.9,
-        "telegraph": 0.7,
-        "damage": 33,
-        "range": 7.6,
-        "width": 1.35,
-        "speed": 15.5
+        "id": "boss_thousandface_p1",
+        "type": "cloneAmbush",
+        "damage": 22,
+        "telegraph": 0.72,
+        "cooldown": 4.8,
+        "recovery": 2
       },
       {
-        "id": "maskDaggers",
-        "name": "가면 암기 일곱 갈래",
+        "id": "boss_thousandface_p2",
         "type": "bladeFan",
-        "cooldown": 3.8,
-        "telegraph": 0.65,
-        "damage": 22,
-        "count": 7,
-        "spreadDeg": 82,
-        "speed": 8.4
+        "damage": 19,
+        "telegraph": 0.68,
+        "cooldown": 4.4,
+        "recovery": 2,
+        "count": 6
       },
       {
-        "id": "mirrorCircle",
-        "name": "천면 회전 고리",
+        "id": "boss_thousandface_p3",
         "type": "spinRing",
-        "cooldown": 4.9,
-        "telegraph": 0.85,
-        "damage": 31,
-        "radius": 4.6,
-        "innerSafeRadius": 1.85
+        "damage": 23,
+        "telegraph": 0.78,
+        "cooldown": 5.4,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "cloneSummon",
-        "name": "자객 무리 소환과 분노",
+        "id": "boss_thousandface_p4",
+        "type": "spiralOrb",
+        "damage": 20,
+        "telegraph": 0.75,
+        "cooldown": 5.8,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "count": 6
+      },
+      {
+        "id": "boss_thousandface_p5",
         "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.8,
-        "damage": 22,
-        "radius": 3.6,
-        "summonEnemy": "assassin",
-        "summonCount": 14,
-        "hpThreshold": 0.5,
-        "once": true
+        "damage": 19,
+        "telegraph": 0.85,
+        "cooldown": 9.5,
+        "recovery": 2,
+        "hpThreshold": 0.65
+      },
+      {
+        "id": "boss_thousandface_p6",
+        "type": "cloneAmbush",
+        "damage": 28,
+        "telegraph": 0.92,
+        "cooldown": 6.8,
+        "recovery": 2,
+        "name": "천면 환영진",
+        "isUnique": true,
+        "hpThreshold": 0.3
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_ironrakshasa": {
     "id": "boss_ironrakshasa",
     "name": "철혈나찰",
-    "hp": 62000,
+    "hp": 68000,
     "speed": 1.95,
-    "damage": 20,
+    "damage": 26,
     "radius": 1.05,
     "xp": 180,
     "ai": "boss",
@@ -902,57 +962,73 @@
     },
     "patterns": [
       {
-        "id": "ironSlam",
-        "name": "철혈 지진 강타",
+        "id": "boss_ironrakshasa_p1",
         "type": "slam",
-        "cooldown": 4,
-        "telegraph": 0.85,
-        "damage": 36,
-        "radius": 3.6
+        "damage": 26,
+        "telegraph": 0.78,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "juggernautCharge",
-        "name": "나찰 분쇄 돌진",
+        "id": "boss_ironrakshasa_p2",
         "type": "chargeSlash",
-        "cooldown": 4.5,
-        "telegraph": 0.8,
-        "damage": 35,
-        "range": 7.2,
-        "width": 1.85,
-        "speed": 13.5
+        "damage": 24,
+        "telegraph": 0.72,
+        "cooldown": 4.8,
+        "recovery": 2,
+        "range": 9
       },
       {
-        "id": "bloodWave",
-        "name": "철혈 충격파 고리",
+        "id": "boss_ironrakshasa_p3",
         "type": "spinRing",
-        "cooldown": 5.2,
-        "telegraph": 0.9,
-        "damage": 33,
-        "radius": 4.8,
-        "innerSafeRadius": 1.8
+        "damage": 24,
+        "telegraph": 0.8,
+        "cooldown": 5.4,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "jiangshiSummon",
-        "name": "철갑 강시 소환과 분노",
+        "id": "boss_ironrakshasa_p4",
+        "type": "pullVortex",
+        "damage": 22,
+        "telegraph": 0.82,
+        "cooldown": 6.2,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_ironrakshasa_p5",
         "type": "summonEnrage",
-        "cooldown": 999,
+        "damage": 20,
         "telegraph": 0.85,
-        "damage": 25,
-        "radius": 4,
-        "summonEnemy": "jiangshi",
-        "summonCount": 18,
-        "hpThreshold": 0.5,
-        "once": true
+        "cooldown": 9.5,
+        "recovery": 2,
+        "hpThreshold": 0.65
+      },
+      {
+        "id": "boss_ironrakshasa_p6",
+        "type": "slam",
+        "damage": 32,
+        "telegraph": 0.95,
+        "cooldown": 6.8,
+        "recovery": 2,
+        "name": "철혈 대지붕괴",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "radius": 4.4
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_yinyangtwins": {
     "id": "boss_yinyangtwins",
     "name": "음양쌍귀",
-    "hp": 68000,
+    "hp": 78000,
     "speed": 2.2,
-    "damage": 19,
+    "damage": 27,
     "radius": 0.98,
     "xp": 210,
     "ai": "boss",
@@ -977,59 +1053,74 @@
     },
     "patterns": [
       {
-        "id": "twinCrossDash",
-        "name": "음양 교차 돌진",
-        "type": "chargeSlash",
-        "cooldown": 3.8,
-        "telegraph": 0.72,
-        "damage": 35,
-        "range": 7.8,
-        "width": 1.6,
-        "speed": 15
+        "id": "boss_yinyangtwins_p1",
+        "type": "crossBeam",
+        "damage": 24,
+        "telegraph": 0.78,
+        "cooldown": 4.8,
+        "recovery": 2,
+        "range": 9
       },
       {
-        "id": "taijiVoidRing",
-        "name": "음양 역전 고리",
+        "id": "boss_yinyangtwins_p2",
         "type": "spinRing",
-        "cooldown": 4.6,
-        "telegraph": 0.85,
-        "damage": 34,
-        "radius": 4.9,
-        "innerSafeRadius": 1.9
+        "damage": 24,
+        "telegraph": 0.78,
+        "cooldown": 5.2,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "twinBladeFan",
-        "name": "쌍귀 검기 여덟 갈래",
+        "id": "boss_yinyangtwins_p3",
         "type": "bladeFan",
-        "cooldown": 3.7,
-        "telegraph": 0.65,
-        "damage": 23,
-        "count": 8,
-        "spreadDeg": 92,
-        "speed": 8.4
+        "damage": 20,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "count": 6
       },
       {
-        "id": "shamanSummon",
-        "name": "음양 합일 소환과 분노",
-        "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.8,
+        "id": "boss_yinyangtwins_p4",
+        "type": "spiralOrb",
+        "damage": 22,
+        "telegraph": 0.75,
+        "cooldown": 5.6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "count": 6
+      },
+      {
+        "id": "boss_yinyangtwins_p5",
+        "type": "nova",
         "damage": 26,
-        "radius": 4.2,
-        "summonEnemy": "shaman",
-        "summonCount": 10,
-        "hpThreshold": 0.5,
-        "once": true
+        "telegraph": 0.85,
+        "cooldown": 6.6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_yinyangtwins_p6",
+        "type": "crossBeam",
+        "damage": 30,
+        "telegraph": 0.92,
+        "cooldown": 6.4,
+        "recovery": 2,
+        "name": "음양 쌍극선",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "range": 9
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "elite_ch05_a": {
     "id": "elite_ch05_a",
     "name": "독침 시녀장",
     "hp": 1036,
     "speed": 2,
-    "damage": 15,
+    "damage": 20,
     "radius": 0.62,
     "xp": 55,
     "ai": "elite",
@@ -1066,14 +1157,16 @@
         "speed": 13
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch05_b": {
     "id": "elite_ch05_b",
     "name": "부식 항아리꾼",
     "hp": 1988,
     "speed": 1.6,
-    "damage": 17,
+    "damage": 21,
     "radius": 0.68,
     "xp": 55,
     "ai": "elite",
@@ -1107,14 +1200,16 @@
         "innerSafeRadius": 1.7
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch05_c": {
     "id": "elite_ch05_c",
     "name": "흑독 호법",
     "hp": 2450,
     "speed": 1.95,
-    "damage": 17,
+    "damage": 22,
     "radius": 0.62,
     "xp": 55,
     "ai": "elite",
@@ -1151,14 +1246,16 @@
         "speed": 7.6
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch06_a": {
     "id": "elite_ch06_a",
     "name": "옛 무덤 수문장",
     "hp": 1110,
     "speed": 1.55,
-    "damage": 16,
+    "damage": 21,
     "radius": 0.62,
     "xp": 57,
     "ai": "elite",
@@ -1193,14 +1290,16 @@
         "speed": 11.5
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch06_b": {
     "id": "elite_ch06_b",
     "name": "주술 관지기",
     "hp": 2130,
     "speed": 1.65,
-    "damage": 18,
+    "damage": 22,
     "radius": 0.68,
     "xp": 57,
     "ai": "elite",
@@ -1236,14 +1335,16 @@
         "innerSafeRadius": 1.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch06_c": {
     "id": "elite_ch06_c",
     "name": "혈부 대강시",
     "hp": 2625,
     "speed": 1.75,
-    "damage": 17,
+    "damage": 22,
     "radius": 0.62,
     "xp": 57,
     "ai": "elite",
@@ -1278,14 +1379,16 @@
         "speed": 12.2
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch07_a": {
     "id": "elite_ch07_a",
     "name": "변절 청풍객",
     "hp": 1184,
     "speed": 2.15,
-    "damage": 16,
+    "damage": 22,
     "radius": 0.62,
     "xp": 59,
     "ai": "elite",
@@ -1322,14 +1425,16 @@
         "speed": 8.2
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch07_b": {
     "id": "elite_ch07_b",
     "name": "혈접 암살조장",
     "hp": 2272,
     "speed": 2.1,
-    "damage": 19,
+    "damage": 22,
     "radius": 0.68,
     "xp": 59,
     "ai": "elite",
@@ -1365,14 +1470,16 @@
         "speed": 8.4
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch07_c": {
     "id": "elite_ch07_c",
     "name": "그림자 매복수",
     "hp": 2800,
     "speed": 2.2,
-    "damage": 18,
+    "damage": 23,
     "radius": 0.62,
     "xp": 59,
     "ai": "elite",
@@ -1409,14 +1516,16 @@
         "speed": 8.4
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch08_a": {
     "id": "elite_ch08_a",
     "name": "창산 저격수장",
     "hp": 1258,
     "speed": 1.85,
-    "damage": 17,
+    "damage": 22,
     "radius": 0.62,
     "xp": 61,
     "ai": "elite",
@@ -1453,14 +1562,16 @@
         "speed": 8.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch08_b": {
     "id": "elite_ch08_b",
     "name": "수상 강궁대장",
     "hp": 2414,
     "speed": 1.75,
-    "damage": 19,
+    "damage": 23,
     "radius": 0.68,
     "xp": 61,
     "ai": "elite",
@@ -1495,14 +1606,16 @@
         "radius": 3.1
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch08_c": {
     "id": "elite_ch08_c",
     "name": "귀시 선봉장",
     "hp": 2975,
     "speed": 1.95,
-    "damage": 19,
+    "damage": 24,
     "radius": 0.62,
     "xp": 61,
     "ai": "elite",
@@ -1539,14 +1652,16 @@
         "speed": 13.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch09_a": {
     "id": "elite_ch09_a",
     "name": "협곡 파쇄수",
     "hp": 1332,
     "speed": 1.65,
-    "damage": 17,
+    "damage": 23,
     "radius": 0.62,
     "xp": 63,
     "ai": "elite",
@@ -1581,14 +1696,16 @@
         "speed": 12
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch09_b": {
     "id": "elite_ch09_b",
     "name": "황토 화약두목",
     "hp": 2556,
     "speed": 1.85,
-    "damage": 20,
+    "damage": 24,
     "radius": 0.68,
     "xp": 63,
     "ai": "elite",
@@ -1624,14 +1741,16 @@
         "speed": 7.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch09_c": {
     "id": "elite_ch09_c",
     "name": "철권 폭도장",
     "hp": 3150,
     "speed": 1.85,
-    "damage": 19,
+    "damage": 24,
     "radius": 0.62,
     "xp": 63,
     "ai": "elite",
@@ -1666,14 +1785,16 @@
         "speed": 12.8
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch10_a": {
     "id": "elite_ch10_a",
     "name": "한빙 마검객",
     "hp": 1406,
     "speed": 2.05,
-    "damage": 17,
+    "damage": 23,
     "radius": 0.62,
     "xp": 65,
     "ai": "elite",
@@ -1710,14 +1831,16 @@
         "speed": 8.4
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch10_b": {
     "id": "elite_ch10_b",
     "name": "설산 혈천 호법",
     "hp": 2698,
     "speed": 1.8,
-    "damage": 21,
+    "damage": 24,
     "radius": 0.68,
     "xp": 65,
     "ai": "elite",
@@ -1751,14 +1874,16 @@
         "radius": 3.2
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch10_c": {
     "id": "elite_ch10_c",
     "name": "혈월 친위대장",
     "hp": 3325,
     "speed": 2.05,
-    "damage": 19,
+    "damage": 25,
     "radius": 0.62,
     "xp": 65,
     "ai": "elite",
@@ -1795,14 +1920,16 @@
         "speed": 8.6
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch11_a": {
     "id": "elite_ch11_a",
     "name": "혈월 제단 수호자",
     "hp": 1480,
     "speed": 1.9,
-    "damage": 18,
+    "damage": 24,
     "radius": 0.62,
     "xp": 67,
     "ai": "elite",
@@ -1838,14 +1965,16 @@
         "speed": 14
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch11_b": {
     "id": "elite_ch11_b",
     "name": "십대마두 잔영",
     "hp": 2840,
     "speed": 2.1,
-    "damage": 21,
+    "damage": 25,
     "radius": 0.68,
     "xp": 67,
     "ai": "elite",
@@ -1880,14 +2009,16 @@
         "radius": 3.3
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "elite_ch11_c": {
     "id": "elite_ch11_c",
     "name": "교주 직속 마장",
     "hp": 3500,
     "speed": 2,
-    "damage": 20,
+    "damage": 25,
     "radius": 0.62,
     "xp": 67,
     "ai": "elite",
@@ -1924,14 +2055,16 @@
         "speed": 8.5
       }
     ],
-    "knockbackResistance": 0.85
+    "knockbackResistance": 0.85,
+    "meleeWindup": 0.55,
+    "attackCooldown": 1.2
   },
   "boss_poisonmatron": {
     "id": "boss_poisonmatron",
     "name": "독수모모",
-    "hp": 74000,
+    "hp": 86000,
     "speed": 2,
-    "damage": 18,
+    "damage": 28,
     "radius": 0.96,
     "xp": 180,
     "ai": "boss",
@@ -1956,57 +2089,73 @@
     },
     "patterns": [
       {
-        "id": "venomMistRing",
-        "name": "독무 확산 고리",
+        "id": "boss_poisonmatron_p1",
+        "type": "poisonPool",
+        "damage": 22,
+        "telegraph": 0.75,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_poisonmatron_p2",
         "type": "spinRing",
-        "cooldown": 4.3,
-        "telegraph": 0.92,
-        "damage": 32,
-        "radius": 5,
-        "innerSafeRadius": 2
+        "damage": 24,
+        "telegraph": 0.78,
+        "cooldown": 5.2,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "poisonNeedles",
-        "name": "독침 여섯 갈래",
+        "id": "boss_poisonmatron_p3",
         "type": "bladeFan",
-        "cooldown": 3.9,
-        "telegraph": 0.72,
-        "damage": 22,
-        "count": 6,
-        "spreadDeg": 78,
-        "speed": 8
-      },
-      {
-        "id": "toxicSlam",
-        "name": "부식 대지 찍기",
-        "type": "slam",
+        "damage": 21,
+        "telegraph": 0.68,
         "cooldown": 4.8,
-        "telegraph": 0.9,
-        "damage": 34,
-        "radius": 3.4
+        "recovery": 2,
+        "count": 6
       },
       {
-        "id": "summonPoisoners",
-        "name": "독인 무리 소환",
+        "id": "boss_poisonmatron_p4",
+        "type": "pullVortex",
+        "damage": 23,
+        "telegraph": 0.82,
+        "cooldown": 6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_poisonmatron_p5",
         "type": "summonEnrage",
-        "cooldown": 999,
+        "damage": 21,
         "telegraph": 0.85,
-        "damage": 22,
-        "radius": 4,
-        "summonEnemy": "poisoner",
-        "summonCount": 16,
-        "hpThreshold": 0.5,
-        "once": true
+        "cooldown": 9,
+        "recovery": 2,
+        "hpThreshold": 0.65
+      },
+      {
+        "id": "boss_poisonmatron_p6",
+        "type": "poisonPool",
+        "damage": 30,
+        "telegraph": 0.9,
+        "cooldown": 6.2,
+        "recovery": 2,
+        "name": "만독 안개비",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "radius": 4.4
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_corpseking": {
     "id": "boss_corpseking",
     "name": "시해왕",
-    "hp": 80000,
+    "hp": 96000,
     "speed": 1.78,
-    "damage": 20,
+    "damage": 29,
     "radius": 1.08,
     "xp": 200,
     "ai": "boss",
@@ -2031,57 +2180,73 @@
     },
     "patterns": [
       {
-        "id": "coffinSlam",
-        "name": "석관 내려찍기",
+        "id": "boss_corpseking_p1",
         "type": "slam",
-        "cooldown": 4.2,
-        "telegraph": 0.95,
-        "damage": 38,
-        "radius": 3.7
-      },
-      {
-        "id": "graveCharge",
-        "name": "시해왕 쇄도",
-        "type": "chargeSlash",
-        "cooldown": 4.5,
-        "telegraph": 0.85,
-        "damage": 35,
-        "range": 7.4,
-        "width": 1.65,
-        "speed": 13
-      },
-      {
-        "id": "deathRing",
-        "name": "음기 대폭발 고리",
-        "type": "spinRing",
+        "damage": 28,
+        "telegraph": 0.8,
         "cooldown": 4.8,
-        "telegraph": 0.95,
-        "damage": 34,
-        "radius": 5.2,
-        "innerSafeRadius": 2.1
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "summonJiangshi",
-        "name": "강시 군단 소환",
+        "id": "boss_corpseking_p2",
         "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.85,
-        "damage": 24,
-        "radius": 4.2,
-        "summonEnemy": "jiangshi",
-        "summonCount": 18,
-        "hpThreshold": 0.5,
-        "once": true
+        "damage": 22,
+        "telegraph": 0.8,
+        "cooldown": 7.5,
+        "recovery": 2
+      },
+      {
+        "id": "boss_corpseking_p3",
+        "type": "spinRing",
+        "damage": 25,
+        "telegraph": 0.78,
+        "cooldown": 5.4,
+        "recovery": 2,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_corpseking_p4",
+        "type": "pillarWave",
+        "damage": 25,
+        "telegraph": 0.82,
+        "cooldown": 6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_corpseking_p5",
+        "type": "chargeSlash",
+        "damage": 26,
+        "telegraph": 0.72,
+        "cooldown": 5.2,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "range": 9
+      },
+      {
+        "id": "boss_corpseking_p6",
+        "type": "slam",
+        "damage": 33,
+        "telegraph": 0.95,
+        "cooldown": 6.6,
+        "recovery": 2,
+        "name": "시해 강시굴",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "radius": 4.4
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_bloodbutterfly": {
     "id": "boss_bloodbutterfly",
     "name": "혈접부인",
-    "hp": 88000,
+    "hp": 106000,
     "speed": 2.38,
-    "damage": 19,
+    "damage": 30,
     "radius": 0.92,
     "xp": 215,
     "ai": "boss",
@@ -2106,59 +2271,73 @@
     },
     "patterns": [
       {
-        "id": "butterflyDash",
-        "name": "혈접 쾌속 돌진",
+        "id": "boss_bloodbutterfly_p1",
         "type": "chargeSlash",
-        "cooldown": 3.8,
-        "telegraph": 0.74,
-        "damage": 34,
-        "range": 8,
-        "width": 1.35,
-        "speed": 16
+        "damage": 26,
+        "telegraph": 0.68,
+        "cooldown": 4.2,
+        "recovery": 2,
+        "range": 9
       },
       {
-        "id": "wingDaggers",
-        "name": "접인 여덟 갈래",
+        "id": "boss_bloodbutterfly_p2",
         "type": "bladeFan",
-        "cooldown": 3.9,
-        "telegraph": 0.72,
         "damage": 22,
-        "count": 7,
-        "spreadDeg": 86,
-        "speed": 8.6
+        "telegraph": 0.65,
+        "cooldown": 4.4,
+        "recovery": 2,
+        "count": 6
       },
       {
-        "id": "pollenRing",
-        "name": "혈분 회전 고리",
-        "type": "spinRing",
-        "cooldown": 4.6,
-        "telegraph": 0.9,
-        "damage": 33,
-        "radius": 4.8,
-        "innerSafeRadius": 1.9
+        "id": "boss_bloodbutterfly_p3",
+        "type": "cloneAmbush",
+        "damage": 25,
+        "telegraph": 0.72,
+        "cooldown": 5.2,
+        "recovery": 2
       },
       {
-        "id": "summonAssassins",
-        "name": "배신자 자객 소환",
-        "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.8,
+        "id": "boss_bloodbutterfly_p4",
+        "type": "spiralOrb",
         "damage": 24,
-        "radius": 3.8,
-        "summonEnemy": "assassin",
-        "summonCount": 14,
-        "hpThreshold": 0.5,
-        "once": true
+        "telegraph": 0.75,
+        "cooldown": 5.4,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "count": 6
+      },
+      {
+        "id": "boss_bloodbutterfly_p5",
+        "type": "spinRing",
+        "damage": 26,
+        "telegraph": 0.78,
+        "cooldown": 5.6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_bloodbutterfly_p6",
+        "type": "spiralOrb",
+        "damage": 32,
+        "telegraph": 0.88,
+        "cooldown": 6.2,
+        "recovery": 2,
+        "name": "혈접 천화난무",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "count": 6
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_ghostbow": {
     "id": "boss_ghostbow",
     "name": "귀궁",
-    "hp": 96000,
+    "hp": 116000,
     "speed": 2.1,
-    "damage": 20,
+    "damage": 31,
     "radius": 0.95,
     "xp": 230,
     "ai": "boss",
@@ -2183,58 +2362,76 @@
     },
     "patterns": [
       {
-        "id": "snipeArrow",
-        "name": "귀시 관통 저격",
-        "type": "chargeSlash",
-        "cooldown": 4,
-        "telegraph": 0.78,
-        "damage": 36,
-        "range": 8.5,
-        "width": 1.2,
-        "speed": 16.5
-      },
-      {
-        "id": "arrowSpread",
-        "name": "호수 화살 부채",
-        "type": "bladeFan",
-        "cooldown": 3.6,
+        "id": "boss_ghostbow_p1",
+        "type": "lineVolley",
+        "damage": 25,
         "telegraph": 0.7,
+        "cooldown": 4.4,
+        "recovery": 2,
+        "range": 9,
+        "count": 6
+      },
+      {
+        "id": "boss_ghostbow_p2",
+        "type": "meteorBarrage",
+        "damage": 26,
+        "telegraph": 0.82,
+        "cooldown": 5.2,
+        "recovery": 2,
+        "count": 6
+      },
+      {
+        "id": "boss_ghostbow_p3",
+        "type": "bladeFan",
         "damage": 23,
-        "count": 7,
-        "spreadDeg": 84,
-        "speed": 9
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "count": 6
       },
       {
-        "id": "rainSlam",
-        "name": "집중 화살비 낙하",
-        "type": "slam",
-        "cooldown": 4.5,
-        "telegraph": 0.92,
-        "damage": 35,
-        "radius": 3.6
-      },
-      {
-        "id": "summonArchers",
-        "name": "귀궁수 부대 소환",
-        "type": "summonEnrage",
-        "cooldown": 999,
+        "id": "boss_ghostbow_p4",
+        "type": "crossBeam",
+        "damage": 27,
         "telegraph": 0.8,
-        "damage": 24,
-        "radius": 4,
-        "summonEnemy": "archer",
-        "summonCount": 16,
-        "hpThreshold": 0.5,
-        "once": true
+        "cooldown": 5.8,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "range": 9
+      },
+      {
+        "id": "boss_ghostbow_p5",
+        "type": "spinRing",
+        "damage": 26,
+        "telegraph": 0.78,
+        "cooldown": 5.8,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_ghostbow_p6",
+        "type": "lineVolley",
+        "damage": 34,
+        "telegraph": 0.92,
+        "cooldown": 6.4,
+        "recovery": 2,
+        "name": "귀궁 만시관통",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "range": 9,
+        "count": 6
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_mountainbear": {
     "id": "boss_mountainbear",
     "name": "파산거웅",
-    "hp": 105000,
+    "hp": 128000,
     "speed": 1.9,
-    "damage": 22,
+    "damage": 32,
     "radius": 1.15,
     "xp": 250,
     "ai": "boss",
@@ -2259,57 +2456,74 @@
     },
     "patterns": [
       {
-        "id": "mountainSlam",
-        "name": "파산 대지 분쇄",
+        "id": "boss_mountainbear_p1",
         "type": "slam",
-        "cooldown": 4,
-        "telegraph": 0.95,
-        "damage": 40,
-        "radius": 3.9
+        "damage": 30,
+        "telegraph": 0.82,
+        "cooldown": 4.8,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "bearCharge",
-        "name": "거웅 협곡 돌격",
+        "id": "boss_mountainbear_p2",
+        "type": "meteorBarrage",
+        "damage": 28,
+        "telegraph": 0.85,
+        "cooldown": 5.4,
+        "recovery": 2,
+        "count": 6
+      },
+      {
+        "id": "boss_mountainbear_p3",
         "type": "chargeSlash",
-        "cooldown": 4.3,
-        "telegraph": 0.85,
-        "damage": 37,
-        "range": 7.5,
-        "width": 1.75,
-        "speed": 13.8
+        "damage": 28,
+        "telegraph": 0.74,
+        "cooldown": 4.8,
+        "recovery": 2,
+        "range": 9
       },
       {
-        "id": "shockwaveRing",
-        "name": "지진 충격 고리",
-        "type": "spinRing",
-        "cooldown": 4.6,
-        "telegraph": 0.95,
-        "damage": 36,
-        "radius": 5.3,
-        "innerSafeRadius": 2.1
+        "id": "boss_mountainbear_p4",
+        "type": "nova",
+        "damage": 29,
+        "telegraph": 0.85,
+        "cooldown": 6,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
       },
       {
-        "id": "summonShields",
-        "name": "철갑 돌격대 소환",
-        "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.85,
+        "id": "boss_mountainbear_p5",
+        "type": "pullVortex",
         "damage": 26,
-        "radius": 4.2,
-        "summonEnemy": "shield",
-        "summonCount": 14,
-        "hpThreshold": 0.5,
-        "once": true
+        "telegraph": 0.82,
+        "cooldown": 6.4,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_mountainbear_p6",
+        "type": "slam",
+        "damage": 36,
+        "telegraph": 0.98,
+        "cooldown": 6.8,
+        "recovery": 2,
+        "name": "파산 낙석붕",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "radius": 4.4
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_leftenvoy": {
     "id": "boss_leftenvoy",
     "name": "혈천 좌사",
-    "hp": 115000,
+    "hp": 142000,
     "speed": 2.25,
-    "damage": 22,
+    "damage": 33,
     "radius": 1.02,
     "xp": 280,
     "ai": "boss",
@@ -2334,59 +2548,74 @@
     },
     "patterns": [
       {
-        "id": "frostSlash",
-        "name": "한혈 쾌속 돌진참",
+        "id": "boss_leftenvoy_p1",
+        "type": "crossBeam",
+        "damage": 28,
+        "telegraph": 0.78,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "range": 9
+      },
+      {
+        "id": "boss_leftenvoy_p2",
         "type": "chargeSlash",
-        "cooldown": 3.8,
-        "telegraph": 0.76,
-        "damage": 37,
-        "range": 8.2,
-        "width": 1.45,
-        "speed": 15.8
+        "damage": 28,
+        "telegraph": 0.7,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "range": 9
       },
       {
-        "id": "blizzardRing",
-        "name": "설풍 혈기 고리",
+        "id": "boss_leftenvoy_p3",
         "type": "spinRing",
-        "cooldown": 4.4,
-        "telegraph": 0.9,
-        "damage": 36,
-        "radius": 5.2,
-        "innerSafeRadius": 2
+        "damage": 27,
+        "telegraph": 0.78,
+        "cooldown": 5.2,
+        "recovery": 2,
+        "radius": 4.4
       },
       {
-        "id": "envoyVolley",
-        "name": "혈빙 검기 여덟 줄기",
-        "type": "bladeFan",
-        "cooldown": 3.8,
-        "telegraph": 0.72,
-        "damage": 24,
-        "count": 7,
-        "spreadDeg": 86,
-        "speed": 8.8
-      },
-      {
-        "id": "summonShamans",
-        "name": "혈천 주술단 소환",
-        "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.85,
+        "id": "boss_leftenvoy_p4",
+        "type": "pullVortex",
         "damage": 26,
-        "radius": 4.2,
-        "summonEnemy": "shaman",
-        "summonCount": 14,
-        "hpThreshold": 0.5,
-        "once": true
+        "telegraph": 0.8,
+        "cooldown": 5.8,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_leftenvoy_p5",
+        "type": "bladeFan",
+        "damage": 25,
+        "telegraph": 0.68,
+        "cooldown": 4.8,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "count": 6
+      },
+      {
+        "id": "boss_leftenvoy_p6",
+        "type": "crossBeam",
+        "damage": 36,
+        "telegraph": 0.94,
+        "cooldown": 6.2,
+        "recovery": 2,
+        "name": "한빙 설풍진",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "range": 9
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
   },
   "boss_bloodlord": {
     "id": "boss_bloodlord",
     "name": "혈천교주",
-    "hp": 175000,
+    "hp": 220000,
     "speed": 2.35,
-    "damage": 24,
+    "damage": 36,
     "radius": 1.18,
     "xp": 400,
     "ai": "boss",
@@ -2459,51 +2688,1292 @@
     ],
     "patterns": [
       {
-        "id": "bloodMoonSlash",
-        "name": "혈월 파천 돌진",
-        "type": "chargeSlash",
-        "cooldown": 3.7,
-        "telegraph": 0.78,
-        "damage": 40,
-        "range": 8.6,
-        "width": 1.55,
-        "speed": 16.2
-      },
-      {
-        "id": "crimsonEclipseRing",
-        "name": "적월 만상 고리",
-        "type": "spinRing",
-        "cooldown": 4.3,
-        "telegraph": 0.92,
-        "damage": 38,
-        "radius": 5.5,
-        "innerSafeRadius": 2.15
-      },
-      {
-        "id": "tenThousandBlades",
-        "name": "혈천 만검 부채",
-        "type": "bladeFan",
-        "cooldown": 3.6,
-        "telegraph": 0.72,
-        "damage": 25,
-        "count": 8,
-        "spreadDeg": 96,
-        "speed": 9
-      },
-      {
-        "id": "bloodMoonAwaken",
-        "name": "혈월 대소환",
-        "type": "summonEnrage",
-        "cooldown": 999,
-        "telegraph": 0.85,
+        "id": "boss_bloodlord_p1",
+        "type": "pillarWave",
         "damage": 30,
-        "radius": 4.6,
-        "summonEnemy": "assassin",
-        "summonCount": 22,
+        "telegraph": 0.8,
+        "cooldown": 4.8,
+        "recovery": 2,
+        "radius": 4.4
+      },
+      {
+        "id": "boss_bloodlord_p2",
+        "type": "chargeSlash",
+        "damage": 30,
+        "telegraph": 0.72,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "range": 9
+      },
+      {
+        "id": "boss_bloodlord_p3",
+        "type": "bladeFan",
+        "damage": 26,
+        "telegraph": 0.68,
+        "cooldown": 4.4,
+        "recovery": 2,
+        "count": 6
+      },
+      {
+        "id": "boss_bloodlord_p4",
+        "type": "crossBeam",
+        "damage": 32,
+        "telegraph": 0.82,
+        "cooldown": 5.4,
+        "recovery": 2,
         "hpThreshold": 0.65,
-        "once": true
+        "range": 9
+      },
+      {
+        "id": "boss_bloodlord_p5",
+        "type": "meteorBarrage",
+        "damage": 32,
+        "telegraph": 0.86,
+        "cooldown": 5.8,
+        "recovery": 2,
+        "hpThreshold": 0.65,
+        "count": 6
+      },
+      {
+        "id": "boss_bloodlord_p6",
+        "type": "pillarWave",
+        "damage": 38,
+        "telegraph": 0.96,
+        "cooldown": 6,
+        "recovery": 2,
+        "name": "적월 만상봉인",
+        "isUnique": true,
+        "hpThreshold": 0.3,
+        "radius": 4.4
       }
     ],
-    "knockbackResistance": 0.95
+    "knockbackResistance": 0.95,
+    "stunImmune": true
+  },
+  "miniboss_ch01_a": {
+    "id": "miniboss_ch01_a",
+    "name": "혈풍 선봉장",
+    "title": "화산 입구 약탈대장",
+    "hp": 10560,
+    "speed": 1.85,
+    "damage": 14,
+    "radius": 0.72,
+    "xp": 51,
+    "ai": "elite",
+    "sprite": "elite_ch01_a",
+    "tint": "#ff7066",
+    "auraColor": "#ff4848",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff4848",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 90,
+    "introLine": "화산 길목은 내가 막는다. 칼을 받으라.",
+    "patterns": [
+      {
+        "id": "miniboss_ch01_a_p1",
+        "type": "chargeSlash",
+        "damage": 18,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "range": 7.5
+      },
+      {
+        "id": "miniboss_ch01_a_p2",
+        "type": "bladeFan",
+        "damage": 20,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch01_a_p3",
+        "type": "slam",
+        "damage": 22,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch01_b": {
+    "id": "miniboss_ch01_b",
+    "name": "흑도 부관",
+    "title": "흑풍도객의 오른팔",
+    "hp": 20160,
+    "speed": 1.85,
+    "damage": 17,
+    "radius": 0.72,
+    "xp": 51,
+    "ai": "elite",
+    "sprite": "boss_blackwind",
+    "tint": "#d9534f",
+    "auraColor": "#ff6b4a",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff6b4a",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 155,
+    "introLine": "도객 어른 앞에 나서기 전에 네 검을 시험하마.",
+    "patterns": [
+      {
+        "id": "miniboss_ch01_b_p1",
+        "type": "chargeSlash",
+        "damage": 21,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "range": 7.5
+      },
+      {
+        "id": "miniboss_ch01_b_p2",
+        "type": "spinRing",
+        "damage": 23,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch01_b_p3",
+        "type": "lineVolley",
+        "damage": 25,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch02_a": {
+    "id": "miniboss_ch02_a",
+    "name": "백면 암살두목",
+    "title": "저잣거리 그림자 우두머리",
+    "hp": 13920,
+    "speed": 1.8800000000000001,
+    "damage": 15,
+    "radius": 0.72,
+    "xp": 57,
+    "ai": "elite",
+    "sprite": "elite_ch02_a",
+    "tint": "#d966ff",
+    "auraColor": "#c048ff",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#c048ff",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 100,
+    "introLine": "어느 얼굴이 진짜인지 가려 보라.",
+    "patterns": [
+      {
+        "id": "miniboss_ch02_a_p1",
+        "type": "cloneAmbush",
+        "damage": 19,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch02_a_p2",
+        "type": "bladeFan",
+        "damage": 21,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch02_a_p3",
+        "type": "chargeSlash",
+        "damage": 23,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5
+      }
+    ]
+  },
+  "miniboss_ch02_b": {
+    "id": "miniboss_ch02_b",
+    "name": "화약 총관",
+    "title": "낙양 폭뢰단 두령",
+    "hp": 25520,
+    "speed": 1.8800000000000001,
+    "damage": 18,
+    "radius": 0.72,
+    "xp": 57,
+    "ai": "elite",
+    "sprite": "elite_ch02_b",
+    "tint": "#ff9642",
+    "auraColor": "#ff7026",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff7026",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 170,
+    "introLine": "저잣거리째로 불태워 주마.",
+    "patterns": [
+      {
+        "id": "miniboss_ch02_b_p1",
+        "type": "meteorBarrage",
+        "damage": 22,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch02_b_p2",
+        "type": "spinRing",
+        "damage": 24,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch02_b_p3",
+        "type": "nova",
+        "damage": 26,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch03_a": {
+    "id": "miniboss_ch03_a",
+    "name": "철갑 파문승",
+    "title": "산문 파괴 선봉",
+    "hp": 16320,
+    "speed": 1.9100000000000001,
+    "damage": 16,
+    "radius": 0.72,
+    "xp": 63,
+    "ai": "elite",
+    "sprite": "elite_ch03_a",
+    "tint": "#ff944d",
+    "auraColor": "#ff6622",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff6622",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 110,
+    "introLine": "소림 산문도 내 철곤 앞에선 종잇장이다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch03_a_p1",
+        "type": "slam",
+        "damage": 20,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch03_a_p2",
+        "type": "nova",
+        "damage": 22,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch03_a_p3",
+        "type": "chargeSlash",
+        "damage": 24,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5
+      }
+    ]
+  },
+  "miniboss_ch03_b": {
+    "id": "miniboss_ch03_b",
+    "name": "혈철 수문장",
+    "title": "철혈나찰의 호위장",
+    "hp": 30600,
+    "speed": 1.9100000000000001,
+    "damage": 19,
+    "radius": 0.72,
+    "xp": 63,
+    "ai": "elite",
+    "sprite": "elite_ch03_b",
+    "tint": "#e65c2e",
+    "auraColor": "#ff4d1a",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff4d1a",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 185,
+    "introLine": "한 걸음도 더 들일 수 없다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch03_b_p1",
+        "type": "slam",
+        "damage": 23,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch03_b_p2",
+        "type": "spinRing",
+        "damage": 25,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch03_b_p3",
+        "type": "pullVortex",
+        "damage": 27,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch04_a": {
+    "id": "miniboss_ch04_a",
+    "name": "음기 주술장",
+    "title": "해검지 흑진 지휘관",
+    "hp": 19500,
+    "speed": 1.9400000000000002,
+    "damage": 16,
+    "radius": 0.72,
+    "xp": 69,
+    "ai": "elite",
+    "sprite": "elite_ch04_a",
+    "tint": "#4da6ff",
+    "auraColor": "#38c8ff",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#38c8ff",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 120,
+    "introLine": "검의 호수에 어두운 진을 펼치마.",
+    "patterns": [
+      {
+        "id": "miniboss_ch04_a_p1",
+        "type": "spiralOrb",
+        "damage": 20,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch04_a_p2",
+        "type": "spinRing",
+        "damage": 22,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch04_a_p3",
+        "type": "lineVolley",
+        "damage": 24,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch04_b": {
+    "id": "miniboss_ch04_b",
+    "name": "양염 호법",
+    "title": "음양쌍귀의 선봉 호법",
+    "hp": 35100,
+    "speed": 1.9400000000000002,
+    "damage": 19,
+    "radius": 0.72,
+    "xp": 69,
+    "ai": "elite",
+    "sprite": "elite_ch04_b",
+    "tint": "#ffbe4d",
+    "auraColor": "#ff9933",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff9933",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 200,
+    "introLine": "음양의 불길 속에서 버틸 수 있겠느냐.",
+    "patterns": [
+      {
+        "id": "miniboss_ch04_b_p1",
+        "type": "crossBeam",
+        "damage": 23,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch04_b_p2",
+        "type": "bladeFan",
+        "damage": 25,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch04_b_p3",
+        "type": "nova",
+        "damage": 27,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch05_a": {
+    "id": "miniboss_ch05_a",
+    "name": "녹독 약사",
+    "title": "금정 독안개 살포장",
+    "hp": 21500,
+    "speed": 1.9700000000000002,
+    "damage": 16,
+    "radius": 0.72,
+    "xp": 75,
+    "ai": "elite",
+    "sprite": "elite_ch05_a",
+    "tint": "#5cd65c",
+    "auraColor": "#33cc44",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#33cc44",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 130,
+    "introLine": "아미 금정의 맑은 공기를 독으로 채워 주마.",
+    "patterns": [
+      {
+        "id": "miniboss_ch05_a_p1",
+        "type": "poisonPool",
+        "damage": 20,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch05_a_p2",
+        "type": "bladeFan",
+        "damage": 22,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch05_a_p3",
+        "type": "spiralOrb",
+        "damage": 24,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch05_b": {
+    "id": "miniboss_ch05_b",
+    "name": "만독 총독",
+    "title": "독수모모의 수제자",
+    "hp": 38700,
+    "speed": 1.9700000000000002,
+    "damage": 19,
+    "radius": 0.72,
+    "xp": 75,
+    "ai": "elite",
+    "sprite": "elite_ch05_b",
+    "tint": "#80e64d",
+    "auraColor": "#66ff33",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#66ff33",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 215,
+    "introLine": "독안개 속에서 숨 쉴 틈은 없다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch05_b_p1",
+        "type": "poisonPool",
+        "damage": 23,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch05_b_p2",
+        "type": "pullVortex",
+        "damage": 25,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch05_b_p3",
+        "type": "nova",
+        "damage": 27,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch06_a": {
+    "id": "miniboss_ch06_a",
+    "name": "석관 강시장",
+    "title": "옛 능 숲 묘지기",
+    "hp": 24000,
+    "speed": 2,
+    "damage": 17,
+    "radius": 0.72,
+    "xp": 81,
+    "ai": "elite",
+    "sprite": "elite_ch06_a",
+    "tint": "#85b3a6",
+    "auraColor": "#5ed9b8",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#5ed9b8",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 140,
+    "introLine": "잠든 능의 주인들이 깨어난다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch06_a_p1",
+        "type": "slam",
+        "damage": 21,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch06_a_p2",
+        "type": "summonEnrage",
+        "damage": 23,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch06_a_p3",
+        "type": "chargeSlash",
+        "damage": 25,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5
+      }
+    ]
+  },
+  "miniboss_ch06_b": {
+    "id": "miniboss_ch06_b",
+    "name": "음혼 부적사",
+    "title": "시해왕의 부활술사",
+    "hp": 43200,
+    "speed": 2,
+    "damage": 20,
+    "radius": 0.72,
+    "xp": 81,
+    "ai": "elite",
+    "sprite": "elite_ch06_b",
+    "tint": "#66c2b8",
+    "auraColor": "#45e6d6",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#45e6d6",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 230,
+    "introLine": "쓰러진 강시들이 다시 일어설 것이다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch06_b_p1",
+        "type": "pillarWave",
+        "damage": 24,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch06_b_p2",
+        "type": "summonEnrage",
+        "damage": 26,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch06_b_p3",
+        "type": "spinRing",
+        "damage": 28,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch07_a": {
+    "id": "miniboss_ch07_a",
+    "name": "대숲 배신자",
+    "title": "청성 내응 검수",
+    "hp": 26500,
+    "speed": 2.0300000000000002,
+    "damage": 17,
+    "radius": 0.72,
+    "xp": 87,
+    "ai": "elite",
+    "sprite": "elite_ch07_a",
+    "tint": "#ff66a3",
+    "auraColor": "#ff3385",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff3385",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 150,
+    "introLine": "대숲의 안개는 내 칼끝을 숨겨 준다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch07_a_p1",
+        "type": "cloneAmbush",
+        "damage": 21,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch07_a_p2",
+        "type": "chargeSlash",
+        "damage": 23,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "range": 7.5
+      },
+      {
+        "id": "miniboss_ch07_a_p3",
+        "type": "lineVolley",
+        "damage": 25,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch07_b": {
+    "id": "miniboss_ch07_b",
+    "name": "적접 호위장",
+    "title": "혈접부인의 친위 검객",
+    "hp": 47700,
+    "speed": 2.0300000000000002,
+    "damage": 20,
+    "radius": 0.72,
+    "xp": 87,
+    "ai": "elite",
+    "sprite": "elite_ch07_b",
+    "tint": "#ff4d88",
+    "auraColor": "#ff1a66",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff1a66",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 245,
+    "introLine": "붉은 나비의 춤을 피할 수 있겠느냐.",
+    "patterns": [
+      {
+        "id": "miniboss_ch07_b_p1",
+        "type": "spiralOrb",
+        "damage": 24,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch07_b_p2",
+        "type": "cloneAmbush",
+        "damage": 26,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch07_b_p3",
+        "type": "bladeFan",
+        "damage": 28,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch08_a": {
+    "id": "miniboss_ch08_a",
+    "name": "창산 저격장",
+    "title": "호숫가 매복 궁수장",
+    "hp": 29000,
+    "speed": 2.06,
+    "damage": 17,
+    "radius": 0.72,
+    "xp": 93,
+    "ai": "elite",
+    "sprite": "elite_ch08_a",
+    "tint": "#ffa34d",
+    "auraColor": "#ff8026",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff8026",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 160,
+    "introLine": "호수 건너편에서도 네 급소는 보인다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch08_a_p1",
+        "type": "lineVolley",
+        "damage": 21,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "range": 7.5,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch08_a_p2",
+        "type": "meteorBarrage",
+        "damage": 23,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch08_a_p3",
+        "type": "bladeFan",
+        "damage": 25,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch08_b": {
+    "id": "miniboss_ch08_b",
+    "name": "철시 총대장",
+    "title": "귀궁의 화살비 지휘관",
+    "hp": 52200,
+    "speed": 2.06,
+    "damage": 20,
+    "radius": 0.72,
+    "xp": 93,
+    "ai": "elite",
+    "sprite": "elite_ch08_b",
+    "tint": "#ff704d",
+    "auraColor": "#ff4d26",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff4d26",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 260,
+    "introLine": "하늘을 뒤덮는 화살비를 받아 보라.",
+    "patterns": [
+      {
+        "id": "miniboss_ch08_b_p1",
+        "type": "crossBeam",
+        "damage": 24,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch08_b_p2",
+        "type": "meteorBarrage",
+        "damage": 26,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch08_b_p3",
+        "type": "spinRing",
+        "damage": 28,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch09_a": {
+    "id": "miniboss_ch09_a",
+    "name": "황토 철권장",
+    "title": "협곡 선봉 파괴자",
+    "hp": 32000,
+    "speed": 2.09,
+    "damage": 18,
+    "radius": 0.72,
+    "xp": 99,
+    "ai": "elite",
+    "sprite": "elite_ch09_a",
+    "tint": "#d98c45",
+    "auraColor": "#ff9933",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff9933",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 170,
+    "introLine": "바위와 함께 부서져라.",
+    "patterns": [
+      {
+        "id": "miniboss_ch09_a_p1",
+        "type": "slam",
+        "damage": 22,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch09_a_p2",
+        "type": "meteorBarrage",
+        "damage": 24,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "count": 5
+      },
+      {
+        "id": "miniboss_ch09_a_p3",
+        "type": "chargeSlash",
+        "damage": 26,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "range": 7.5
+      }
+    ]
+  },
+  "miniboss_ch09_b": {
+    "id": "miniboss_ch09_b",
+    "name": "균열 거한",
+    "title": "파산거웅의 형제 장수",
+    "hp": 57600,
+    "speed": 2.09,
+    "damage": 21,
+    "radius": 0.72,
+    "xp": 99,
+    "ai": "elite",
+    "sprite": "elite_ch09_b",
+    "tint": "#cc6633",
+    "auraColor": "#ff661a",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff661a",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 275,
+    "introLine": "협곡의 땅이 갈라지는 소리를 들어라.",
+    "patterns": [
+      {
+        "id": "miniboss_ch09_b_p1",
+        "type": "slam",
+        "damage": 25,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch09_b_p2",
+        "type": "pillarWave",
+        "damage": 27,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch09_b_p3",
+        "type": "nova",
+        "damage": 29,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch10_a": {
+    "id": "miniboss_ch10_a",
+    "name": "한빙 마검장",
+    "title": "설산 선봉 마검객",
+    "hp": 35500,
+    "speed": 2.12,
+    "damage": 18,
+    "radius": 0.72,
+    "xp": 105,
+    "ai": "elite",
+    "sprite": "elite_ch10_a",
+    "tint": "#66d9ff",
+    "auraColor": "#33ccff",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#33ccff",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 180,
+    "introLine": "설산의 얼음 칼날에 몸이 굳을 것이다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch10_a_p1",
+        "type": "crossBeam",
+        "damage": 22,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch10_a_p2",
+        "type": "chargeSlash",
+        "damage": 24,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "range": 7.5
+      },
+      {
+        "id": "miniboss_ch10_a_p3",
+        "type": "spiralOrb",
+        "damage": 26,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "count": 5
+      }
+    ]
+  },
+  "miniboss_ch10_b": {
+    "id": "miniboss_ch10_b",
+    "name": "설풍 호법장",
+    "title": "혈천 좌사의 근위장",
+    "hp": 63900,
+    "speed": 2.12,
+    "damage": 21,
+    "radius": 0.72,
+    "xp": 105,
+    "ai": "elite",
+    "sprite": "elite_ch10_b",
+    "tint": "#4db8ff",
+    "auraColor": "#1aa3ff",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#1aa3ff",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 290,
+    "introLine": "눈보라 속에서 길을 잃게 해 주마.",
+    "patterns": [
+      {
+        "id": "miniboss_ch10_b_p1",
+        "type": "pullVortex",
+        "damage": 25,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch10_b_p2",
+        "type": "crossBeam",
+        "damage": 27,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch10_b_p3",
+        "type": "spinRing",
+        "damage": 29,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch11_a": {
+    "id": "miniboss_ch11_a",
+    "name": "적월 제단장",
+    "title": "봉인 제단 첫 번째 문지기",
+    "hp": 48400,
+    "speed": 2.15,
+    "damage": 19,
+    "radius": 0.72,
+    "xp": 111,
+    "ai": "elite",
+    "sprite": "elite_ch11_a",
+    "tint": "#ff4d66",
+    "auraColor": "#ff1a40",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff1a40",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 190,
+    "introLine": "백 년 봉인의 제단을 넘보지 마라.",
+    "patterns": [
+      {
+        "id": "miniboss_ch11_a_p1",
+        "type": "pillarWave",
+        "damage": 23,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch11_a_p2",
+        "type": "crossBeam",
+        "damage": 25,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2
+      },
+      {
+        "id": "miniboss_ch11_a_p3",
+        "type": "nova",
+        "damage": 27,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "radius": 3.8
+      }
+    ]
+  },
+  "miniboss_ch11_b": {
+    "id": "miniboss_ch11_b",
+    "name": "혈천 친위총장",
+    "title": "혈천교주 직속 대장군",
+    "hp": 88000,
+    "speed": 2.15,
+    "damage": 22,
+    "radius": 0.72,
+    "xp": 111,
+    "ai": "elite",
+    "sprite": "elite_ch11_c",
+    "tint": "#e61938",
+    "auraColor": "#ff0033",
+    "scale": 1.4,
+    "weight": 18,
+    "knockbackResistance": 0.92,
+    "stunImmune": true,
+    "tier": "elite",
+    "isMidBoss": true,
+    "meleeWindup": 0.65,
+    "attackCooldown": 1.4,
+    "color": "#ff0033",
+    "shape": "hex",
+    "goldChance": 1,
+    "goldAmount": 305,
+    "introLine": "교주 어른의 강림을 막을 자는 없다.",
+    "patterns": [
+      {
+        "id": "miniboss_ch11_b_p1",
+        "type": "pillarWave",
+        "damage": 26,
+        "telegraph": 0.68,
+        "cooldown": 4.6,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch11_b_p2",
+        "type": "pullVortex",
+        "damage": 28,
+        "telegraph": 0.76,
+        "cooldown": 5.3999999999999995,
+        "recovery": 2,
+        "radius": 3.8
+      },
+      {
+        "id": "miniboss_ch11_b_p3",
+        "type": "meteorBarrage",
+        "damage": 30,
+        "telegraph": 0.84,
+        "cooldown": 6.199999999999999,
+        "recovery": 2,
+        "count": 5
+      }
+    ]
   }
 }

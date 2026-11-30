@@ -168,9 +168,307 @@
       .gupa-guide-finger {
         animation: gupaGuideDrag 1.6s ease-in-out infinite;
       }
+
+      /* U1_18 Pre-JS First Loading Screen (renders at 0ms before JS arrives, portrait & landscape centered) */
+      #boot-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 60;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding:
+          calc(28px + var(--safe-top))
+          calc(22px + var(--safe-right))
+          calc(26px + var(--safe-bottom))
+          calc(22px + var(--safe-left));
+        background:
+          radial-gradient(circle at 50% 24%, rgba(196, 44, 48, 0.32) 0%, rgba(44, 18, 34, 0.56) 36%, rgba(8, 11, 20, 0.98) 76%),
+          #080b14;
+        color: #f4efe6;
+        overflow: hidden;
+        transition: opacity 0.3s ease;
+      }
+      #boot-loader.boot-hidden {
+        display: none;
+      }
+      #boot-loader.boot-fade-out {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .boot-bg-art {
+        position: absolute;
+        inset: -8%;
+        background-image: url('./assets/story/ch01_thumb.webp');
+        background-size: cover;
+        background-position: center 30%;
+        filter: blur(18px) saturate(1.08) brightness(0.36);
+        opacity: 0.55;
+        transform: scale(1.08);
+        pointer-events: none;
+      }
+      .boot-bg-vignette {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 50% 26%, rgba(214, 54, 56, 0.24) 0%, transparent 48%),
+          linear-gradient(180deg, rgba(7, 10, 18, 0.72) 0%, rgba(7, 10, 18, 0.38) 46%, rgba(7, 10, 18, 0.92) 100%);
+        pointer-events: none;
+      }
+      .boot-top-spacer {
+        position: relative;
+        z-index: 2;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        color: rgba(245, 198, 108, 0.72);
+      }
+      .boot-center {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 344px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .boot-emblem {
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin-bottom: 14px;
+        border: 2px solid rgba(245, 198, 108, 0.58);
+        background:
+          radial-gradient(circle at 50% 42%, #e0423e 0%, #981d26 52%, #1b0b16 100%);
+        box-shadow:
+          0 12px 34px rgba(0, 0, 0, 0.7),
+          0 0 42px rgba(214, 54, 56, 0.44);
+        animation: bootMoonBreath 3.2s ease-in-out infinite;
+      }
+      .boot-emblem img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .boot-seal {
+        display: inline-block;
+        padding: 3px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(245, 198, 108, 0.45);
+        background: rgba(18, 14, 24, 0.72);
+        color: #f5c66c;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        margin-bottom: 8px;
+      }
+      .boot-title {
+        font-family: 'Nanum Brush Script', 'Gungsuh', 'Batang', 'Noto Serif KR', serif;
+        font-size: clamp(38px, 9.5vw, 52px);
+        font-weight: 900;
+        line-height: 1.06;
+        letter-spacing: 0.06em;
+        color: #fff6e6;
+        text-shadow:
+          0 4px 20px rgba(0, 0, 0, 0.85),
+          0 0 28px rgba(214, 54, 56, 0.42);
+      }
+      .boot-sub {
+        margin-top: 4px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        color: rgba(245, 214, 162, 0.86);
+      }
+      .boot-progress-box {
+        width: 100%;
+        margin-top: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .boot-progress-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 0 2px;
+      }
+      .boot-stage-label {
+        font-size: 12.5px;
+        font-weight: 700;
+        color: rgba(244, 239, 230, 0.9);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .boot-pct {
+        font-variant-numeric: tabular-nums;
+        font-size: 14px;
+        font-weight: 900;
+        color: #ffe299;
+        letter-spacing: 0.02em;
+        flex-shrink: 0;
+      }
+      /* Sculpted Golden-Blade Progress Bar (7px rounded pill track + glowing leading tip + shimmer) */
+      .boot-bar-shell {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .boot-bar-cap {
+        width: 7px;
+        height: 7px;
+        transform: rotate(45deg);
+        background: rgba(245, 198, 108, 0.48);
+        border: 1px solid rgba(255, 232, 168, 0.72);
+        flex-shrink: 0;
+      }
+      .boot-bar-track {
+        position: relative;
+        flex: 1 1 auto;
+        height: 8px;
+        border-radius: 999px;
+        background: rgba(14, 18, 32, 0.86);
+        border: 1px solid rgba(245, 198, 108, 0.34);
+        box-shadow:
+          inset 0 2px 5px rgba(0, 0, 0, 0.78),
+          0 0 16px rgba(0, 0, 0, 0.45);
+        overflow: hidden;
+      }
+      .boot-bar-fill {
+        position: relative;
+        height: 100%;
+        width: 0%;
+        min-width: 0;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #b56522 0%, #e7a544 48%, #ffe598 92%, #fff8dc 100%);
+        box-shadow: 0 0 14px rgba(245, 198, 108, 0.78);
+        transition: width 140ms linear;
+        overflow: hidden;
+      }
+      .boot-bar-fill::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          110deg,
+          transparent 0%,
+          rgba(255, 255, 255, 0) 32%,
+          rgba(255, 252, 232, 0.68) 50%,
+          rgba(255, 255, 255, 0) 68%,
+          transparent 100%
+        );
+        transform: translateX(-100%);
+        animation: bootBarShimmer 1.65s ease-in-out infinite;
+      }
+      .boot-bar-fill::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        right: -2px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        transform: translateY(-50%);
+        background: radial-gradient(circle, #ffffff 0%, #ffe391 55%, transparent 100%);
+        box-shadow: 0 0 10px 2px rgba(255, 232, 150, 0.9);
+      }
+      .boot-slow-msg {
+        display: none;
+        margin-top: 6px;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: #ffd685;
+      }
+      .boot-slow-msg.visible {
+        display: block;
+      }
+      .boot-retry-btn {
+        display: none;
+        margin: 10px auto 0;
+        padding: 9px 22px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 212, 128, 0.68);
+        background: linear-gradient(180deg, #c93836 0%, #8f1f24 100%);
+        color: #fff6e8;
+        font-size: 13px;
+        font-weight: 800;
+        cursor: pointer;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      }
+      .boot-retry-btn.visible {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .boot-tip-card {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 380px;
+        padding: 10px 14px;
+        border-radius: 14px;
+        background: rgba(12, 16, 28, 0.74);
+        border: 1px solid rgba(245, 198, 108, 0.22);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        text-align: left;
+      }
+      .boot-tip-tag {
+        flex-shrink: 0;
+        padding: 3px 8px;
+        border-radius: 999px;
+        background: rgba(245, 198, 108, 0.16);
+        border: 1px solid rgba(245, 198, 108, 0.36);
+        color: #f5c66c;
+        font-size: 10px;
+        font-weight: 800;
+      }
+      .boot-tip-text {
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.42;
+        color: rgba(244, 239, 230, 0.9);
+        word-break: keep-all;
+        transition: opacity 220ms ease;
+      }
+      .boot-tip-text.swapping {
+        opacity: 0;
+      }
+      @keyframes bootBarShimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(220%); }
+      }
+      @keyframes bootMoonBreath {
+        0%, 100% { transform: scale(1); box-shadow: 0 12px 34px rgba(0, 0, 0, 0.7), 0 0 38px rgba(214, 54, 56, 0.42); }
+        50% { transform: scale(1.03); box-shadow: 0 12px 38px rgba(0, 0, 0, 0.75), 0 0 54px rgba(226, 74, 70, 0.58); }
+      }
+      @media (orientation: landscape) and (max-height: 540px) {
+        .boot-emblem { width: 58px; height: 58px; margin-bottom: 8px; }
+        .boot-title { font-size: 32px; }
+        .boot-progress-box { margin-top: 14px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #boot-loader *, #boot-loader *::before, #boot-loader *::after {
+          animation: none !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+      #boot-loader.reduce-motion *, #boot-loader.reduce-motion *::before, #boot-loader.reduce-motion *::after {
+        animation: none !important;
+        transition-duration: 0.01ms !important;
+      }
     </style>
-    <script type="module" crossorigin src="./assets/index-BK-f-9Vv.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/sim-core-71EA8mOP.js">
+    <script type="module" crossorigin src="./assets/index-BlXBDnqY.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/sim-core-Bn9T4-ug.js">
   </head>
   <body>
     <div id="app">
@@ -180,6 +478,71 @@
         <div id="hud-root"></div>
       </div>
     </div>
+    <div id="boot-loader" role="status" aria-live="polite">
+      <div class="boot-bg-art" aria-hidden="true"></div>
+      <div class="boot-bg-vignette" aria-hidden="true"></div>
+      <div class="boot-top-spacer">구파일방 · 무협 생존 액션</div>
+      <div class="boot-center">
+        <div class="boot-emblem" aria-hidden="true">
+          <img src="./assets/pwa/icon-192.png" alt="" decoding="async" />
+        </div>
+        <div class="boot-seal">혈월의 밤</div>
+        <div class="boot-title">구파일방</div>
+        <div class="boot-sub">해가 뜰 때까지만 버텨라</div>
+        <div class="boot-progress-box">
+          <div class="boot-progress-head">
+            <span class="boot-stage-label" id="boot-stage">문파를 깨우는 중…</span>
+            <span class="boot-pct" id="boot-pct">0%</span>
+          </div>
+          <div class="boot-bar-shell">
+            <span class="boot-bar-cap" aria-hidden="true"></span>
+            <div class="boot-bar-track">
+              <div class="boot-bar-fill" id="boot-fill"></div>
+            </div>
+            <span class="boot-bar-cap" aria-hidden="true"></span>
+          </div>
+          <div class="boot-slow-msg" id="boot-slow">조금만 더 기다려 주세요…</div>
+          <button type="button" class="boot-retry-btn" id="boot-retry">다시 시도</button>
+        </div>
+      </div>
+      <div class="boot-tip-card">
+        <span class="boot-tip-tag">도움말</span>
+        <span class="boot-tip-text" id="boot-tip">빠르게 쓸어넘겨 경공으로 회피하고, 절초가 차면 E 키로 펼치시오.</span>
+      </div>
+    </div>
+    <script>
+      (function () {
+        try {
+          var p = new URLSearchParams(window.location.search);
+          var forceSplash = p.get('splash') === '1' || p.get('splash') === 'true';
+          var bypass = ['char', 'stage', 'bot', 't', 'god', 'rule', 'perf', 'stacktest', 'screen'];
+          if (!forceSplash) {
+            for (var i = 0; i < bypass.length; i++) {
+              if (p.has(bypass[i])) {
+                var el = document.getElementById('boot-loader');
+                if (el) el.classList.add('boot-hidden');
+                return;
+              }
+            }
+          }
+          var pctParam = p.get('splashPct');
+          if (forceSplash && pctParam !== null && pctParam !== '') {
+            var v = Math.max(0, Math.min(100, Number(pctParam) || 0));
+            var f = document.getElementById('boot-fill');
+            var t = document.getElementById('boot-pct');
+            if (f) f.style.width = v + '%';
+            if (t) t.textContent = Math.round(v) + '%';
+          }
+          window.__GUPA_BOOT_START_MS__ = Date.now();
+          window.__GUPA_BOOT_SLOW_TIMER__ = window.setTimeout(function () {
+            var s = document.getElementById('boot-slow');
+            if (s) s.classList.add('visible');
+          }, 8000);
+          var rBtn = document.getElementById('boot-retry');
+          if (rBtn) rBtn.addEventListener('click', function () { window.location.reload(); });
+        } catch (e) {}
+      })();
+    </script>
     <div id="rotate-portrait-overlay" role="status" aria-live="polite">
       <div class="rot-icon" aria-hidden="true"></div>
       <div class="rot-title">세로 화면으로 돌려 주세요</div>

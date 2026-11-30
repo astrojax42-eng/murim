@@ -11,7 +11,7 @@
     "color": "#e58aa5",
     "secondaryColor": "#2d2932",
     "stats": {
-      "maxHp": 82,
+      "maxHp": 86,
       "moveSpeed": 3.2,
       "critChance": 0.15,
       "pickup": 2.1
@@ -114,8 +114,8 @@
     "secondaryColor": "#8d4c1c",
     "stats": {
       "maxHp": 92,
-      "moveSpeed": 3,
-      "damageTakenMult": 0.92,
+      "moveSpeed": 3.12,
+      "damageTakenMult": 0.95,
       "pickup": 2.1
     },
     "startSkill": "arhatStaff",
@@ -522,7 +522,7 @@
     "color": "#2fa89c",
     "secondaryColor": "#222629",
     "stats": {
-      "maxHp": 100,
+      "maxHp": 98,
       "moveSpeed": 3.2,
       "summonDurationMult": 1.25,
       "pickup": 2.1
@@ -625,7 +625,7 @@
     "color": "#4fd1a5",
     "secondaryColor": "#f0f5f2",
     "stats": {
-      "maxHp": 86,
+      "maxHp": 90,
       "moveSpeed": 3.2,
       "projSpeed": 1.15,
       "pickup": 2.52
@@ -833,7 +833,7 @@
       "maxHp": 90,
       "moveSpeed": 3.2,
       "pickup": 2.1,
-      "armor": 0.5
+      "armor": 0
     },
     "startSkill": "heartBreakerFist",
     "sectSkill": "reverseBlood",
@@ -934,7 +934,7 @@
     "secondaryColor": "#e3ecf2",
     "stats": {
       "maxHp": 90,
-      "moveSpeed": 3.6,
+      "moveSpeed": 3.45,
       "stillDamagePenalty": 0.2,
       "pickup": 2.1
     },

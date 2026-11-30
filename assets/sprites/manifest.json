@@ -47,9 +47,9 @@
     ]
   },
   "tierSummaryKB": {
-    "boot": 649.2,
+    "boot": 787.9,
     "ch01": 1423.3,
-    "lazy": 5136.6
+    "lazy": 6421.7
   },
   "stageLazyBundles": {
     "ch01": [
@@ -103,7 +103,7 @@
     "ch04": 401.1
   },
   "totalSprites": 32,
-  "totalKB": 7209.1,
+  "totalKB": 8632.9,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -427,8 +427,8 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1372,
-        730
+        1600,
+        1214
       ],
       "cell": [
         224,
@@ -438,11 +438,14 @@
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 176094,
-      "kb": 172.0
+      "bytes": 311738,
+      "kb": 304.4
     },
     "elite_ch01_a": {
       "image": "elite_ch01_a/elite_ch01_a.webp",
@@ -524,22 +527,25 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1030,
-        1372
+        1714,
+        1656
       ],
       "cell": [
         338,
-        224
+        232
       ],
       "anims": [
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 183504,
-      "kb": 179.2
+      "bytes": 334338,
+      "kb": 326.5
     },
     "gaibang": {
       "image": "gaibang/gaibang.webp",
@@ -549,8 +555,8 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1614,
-        1972
+        1936,
+        2218
       ],
       "cell": [
         318,
@@ -560,12 +566,15 @@
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "die",
         "ult"
       ],
       "static": false,
-      "bytes": 339146,
-      "kb": 331.2
+      "bytes": 481480,
+      "kb": 470.2
     },
     "grunt": {
       "image": "grunt/grunt.webp",
@@ -599,23 +608,26 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1814,
-        1844
+        2176,
+        2128
       ],
       "cell": [
         358,
-        226
+        232
       ],
       "anims": [
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "die",
         "ult"
       ],
       "static": false,
-      "bytes": 382610,
-      "kb": 373.6
+      "bytes": 524690,
+      "kb": 512.4
     },
     "jiangshi": {
       "image": "jiangshi/jiangshi.webp",
@@ -649,22 +661,25 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1324,
-        694
+        1544,
+        1164
       ],
       "cell": [
         216,
-        226
+        228
       ],
       "anims": [
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 157346,
-      "kb": 153.7
+      "bytes": 286270,
+      "kb": 279.6
     },
     "kunlun": {
       "image": "kunlun/kunlun.webp",
@@ -674,8 +689,8 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1060,
-        1480
+        1764,
+        1726
       ],
       "cell": [
         348,
@@ -685,11 +700,14 @@
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 217786,
-      "kb": 212.7
+      "bytes": 394448,
+      "kb": 385.2
     },
     "qingcheng": {
       "image": "qingcheng/qingcheng.webp",
@@ -699,22 +717,25 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1372,
-        724
+        1614,
+        1204
       ],
       "cell": [
-        224,
+        226,
         236
       ],
       "anims": [
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 196848,
-      "kb": 192.2
+      "bytes": 357866,
+      "kb": 349.5
     },
     "shaman": {
       "image": "shaman/shaman.webp",
@@ -748,8 +769,8 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1744,
-        2036
+        2092,
+        2290
       ],
       "cell": [
         344,
@@ -759,12 +780,15 @@
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "die",
         "ult"
       ],
       "static": false,
-      "bytes": 361272,
-      "kb": 352.8
+      "bytes": 495556,
+      "kb": 483.9
     },
     "shield": {
       "image": "shield/shield.webp",
@@ -822,22 +846,25 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        748,
-        1348
+        1424,
+        1572
       ],
       "cell": [
-        244,
+        280,
         220
       ],
       "anims": [
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 182106,
-      "kb": 177.8
+      "bytes": 338426,
+      "kb": 330.5
     },
     "zhongnan": {
       "image": "zhongnan/zhongnan.webp",
@@ -847,8 +874,8 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1324,
-        712
+        1544,
+        1184
       ],
       "cell": [
         216,
@@ -858,11 +885,14 @@
         "idle",
         "run",
         "attack",
+        "attack2",
+        "attack3",
+        "dash",
         "ult"
       ],
       "static": false,
-      "bytes": 163122,
-      "kb": 159.3
+      "bytes": 292956,
+      "kb": 286.1
     }
   }
 }

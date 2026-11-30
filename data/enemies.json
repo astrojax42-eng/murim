@@ -3,7 +3,7 @@
     "id": "grunt",
     "name": "혈천 마졸",
     "hp": 315,
-    "speed": 1.06,
+    "speed": 1.12,
     "damage": 6,
     "radius": 0.32,
     "xp": 2,
@@ -25,7 +25,7 @@
     "id": "wolf",
     "name": "혈랑",
     "hp": 240,
-    "speed": 1.78,
+    "speed": 1.84,
     "damage": 5,
     "radius": 0.28,
     "xp": 2,
@@ -754,7 +754,7 @@
   "boss_blackwind": {
     "id": "boss_blackwind",
     "name": "흑풍도객",
-    "hp": 48000,
+    "hp": 88862,
     "speed": 2.05,
     "damage": 24,
     "radius": 0.95,
@@ -762,7 +762,7 @@
     "ai": "boss",
     "sprite": "boss_blackwind",
     "weight": 40,
-    "armor": 5,
+    "armor": 6,
     "tier": "boss",
     "color": "#b51d34",
     "shape": "boss",
@@ -846,7 +846,7 @@
   "boss_thousandface": {
     "id": "boss_thousandface",
     "name": "천면귀",
-    "hp": 58000,
+    "hp": 107375,
     "speed": 2.3,
     "damage": 25,
     "radius": 0.9,
@@ -854,7 +854,7 @@
     "ai": "boss",
     "sprite": "boss_thousandface",
     "weight": 40,
-    "armor": 5,
+    "armor": 6,
     "tier": "boss",
     "color": "#9b267d",
     "shape": "boss",
@@ -935,7 +935,7 @@
   "boss_ironrakshasa": {
     "id": "boss_ironrakshasa",
     "name": "철혈나찰",
-    "hp": 68000,
+    "hp": 125888,
     "speed": 1.95,
     "damage": 26,
     "radius": 1.05,
@@ -943,7 +943,7 @@
     "ai": "boss",
     "sprite": "boss_ironrakshasa",
     "weight": 55,
-    "armor": 8,
+    "armor": 6,
     "tier": "boss",
     "color": "#a62b1c",
     "shape": "boss",
@@ -1026,7 +1026,7 @@
   "boss_yinyangtwins": {
     "id": "boss_yinyangtwins",
     "name": "음양쌍귀",
-    "hp": 78000,
+    "hp": 144401,
     "speed": 2.2,
     "damage": 27,
     "radius": 0.98,
@@ -2062,7 +2062,7 @@
   "boss_poisonmatron": {
     "id": "boss_poisonmatron",
     "name": "독수모모",
-    "hp": 86000,
+    "hp": 159212,
     "speed": 2,
     "damage": 28,
     "radius": 0.96,
@@ -2070,7 +2070,7 @@
     "ai": "boss",
     "sprite": "boss_poisonmatron",
     "weight": 42,
-    "armor": 5,
+    "armor": 6,
     "tier": "boss",
     "color": "#4e9138",
     "shape": "boss",
@@ -2153,7 +2153,7 @@
   "boss_corpseking": {
     "id": "boss_corpseking",
     "name": "시해왕",
-    "hp": 96000,
+    "hp": 177725,
     "speed": 1.78,
     "damage": 29,
     "radius": 1.08,
@@ -2161,7 +2161,7 @@
     "ai": "boss",
     "sprite": "boss_corpseking",
     "weight": 50,
-    "armor": 7,
+    "armor": 6,
     "tier": "boss",
     "color": "#3e6e5c",
     "shape": "boss",
@@ -2244,7 +2244,7 @@
   "boss_bloodbutterfly": {
     "id": "boss_bloodbutterfly",
     "name": "혈접부인",
-    "hp": 106000,
+    "hp": 196238,
     "speed": 2.38,
     "damage": 30,
     "radius": 0.92,
@@ -2252,7 +2252,7 @@
     "ai": "boss",
     "sprite": "boss_bloodbutterfly",
     "weight": 40,
-    "armor": 5,
+    "armor": 6,
     "tier": "boss",
     "color": "#b82e78",
     "shape": "boss",
@@ -2335,7 +2335,7 @@
   "boss_ghostbow": {
     "id": "boss_ghostbow",
     "name": "귀궁",
-    "hp": 116000,
+    "hp": 214751,
     "speed": 2.1,
     "damage": 31,
     "radius": 0.95,
@@ -2429,7 +2429,7 @@
   "boss_mountainbear": {
     "id": "boss_mountainbear",
     "name": "파산거웅",
-    "hp": 128000,
+    "hp": 236966,
     "speed": 1.9,
     "damage": 32,
     "radius": 1.15,
@@ -2437,7 +2437,7 @@
     "ai": "boss",
     "sprite": "boss_mountainbear",
     "weight": 56,
-    "armor": 8,
+    "armor": 6,
     "tier": "boss",
     "color": "#9e4724",
     "shape": "boss",
@@ -2521,7 +2521,7 @@
   "boss_leftenvoy": {
     "id": "boss_leftenvoy",
     "name": "혈천 좌사",
-    "hp": 142000,
+    "hp": 262885,
     "speed": 2.25,
     "damage": 33,
     "radius": 1.02,
@@ -2529,7 +2529,7 @@
     "ai": "boss",
     "sprite": "boss_leftenvoy",
     "weight": 48,
-    "armor": 7,
+    "armor": 6,
     "tier": "boss",
     "color": "#4e7cc4",
     "shape": "boss",
@@ -2613,7 +2613,7 @@
   "boss_bloodlord": {
     "id": "boss_bloodlord",
     "name": "혈천교주",
-    "hp": 220000,
+    "hp": 407286,
     "speed": 2.35,
     "damage": 36,
     "radius": 1.18,
@@ -2621,7 +2621,7 @@
     "ai": "boss",
     "sprite": "boss_bloodlord",
     "weight": 64,
-    "armor": 8,
+    "armor": 6,
     "tier": "boss",
     "color": "#c9122e",
     "shape": "boss",
@@ -2754,9 +2754,9 @@
     "id": "miniboss_ch01_a",
     "name": "혈풍 선봉장",
     "title": "화산 입구 약탈대장",
-    "hp": 10560,
+    "hp": 50295,
     "speed": 1.85,
-    "damage": 14,
+    "damage": 16,
     "radius": 0.72,
     "xp": 51,
     "ai": "elite",
@@ -2804,15 +2804,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch01_b": {
     "id": "miniboss_ch01_b",
     "name": "흑도 부관",
     "title": "흑풍도객의 오른팔",
-    "hp": 20160,
+    "hp": 57154,
     "speed": 1.85,
-    "damage": 17,
+    "damage": 18,
     "radius": 0.72,
     "xp": 51,
     "ai": "elite",
@@ -2861,15 +2862,16 @@
         "range": 7.5,
         "count": 5
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch02_a": {
     "id": "miniboss_ch02_a",
     "name": "백면 암살두목",
     "title": "저잣거리 그림자 우두머리",
-    "hp": 13920,
+    "hp": 66298,
     "speed": 1.8800000000000001,
-    "damage": 15,
+    "damage": 17,
     "radius": 0.72,
     "xp": 57,
     "ai": "elite",
@@ -2916,15 +2918,16 @@
         "recovery": 2,
         "range": 7.5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch02_b": {
     "id": "miniboss_ch02_b",
     "name": "화약 총관",
     "title": "낙양 폭뢰단 두령",
-    "hp": 25520,
+    "hp": 72349,
     "speed": 1.8800000000000001,
-    "damage": 18,
+    "damage": 19,
     "radius": 0.72,
     "xp": 57,
     "ai": "elite",
@@ -2972,15 +2975,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch03_a": {
     "id": "miniboss_ch03_a",
     "name": "철갑 파문승",
     "title": "산문 파괴 선봉",
-    "hp": 16320,
+    "hp": 77729,
     "speed": 1.9100000000000001,
-    "damage": 16,
+    "damage": 18,
     "radius": 0.72,
     "xp": 63,
     "ai": "elite",
@@ -3028,15 +3032,16 @@
         "recovery": 2,
         "range": 7.5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch03_b": {
     "id": "miniboss_ch03_b",
     "name": "혈철 수문장",
     "title": "철혈나찰의 호위장",
-    "hp": 30600,
+    "hp": 86751,
     "speed": 1.9100000000000001,
-    "damage": 19,
+    "damage": 20,
     "radius": 0.72,
     "xp": 63,
     "ai": "elite",
@@ -3084,15 +3089,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch04_a": {
     "id": "miniboss_ch04_a",
     "name": "음기 주술장",
     "title": "해검지 흑진 지휘관",
-    "hp": 19500,
+    "hp": 92875,
     "speed": 1.9400000000000002,
-    "damage": 16,
+    "damage": 18,
     "radius": 0.72,
     "xp": 69,
     "ai": "elite",
@@ -3141,15 +3147,16 @@
         "range": 7.5,
         "count": 5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch04_b": {
     "id": "miniboss_ch04_b",
     "name": "양염 호법",
     "title": "음양쌍귀의 선봉 호법",
-    "hp": 35100,
+    "hp": 99509,
     "speed": 1.9400000000000002,
-    "damage": 19,
+    "damage": 20,
     "radius": 0.72,
     "xp": 69,
     "ai": "elite",
@@ -3196,15 +3203,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch05_a": {
     "id": "miniboss_ch05_a",
     "name": "녹독 약사",
     "title": "금정 독안개 살포장",
-    "hp": 21500,
+    "hp": 102400,
     "speed": 1.9700000000000002,
-    "damage": 16,
+    "damage": 18,
     "radius": 0.72,
     "xp": 75,
     "ai": "elite",
@@ -3252,15 +3260,16 @@
         "recovery": 2,
         "count": 5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch05_b": {
     "id": "miniboss_ch05_b",
     "name": "만독 총독",
     "title": "독수모모의 수제자",
-    "hp": 38700,
+    "hp": 109715,
     "speed": 1.9700000000000002,
-    "damage": 19,
+    "damage": 20,
     "radius": 0.72,
     "xp": 75,
     "ai": "elite",
@@ -3308,15 +3317,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch06_a": {
     "id": "miniboss_ch06_a",
     "name": "석관 강시장",
     "title": "옛 능 숲 묘지기",
-    "hp": 24000,
+    "hp": 114307,
     "speed": 2,
-    "damage": 17,
+    "damage": 19,
     "radius": 0.72,
     "xp": 81,
     "ai": "elite",
@@ -3363,15 +3373,16 @@
         "recovery": 2,
         "range": 7.5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch06_b": {
     "id": "miniboss_ch06_b",
     "name": "음혼 부적사",
     "title": "시해왕의 부활술사",
-    "hp": 43200,
+    "hp": 122472,
     "speed": 2,
-    "damage": 20,
+    "damage": 21,
     "radius": 0.72,
     "xp": 81,
     "ai": "elite",
@@ -3418,15 +3429,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch07_a": {
     "id": "miniboss_ch07_a",
     "name": "대숲 배신자",
     "title": "청성 내응 검수",
-    "hp": 26500,
+    "hp": 126214,
     "speed": 2.0300000000000002,
-    "damage": 17,
+    "damage": 19,
     "radius": 0.72,
     "xp": 87,
     "ai": "elite",
@@ -3474,15 +3486,16 @@
         "range": 7.5,
         "count": 5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch07_b": {
     "id": "miniboss_ch07_b",
     "name": "적접 호위장",
     "title": "혈접부인의 친위 검객",
-    "hp": 47700,
+    "hp": 135230,
     "speed": 2.0300000000000002,
-    "damage": 20,
+    "damage": 21,
     "radius": 0.72,
     "xp": 87,
     "ai": "elite",
@@ -3529,15 +3542,16 @@
         "recovery": 2,
         "count": 5
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch08_a": {
     "id": "miniboss_ch08_a",
     "name": "창산 저격장",
     "title": "호숫가 매복 궁수장",
-    "hp": 29000,
+    "hp": 138122,
     "speed": 2.06,
-    "damage": 17,
+    "damage": 19,
     "radius": 0.72,
     "xp": 93,
     "ai": "elite",
@@ -3586,15 +3600,16 @@
         "recovery": 2,
         "count": 5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch08_b": {
     "id": "miniboss_ch08_b",
     "name": "철시 총대장",
     "title": "귀궁의 화살비 지휘관",
-    "hp": 52200,
+    "hp": 147987,
     "speed": 2.06,
-    "damage": 20,
+    "damage": 21,
     "radius": 0.72,
     "xp": 93,
     "ai": "elite",
@@ -3641,15 +3656,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch09_a": {
     "id": "miniboss_ch09_a",
     "name": "황토 철권장",
     "title": "협곡 선봉 파괴자",
-    "hp": 32000,
+    "hp": 152410,
     "speed": 2.09,
-    "damage": 18,
+    "damage": 20,
     "radius": 0.72,
     "xp": 99,
     "ai": "elite",
@@ -3697,15 +3713,16 @@
         "recovery": 2,
         "range": 7.5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch09_b": {
     "id": "miniboss_ch09_b",
     "name": "균열 거한",
     "title": "파산거웅의 형제 장수",
-    "hp": 57600,
+    "hp": 163296,
     "speed": 2.09,
-    "damage": 21,
+    "damage": 22,
     "radius": 0.72,
     "xp": 99,
     "ai": "elite",
@@ -3753,15 +3770,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch10_a": {
     "id": "miniboss_ch10_a",
     "name": "한빙 마검장",
     "title": "설산 선봉 마검객",
-    "hp": 35500,
+    "hp": 169080,
     "speed": 2.12,
-    "damage": 18,
+    "damage": 20,
     "radius": 0.72,
     "xp": 105,
     "ai": "elite",
@@ -3808,15 +3826,16 @@
         "recovery": 2,
         "count": 5
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch10_b": {
     "id": "miniboss_ch10_b",
     "name": "설풍 호법장",
     "title": "혈천 좌사의 근위장",
-    "hp": 63900,
+    "hp": 181157,
     "speed": 2.12,
-    "damage": 21,
+    "damage": 22,
     "radius": 0.72,
     "xp": 105,
     "ai": "elite",
@@ -3863,15 +3882,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 4
   },
   "miniboss_ch11_a": {
     "id": "miniboss_ch11_a",
     "name": "적월 제단장",
     "title": "봉인 제단 첫 번째 문지기",
-    "hp": 48400,
+    "hp": 230520,
     "speed": 2.15,
-    "damage": 19,
+    "damage": 21,
     "radius": 0.72,
     "xp": 111,
     "ai": "elite",
@@ -3918,15 +3938,16 @@
         "recovery": 2,
         "radius": 3.8
       }
-    ]
+    ],
+    "armor": 5
   },
   "miniboss_ch11_b": {
     "id": "miniboss_ch11_b",
     "name": "혈천 친위총장",
     "title": "혈천교주 직속 대장군",
-    "hp": 88000,
+    "hp": 249480,
     "speed": 2.15,
-    "damage": 22,
+    "damage": 23,
     "radius": 0.72,
     "xp": 111,
     "ai": "elite",
@@ -3974,6 +3995,7 @@
         "recovery": 2,
         "count": 5
       }
-    ]
+    ],
+    "armor": 4
   }
 }

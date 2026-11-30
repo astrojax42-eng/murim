@@ -530,10 +530,10 @@
     "playerInvulnSec": 0.5,
     "minDamageRatio": 0.3,
     "stageDamagePerChapter": 0.1,
-    "reapproachWindupSec": 0.3,
-    "windupResetMinPush": 1.6,
-    "eliteKbResistMin": 0.7,
-    "bossKbResistMin": 0.9,
+    "reapproachWindupSec": 0.35,
+    "windupResetMinPush": 0.3,
+    "eliteKbResistMin": 0.85,
+    "bossKbResistMin": 0.95,
     "stunImmunityAfterStunSec": 2,
     "eliteStunMult": 0.5,
     "bossStunImmune": true,
@@ -567,5 +567,12 @@
     "minBaseSilver": 110,
     "perSurviveSec": 0.45,
     "perKill": 0.08
+  },
+  "enemyAggression": {
+    "lungeEnabled": true,
+    "lungeDist": 0.6,
+    "lungeDurationSec": 0.12,
+    "earlyLungeDist": 0.42,
+    "archerLeadFactor": 0.45
   }
 }

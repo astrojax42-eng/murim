@@ -148,20 +148,20 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 1.65,
-          "hpMult": 0.55,
+          "perSec": 1.39,
+          "hpMult": 0.48,
           "cap": 62
         },
         {
           "enemy": "wolf",
-          "perSec": 0.65,
-          "hpMult": 0.45,
+          "perSec": 0.55,
+          "hpMult": 0.4,
           "cap": 34
         },
         {
           "enemy": "jiangshi",
-          "perSec": 0.14,
-          "hpMult": 0.45,
+          "perSec": 0.12,
+          "hpMult": 0.4,
           "cap": 20
         }
       ]
@@ -181,20 +181,20 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 5.26,
-          "hpMult": 0.52,
+          "perSec": 2.62,
+          "hpMult": 0.33,
           "cap": 82
         },
         {
           "enemy": "wolf",
-          "perSec": 2.11,
-          "hpMult": 0.43,
+          "perSec": 1.05,
+          "hpMult": 0.27,
           "cap": 48
         },
         {
           "enemy": "jiangshi",
-          "perSec": 0.85,
-          "hpMult": 0.43,
+          "perSec": 0.42,
+          "hpMult": 0.27,
           "cap": 28
         }
       ]
@@ -213,32 +213,32 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 3.77,
-          "hpMult": 2.39,
+          "perSec": 1.94,
+          "hpMult": 0.77,
           "cap": 94
         },
         {
           "enemy": "wolf",
-          "perSec": 2.43,
-          "hpMult": 2.05,
+          "perSec": 1.25,
+          "hpMult": 0.67,
           "cap": 94
         },
         {
           "enemy": "jiangshi",
-          "perSec": 1.14,
-          "hpMult": 2.01,
+          "perSec": 0.59,
+          "hpMult": 0.65,
           "cap": 94
         },
         {
           "enemy": "archer",
-          "perSec": 0.57,
-          "hpMult": 1.69,
+          "perSec": 0.29,
+          "hpMult": 0.55,
           "cap": 89
         },
         {
           "enemy": "bomber",
-          "perSec": 0.33,
-          "hpMult": 1.73,
+          "perSec": 0.17,
+          "hpMult": 0.56,
           "cap": 89
         }
       ]

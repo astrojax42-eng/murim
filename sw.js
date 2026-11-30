@@ -1,5 +1,5 @@
 /* E1_23 Offline-Capable Subpath-Safe PWA Service Worker (구파일방: 혈월의 밤) */
-const CACHE_NAME = 'gupa-survivors-m3-v3';
+const CACHE_NAME = 'gupa-survivors-11301451';
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 const CORE_SHELL = [
   './',

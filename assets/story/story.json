@@ -403,5 +403,59 @@
     ],
     "kb": 215.5,
     "source": "story_ch11_3_a.png"
+  },
+  "ch01_end": {
+    "file": "ch01_end.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 233.1,
+    "source": "story_ch01_end_a.png"
+  },
+  "ch02_end": {
+    "file": "ch02_end.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 233.9,
+    "source": "story_ch02_end_a.png"
+  },
+  "ch03_end": {
+    "file": "ch03_end.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 245.3,
+    "source": "story_ch03_end_a.png"
+  },
+  "ch04_end": {
+    "file": "ch04_end.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 219.3,
+    "source": "story_ch04_end_a.png"
+  },
+  "ch05_end": {
+    "file": "ch05_end.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 242.1,
+    "source": "story_ch05_end_a.png"
+  },
+  "ch06_end": {
+    "file": "ch06_end.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 242.1,
+    "source": "story_ch06_end_a.png"
   }
 }

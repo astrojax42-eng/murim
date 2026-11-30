@@ -669,7 +669,7 @@
       "reward": "chest_and_wipe"
     }
   ],
-  "damageMult": 0.58,
+  "damageMult": 0.54,
   "midBosses": [
     {
       "at": 180,
@@ -689,9 +689,10 @@
   "winCondition": "boss",
   "overtime": {
     "rewardMult": 0.5,
-    "fullMoonAt": 180,
+    "fullMoonAt": 240,
     "enrageStepSec": 10,
-    "enrageAtkSpeedPerStep": 0.06
+    "enrageAtkSpeedPerStep": 0.06,
+    "enrageStartSec": 120
   },
   "bossFight": {
     "spawnRateMult": 0.15,
@@ -701,8 +702,23 @@
     "enrageStartSec": 90,
     "bossEnrageStartSec": 180,
     "enrageAtkSpeedPerStep": 0.05,
-    "guaranteedDumplingsDuringBoss": 1
+    "guaranteedDumplingsDuringBoss": 1,
+    "dumplingOnPhaseChange": 1,
+    "overtimeEnrageStartSec": 120,
+    "bossDamageRatioRange": [
+      0.1,
+      0.12
+    ]
   },
   "firstClearBonusSilver": 650,
-  "repeatClearSilverMult": 0.6
+  "repeatClearSilverMult": 0.6,
+  "freeRevivals": 1,
+  "freeReviveHpPercent": 0.3,
+  "freeReviveKnockbackRadius": 6,
+  "freeReviveCalligraphyKey": "revive.calligraphy",
+  "preBossHeal": {
+    "atSec": 580,
+    "healPercent": 0.4,
+    "labelKey": "bossFight.preBossHeal"
+  }
 }

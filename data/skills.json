@@ -129,7 +129,8 @@
       "knockback": 1.08,
       "color": "#f0ae4a",
       "hitstop": 0.05,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.45,
+      "vsBossMult": 1.12
     },
     "levels": [
       {},
@@ -236,7 +237,8 @@
       "comboZoneDps": 13.3,
       "color": "#91c967",
       "hitstop": 0.045,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.45,
+      "vsBossMult": 1.28
     },
     "levels": [
       {},
@@ -335,18 +337,18 @@
     "behavior": "orbit",
     "maxLevel": 6,
     "base": {
-      "damage": 26,
-      "cooldown": 0.4,
+      "damage": 54,
+      "cooldown": 0.3,
       "count": 4,
-      "radius": 2.16,
-      "speed": 3.4,
-      "knockback": 0.85,
+      "radius": 2.05,
+      "speed": 4.8,
+      "knockback": 1.5,
       "color": "#cfe2ff",
       "hitstop": 0.024,
-      "vsMinionMult": 1.85,
+      "vsMinionMult": 2.25,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.8
+      "vsBossMult": 0.56
     },
     "levels": [
       {},
@@ -454,10 +456,10 @@
       "knockback": 0.22,
       "color": "#d5b0ff",
       "hitstop": 0.018,
-      "vsMinionMult": 1.65,
+      "vsMinionMult": 1.85,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.5
+      "vsBossMult": 0.38
     },
     "levels": [
       {},
@@ -662,7 +664,7 @@
     "behavior": "boomerang",
     "maxLevel": 6,
     "base": {
-      "damage": 14.5,
+      "damage": 18,
       "cooldown": 0.64,
       "count": 2,
       "range": 4.85,
@@ -671,9 +673,9 @@
       "color": "#5ef2be",
       "bossDamageMult": 1,
       "hitstop": 0.028,
-      "vsMinionMult": 1.8,
+      "vsMinionMult": 1.85,
       "maxHitsPerTarget": 2,
-      "vsBossMult": 0.62
+      "vsBossMult": 0.85
     },
     "levels": [
       {},
@@ -777,13 +779,13 @@
       "pierce": 99,
       "speed": 22,
       "radius": 1,
-      "knockback": 0.78,
+      "knockback": 1.05,
       "bossDamageMult": 1.05,
       "color": "#ff8552",
       "hitstop": 0.052,
-      "vsMinionMult": 1.75,
+      "vsMinionMult": 1.95,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.45
+      "vsBossMult": 0.48
     },
     "levels": [
       {},
@@ -893,8 +895,8 @@
       "color": "#d64545",
       "bossDamageMult": 1.25,
       "hitstop": 0.055,
-      "vsMinionMult": 1.45,
-      "vsBossMult": 0.88
+      "vsMinionMult": 1.65,
+      "vsBossMult": 1.72
     },
     "levels": [
       {},
@@ -2278,7 +2280,12 @@
     ],
     "evolveDisplay": "오의 짝: 태극검 · 빙백장 · 기령등",
     "descTemplate": "초당 체력 재생이 {perLevel.regen} 오릅니다.",
-    "sect": null
+    "sect": null,
+    "ultSynergy": {
+      "afterCastAreaBonus": 0.15,
+      "durationSec": 5,
+      "desc": "절초 사용 뒤 5초 동안 무공 범위 +15%"
+    }
   },
   "absorb": {
     "id": "absorb",
@@ -2407,7 +2414,11 @@
     ],
     "evolveDisplay": "오의 짝: 취타봉 · 철련자",
     "descTemplate": "행운이 {perLevel.luck:pct}, 경험 획득이 {perLevel.growth:pct} 오릅니다.",
-    "sect": null
+    "sect": null,
+    "ultSynergy": {
+      "ultChargeRateBonus": 0.12,
+      "desc": "절초 충전 속도 +12%"
+    }
   },
   "plum24": {
     "id": "plum24",
@@ -2473,7 +2484,8 @@
       "stunDuration": 0.18,
       "color": "#ffd059",
       "bossDamageMult": 1.35,
-      "hitstop": 0.055
+      "hitstop": 0.055,
+      "vsBossMult": 1.12
     },
     "descTemplate": "{base.waves}겹 충격파로 휩쓸고 가장자리에서 연쇄 금빛 폭발이 일어납니다.",
     "sect": "shaolin",
@@ -2507,7 +2519,8 @@
       "comboZoneDps": 20,
       "color": "#ff9642",
       "bossDamageMult": 1.3,
-      "hitstop": 0.048
+      "hitstop": 0.048,
+      "vsBossMult": 1.28
     },
     "descTemplate": "매 타격마다 술병이 날아가며 {base.comboZoneDuration:sec} 불길 장판이 넓게 타오릅니다.",
     "sect": "gaibang",
@@ -2530,11 +2543,11 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 92,
-      "cooldown": 0.42,
+      "damage": 112,
+      "cooldown": 0.34,
       "count": 4,
       "radius": 2.25,
-      "speed": 3.6,
+      "speed": 5,
       "pullForce": 1.15,
       "knockback": 0.72,
       "homing": true,
@@ -2543,8 +2556,8 @@
       "hitstop": 0.028,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.82,
-      "vsMinionMult": 1.85
+      "vsBossMult": 0.44,
+      "vsMinionMult": 2.25
     },
     "descTemplate": "검기 {base.count}개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다.",
     "sect": "wudang",
@@ -2579,8 +2592,8 @@
       "hitstop": 0.022,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.5,
-      "vsMinionMult": 1.65
+      "vsBossMult": 0.39,
+      "vsMinionMult": 1.85
     },
     "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",
     "sect": "emei",
@@ -2636,7 +2649,7 @@
     "fromPassive": "absorb",
     "maxLevel": 1,
     "base": {
-      "damage": 22,
+      "damage": 26,
       "cooldown": 0.56,
       "count": 4,
       "range": 5,
@@ -2647,7 +2660,7 @@
       "bossDamageMult": 1,
       "hitstop": 0.032,
       "maxHitsPerTarget": 2,
-      "vsBossMult": 0.62,
+      "vsBossMult": 0.8,
       "vsMinionMult": 1.9
     },
     "descTemplate": "{base.count}장의 바람 칼날과 회오리가 합쳐져 화면을 누비는 태풍이 됩니다.",
@@ -2682,8 +2695,8 @@
       "color": "#ff9e52",
       "hitstop": 0.055,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.48,
-      "vsMinionMult": 1.85
+      "vsBossMult": 0.46,
+      "vsMinionMult": 1.95
     },
     "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
     "sect": "diancang",
@@ -2717,7 +2730,8 @@
       "comboEvery": 7,
       "waves": 3,
       "bossDamageMult": 1.15,
-      "hitstop": 0.06
+      "hitstop": 0.06,
+      "vsBossMult": 1.75
     },
     "descTemplate": "{base.comboEvery}타마다 체력 {base.hpCost}을 소모해 폭발이 연쇄로 {base.waves}번 터집니다.",
     "sect": "kongtong",
@@ -3114,6 +3128,59 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "매화 일섬",
+        "callout": "화산검법 제1초 · 매화 일섬",
+        "desc": "전방으로 날카로운 매화 검기를 꿰뚫는다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 9.5,
+        "width": 1.8,
+        "knockback": 0.8,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "낙화 선풍",
+        "callout": "화산검법 제2초 · 낙화 선풍",
+        "desc": "주변에 꽃잎 회오리를 일으켜 적을 밀어낸다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "만천화우",
+        "callout": "화산검법 제3초 · 만천화우",
+        "desc": "사방에 매화 폭풍을 쏟아내 전장을 덮는다.",
+        "behavior": "nova",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 11,
+        "duration": 3,
+        "knockback": 1,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "goldenPalm": {
@@ -3141,6 +3208,59 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "금강 정권",
+        "callout": "소림장법 제1초 · 금강 정권",
+        "desc": "전방으로 묵직한 금강 기운을 꽂아 넣는다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 8,
+        "width": 2.2,
+        "knockback": 1.5,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "나한 파진",
+        "callout": "소림장법 제2초 · 나한 파진",
+        "desc": "주변에 금강 파동을 터뜨려 적을 잠시 흔든다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "stunDuration": 0.5,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "금강 여래장",
+        "callout": "소림장법 제3초 · 금강 여래장",
+        "desc": "세 겹의 거대한 황금 장력으로 전장을 압도한다.",
+        "behavior": "nova",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.2,
+        "knockback": 2.2,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "dragonRoarPalm": {
@@ -3172,6 +3292,61 @@
     "affinityStats": [
       "damage",
       "comboZoneDps"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "항룡 직격",
+        "callout": "개방장법 제1초 · 항룡 직격",
+        "desc": "전방으로 용의 기운을 실은 단발 장풍을 날린다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 9.5,
+        "width": 2.1,
+        "knockback": 1.4,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "열화 횡소",
+        "callout": "개방장법 제2초 · 열화 횡소",
+        "desc": "주변을 화염 파동으로 쓸어내며 불길을 남긴다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "용음 파천장",
+        "callout": "개방장법 제3초 · 용음 파천장",
+        "desc": "두 줄기 용염 장력으로 전방의 적을 불태운다.",
+        "behavior": "line",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "length": 13,
+        "width": 2.8,
+        "count": 2,
+        "knockback": 2,
+        "role": "finisher",
+        "vsMinionMult": 2.6,
+        "radius": 9.2
+      }
     ]
   },
   "wujiVortex": {
@@ -3202,6 +3377,59 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "태극 절검",
+        "callout": "무당검법 제1초 · 태극 절검",
+        "desc": "전방으로 정교한 태극 검기를 길게 가른다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 9,
+        "width": 1.9,
+        "knockback": 0.9,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "양의 선회",
+        "callout": "무당검법 제2초 · 양의 선회",
+        "desc": "주변의 적을 안쪽으로 모으며 움직임을 늦춘다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "slowFactor": 0.3,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "무극",
+        "callout": "무당검법 제3초 · 무극",
+        "desc": "거대한 무극 와류를 열어 적을 가두고 갈아낸다.",
+        "behavior": "zone",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.2,
+        "duration": 3.5,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "buddhaRadiance": {
@@ -3229,6 +3457,58 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "금정 투침",
+        "callout": "아미심법 제1초 · 금정 투침",
+        "desc": "전방의 적을 꿰뚫는 황금 빛줄기를 쏜다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 10,
+        "width": 1.7,
+        "knockback": 0.8,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "연화 정화",
+        "callout": "아미심법 제2초 · 연화 정화",
+        "desc": "연화 파동으로 주변을 밀어내고 체력을 소폭 회복한다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "healPercent": 0.04,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "불광 보조",
+        "callout": "아미심법 제3초 · 불광 보조",
+        "desc": "눈부신 불광으로 전장을 정화하고 상처를 치유한다.",
+        "behavior": "nova",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.8,
+        "knockback": 1.55,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "myriadSwords": {
@@ -3255,6 +3535,57 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "북두 낙검",
+        "callout": "전진검법 제1초 · 북두 낙검",
+        "desc": "전방의 적 머리 위로 검기 두 자루를 떨어뜨린다.",
+        "behavior": "strike",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "count": 2,
+        "radius": 8.8,
+        "role": "waveClear",
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "칠성 포진",
+        "callout": "전진검법 제2초 · 칠성 포진",
+        "desc": "주변에 검진을 펼쳐 적을 휩쓸고 잠시 멈춘다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "stunDuration": 0.25,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "만검귀종",
+        "callout": "전진검법 제3초 · 만검귀종",
+        "desc": "하늘에서 수많은 검기를 쏟아내 전장을 관통한다.",
+        "behavior": "strike",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.2,
+        "count": 8,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "windThunderRing": {
@@ -3284,6 +3615,60 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "질풍 절참",
+        "callout": "청성검법 제1초 · 질풍 절참",
+        "desc": "전방으로 날카로운 청풍 검기를 빠르게 날린다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 9.5,
+        "width": 1.8,
+        "knockback": 0.9,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "청풍 회오리",
+        "callout": "청성검법 제2초 · 청풍 회오리",
+        "desc": "주변에 바람 고리를 일으키며 발걸음이 가벼워진다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "moveSpeedBonus": 0.22,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "풍뢰",
+        "callout": "청성검법 제3초 · 풍뢰",
+        "desc": "몸을 감싸는 거대한 풍뢰진으로 주변 적을 휩쓴다.",
+        "behavior": "zone",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.2,
+        "duration": 4.5,
+        "knockback": 2,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "settingSunBeam": {
@@ -3311,6 +3696,62 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "일점 관통",
+        "callout": "점창검법 제1초 · 일점 관통",
+        "desc": "먼 곳의 강적까지 단번에 꿰뚫는 일선 광선을 쏜다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 12,
+        "width": 1.5,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "창산 삼광",
+        "callout": "점창검법 제2초 · 창산 삼광",
+        "desc": "세 갈래의 날카로운 빛줄기로 전방을 넓게 긋는다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "length": 10.5,
+        "width": 2.2,
+        "count": 3,
+        "role": "escape",
+        "radius": 7.5,
+        "knockback": 3.8,
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "낙일",
+        "callout": "점창검법 제3초 · 낙일",
+        "desc": "지는 해의 거대한 광선으로 일직선 위 적을 소멸시킨다.",
+        "behavior": "line",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "length": 14,
+        "width": 3,
+        "knockback": 1.6,
+        "role": "finisher",
+        "vsMinionMult": 2.6,
+        "radius": 9.2
+      }
     ]
   },
   "bloodFrenzy": {
@@ -3340,6 +3781,61 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "파심 일권",
+        "callout": "공동권법 제1초 · 파심 일권",
+        "desc": "전방으로 단단한 철권 충격파를 찔러 넣는다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 7.8,
+        "width": 2.2,
+        "knockback": 1.6,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "칠상 진격",
+        "callout": "공동권법 제2초 · 칠상 진격",
+        "desc": "주변에 기세를 터뜨리며 잠시 공세가 빨라진다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "attackSpeedBonus": 0.18,
+        "duration": 2,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "혈기 폭주",
+        "callout": "공동권법 제3초 · 혈기 폭주",
+        "desc": "끓어오르는 혈기를 방출해 주변을 깨뜨리고 흡혈한다.",
+        "behavior": "nova",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.2,
+        "duration": 4,
+        "knockback": 1.4,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "eightDragonFlash": {
@@ -3366,6 +3862,59 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "barsRequired": 1,
+        "name": "빙룡 일섬",
+        "callout": "곤륜검법 제1초 · 빙룡 일섬",
+        "desc": "전방으로 차가운 얼음 검기를 날려 적을 꿰뚫는다.",
+        "behavior": "line",
+        "damageRatio": 0.3,
+        "damage": 105,
+        "bossDamageMult": 0.45,
+        "invulnSec": 0.2,
+        "length": 9.5,
+        "width": 1.8,
+        "knockback": 0.9,
+        "role": "waveClear",
+        "radius": 8.8,
+        "vsMinionMult": 3.2
+      },
+      {
+        "stage": 2,
+        "barsRequired": 2,
+        "name": "설풍 회전",
+        "callout": "곤륜검법 제2초 · 설풍 회전",
+        "desc": "주변에 설풍을 몰아쳐 적의 발을 얼려 늦춘다.",
+        "behavior": "nova",
+        "damageRatio": 0.45,
+        "damage": 125,
+        "bossDamageMult": 0.7,
+        "radius": 7.5,
+        "slowFactor": 0.35,
+        "knockback": 3.8,
+        "role": "escape",
+        "invulnSec": 0.6,
+        "healPercent": 0.04,
+        "vsMinionMult": 2.4
+      },
+      {
+        "stage": 3,
+        "barsRequired": 3,
+        "name": "운룡 팔전",
+        "callout": "곤륜검법 제3초 · 운룡 팔전",
+        "desc": "여덟 번의 번개 같은 빙검 낙하로 전장을 가른다.",
+        "behavior": "strike",
+        "damageRatio": 1,
+        "damage": 520,
+        "bossDamageMult": 2.6,
+        "radius": 9.2,
+        "count": 8,
+        "role": "finisher",
+        "vsMinionMult": 2.6
+      }
     ]
   },
   "huashan_piercePetal": {
@@ -4037,7 +4586,8 @@
       "radius": 1.75,
       "knockback": 0.35,
       "color": "#e6c2ff",
-      "hitstop": 0.024
+      "hitstop": 0.024,
+      "vsBossMult": 0.72
     },
     "levels": [
       {},
@@ -4090,7 +4640,8 @@
       "bossDamageMult": 1.35,
       "color": "#f2d9ff",
       "hitstop": 0.028,
-      "maxHitsPerTarget": 1
+      "maxHitsPerTarget": 1,
+      "vsBossMult": 0.72
     },
     "levels": [
       {},

@@ -635,7 +635,7 @@
       "at": 260,
       "type": "beacon",
       "duration": 38,
-      "hp": 3060,
+      "hp": 1350,
       "radius": 1.4,
       "reward": "chest_and_wipe",
       "spawnDistance": 7.2,

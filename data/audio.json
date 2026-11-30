@@ -3,14 +3,14 @@
   "mix": {
     "bgmNominalGain": 1.78,
     "bgmCrossfadeSec": 0.8,
-    "sfxBusGain": 2.3,
-    "sfxVoiceMaxGain": 0.78,
+    "sfxBusGain": 1.35,
+    "sfxVoiceMaxGain": 0.72,
     "maxConcurrentSfx": 7,
     "maxPrioritySfx": 9,
     "defaultMaxPerId": 2,
     "polyphonyExponent": 0.56,
     "limiterThresholdDb": -3.5,
-    "sfxCompThresholdDb": -10.5
+    "sfxCompThresholdDb": -6.0
   },
   "bgm": {
     "bgm_title": {
@@ -356,14 +356,14 @@
       "fadeOutSec": 0.12
     },
     "sfx_wind_blade": {
-      "volume": 0.62,
+      "volume": 0.44,
       "pitchBase": 1,
-      "pitchSpread": 0.06,
+      "pitchSpread": 0.07,
       "maxSimultaneous": 2,
-      "cooldownMs": 120,
-      "where": "청풍인·대선풍·잔영·분광 착영·선풍 가벼운 바람 칼날 (실음원 mp3)",
-      "maxDurationSec": 0.44,
-      "fadeOutSec": 0.09
+      "cooldownMs": 140,
+      "where": "청풍인·대선풍·잔영·분광 착영·선풍 가벼운 바람 칼날 (실음원 mp3, E1_94 고역 완화)",
+      "maxDurationSec": 0.42,
+      "fadeOutSec": 0.1
     },
     "sfx_lion_roar": {
       "volume": 0.74,
@@ -386,14 +386,14 @@
       "fadeOutSec": 0.1
     },
     "sfx_metal_graze": {
-      "volume": 0.64,
+      "volume": 0.42,
       "pitchBase": 1,
-      "pitchSpread": 0.06,
+      "pitchSpread": 0.07,
       "maxSimultaneous": 2,
-      "cooldownMs": 135,
-      "where": "어검·어검 만리·태극검·태극혜검·검진 얇은 금속 스침 (실음원 mp3)",
-      "maxDurationSec": 0.36,
-      "fadeOutSec": 0.08
+      "cooldownMs": 170,
+      "where": "어검·어검 만리·태극검·태극혜검·검진 얇은 금속 스침 (실음원 mp3, E1_94 고역 완화)",
+      "maxDurationSec": 0.34,
+      "fadeOutSec": 0.09
     },
     "sfx_qi_hum": {
       "volume": 0.24,
@@ -451,9 +451,9 @@
     "taijiSword": {
       "cast": null,
       "hit": "sfx_metal_graze",
-      "volume": 0.42,
+      "volume": 0.34,
       "perFrameLimit": 1,
-      "cooldownMs": 145
+      "cooldownMs": 200
     },
     "goldenNeedle": {
       "cast": "sfx_swing_throw",
@@ -752,9 +752,9 @@
     "taijiComet": {
       "cast": null,
       "hit": "sfx_metal_graze",
-      "volume": 0.46,
+      "volume": 0.36,
       "perFrameLimit": 1,
-      "cooldownMs": 135
+      "cooldownMs": 195
     },
     "thousandNeedles": {
       "cast": "sfx_swing_throw",

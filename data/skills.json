@@ -9,7 +9,7 @@
     "behavior": "fan",
     "maxLevel": 6,
     "base": {
-      "damage": 59,
+      "damage": 39.3,
       "cooldown": 0.66,
       "arc": 200,
       "range": 3.35,
@@ -20,22 +20,22 @@
     "levels": [
       {},
       {
-        "damage": 1.5
+        "damage": 1
       },
       {
         "arc": 20,
         "range": 0.25
       },
       {
-        "damage": 1.8,
+        "damage": 1.2,
         "cooldown": -0.05
       },
       {
         "range": 0.4,
-        "damage": 2
+        "damage": 1.33
       },
       {
-        "damage": 3.2,
+        "damage": 2.13,
         "cooldown": -0.05
       }
     ],
@@ -55,7 +55,61 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "이십사수 매화검",
     "evolveDisplay": "오의 짝: 쾌검결 → 이십사수 매화검",
-    "descTemplate": "바라보는 쪽 부채꼴({base.arc}도)을 빠르게 베어 매화흔 출혈을 남깁니다."
+    "descTemplate": "바라보는 쪽 부채꼴({base.arc}도)을 빠르게 베어 매화흔 출혈을 남깁니다.",
+    "sect": "huashan",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "plum_lv3_wide",
+            "name": "매화만리",
+            "desc": "부채꼴 사거리와 각도를 넓혀 광역 정리에 집중한다.",
+            "patch": {
+              "range": 0.55,
+              "arc": 35
+            }
+          },
+          {
+            "id": "plum_lv3_crit",
+            "name": "일점홍",
+            "desc": "피해와 출혈 중첩을 높여 강적 돌파에 집중한다.",
+            "patch": {
+              "damage": 8,
+              "bossDamageMult": 0.2
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "plum_lv6_flurry",
+            "name": "사연난무",
+            "desc": "재사용 대기를 줄여 빠르고 거센 연참을 몰아친다.",
+            "patch": {
+              "cooldown": -0.1,
+              "damage": 7
+            }
+          },
+          {
+            "id": "plum_lv6_wave",
+            "name": "비매검기",
+            "desc": "사거리와 밀침을 크게 넓혀 먼 적까지 베어 낸다.",
+            "patch": {
+              "range": 0.85,
+              "knockback": 0.25
+            }
+          }
+        ]
+      }
+    ]
   },
   "arhatStaff": {
     "id": "arhatStaff",
@@ -67,7 +121,7 @@
     "behavior": "nova",
     "maxLevel": 6,
     "base": {
-      "damage": 84,
+      "damage": 56,
       "cooldown": 0.86,
       "radius": 3.3,
       "knockback": 1.08,
@@ -77,13 +131,13 @@
     "levels": [
       {},
       {
-        "damage": 1.2
+        "damage": 0.8
       },
       {
         "radius": 0.16
       },
       {
-        "damage": 1.2,
+        "damage": 0.8,
         "cooldown": -0.04
       },
       {
@@ -91,7 +145,7 @@
         "knockback": 0.05
       },
       {
-        "damage": 1.8,
+        "damage": 1.2,
         "cooldown": -0.04
       }
     ],
@@ -102,7 +156,60 @@
     "evolvePartnerName": "중검결",
     "evolveIntoName": "달마 십팔봉",
     "evolveDisplay": "오의 짝: 중검결 → 달마 십팔봉",
-    "descTemplate": "몸 주위 사방({base.radius:m})을 크게 휩쓸어 적을 밀쳐냅니다."
+    "descTemplate": "몸 주위 사방({base.radius:m})을 크게 휩쓸어 적을 밀쳐냅니다.",
+    "sect": "shaolin",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "arhat_lv3_wide",
+            "name": "광풍봉법",
+            "desc": "회전 반경을 넓혀 사방 포위를 더 멀리서 쓸어 낸다.",
+            "patch": {
+              "radius": 0.55
+            }
+          },
+          {
+            "id": "arhat_lv3_heavy",
+            "name": "금강중타",
+            "desc": "봉의 일격 피해와 마두 추가 피해를 묵직하게 키운다.",
+            "patch": {
+              "damage": 11,
+              "bossDamageMult": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "arhat_lv6_double",
+            "name": "쌍륜연타",
+            "desc": "휘두르는 주기를 당겨 쉼 없이 사방을 쳐낸다.",
+            "patch": {
+              "cooldown": -0.12,
+              "damage": 8
+            }
+          },
+          {
+            "id": "arhat_lv6_quake",
+            "name": "지진파동",
+            "desc": "반경과 밀침을 키워 주변 무리를 크게 흔든다.",
+            "patch": {
+              "radius": 0.65,
+              "knockback": 0.3
+            }
+          }
+        ]
+      }
+    ]
   },
   "drunkStaff": {
     "id": "drunkStaff",
@@ -114,7 +221,7 @@
     "behavior": "comboZone",
     "maxLevel": 6,
     "base": {
-      "damage": 48,
+      "damage": 32,
       "cooldown": 0.92,
       "range": 3.1,
       "arc": 168,
@@ -122,29 +229,29 @@
       "comboEvery": 4,
       "comboZoneRadius": 2.45,
       "comboZoneDuration": 2.4,
-      "comboZoneDps": 20,
+      "comboZoneDps": 13.3,
       "color": "#91c967",
       "hitstop": 0.045
     },
     "levels": [
       {},
       {
-        "damage": 4,
-        "comboZoneDps": 3
+        "damage": 2.67,
+        "comboZoneDps": 2
       },
       {
         "comboZoneRadius": 0.3
       },
       {
-        "damage": 5,
+        "damage": 3.33,
         "cooldown": -0.05
       },
       {
         "comboZoneDuration": 0.7,
-        "comboZoneDps": 4
+        "comboZoneDps": 2.67
       },
       {
-        "damage": 7,
+        "damage": 4.67,
         "comboZoneRadius": 0.35
       }
     ],
@@ -155,7 +262,62 @@
     "evolvePartnerName": "천기결",
     "evolveIntoName": "취팔선",
     "evolveDisplay": "오의 짝: 천기결 → 취팔선",
-    "descTemplate": "가까운 적에게 봉 {base.comboEvery:minus1}연타 뒤 {base.comboEvery}번째마다 술병을 던져 {base.comboZoneDuration:sec} 불 장판을 만듭니다."
+    "descTemplate": "가까운 적에게 봉 {base.comboEvery:minus1}연타 뒤 {base.comboEvery}번째마다 술병을 던져 {base.comboZoneDuration:sec} 불 장판을 만듭니다.",
+    "sect": "gaibang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage",
+      "comboZoneDps"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "drunk_lv3_fire",
+            "name": "만취대화",
+            "desc": "술병 불 장판의 범위와 지속 시간을 크게 넓힌다.",
+            "patch": {
+              "comboZoneRadius": 0.65,
+              "comboZoneDuration": 0.9
+            }
+          },
+          {
+            "id": "drunk_lv3_strike",
+            "name": "타구급소",
+            "desc": "봉 타격 피해와 공격 속도를 높여 근접 화력을 키운다.",
+            "patch": {
+              "damage": 9,
+              "cooldown": -0.09
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "drunk_lv6_triple",
+            "name": "삼연주병",
+            "desc": "불 장판 발동 주기를 앞당겨 전장을 불길로 덮는다.",
+            "patch": {
+              "comboEvery": -1,
+              "comboZoneDps": 8
+            }
+          },
+          {
+            "id": "drunk_lv6_heat",
+            "name": "취룡열파",
+            "desc": "불 장판 피해와 봉 사거리를 함께 강화한다.",
+            "patch": {
+              "comboZoneDps": 12,
+              "range": 0.45
+            }
+          }
+        ]
+      }
+    ]
   },
   "taijiSword": {
     "id": "taijiSword",
@@ -167,7 +329,7 @@
     "behavior": "orbit",
     "maxLevel": 6,
     "base": {
-      "damage": 14,
+      "damage": 9.3,
       "cooldown": 0.19,
       "count": 4,
       "radius": 1.8,
@@ -179,14 +341,14 @@
     "levels": [
       {},
       {
-        "damage": 2,
+        "damage": 1.33,
         "speed": 0.18
       },
       {
         "count": 1
       },
       {
-        "damage": 2,
+        "damage": 1.33,
         "radius": 0.12
       },
       {
@@ -194,7 +356,7 @@
         "speed": 0.18
       },
       {
-        "damage": 3,
+        "damage": 2,
         "radius": 0.12
       }
     ],
@@ -205,7 +367,61 @@
     "evolvePartnerName": "운기조식",
     "evolveIntoName": "태극혜검",
     "evolveDisplay": "오의 짝: 운기조식 → 태극혜검",
-    "descTemplate": "검기 {base.count}개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다."
+    "descTemplate": "검기 {base.count}개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다.",
+    "sect": "wudang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "taiji_lv3_outer",
+            "name": "외원확장",
+            "desc": "궤도 반경을 넓히고 검기 1자루를 더해 넓게 베어 낸다.",
+            "patch": {
+              "radius": 0.38,
+              "count": 1
+            }
+          },
+          {
+            "id": "taiji_lv3_inner",
+            "name": "내원수비",
+            "desc": "회전 속도와 피해를 높여 근접 접근을 단단히 막는다.",
+            "patch": {
+              "speed": 1,
+              "damage": 5
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "taiji_lv6_flow",
+            "name": "유수연검",
+            "desc": "검기 1자루를 더하고 판정 주기를 촘촘히 다듬는다.",
+            "patch": {
+              "count": 1,
+              "cooldown": -0.03
+            }
+          },
+          {
+            "id": "taiji_lv6_seek",
+            "name": "태극추적",
+            "desc": "피해와 밀침을 크게 올려 강적 돌파력을 높인다.",
+            "patch": {
+              "damage": 7,
+              "knockback": 0.25
+            }
+          }
+        ]
+      }
+    ]
   },
   "goldenNeedle": {
     "id": "goldenNeedle",
@@ -217,7 +433,7 @@
     "behavior": "bounce",
     "maxLevel": 6,
     "base": {
-      "damage": 34,
+      "damage": 22.7,
       "cooldown": 0.76,
       "count": 2,
       "bounces": 3,
@@ -231,22 +447,22 @@
     "levels": [
       {},
       {
-        "damage": 4.5,
+        "damage": 3,
         "bounces": 1
       },
       {
         "cooldown": -0.04
       },
       {
-        "damage": 6,
+        "damage": 4,
         "bounces": 1
       },
       {
         "bounces": 1,
-        "damage": 2.5
+        "damage": 1.67
       },
       {
-        "damage": 7,
+        "damage": 4.67,
         "bounceDecay": 0.03
       }
     ],
@@ -257,7 +473,60 @@
     "evolvePartnerName": "연환결",
     "evolveIntoName": "천수 금정자",
     "evolveDisplay": "오의 짝: 연환결 → 천수 금정자",
-    "descTemplate": "금정자 {base.count}발을 날려 주변 적으로 {base.bounces}번 튕깁니다."
+    "descTemplate": "금정자 {base.count}발을 날려 주변 적으로 {base.bounces}번 튕깁니다.",
+    "sect": "emei",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "needle_lv3_bounce",
+            "name": "다중반사",
+            "desc": "튕김 횟수를 크게 늘려 몰려드는 잡졸을 빠르게 정리한다.",
+            "patch": {
+              "bounces": 2,
+              "count": 1
+            }
+          },
+          {
+            "id": "needle_lv3_focus",
+            "name": "금침관통",
+            "desc": "피해와 튕김 감쇠 보전을 높여 강적에게 집중한다.",
+            "patch": {
+              "damage": 8,
+              "bounceDecay": 0.06
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "needle_lv6_split",
+            "name": "분열금침",
+            "desc": "발사 수를 늘려 화면 가득 금침 비를 뿌린다.",
+            "patch": {
+              "count": 2
+            }
+          },
+          {
+            "id": "needle_lv6_purge",
+            "name": "정화폭발",
+            "desc": "피해와 투사체 속도를 높여 치명적인 연쇄 타격을 낸다.",
+            "patch": {
+              "damage": 10,
+              "speed": 3
+            }
+          }
+        ]
+      }
+    ]
   },
   "swordArray": {
     "id": "swordArray",
@@ -269,7 +538,7 @@
     "behavior": "summon",
     "maxLevel": 6,
     "base": {
-      "damage": 19,
+      "damage": 12.7,
       "cooldown": 2.35,
       "radius": 2.75,
       "duration": 8,
@@ -282,23 +551,23 @@
     "levels": [
       {},
       {
-        "damage": 1.5
+        "damage": 1
       },
       {
         "maxActive": 1,
         "duration": 1
       },
       {
-        "damage": 1.5,
+        "damage": 1,
         "cooldown": -0.2
       },
       {
         "radius": 0.18,
-        "damage": 1.8
+        "damage": 1.2
       },
       {
         "maxActive": 1,
-        "damage": 2
+        "damage": 1.33
       }
     ],
     "evolve": {
@@ -308,7 +577,61 @@
     "evolvePartnerName": "장생결",
     "evolveIntoName": "북두 칠성진",
     "evolveDisplay": "오의 짝: 장생결 → 북두 칠성진",
-    "descTemplate": "발밑에 검을 꽂아 {base.duration:sec} 동안 검진({base.radius:m}) 안의 적에게 지속 피해를 줍니다."
+    "descTemplate": "발밑에 검을 꽂아 {base.duration:sec} 동안 검진({base.radius:m}) 안의 적에게 지속 피해를 줍니다.",
+    "sect": "zhongnan",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "array_lv3_wide",
+            "name": "대진전개",
+            "desc": "검진 반경과 최대 설치 수를 늘려 넓은 구역을 장악한다.",
+            "patch": {
+              "radius": 0.45,
+              "maxActive": 1
+            }
+          },
+          {
+            "id": "array_lv3_fast",
+            "name": "속진연타",
+            "desc": "검진 타격 간격을 줄이고 밀침을 높여 적 접근을 막는다.",
+            "patch": {
+              "tickInterval": -0.08,
+              "knockback": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "array_lv6_link",
+            "name": "칠성연결",
+            "desc": "검진 지속 시간과 피해를 키워 단단한 장기전을 만든다.",
+            "patch": {
+              "duration": 2,
+              "damage": 5
+            }
+          },
+          {
+            "id": "array_lv6_burst",
+            "name": "낙검폭진",
+            "desc": "검진 재사용 대기를 줄이고 반경을 한층 더 넓힌다.",
+            "patch": {
+              "cooldown": -0.35,
+              "radius": 0.4
+            }
+          }
+        ]
+      }
+    ]
   },
   "azureWindBlade": {
     "id": "azureWindBlade",
@@ -320,7 +643,7 @@
     "behavior": "boomerang",
     "maxLevel": 6,
     "base": {
-      "damage": 25,
+      "damage": 16.7,
       "cooldown": 0.64,
       "count": 2,
       "range": 4,
@@ -333,24 +656,24 @@
     "levels": [
       {},
       {
-        "damage": 4,
+        "damage": 2.67,
         "range": 0.35
       },
       {
-        "damage": 9,
+        "damage": 6,
         "range": 0.4
       },
       {
-        "damage": 9,
+        "damage": 6,
         "cooldown": -0.04
       },
       {
         "range": 0.4,
-        "damage": 10
+        "damage": 6.67
       },
       {
         "count": 1,
-        "damage": 18
+        "damage": 12
       }
     ],
     "evolve": {
@@ -360,7 +683,61 @@
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "대선풍",
     "evolveDisplay": "오의 짝: 흡성결 → 대선풍",
-    "descTemplate": "바람 칼날 {base.count}장이 조준 방향으로 {base.range:m} 나갔다가 돌아오며 관통합니다."
+    "descTemplate": "바람 칼날 {base.count}장이 조준 방향으로 {base.range:m} 나갔다가 돌아오며 관통합니다.",
+    "sect": "qingcheng",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "wind_lv3_twin",
+            "name": "쌍풍회전",
+            "desc": "바람 칼날 수와 사거리를 늘려 넓은 무리를 휩쓴다.",
+            "patch": {
+              "count": 1,
+              "range": 0.8
+            }
+          },
+          {
+            "id": "wind_lv3_return",
+            "name": "회귀강참",
+            "desc": "칼날 피해와 투사체 속도를 높여 왕복 화력을 키운다.",
+            "patch": {
+              "damage": 7,
+              "speed": 2.5
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "wind_lv6_storm",
+            "name": "천풍난무",
+            "desc": "재사용 대기를 줄여 끊임없이 칼날을 오가게 한다.",
+            "patch": {
+              "cooldown": -0.09,
+              "count": 1
+            }
+          },
+          {
+            "id": "wind_lv6_seek",
+            "name": "추적풍인",
+            "desc": "마두 추가 피해와 기본 피해를 크게 강화한다.",
+            "patch": {
+              "damage": 9,
+              "bossDamageMult": 0.2
+            }
+          }
+        ]
+      }
+    ]
   },
   "sunPiercer": {
     "id": "sunPiercer",
@@ -372,7 +749,7 @@
     "behavior": "projectile",
     "maxLevel": 6,
     "base": {
-      "damage": 46,
+      "damage": 30.7,
       "cooldown": 0.72,
       "count": 2,
       "pierce": 99,
@@ -386,23 +763,23 @@
     "levels": [
       {},
       {
-        "damage": 7
+        "damage": 4.67
       },
       {
         "count": 1,
         "radius": 0.07,
-        "damage": 12
+        "damage": 8
       },
       {
         "cooldown": -0.05,
-        "damage": 13
+        "damage": 8.67
       },
       {
         "cooldown": -0.05,
-        "damage": 15
+        "damage": 10
       },
       {
-        "damage": 25,
+        "damage": 16.67,
         "radius": 0.07
       }
     ],
@@ -413,7 +790,61 @@
     "evolvePartnerName": "내공심법",
     "evolveIntoName": "구일 관천",
     "evolveDisplay": "오의 짝: 내공심법 → 구일 관천",
-    "descTemplate": "화면 끝까지 관통하는 일직선 찌르기를 날립니다."
+    "descTemplate": "화면 끝까지 관통하는 일직선 찌르기를 날립니다.",
+    "sect": "diancang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "sun_lv3_twin",
+            "name": "쌍광관통",
+            "desc": "빛줄기 수와 폭을 늘려 직선 제압력을 키운다.",
+            "patch": {
+              "count": 1,
+              "radius": 0.16
+            }
+          },
+          {
+            "id": "sun_lv3_snipe",
+            "name": "급소필살",
+            "desc": "정예·마두 추가 피해와 기본 피해를 크게 높인다.",
+            "patch": {
+              "damage": 11,
+              "bossDamageMult": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "sun_lv6_reflect",
+            "name": "반사광창",
+            "desc": "빛줄기 수를 추가하고 재사용 대기를 줄인다.",
+            "patch": {
+              "count": 1,
+              "cooldown": -0.08
+            }
+          },
+          {
+            "id": "sun_lv6_break",
+            "name": "파갑일섬",
+            "desc": "관통 피해와 투사체 속도를 극대화한다.",
+            "patch": {
+              "damage": 14,
+              "speed": 4
+            }
+          }
+        ]
+      }
+    ]
   },
   "heartBreakerFist": {
     "id": "heartBreakerFist",
@@ -425,7 +856,7 @@
     "behavior": "fan",
     "maxLevel": 6,
     "base": {
-      "damage": 68,
+      "damage": 45.3,
       "cooldown": 0.64,
       "arc": 195,
       "range": 3.5,
@@ -433,7 +864,7 @@
       "comboEvery": 7,
       "hpCost": 1,
       "explodeRadius": 3.85,
-      "explodeDamage": 72,
+      "explodeDamage": 48,
       "color": "#d64545",
       "bossDamageMult": 1.25,
       "hitstop": 0.055
@@ -441,23 +872,23 @@
     "levels": [
       {},
       {
-        "damage": 2.5,
-        "explodeDamage": 4
+        "damage": 1.67,
+        "explodeDamage": 2.67
       },
       {
         "range": 0.14,
         "arc": 14
       },
       {
-        "damage": 2.5,
+        "damage": 1.67,
         "cooldown": -0.025
       },
       {
         "range": 0.14,
-        "damage": 3
+        "damage": 2
       },
       {
-        "damage": 3.5,
+        "damage": 2.33,
         "cooldown": -0.025
       }
     ],
@@ -468,7 +899,62 @@
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "칠상 파천",
     "evolveDisplay": "오의 짝: 철포삼 → 칠상 파천",
-    "descTemplate": "짧고 빠른 권격을 내지르고 {base.comboEvery}타째에 체력 {base.hpCost}을 써 {base.explodeRadius:m} 폭발을 일으킵니다."
+    "descTemplate": "짧고 빠른 권격을 내지르고 {base.comboEvery}타째에 체력 {base.hpCost}을 써 {base.explodeRadius:m} 폭발을 일으킵니다.",
+    "sect": "kongtong",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage",
+      "explodeDamage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "fist_lv3_five",
+            "name": "오타폭열",
+            "desc": "폭발 주기를 줄이고 폭발 반경을 넓혀 연쇄 화력을 키운다.",
+            "patch": {
+              "comboEvery": -2,
+              "explodeRadius": 0.65
+            }
+          },
+          {
+            "id": "fist_lv3_heavy",
+            "name": "철권중격",
+            "desc": "기본 주먹 피해와 사거리를 늘려 정면 돌파를 강화한다.",
+            "patch": {
+              "damage": 10,
+              "range": 0.45
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "fist_lv6_quake",
+            "name": "이중진동",
+            "desc": "폭발 피해와 반경을 크게 끌어올린다.",
+            "patch": {
+              "explodeDamage": 18,
+              "explodeRadius": 0.55
+            }
+          },
+          {
+            "id": "fist_lv6_blood",
+            "name": "혈기방출",
+            "desc": "공격 속도를 높이고 마두 추가 피해를 강화한다.",
+            "patch": {
+              "cooldown": -0.09,
+              "bossDamageMult": 0.25
+            }
+          }
+        ]
+      }
+    ]
   },
   "lightningSlash": {
     "id": "lightningSlash",
@@ -480,7 +966,7 @@
     "behavior": "projectile",
     "maxLevel": 6,
     "base": {
-      "damage": 33,
+      "damage": 22,
       "cooldown": 0.84,
       "count": 2,
       "pierce": 99,
@@ -496,22 +982,22 @@
       {},
       {
         "count": 1,
-        "damage": 3
+        "damage": 2
       },
       {
         "cooldown": -0.06,
-        "damage": 4
+        "damage": 2.67
       },
       {
-        "damage": 5,
+        "damage": 3.33,
         "radius": 0.08
       },
       {
         "cooldown": -0.06,
-        "damage": 5
+        "damage": 3.33
       },
       {
-        "damage": 6,
+        "damage": 4,
         "radius": 0.06
       }
     ],
@@ -522,21 +1008,75 @@
     "evolvePartnerName": "경신법",
     "evolveIntoName": "뇌룡 구천",
     "evolveDisplay": "오의 짝: 경신법 → 뇌룡 구천",
-    "descTemplate": "이동 방향으로 번개 직선 베기 {base.count}줄기를 날립니다. 달릴수록 강해집니다."
+    "descTemplate": "이동 방향으로 번개 직선 베기 {base.count}줄기를 날립니다. 달릴수록 강해집니다.",
+    "sect": "kunlun",
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "affinityStats": [
+      "damage"
+    ],
+    "branches": [
+      {
+        "atLevel": 3,
+        "options": [
+          {
+            "id": "light_lv3_wide",
+            "name": "광풍질주",
+            "desc": "참격 폭과 각도를 넓혀 달리는 길의 적을 쓸어 낸다.",
+            "patch": {
+              "radius": 0.2,
+              "arc": 22
+            }
+          },
+          {
+            "id": "light_lv3_rapid",
+            "name": "뇌전연참",
+            "desc": "참격 줄기 수를 늘리고 재사용 대기를 단축한다.",
+            "patch": {
+              "count": 1,
+              "cooldown": -0.09
+            }
+          }
+        ]
+      },
+      {
+        "atLevel": 6,
+        "options": [
+          {
+            "id": "light_lv6_frost",
+            "name": "빙뢰교차",
+            "desc": "피해와 밀침을 높여 질주 일격의 위력을 키운다.",
+            "patch": {
+              "damage": 9,
+              "knockback": 0.25
+            }
+          },
+          {
+            "id": "light_lv6_flash",
+            "name": "잔광일섬",
+            "desc": "투사체 속도와 마두 추가 피해를 크게 높인다.",
+            "patch": {
+              "speed": 3.5,
+              "bossDamageMult": 0.25
+            }
+          }
+        ]
+      }
+    ]
   },
   "fallingPetals": {
     "id": "fallingPetals",
     "kind": "sect",
     "owner": "huashan",
     "name": "낙화",
-    "desc": "매화흔이 쌓인 적이 쓰러지면 꽃잎이 터져 주변 1.45m에 피해를 줍니다.",
+    "desc": "매화흔이 쌓인 적이 쓰러지면 꽃잎이 터져 주변 1.25m에 피해를 줍니다.",
     "icon": "fallingPetals",
     "unlockLevel": 10,
     "trigger": "onBleedKill",
     "maxLevel": 5,
     "base": {
-      "radius": 1.45,
-      "damage": 1.8,
+      "radius": 1.25,
+      "damage": 1.2,
       "minStacks": 2,
       "partialDamageMult": 0.5,
       "color": "#ff8fb8"
@@ -559,23 +1099,30 @@
         "radius": 0.1
       }
     ],
-    "descTemplate": "매화흔이 쌓인 적이 쓰러지면 꽃잎이 터져 주변 {base.radius:m}에 피해를 줍니다."
+    "descTemplate": "매화흔이 쌓인 적이 쓰러지면 꽃잎이 터져 주변 {base.radius:m}에 피해를 줍니다.",
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "huashan"
   },
   "goldenBell": {
     "id": "goldenBell",
     "kind": "sect",
     "owner": "shaolin",
     "name": "금종조",
-    "desc": "62초마다 다음 피격 한 번을 무효로 하고 주변 1.9m의 적을 밀쳐냅니다.",
+    "desc": "62초마다 다음 피격 한 번을 무효로 하고 주변 1.65m의 적을 밀쳐냅니다.",
     "icon": "goldenBell",
     "unlockLevel": 10,
     "trigger": "shieldPeriodic",
     "maxLevel": 5,
     "base": {
       "cooldown": 62,
-      "radius": 1.9,
+      "radius": 1.65,
       "knockback": 1,
-      "damage": 14,
+      "damage": 9.5,
       "color": "#ffd966"
     },
     "levels": [
@@ -598,21 +1145,28 @@
         "damage": 10
       }
     ],
-    "descTemplate": "{base.cooldown:sec}마다 다음 피격 한 번을 무효로 하고 주변 {base.radius:m}의 적을 밀쳐냅니다."
+    "descTemplate": "{base.cooldown:sec}마다 다음 피격 한 번을 무효로 하고 주변 {base.radius:m}의 적을 밀쳐냅니다.",
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "shaolin"
   },
   "begging": {
     "id": "begging",
     "kind": "sect",
     "owner": "gaibang",
     "name": "동냥",
-    "desc": "적에게서 은자와 만두가 떨어질 확률이 +13%, 만두 회복량이 +9% 늘어납니다.",
+    "desc": "적에게서 은자와 만두가 떨어질 확률이 +9%, 만두 회복량이 +6% 늘어납니다.",
     "icon": "begging",
     "unlockLevel": 10,
     "trigger": "lootBonus",
     "maxLevel": 5,
     "base": {
-      "healPercent": 0.09,
-      "count": 0.13
+      "healPercent": 0.06,
+      "count": 0.09
     },
     "levels": [
       {},
@@ -633,23 +1187,30 @@
         "count": 0.25
       }
     ],
-    "descTemplate": "적에게서 은자와 만두가 떨어질 확률이 {base.count:signedPct}, 만두 회복량이 {base.healPercent:signedPct} 늘어납니다."
+    "descTemplate": "적에게서 은자와 만두가 떨어질 확률이 {base.count:signedPct}, 만두 회복량이 {base.healPercent:signedPct} 늘어납니다.",
+    "affinityStats": [
+      "healPercent",
+      "count"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "gaibang"
   },
   "yinYangField": {
     "id": "yinYangField",
     "kind": "sect",
     "owner": "wudang",
     "name": "양의진",
-    "desc": "8.8초마다 발밑에 1.3초 태극 장판을 펼쳐 적을 30% 느리게 하고 투사체를 되돌립니다.",
+    "desc": "8.8초마다 발밑에 0.9초 태극 장판을 펼쳐 적을 30% 느리게 하고 투사체를 되돌립니다.",
     "icon": "yinYangField",
     "unlockLevel": 10,
     "trigger": "periodicZone",
     "behavior": "zone",
     "maxLevel": 5,
     "base": {
-      "damage": 6,
+      "damage": 4,
       "cooldown": 8.8,
-      "duration": 1.3,
+      "duration": 0.9,
       "radius": 2.1,
       "tickInterval": 0.5,
       "slowFactor": 0.3,
@@ -683,14 +1244,21 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "{base.cooldown:sec}마다 발밑에 {base.duration:sec} 태극 장판을 펼쳐 적을 {base.slowFactor:pct} 느리게 하고 투사체를 되돌립니다."
+    "descTemplate": "{base.cooldown:sec}마다 발밑에 {base.duration:sec} 태극 장판을 펼쳐 적을 {base.slowFactor:pct} 느리게 하고 투사체를 되돌립니다.",
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "wudang"
   },
   "buddhaLight": {
     "id": "buddhaLight",
     "kind": "sect",
     "owner": "emei",
     "name": "불광",
-    "desc": "적 55마리를 쓰러뜨릴 때마다 체력 1를 회복하고 초과분은 최대 12 보호막이 됩니다.",
+    "desc": "적 55마리를 쓰러뜨릴 때마다 체력 1를 회복하고 초과분은 최대 8 보호막이 됩니다.",
     "icon": "buddhaLight",
     "unlockLevel": 10,
     "trigger": "killHealShield",
@@ -698,7 +1266,7 @@
     "base": {
       "comboEvery": 55,
       "healFlat": 1,
-      "shieldMax": 12,
+      "shieldMax": 8,
       "color": "#e4c2ff"
     },
     "levels": [
@@ -721,21 +1289,28 @@
         "shieldMax": 8
       }
     ],
-    "descTemplate": "적 {base.comboEvery}마리를 쓰러뜨릴 때마다 체력 {base.healFlat}를 회복하고 초과분은 최대 {base.shieldMax} 보호막이 됩니다."
+    "descTemplate": "적 {base.comboEvery}마리를 쓰러뜨릴 때마다 체력 {base.healFlat}를 회복하고 초과분은 최대 {base.shieldMax} 보호막이 됩니다.",
+    "affinityStats": [
+      "shieldMax",
+      "healFlat"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "emei"
   },
   "arrayEye": {
     "id": "arrayEye",
     "kind": "sect",
     "owner": "zhongnan",
     "name": "진안",
-    "desc": "자신의 검진 안에 있으면 공격 피해 +8%, 받는 피해 -10%를 얻습니다.",
+    "desc": "자신의 검진 안에 있으면 공격 피해 +5.5%, 받는 피해 -7%를 얻습니다.",
     "icon": "arrayEye",
     "unlockLevel": 10,
     "trigger": "insideSummonBuff",
     "maxLevel": 5,
     "base": {
-      "damage": 0.08,
-      "armor": 0.1,
+      "damage": 0.055,
+      "armor": 0.07,
       "color": "#45d1c3"
     },
     "levels": [
@@ -757,22 +1332,29 @@
         "armor": 0.05
       }
     ],
-    "descTemplate": "자신의 검진 안에 있으면 공격 피해 {base.damage:signedPct}, 받는 피해 -{base.armor:pct}를 얻습니다."
+    "descTemplate": "자신의 검진 안에 있으면 공격 피해 {base.damage:signedPct}, 받는 피해 -{base.armor:pct}를 얻습니다.",
+    "affinityStats": [
+      "damage",
+      "armor"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "zhongnan"
   },
   "whirlwind": {
     "id": "whirlwind",
     "kind": "sect",
     "owner": "qingcheng",
     "name": "선풍",
-    "desc": "청풍인이 꺾이는 지점에 1.8초 회오리가 생겨 주변 적을 끌어모읍니다.",
+    "desc": "청풍인이 꺾이는 지점에 1.4초 회오리가 생겨 주변 적을 끌어모읍니다.",
     "icon": "whirlwind",
     "unlockLevel": 10,
     "trigger": "boomerangTurnZone",
     "behavior": "zone",
     "maxLevel": 5,
     "base": {
-      "damage": 5,
-      "duration": 1.8,
+      "damage": 3.4,
+      "duration": 1.4,
       "radius": 1.5,
       "tickInterval": 0.4,
       "pullForce": 1.8,
@@ -797,20 +1379,27 @@
         "damage": 4
       }
     ],
-    "descTemplate": "청풍인이 꺾이는 지점에 {base.duration:sec} 회오리가 생겨 주변 적을 끌어모읍니다."
+    "descTemplate": "청풍인이 꺾이는 지점에 {base.duration:sec} 회오리가 생겨 주변 적을 끌어모읍니다.",
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "qingcheng"
   },
   "weakpointSight": {
     "id": "weakpointSight",
     "kind": "sect",
     "owner": "diancang",
     "name": "약점 간파",
-    "desc": "같은 적을 연속으로 맞히면 피해가 6%씩 최대 4중첩 오릅니다.",
+    "desc": "같은 적을 연속으로 맞히면 피해가 4%씩 최대 4중첩 오릅니다.",
     "icon": "weakpointSight",
     "unlockLevel": 10,
     "trigger": "consecutiveHitBonus",
     "maxLevel": 5,
     "base": {
-      "damage": 0.06,
+      "damage": 0.04,
       "maxActive": 4
     },
     "levels": [
@@ -830,21 +1419,27 @@
         "damage": 0.03
       }
     ],
-    "descTemplate": "같은 적을 연속으로 맞히면 피해가 {base.damage:pct}씩 최대 {base.maxActive}중첩 오릅니다."
+    "descTemplate": "같은 적을 연속으로 맞히면 피해가 {base.damage:pct}씩 최대 {base.maxActive}중첩 오릅니다.",
+    "affinityStats": [
+      "damage"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "diancang"
   },
   "reverseBlood": {
     "id": "reverseBlood",
     "kind": "sect",
     "owner": "kongtong",
     "name": "역혈",
-    "desc": "잃은 체력 10%마다 피해 +2.5%, 공격 속도 +2.5%가 오릅니다.",
+    "desc": "잃은 체력 10%마다 피해 +1.7%, 공격 속도 +1.7%가 오릅니다.",
     "icon": "reverseBlood",
     "unlockLevel": 10,
     "trigger": "missingHpBuff",
     "maxLevel": 5,
     "base": {
-      "damage": 0.025,
-      "attackSpeedBonus": 0.025,
+      "damage": 0.017,
+      "attackSpeedBonus": 0.017,
       "perMissingHpStep": 0.1
     },
     "levels": [
@@ -866,22 +1461,29 @@
         "attackSpeedBonus": 0.015
       }
     ],
-    "descTemplate": "잃은 체력 {base.perMissingHpStep:pct}마다 피해 {base.damage:signedPct}, 공격 속도 {base.attackSpeedBonus:signedPct}가 오릅니다."
+    "descTemplate": "잃은 체력 {base.perMissingHpStep:pct}마다 피해 {base.damage:signedPct}, 공격 속도 {base.attackSpeedBonus:signedPct}가 오릅니다.",
+    "affinityStats": [
+      "damage",
+      "attackSpeedBonus"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "kongtong"
   },
   "cloudDragonStep": {
     "id": "cloudDragonStep",
     "kind": "sect",
     "owner": "kunlun",
     "name": "운룡보",
-    "desc": "경공이 2회 충전되며 지나간 자리에 1.5초 번개 자국이 남습니다.",
+    "desc": "경공이 2회 충전되며 지나간 자리에 1.15초 번개 자국이 남습니다.",
     "icon": "cloudDragonStep",
     "unlockLevel": 10,
     "trigger": "dashTrail",
     "behavior": "trail",
     "maxLevel": 5,
     "base": {
-      "damage": 14,
-      "duration": 1.5,
+      "damage": 9.5,
+      "duration": 1.15,
       "radius": 1.2,
       "count": 1,
       "maxActive": 4,
@@ -906,7 +1508,14 @@
         "radius": 0.3
       }
     ],
-    "descTemplate": "경공이 {base.count:plus1}회 충전되며 지나간 자리에 {base.duration:sec} 번개 자국이 남습니다."
+    "descTemplate": "경공이 {base.count:plus1}회 충전되며 지나간 자리에 {base.duration:sec} 번개 자국이 남습니다.",
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "ownSectBonus": 0.5,
+    "crossDraftable": true,
+    "sect": "kunlun"
   },
   "flyingDagger": {
     "id": "flyingDagger",
@@ -956,7 +1565,9 @@
     "evolvePartnerName": "연환결",
     "evolveIntoName": "만천비도",
     "evolveDisplay": "오의 짝: 연환결 → 만천비도",
-    "descTemplate": "가장 가까운 적에게 비도 {base.count}자루를 던져 {base.pierce}명까지 관통합니다."
+    "descTemplate": "가장 가까운 적에게 비도 {base.count}자루를 던져 {base.pierce}명까지 관통합니다.",
+    "sect": null,
+    "role": "attack"
   },
   "palmWind": {
     "id": "palmWind",
@@ -1004,7 +1615,9 @@
     "evolvePartnerName": "중검결",
     "evolveIntoName": "벽력장",
     "evolveDisplay": "오의 짝: 중검결 → 벽력장",
-    "descTemplate": "바라보는 쪽으로 넓은 파동({base.range:m})을 날려 적을 밀쳐냅니다."
+    "descTemplate": "바라보는 쪽으로 넓은 파동({base.range:m})을 날려 적을 밀쳐냅니다.",
+    "sect": null,
+    "role": "attack"
   },
   "guardAura": {
     "id": "guardAura",
@@ -1052,7 +1665,9 @@
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "금강불괴",
     "evolveDisplay": "오의 짝: 철포삼 → 금강불괴",
-    "descTemplate": "몸 주위 {base.radius:m}에 기운 고리를 둘러 닿는 적에게 지속 피해를 줍니다."
+    "descTemplate": "몸 주위 {base.radius:m}에 기운 고리를 둘러 닿는 적에게 지속 피해를 줍니다.",
+    "sect": null,
+    "role": "utility"
   },
   "swordOrbit": {
     "id": "swordOrbit",
@@ -1100,7 +1715,9 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "어검 만리",
     "evolveDisplay": "오의 짝: 쾌검결 → 어검 만리",
-    "descTemplate": "검기 {base.count}자루가 몸 주위 궤도를 돌며 닿는 적을 벱니다."
+    "descTemplate": "검기 {base.count}자루가 몸 주위 궤도를 돌며 닿는 적을 벱니다.",
+    "sect": null,
+    "role": "attack"
   },
   "thunderTalisman": {
     "id": "thunderTalisman",
@@ -1148,7 +1765,9 @@
     "evolvePartnerName": "내공심법",
     "evolveIntoName": "구천 응뢰",
     "evolveDisplay": "오의 짝: 내공심법 → 구천 응뢰",
-    "descTemplate": "무작위 적 머리 위로 번개 {base.count}줄기를 내려칩니다."
+    "descTemplate": "무작위 적 머리 위로 번개 {base.count}줄기를 내려칩니다.",
+    "sect": null,
+    "role": "attack"
   },
   "fireBomb": {
     "id": "fireBomb",
@@ -1197,7 +1816,9 @@
     "evolvePartnerName": "장생결",
     "evolveIntoName": "업화",
     "evolveDisplay": "오의 짝: 장생결 → 업화",
-    "descTemplate": "적에게 화탄을 던져 {base.duration:sec} 동안 타오르는 불 장판을 만듭니다."
+    "descTemplate": "적에게 화탄을 던져 {base.duration:sec} 동안 타오르는 불 장판을 만듭니다.",
+    "sect": null,
+    "role": "attack"
   },
   "chainDart": {
     "id": "chainDart",
@@ -1249,7 +1870,9 @@
     "evolvePartnerName": "천기결",
     "evolveIntoName": "천라지망",
     "evolveDisplay": "오의 짝: 천기결 → 천라지망",
-    "descTemplate": "적 사이를 {base.bounces}번 튕겨 다니는 암기 {base.count}발을 던집니다."
+    "descTemplate": "적 사이를 {base.bounces}번 튕겨 다니는 암기 {base.count}발을 던집니다.",
+    "sect": null,
+    "role": "attack"
   },
   "frostPalm": {
     "id": "frostPalm",
@@ -1307,7 +1930,9 @@
     "evolvePartnerName": "운기조식",
     "evolveIntoName": "빙하 만장",
     "evolveDisplay": "오의 짝: 운기조식 → 빙하 만장",
-    "descTemplate": "부채꼴 냉기를 뿜어 둔화시키고 {onHit[0].triggerStacks}번 맞으면 빙결시킵니다."
+    "descTemplate": "부채꼴 냉기를 뿜어 둔화시키고 {onHit[0].triggerStacks}번 맞으면 빙결시킵니다.",
+    "sect": null,
+    "role": "utility"
   },
   "poisonMist": {
     "id": "poisonMist",
@@ -1371,7 +1996,9 @@
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "만독 장기",
     "evolveDisplay": "오의 짝: 흡성결 → 만독 장기",
-    "descTemplate": "자신을 따라오는 독 구름이 {base.duration:sec} 동안 적에게 중첩 독을 겁니다."
+    "descTemplate": "자신을 따라오는 독 구름이 {base.duration:sec} 동안 적에게 중첩 독을 겁니다.",
+    "sect": null,
+    "role": "attack"
   },
   "lionRoar": {
     "id": "lionRoar",
@@ -1431,7 +2058,9 @@
         "duration": 2,
         "value": 0.15
       }
-    ]
+    ],
+    "sect": null,
+    "role": "utility"
   },
   "fistGale": {
     "id": "fistGale",
@@ -1481,7 +2110,9 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "백보신권",
     "evolveDisplay": "오의 짝: 쾌검결 → 백보신권",
-    "descTemplate": "바라보는 쪽으로 일직선 관통 주먹 기운({base.length:m})을 날립니다."
+    "descTemplate": "바라보는 쪽으로 일직선 관통 주먹 기운({base.length:m})을 날립니다.",
+    "sect": null,
+    "role": "attack"
   },
   "afterimage": {
     "id": "afterimage",
@@ -1535,7 +2166,9 @@
     "evolvePartnerName": "경신법",
     "evolveIntoName": "분광 착영",
     "evolveDisplay": "오의 짝: 경신법 → 분광 착영",
-    "descTemplate": "지나온 자리에 {base.duration:sec} 동안 분신이 남아 다가온 적을 베어냅니다."
+    "descTemplate": "지나온 자리에 {base.duration:sec} 동안 분신이 남아 다가온 적을 베어냅니다.",
+    "sect": null,
+    "role": "utility"
   },
   "innerPower": {
     "id": "innerPower",
@@ -1552,7 +2185,8 @@
       "thunderTalisman"
     ],
     "evolveDisplay": "오의 짝: 사일검 · 낙뢰부",
-    "descTemplate": "모든 무공 피해가 {perLevel.might:pct} 오릅니다."
+    "descTemplate": "모든 무공 피해가 {perLevel.might:pct} 오릅니다.",
+    "sect": null
   },
   "lightStep": {
     "id": "lightStep",
@@ -1570,7 +2204,8 @@
       "afterimage"
     ],
     "evolveDisplay": "오의 짝: 섬전참 · 사자후 · 잔영",
-    "descTemplate": "이동 속도가 {perLevel.moveSpeed:pctBase:3.2} 오릅니다."
+    "descTemplate": "이동 속도가 {perLevel.moveSpeed:pctBase:3.2} 오릅니다.",
+    "sect": null
   },
   "ironShirt": {
     "id": "ironShirt",
@@ -1584,10 +2219,12 @@
     },
     "evolvesWith": [
       "heartBreakerFist",
-      "guardAura"
+      "guardAura",
+      "counterMirror"
     ],
-    "evolveDisplay": "오의 짝: 파심권 · 호신강기",
-    "descTemplate": "방어력이 {perLevel.armor} 오릅니다."
+    "evolveDisplay": "오의 짝: 파심권 · 호신강기 · 반격호경",
+    "descTemplate": "방어력이 {perLevel.armor} 오릅니다.",
+    "sect": null
   },
   "meditation": {
     "id": "meditation",
@@ -1601,10 +2238,12 @@
     },
     "evolvesWith": [
       "taijiSword",
-      "frostPalm"
+      "frostPalm",
+      "spiritWisp"
     ],
-    "evolveDisplay": "오의 짝: 태극검 · 빙백장",
-    "descTemplate": "초당 체력 재생이 {perLevel.regen} 오릅니다."
+    "evolveDisplay": "오의 짝: 태극검 · 빙백장 · 기령등",
+    "descTemplate": "초당 체력 재생이 {perLevel.regen} 오릅니다.",
+    "sect": null
   },
   "absorb": {
     "id": "absorb",
@@ -1618,10 +2257,12 @@
     },
     "evolvesWith": [
       "azureWindBlade",
-      "poisonMist"
+      "poisonMist",
+      "vortexFan"
     ],
-    "evolveDisplay": "오의 짝: 청풍인 · 독무",
-    "descTemplate": "구슬 흡수 범위가 {perLevel.pickup:pctBase:1.2} 넓어집니다."
+    "evolveDisplay": "오의 짝: 청풍인 · 독무 · 선풍선",
+    "descTemplate": "구슬 흡수 범위가 {perLevel.pickup:pctBase:1.2} 넓어집니다.",
+    "sect": null
   },
   "swiftBlade": {
     "id": "swiftBlade",
@@ -1636,10 +2277,12 @@
     "evolvesWith": [
       "plumSword",
       "swordOrbit",
-      "fistGale"
+      "fistGale",
+      "moonChakram"
     ],
-    "evolveDisplay": "오의 짝: 매화검 · 어검 · 권풍",
-    "descTemplate": "무공 재사용 대기가 {perLevel.cooldown:absPct} 짧아집니다."
+    "evolveDisplay": "오의 짝: 매화검 · 어검 · 권풍 · 월륜표",
+    "descTemplate": "무공 재사용 대기가 {perLevel.cooldown:absPct} 짧아집니다.",
+    "sect": null
   },
   "heavyBlade": {
     "id": "heavyBlade",
@@ -1653,10 +2296,12 @@
     },
     "evolvesWith": [
       "arhatStaff",
-      "palmWind"
+      "palmWind",
+      "earthCleave"
     ],
-    "evolveDisplay": "오의 짝: 나한봉 · 장풍",
-    "descTemplate": "무공 범위가 {perLevel.area:pct} 넓어집니다."
+    "evolveDisplay": "오의 짝: 나한봉 · 장풍 · 지열검기",
+    "descTemplate": "무공 범위가 {perLevel.area:pct} 넓어집니다.",
+    "sect": null
   },
   "chain": {
     "id": "chain",
@@ -1687,7 +2332,8 @@
       "flyingDagger"
     ],
     "evolveDisplay": "오의 짝: 금정자 · 비도",
-    "descTemplate": "{levels:amountLevels}에 투사체 {levels:firstAmount}, 나머지 성급에서는 투사체 속도 {levels:firstProjSpeedPct} 오릅니다."
+    "descTemplate": "{levels:amountLevels}에 투사체 {levels:firstAmount}, 나머지 성급에서는 투사체 속도 {levels:firstProjSpeedPct} 오릅니다.",
+    "sect": null
   },
   "longevity": {
     "id": "longevity",
@@ -1702,10 +2348,12 @@
     },
     "evolvesWith": [
       "swordArray",
-      "fireBomb"
+      "fireBomb",
+      "caltropTrap"
     ],
-    "evolveDisplay": "오의 짝: 검진 · 화탄",
-    "descTemplate": "최대 체력이 {perLevel.maxHp}, 지속 시간이 {perLevel.duration:pct} 오릅니다."
+    "evolveDisplay": "오의 짝: 검진 · 화탄 · 철질려",
+    "descTemplate": "최대 체력이 {perLevel.maxHp}, 지속 시간이 {perLevel.duration:pct} 오릅니다.",
+    "sect": null
   },
   "fate": {
     "id": "fate",
@@ -1723,7 +2371,8 @@
       "chainDart"
     ],
     "evolveDisplay": "오의 짝: 취타봉 · 철련자",
-    "descTemplate": "행운이 {perLevel.luck:pct}, 경험 획득이 {perLevel.growth:pct} 오릅니다."
+    "descTemplate": "행운이 {perLevel.luck:pct}, 경험 획득이 {perLevel.growth:pct} 오릅니다.",
+    "sect": null
   },
   "plum24": {
     "id": "plum24",
@@ -1737,7 +2386,7 @@
     "fromPassive": "swiftBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 82,
+      "damage": 54.7,
       "cooldown": 0.68,
       "arc": 360,
       "range": 3.15,
@@ -1745,7 +2394,7 @@
       "comboEvery": 2,
       "comboZoneRadius": 2.35,
       "comboZoneDuration": 2.4,
-      "comboZoneDps": 15,
+      "comboZoneDps": 10,
       "color": "#ff6fa5",
       "bossDamageMult": 1.32,
       "hitstop": 0.035
@@ -1758,7 +2407,14 @@
         "dps": 7
       }
     ],
-    "descTemplate": "{base.arc}도 연속 매화검격과 함께 {base.comboZoneDuration:sec} 꽃잎 장판이 남아 적을 베어냅니다."
+    "descTemplate": "{base.arc}도 연속 매화검격과 함께 {base.comboZoneDuration:sec} 꽃잎 장판이 남아 적을 베어냅니다.",
+    "sect": "huashan",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage",
+      "comboZoneDps"
+    ]
   },
   "dharma18": {
     "id": "dharma18",
@@ -1772,19 +2428,26 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 64,
+      "damage": 42.7,
       "cooldown": 1.24,
       "radius": 2.94,
       "knockback": 1.32,
       "waves": 3,
-      "explodeDamage": 18,
+      "explodeDamage": 12,
       "explodeRadius": 1.25,
       "stunDuration": 0.18,
       "color": "#ffd059",
       "bossDamageMult": 1.5,
       "hitstop": 0.055
     },
-    "descTemplate": "{base.waves}겹 충격파로 휩쓸고 가장자리에서 연쇄 금빛 폭발이 일어납니다."
+    "descTemplate": "{base.waves}겹 충격파로 휩쓸고 가장자리에서 연쇄 금빛 폭발이 일어납니다.",
+    "sect": "shaolin",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage",
+      "explodeDamage"
+    ]
   },
   "drunk8": {
     "id": "drunk8",
@@ -1798,7 +2461,7 @@
     "fromPassive": "fate",
     "maxLevel": 1,
     "base": {
-      "damage": 49,
+      "damage": 32.7,
       "cooldown": 0.76,
       "range": 2.95,
       "arc": 134,
@@ -1806,12 +2469,19 @@
       "comboEvery": 1,
       "comboZoneRadius": 2.3,
       "comboZoneDuration": 3,
-      "comboZoneDps": 30,
+      "comboZoneDps": 20,
       "color": "#ff9642",
       "bossDamageMult": 1.45,
       "hitstop": 0.048
     },
-    "descTemplate": "매 타격마다 술병이 날아가며 {base.comboZoneDuration:sec} 불길 장판이 넓게 타오릅니다."
+    "descTemplate": "매 타격마다 술병이 날아가며 {base.comboZoneDuration:sec} 불길 장판이 넓게 타오릅니다.",
+    "sect": "gaibang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage",
+      "comboZoneDps"
+    ]
   },
   "taijiComet": {
     "id": "taijiComet",
@@ -1825,7 +2495,7 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 102,
+      "damage": 68,
       "cooldown": 0.14,
       "count": 6,
       "radius": 2.25,
@@ -1837,7 +2507,13 @@
       "bossDamageMult": 1.45,
       "hitstop": 0.028
     },
-    "descTemplate": "검기 {base.count}개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다."
+    "descTemplate": "검기 {base.count}개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다.",
+    "sect": "wudang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "thousandNeedles": {
     "id": "thousandNeedles",
@@ -1851,7 +2527,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 260,
+      "damage": 173.3,
       "cooldown": 0.72,
       "count": 4,
       "bounces": 6,
@@ -1863,7 +2539,13 @@
       "bossDamageMult": 1.45,
       "hitstop": 0.022
     },
-    "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다."
+    "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",
+    "sect": "emei",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "bigDipperArray": {
     "id": "bigDipperArray",
@@ -1877,7 +2559,7 @@
     "fromPassive": "longevity",
     "maxLevel": 1,
     "base": {
-      "damage": 36,
+      "damage": 24,
       "cooldown": 2.2,
       "radius": 2.05,
       "duration": 12.5,
@@ -1889,7 +2571,13 @@
       "knockback": 1,
       "hitstop": 0.038
     },
-    "descTemplate": "{base.maxActive}자루의 검이 칠성 진형을 이뤄 천천히 따라오며 적을 베어냅니다."
+    "descTemplate": "{base.maxActive}자루의 검이 칠성 진형을 이뤄 천천히 따라오며 적을 베어냅니다.",
+    "sect": "zhongnan",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "greatTyphoon": {
     "id": "greatTyphoon",
@@ -1903,7 +2591,7 @@
     "fromPassive": "absorb",
     "maxLevel": 1,
     "base": {
-      "damage": 82,
+      "damage": 54.7,
       "cooldown": 0.5,
       "count": 4,
       "range": 5,
@@ -1914,7 +2602,13 @@
       "bossDamageMult": 1.25,
       "hitstop": 0.032
     },
-    "descTemplate": "{base.count}장의 바람 칼날과 회오리가 합쳐져 화면을 누비는 태풍이 됩니다."
+    "descTemplate": "{base.count}장의 바람 칼날과 회오리가 합쳐져 화면을 누비는 태풍이 됩니다.",
+    "sect": "qingcheng",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "nineSunsPierce": {
     "id": "nineSunsPierce",
@@ -1928,7 +2622,7 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 310,
+      "damage": 206.7,
       "cooldown": 0.6,
       "count": 4,
       "pierce": 99,
@@ -1940,7 +2634,13 @@
       "color": "#ff9e52",
       "hitstop": 0.055
     },
-    "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다."
+    "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
+    "sect": "diancang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "sevenInjuriesShatter": {
     "id": "sevenInjuriesShatter",
@@ -1954,21 +2654,28 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 60,
+      "damage": 40,
       "cooldown": 0.6,
       "arc": 140,
       "range": 2.75,
       "knockback": 1.9,
       "hpCost": 1,
       "explodeRadius": 3.6,
-      "explodeDamage": 58,
+      "explodeDamage": 38.7,
       "color": "#ff4d4d",
       "comboEvery": 7,
       "waves": 3,
       "bossDamageMult": 1.75,
       "hitstop": 0.06
     },
-    "descTemplate": "{base.comboEvery}타마다 체력 {base.hpCost}을 소모해 폭발이 연쇄로 {base.waves}번 터집니다."
+    "descTemplate": "{base.comboEvery}타마다 체력 {base.hpCost}을 소모해 폭발이 연쇄로 {base.waves}번 터집니다.",
+    "sect": "kongtong",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage",
+      "explodeDamage"
+    ]
   },
   "thunderDragon": {
     "id": "thunderDragon",
@@ -1982,7 +2689,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 156,
+      "damage": 104,
       "cooldown": 0.72,
       "count": 4,
       "pierce": 99,
@@ -1994,7 +2701,13 @@
       "bossDamageMult": 1.45,
       "hitstop": 0.042
     },
-    "descTemplate": "용 모양 번개 {base.count}줄기가 직선으로 뻗어 나가 적을 꿰뚫습니다."
+    "descTemplate": "용 모양 번개 {base.count}줄기가 직선으로 뻗어 나가 적을 꿰뚫습니다.",
+    "sect": "kunlun",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "thousandDaggers": {
     "id": "thousandDaggers",
@@ -2018,7 +2731,8 @@
       "color": "#ffffff",
       "hitstop": 0.022
     },
-    "descTemplate": "부채꼴로 {base.count}자루의 비도를 쏟아부어 적 무리를 꿰뚫습니다."
+    "descTemplate": "부채꼴로 {base.count}자루의 비도를 쏟아부어 적 무리를 꿰뚫습니다.",
+    "sect": null
   },
   "thunderPalm": {
     "id": "thunderPalm",
@@ -2041,7 +2755,8 @@
       "color": "#69cfff",
       "hitstop": 0.05
     },
-    "descTemplate": "거대한 장풍 끝에서 {base.explodeRadius:m} 폭발이 일어나 주변을 휩씁니다."
+    "descTemplate": "거대한 장풍 끝에서 {base.explodeRadius:m} 폭발이 일어나 주변을 휩씁니다.",
+    "sect": null
   },
   "diamondBody": {
     "id": "diamondBody",
@@ -2062,7 +2777,8 @@
       "color": "#ffe57f",
       "hitstop": 0.028
     },
-    "descTemplate": "넓은 금빛 호신강기({base.radius:m})가 적을 태우며 주기적으로 충격파를 터뜨립니다."
+    "descTemplate": "넓은 금빛 호신강기({base.radius:m})가 적을 태우며 주기적으로 충격파를 터뜨립니다.",
+    "sect": null
   },
   "flyingSwordTenK": {
     "id": "flyingSwordTenK",
@@ -2085,7 +2801,8 @@
       "color": "#7df4ff",
       "hitstop": 0.03
     },
-    "descTemplate": "{base.count}자루 검기가 고속 회전하며 주변 적에게 검기를 날립니다."
+    "descTemplate": "{base.count}자루 검기가 고속 회전하며 주변 적에게 검기를 날립니다.",
+    "sect": null
   },
   "nineHeavenThunder": {
     "id": "nineHeavenThunder",
@@ -2108,7 +2825,8 @@
       "hitstop": 0.032,
       "knockback": 0.4
     },
-    "descTemplate": "강력한 낙뢰 {base.count}줄기가 떨어져 주변 적으로 {base.chainCount}회 연쇄됩니다."
+    "descTemplate": "강력한 낙뢰 {base.count}줄기가 떨어져 주변 적으로 {base.chainCount}회 연쇄됩니다.",
+    "sect": null
   },
   "karmaFire": {
     "id": "karmaFire",
@@ -2131,7 +2849,8 @@
       "hitstop": 0.03,
       "knockback": 0.45
     },
-    "descTemplate": "꺼지지 않는 업화 장판 {base.count}개가 {base.duration:sec} 동안 주위로 번져 나갑니다."
+    "descTemplate": "꺼지지 않는 업화 장판 {base.count}개가 {base.duration:sec} 동안 주위로 번져 나갑니다.",
+    "sect": null
   },
   "skyNet": {
     "id": "skyNet",
@@ -2156,7 +2875,8 @@
       "knockback": 0.2,
       "hitstop": 0.022
     },
-    "descTemplate": "암기 {base.count}발이 {base.bounces}번 튕길 때마다 갈라지는 그물을 펼칩니다."
+    "descTemplate": "암기 {base.count}발이 {base.bounces}번 튕길 때마다 갈라지는 그물을 펼칩니다.",
+    "sect": null
   },
   "glacierPalm": {
     "id": "glacierPalm",
@@ -2189,7 +2909,8 @@
         "triggerDuration": 0.8
       }
     ],
-    "descTemplate": "광범위 냉기({base.range:m})로 적을 얼리고 얼어붙은 적이 깨지며 폭발합니다."
+    "descTemplate": "광범위 냉기({base.range:m})로 적을 얼리고 얼어붙은 적이 깨지며 폭발합니다.",
+    "sect": null
   },
   "miasmaCloud": {
     "id": "miasmaCloud",
@@ -2221,7 +2942,8 @@
         "dps": 14
       }
     ],
-    "descTemplate": "거대한 독 구름({base.radius:m})이 {base.duration:sec} 동안 적을 녹입니다."
+    "descTemplate": "거대한 독 구름({base.radius:m})이 {base.duration:sec} 동안 적을 녹입니다.",
+    "sect": null
   },
   "heavenDragonRoar": {
     "id": "heavenDragonRoar",
@@ -2250,7 +2972,8 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "화면을 뒤흔드는 포효({base.radius:m})로 적을 {base.stunDuration:sec} 기절시키고 약화시킵니다."
+    "descTemplate": "화면을 뒤흔드는 포효({base.radius:m})로 적을 {base.stunDuration:sec} 기절시키고 약화시킵니다.",
+    "sect": null
   },
   "hundredStepFist": {
     "id": "hundredStepFist",
@@ -2272,7 +2995,8 @@
       "color": "#ff9638",
       "hitstop": 0.048
     },
-    "descTemplate": "화면 끝까지 뚫고 나가는 굵은 권풍을 {base.count}연발로 날립니다."
+    "descTemplate": "화면 끝까지 뚫고 나가는 굵은 권풍을 {base.count}연발로 날립니다.",
+    "sect": null
   },
   "splitShadow": {
     "id": "splitShadow",
@@ -2294,7 +3018,8 @@
       "color": "#d8b5ff",
       "hitstop": 0.028
     },
-    "descTemplate": "최대 {base.maxActive}개의 잔영이 {base.duration:sec} 동안 남아 주변 적을 베어냅니다."
+    "descTemplate": "최대 {base.maxActive}개의 잔영이 {base.duration:sec} 동안 남아 주변 적을 베어냅니다.",
+    "sect": null
   },
   "petalStorm": {
     "id": "petalStorm",
@@ -2308,7 +3033,7 @@
     "behavior": "nova",
     "maxLevel": 1,
     "base": {
-      "damage": 58,
+      "damage": 38.7,
       "radius": 11,
       "knockback": 1,
       "duration": 3,
@@ -2322,7 +3047,13 @@
         "dps": 8
       }
     ],
-    "descTemplate": "화면 전체({base.radius:m})에 꽃잎 폭풍을 일으켜 모든 적에게 매화흔 {onHit[0].maxStacks}중첩과 큰 피해를 줍니다."
+    "descTemplate": "화면 전체({base.radius:m})에 꽃잎 폭풍을 일으켜 모든 적에게 매화흔 {onHit[0].maxStacks}중첩과 큰 피해를 줍니다.",
+    "sect": "huashan",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "goldenPalm": {
     "id": "goldenPalm",
@@ -2336,14 +3067,20 @@
     "behavior": "nova",
     "maxLevel": 1,
     "base": {
-      "damage": 90,
+      "damage": 60,
       "radius": 6.6,
       "waves": 3,
       "stunDuration": 1.2,
       "knockback": 2.2,
       "color": "#ffd447"
     },
-    "descTemplate": "거대한 금빛 손바닥으로 {base.waves}번 내려찍어 큰 피해와 {base.stunDuration:sec} 기절을 줍니다."
+    "descTemplate": "거대한 금빛 손바닥으로 {base.waves}번 내려찍어 큰 피해와 {base.stunDuration:sec} 기절을 줍니다.",
+    "sect": "shaolin",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "dragonRoarPalm": {
     "id": "dragonRoarPalm",
@@ -2357,17 +3094,24 @@
     "behavior": "line",
     "maxLevel": 1,
     "base": {
-      "damage": 145,
+      "damage": 96.7,
       "length": 13,
       "width": 2.8,
       "knockback": 2,
       "comboZoneDuration": 4.5,
-      "comboZoneDps": 44,
+      "comboZoneDps": 29.3,
       "color": "#ff9d3b",
       "count": 2,
       "bossDamageMult": 1.4
     },
-    "descTemplate": "화룡 장풍 {base.count}줄기가 적 무리를 향해 관통하며 {base.comboZoneDuration:sec} 불길을 남깁니다."
+    "descTemplate": "화룡 장풍 {base.count}줄기가 적 무리를 향해 관통하며 {base.comboZoneDuration:sec} 불길을 남깁니다.",
+    "sect": "gaibang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage",
+      "comboZoneDps"
+    ]
   },
   "wujiVortex": {
     "id": "wujiVortex",
@@ -2381,7 +3125,7 @@
     "behavior": "zone",
     "maxLevel": 1,
     "base": {
-      "damage": 30,
+      "damage": 20,
       "radius": 4.8,
       "duration": 3.5,
       "tickInterval": 0.3,
@@ -2391,7 +3135,13 @@
       "followPlayer": false,
       "color": "#b8d4ff"
     },
-    "descTemplate": "거대한 태극({base.radius:m})이 {base.duration:sec} 동안 화면의 적을 중심으로 끌어당겨 갈아 냅니다."
+    "descTemplate": "거대한 태극({base.radius:m})이 {base.duration:sec} 동안 화면의 적을 중심으로 끌어당겨 갈아 냅니다.",
+    "sect": "wudang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "buddhaRadiance": {
     "id": "buddhaRadiance",
@@ -2405,14 +3155,20 @@
     "behavior": "nova",
     "maxLevel": 1,
     "base": {
-      "damage": 135,
+      "damage": 90,
       "radius": 9.8,
       "invulnDuration": 0.85,
       "healPercent": 0.05,
       "knockback": 1.55,
       "color": "#f0d4ff"
     },
-    "descTemplate": "{base.invulnDuration:sec} 무적과 체력 {base.healPercent:pct} 회복 뒤 화면 전체에 빛을 터뜨립니다."
+    "descTemplate": "{base.invulnDuration:sec} 무적과 체력 {base.healPercent:pct} 회복 뒤 화면 전체에 빛을 터뜨립니다.",
+    "sect": "emei",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "myriadSwords": {
     "id": "myriadSwords",
@@ -2426,13 +3182,19 @@
     "behavior": "strike",
     "maxLevel": 1,
     "base": {
-      "damage": 64,
+      "damage": 42.7,
       "count": 8,
       "radius": 2.1,
       "stunDuration": 0.25,
       "color": "#5ef2e4"
     },
-    "descTemplate": "꽂힌 검기가 솟아올라 가까운 적들에게 {base.count}회 쏟아져 큰 피해를 줍니다."
+    "descTemplate": "꽂힌 검기가 솟아올라 가까운 적들에게 {base.count}회 쏟아져 큰 피해를 줍니다.",
+    "sect": "zhongnan",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "windThunderRing": {
     "id": "windThunderRing",
@@ -2446,7 +3208,7 @@
     "behavior": "zone",
     "maxLevel": 1,
     "base": {
-      "damage": 66,
+      "damage": 44,
       "radius": 5.8,
       "duration": 4.5,
       "tickInterval": 0.25,
@@ -2455,28 +3217,40 @@
       "moveSpeedBonus": 0.4,
       "color": "#7affd8"
     },
-    "descTemplate": "{base.duration:sec} 동안 주위에 폭풍 고리를 둘러 적을 밀어내며 이동이 {base.moveSpeedBonus:pct} 빨라집니다."
+    "descTemplate": "{base.duration:sec} 동안 주위에 폭풍 고리를 둘러 적을 밀어내며 이동이 {base.moveSpeedBonus:pct} 빨라집니다.",
+    "sect": "qingcheng",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "settingSunBeam": {
     "id": "settingSunBeam",
     "kind": "ultimate",
     "owner": "diancang",
     "name": "낙일",
-    "desc": "기운을 모아 화면을 가르는 굵은 빛줄기를 쏘며 정예·마두에게 2배 피해를 줍니다.",
+    "desc": "기운을 모아 화면을 가르는 굵은 빛줄기를 쏘며 정예·마두에게 추가 피해 +100%를 줍니다.",
     "icon": "settingSunBeam",
     "gaugeCost": 100,
     "freezeTime": 0.3,
     "behavior": "line",
     "maxLevel": 1,
     "base": {
-      "damage": 195,
+      "damage": 130,
       "length": 14,
       "width": 3,
       "knockback": 1.6,
       "bossDamageMult": 2,
       "color": "#ff884d"
     },
-    "descTemplate": "기운을 모아 화면을 가르는 굵은 빛줄기를 쏘며 정예·마두에게 {base.bossDamageMult:x} 피해를 줍니다."
+    "descTemplate": "기운을 모아 화면을 가르는 굵은 빛줄기를 쏘며 정예·마두에게 추가 피해 {base.bossDamageMult:bonusPct}를 줍니다.",
+    "sect": "diancang",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "bloodFrenzy": {
     "id": "bloodFrenzy",
@@ -2490,7 +3264,7 @@
     "behavior": "nova",
     "maxLevel": 1,
     "base": {
-      "damage": 195,
+      "damage": 130,
       "radius": 6.8,
       "duration": 4,
       "attackSpeedBonus": 0.45,
@@ -2499,7 +3273,13 @@
       "color": "#ff4040",
       "bossDamageMult": 1.35
     },
-    "descTemplate": "{base.duration:sec} 동안 체력 소모 없이 공격 속도가 {base.attackSpeedBonus:pct} 빨라지고 피해의 {base.lifesteal:pct}를 흡수합니다."
+    "descTemplate": "{base.duration:sec} 동안 체력 소모 없이 공격 속도가 {base.attackSpeedBonus:pct} 빨라지고 피해의 {base.lifesteal:pct}를 흡수합니다.",
+    "sect": "kongtong",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
   },
   "eightDragonFlash": {
     "id": "eightDragonFlash",
@@ -2513,12 +3293,2097 @@
     "behavior": "strike",
     "maxLevel": 1,
     "base": {
-      "damage": 125,
+      "damage": 83.3,
       "count": 8,
       "radius": 2,
       "invulnDuration": 1.1,
       "color": "#8ee8ff"
     },
-    "descTemplate": "가까운 적 {base.count}곳을 순간 이동하며 연속으로 베어 냅니다."
+    "descTemplate": "가까운 적 {base.count}곳을 순간 이동하며 연속으로 베어 냅니다.",
+    "sect": "kunlun",
+    "ownSectBonus": 0.5,
+    "crossDraftable": false,
+    "affinityStats": [
+      "damage"
+    ]
+  },
+  "huashan_piercePetal": {
+    "id": "huashan_piercePetal",
+    "kind": "weapon",
+    "owner": "huashan",
+    "sect": "huashan",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "일검분화",
+    "icon": "huashan_piercePetal",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 34,
+      "cooldown": 1.45,
+      "length": 8.5,
+      "width": 0.85,
+      "count": 1,
+      "knockback": 0.5,
+      "bossDamageMult": 1.35,
+      "color": "#ff8fb8",
+      "hitstop": 0.036
+    },
+    "onHit": [
+      {
+        "status": "bleed",
+        "duration": 3,
+        "maxStacks": 5,
+        "dps": 4
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "length": 1.2,
+        "width": 0.15
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.1
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 9,
+        "bossDamageMult": 0.15
+      }
+    ],
+    "descTemplate": "가장 강한 적을 향해 직선 검기({base.length:m})를 찔러 넣어 출혈과 정예·마두 추가 피해 {base.bossDamageMult:bonusPct}를 줍니다.",
+    "desc": "가장 강한 적을 향해 직선 검기(8.5m)를 찔러 넣어 출혈과 정예·마두 추가 피해 +35%를 줍니다."
+  },
+  "huashan_blossomRing": {
+    "id": "huashan_blossomRing",
+    "kind": "weapon",
+    "owner": "huashan",
+    "sect": "huashan",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "매화호신검",
+    "icon": "huashan_blossomRing",
+    "behavior": "orbit",
+    "maxLevel": 6,
+    "base": {
+      "damage": 13,
+      "cooldown": 0.22,
+      "count": 3,
+      "radius": 1.9,
+      "speed": 3.6,
+      "knockback": 0.65,
+      "critBonus": 0.06,
+      "color": "#f7b2ca",
+      "hitstop": 0.02
+    },
+    "levels": [
+      {},
+      {
+        "damage": 2
+      },
+      {
+        "count": 1
+      },
+      {
+        "radius": 0.15,
+        "damage": 2
+      },
+      {
+        "count": 1,
+        "speed": 0.3
+      },
+      {
+        "damage": 3,
+        "radius": 0.15
+      }
+    ],
+    "descTemplate": "{base.count}자루 매화 검기가 반경 {base.radius:m}을 맴돌며 다가오는 적을 막고 치명 기세를 높입니다.",
+    "desc": "3자루 매화 검기가 반경 1.9m을 맴돌며 다가오는 적을 막고 치명 기세를 높입니다."
+  },
+  "huashan_petalStep": {
+    "id": "huashan_petalStep",
+    "kind": "weapon",
+    "owner": "huashan",
+    "sect": "huashan",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "crossDraftable": true,
+    "name": "낙영보검",
+    "icon": "huashan_petalStep",
+    "behavior": "trail",
+    "maxLevel": 6,
+    "base": {
+      "damage": 14,
+      "cooldown": 1.15,
+      "radius": 1.65,
+      "duration": 2.2,
+      "maxActive": 4,
+      "knockback": 0.35,
+      "color": "#ffa8c7",
+      "hitstop": 0.018
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.2,
+        "value": 0.22
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 3
+      },
+      {
+        "duration": 0.35,
+        "radius": 0.18
+      },
+      {
+        "damage": 4,
+        "cooldown": -0.08
+      },
+      {
+        "maxActive": 1
+      },
+      {
+        "damage": 6,
+        "radius": 0.2
+      }
+    ],
+    "descTemplate": "움직인 자리에 꽃잎 검기가 {base.duration:sec} 남아 뒤쫓는 적을 베고 이동을 늦춥니다.",
+    "desc": "움직인 자리에 꽃잎 검기가 2.2초 남아 뒤쫓는 적을 베고 이동을 늦춥니다."
+  },
+  "shaolin_vajraSlam": {
+    "id": "shaolin_vajraSlam",
+    "kind": "weapon",
+    "owner": "shaolin",
+    "sect": "shaolin",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "금강대지타",
+    "icon": "shaolin_vajraSlam",
+    "behavior": "strike",
+    "maxLevel": 6,
+    "base": {
+      "damage": 48,
+      "cooldown": 2.6,
+      "count": 1,
+      "radius": 2.1,
+      "stunDuration": 0.28,
+      "knockback": 1.15,
+      "bossDamageMult": 1.35,
+      "color": "#f5b942",
+      "hitstop": 0.05
+    },
+    "levels": [
+      {},
+      {
+        "damage": 8
+      },
+      {
+        "radius": 0.28
+      },
+      {
+        "damage": 10,
+        "cooldown": -0.18
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 14,
+        "radius": 0.28
+      }
+    ],
+    "descTemplate": "강적의 머리 위로 금강봉을 내리찍어 반경 {base.radius:m}에 큰 피해와 {base.stunDuration:sec} 기절을 줍니다.",
+    "desc": "강적의 머리 위로 금강봉을 내리찍어 반경 2.1m에 큰 피해와 0.28초 기절을 줍니다."
+  },
+  "shaolin_prayerBeads": {
+    "id": "shaolin_prayerBeads",
+    "kind": "weapon",
+    "owner": "shaolin",
+    "sect": "shaolin",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "백팔염주",
+    "icon": "shaolin_prayerBeads",
+    "behavior": "orbit",
+    "maxLevel": 6,
+    "base": {
+      "damage": 16,
+      "cooldown": 0.24,
+      "count": 4,
+      "radius": 2.25,
+      "speed": 2.8,
+      "knockback": 1.05,
+      "color": "#e5a03c",
+      "hitstop": 0.025
+    },
+    "levels": [
+      {},
+      {
+        "damage": 3
+      },
+      {
+        "count": 1
+      },
+      {
+        "radius": 0.18,
+        "damage": 3
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 4,
+        "radius": 0.18
+      }
+    ],
+    "descTemplate": "묵직한 염주 {base.count}알이 반경 {base.radius:m}을 돌며 부딪힌 적을 바깥으로 밀쳐 냅니다.",
+    "desc": "묵직한 염주 4알이 반경 2.25m을 돌며 부딪힌 적을 바깥으로 밀쳐 냅니다."
+  },
+  "shaolin_chantWave": {
+    "id": "shaolin_chantWave",
+    "kind": "weapon",
+    "owner": "shaolin",
+    "sect": "shaolin",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "대비주파",
+    "icon": "shaolin_chantWave",
+    "behavior": "nova",
+    "maxLevel": 6,
+    "base": {
+      "damage": 24,
+      "cooldown": 5.2,
+      "radius": 4.1,
+      "knockback": 1.1,
+      "healFlat": 2,
+      "color": "#ffe182",
+      "hitstop": 0.032
+    },
+    "onHit": [
+      {
+        "status": "vuln",
+        "duration": 2.2,
+        "value": 0.15
+      },
+      {
+        "status": "slow",
+        "duration": 1.6,
+        "value": 0.24
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.3
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 9,
+        "cooldown": -0.3
+      }
+    ],
+    "descTemplate": "독경 파동({base.radius:m})이 퍼져 적의 받는 피해를 {onHit.0.value:pct} 늘리고 이동을 늦춥니다.",
+    "desc": "독경 파동(4.1m)이 퍼져 적의 받는 피해를 15% 늘리고 이동을 늦춥니다."
+  },
+  "gaibang_fireGourd": {
+    "id": "gaibang_fireGourd",
+    "kind": "weapon",
+    "owner": "gaibang",
+    "sect": "gaibang",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "crossDraftable": true,
+    "name": "화주투척",
+    "icon": "gaibang_fireGourd",
+    "behavior": "zone",
+    "maxLevel": 6,
+    "base": {
+      "damage": 7.5,
+      "cooldown": 1.85,
+      "count": 1,
+      "radius": 1.95,
+      "duration": 2.6,
+      "tickInterval": 0.4,
+      "knockback": 0.3,
+      "color": "#ff8a3d",
+      "hitstop": 0.022
+    },
+    "levels": [
+      {},
+      {
+        "damage": 1.5
+      },
+      {
+        "radius": 0.22,
+        "duration": 0.35
+      },
+      {
+        "damage": 2,
+        "cooldown": -0.1
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 2.5,
+        "radius": 0.25
+      }
+    ],
+    "descTemplate": "불붙은 술병을 던져 {base.duration:sec} 동안 반경 {base.radius:m}에 화염 지대를 만듭니다.",
+    "desc": "불붙은 술병을 던져 2.6초 동안 반경 1.95m에 화염 지대를 만듭니다."
+  },
+  "gaibang_dogFang": {
+    "id": "gaibang_dogFang",
+    "kind": "weapon",
+    "owner": "gaibang",
+    "sect": "gaibang",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "타구연격",
+    "icon": "gaibang_dogFang",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 30,
+      "cooldown": 1.25,
+      "length": 6.8,
+      "width": 1.1,
+      "count": 1,
+      "knockback": 1.1,
+      "bossDamageMult": 1.3,
+      "color": "#9cd66d",
+      "hitstop": 0.04
+    },
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "length": 1,
+        "width": 0.16
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.08
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 9,
+        "length": 1
+      }
+    ],
+    "descTemplate": "정면 강적을 향해 굵은 봉기({base.length:m})를 직선으로 찔러 넣어 밀쳐 냅니다.",
+    "desc": "정면 강적을 향해 굵은 봉기(6.8m)를 직선으로 찔러 넣어 밀쳐 냅니다."
+  },
+  "gaibang_drunkStep": {
+    "id": "gaibang_drunkStep",
+    "kind": "weapon",
+    "owner": "gaibang",
+    "sect": "gaibang",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "취보난타",
+    "icon": "gaibang_drunkStep",
+    "behavior": "aura",
+    "maxLevel": 6,
+    "base": {
+      "damage": 8,
+      "cooldown": 0.58,
+      "radius": 2.05,
+      "knockback": 0.65,
+      "color": "#b4e070",
+      "hitstop": 0.02
+    },
+    "levels": [
+      {},
+      {
+        "damage": 2
+      },
+      {
+        "radius": 0.2
+      },
+      {
+        "damage": 2.5,
+        "cooldown": -0.04
+      },
+      {
+        "radius": 0.22
+      },
+      {
+        "damage": 3.5
+      }
+    ],
+    "descTemplate": "취권의 열기가 반경 {base.radius:m}을 감싸 가까이 붙은 적을 태우며 떼어 냅니다.",
+    "desc": "취권의 열기가 반경 2.05m을 감싸 가까이 붙은 적을 태우며 떼어 냅니다."
+  },
+  "wudang_cloudPalm": {
+    "id": "wudang_cloudPalm",
+    "kind": "weapon",
+    "owner": "wudang",
+    "sect": "wudang",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "range"
+    ],
+    "crossDraftable": true,
+    "name": "운수장",
+    "icon": "wudang_cloudPalm",
+    "behavior": "fan",
+    "maxLevel": 6,
+    "base": {
+      "damage": 26,
+      "cooldown": 1.35,
+      "arc": 120,
+      "range": 3.5,
+      "knockback": 1,
+      "color": "#bcd6ff",
+      "hitstop": 0.028
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.5,
+        "value": 0.26
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 4
+      },
+      {
+        "range": 0.35,
+        "arc": 15
+      },
+      {
+        "damage": 5,
+        "cooldown": -0.08
+      },
+      {
+        "range": 0.35
+      },
+      {
+        "damage": 7,
+        "arc": 15
+      }
+    ],
+    "descTemplate": "부드러운 장풍({base.range:m})으로 적을 흘려보내며 {onHit.0.duration:sec} 동안 이동을 늦춥니다.",
+    "desc": "부드러운 장풍(3.5m)으로 적을 흘려보내며 1.5초 동안 이동을 늦춥니다."
+  },
+  "wudang_poleBeam": {
+    "id": "wudang_poleBeam",
+    "kind": "weapon",
+    "owner": "wudang",
+    "sect": "wudang",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "양의관통검",
+    "icon": "wudang_poleBeam",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 32,
+      "cooldown": 1.5,
+      "length": 9,
+      "width": 0.9,
+      "count": 1,
+      "knockback": 0.55,
+      "bossDamageMult": 1.35,
+      "color": "#dceaff",
+      "hitstop": 0.036
+    },
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "length": 1.2,
+        "width": 0.16
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.1
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 9
+      }
+    ],
+    "descTemplate": "음양 검기를 한 줄기({base.length:m})로 모아 정면 강적을 길게 꿰뚫습니다.",
+    "desc": "음양 검기를 한 줄기(9m)로 모아 정면 강적을 길게 꿰뚫습니다."
+  },
+  "wudang_stillLotus": {
+    "id": "wudang_stillLotus",
+    "kind": "weapon",
+    "owner": "wudang",
+    "sect": "wudang",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "crossDraftable": true,
+    "name": "무극연화",
+    "icon": "wudang_stillLotus",
+    "behavior": "summon",
+    "maxLevel": 6,
+    "base": {
+      "damage": 13,
+      "cooldown": 2.8,
+      "radius": 2.35,
+      "duration": 6,
+      "maxActive": 2,
+      "tickInterval": 0.55,
+      "knockback": 0.4,
+      "color": "#a8c8ff",
+      "hitstop": 0.022
+    },
+    "levels": [
+      {},
+      {
+        "damage": 2
+      },
+      {
+        "duration": 1,
+        "radius": 0.22
+      },
+      {
+        "damage": 2.5,
+        "cooldown": -0.2
+      },
+      {
+        "maxActive": 1
+      },
+      {
+        "damage": 3.5,
+        "radius": 0.22
+      }
+    ],
+    "descTemplate": "바닥에 태극 문양({base.radius:m})을 {base.duration:sec} 띄워 원 안의 적에게 고른 피해를 줍니다.",
+    "desc": "바닥에 태극 문양(2.35m)을 6초 띄워 원 안의 적에게 고른 피해를 줍니다."
+  },
+  "emei_lotusRain": {
+    "id": "emei_lotusRain",
+    "kind": "weapon",
+    "owner": "emei",
+    "sect": "emei",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "금정연화우",
+    "icon": "emei_lotusRain",
+    "behavior": "strike",
+    "maxLevel": 6,
+    "base": {
+      "damage": 22,
+      "cooldown": 1.25,
+      "count": 2,
+      "radius": 1.75,
+      "knockback": 0.35,
+      "color": "#e6c2ff",
+      "hitstop": 0.024
+    },
+    "levels": [
+      {},
+      {
+        "count": 1
+      },
+      {
+        "damage": 4,
+        "radius": 0.16
+      },
+      {
+        "count": 1,
+        "cooldown": -0.08
+      },
+      {
+        "damage": 5,
+        "radius": 0.18
+      },
+      {
+        "damage": 7
+      }
+    ],
+    "descTemplate": "적 무리 위로 연화 침 {base.count}발을 떨어뜨려 반경 {base.radius:m}을 정화합니다.",
+    "desc": "적 무리 위로 연화 침 2발을 떨어뜨려 반경 1.75m을 정화합니다."
+  },
+  "emei_mercyLance": {
+    "id": "emei_mercyLance",
+    "kind": "weapon",
+    "owner": "emei",
+    "sect": "emei",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "자비관통침",
+    "icon": "emei_mercyLance",
+    "behavior": "projectile",
+    "maxLevel": 6,
+    "base": {
+      "damage": 29,
+      "cooldown": 0.95,
+      "count": 1,
+      "pierce": 6,
+      "speed": 17.5,
+      "radius": 0.32,
+      "knockback": 0.4,
+      "bossDamageMult": 1.35,
+      "color": "#f2d9ff",
+      "hitstop": 0.028
+    },
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.07
+      },
+      {
+        "pierce": 3,
+        "damage": 5
+      },
+      {
+        "count": 1,
+        "damage": 7
+      }
+    ],
+    "descTemplate": "굵은 금빛 광침 {base.count}발을 곧장 날려 최대 {base.pierce}마리의 적을 꿰뚫습니다.",
+    "desc": "굵은 금빛 광침 1발을 곧장 날려 최대 6마리의 적을 꿰뚫습니다."
+  },
+  "emei_bellAura": {
+    "id": "emei_bellAura",
+    "kind": "weapon",
+    "owner": "emei",
+    "sect": "emei",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "청심종음",
+    "icon": "emei_bellAura",
+    "behavior": "aura",
+    "maxLevel": 6,
+    "base": {
+      "damage": 7,
+      "cooldown": 0.6,
+      "radius": 2.2,
+      "knockback": 0.45,
+      "color": "#dbb5ff",
+      "hitstop": 0.018
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.1,
+        "value": 0.22
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 1.8
+      },
+      {
+        "radius": 0.24
+      },
+      {
+        "damage": 2.2,
+        "cooldown": -0.04
+      },
+      {
+        "radius": 0.24
+      },
+      {
+        "damage": 3
+      }
+    ],
+    "descTemplate": "맑은 종소리가 반경 {base.radius:m}을 감싸 적의 접근을 늦추며 정화합니다.",
+    "desc": "맑은 종소리가 반경 2.2m을 감싸 적의 접근을 늦추며 정화합니다."
+  },
+  "zhongnan_starFall": {
+    "id": "zhongnan_starFall",
+    "kind": "weapon",
+    "owner": "zhongnan",
+    "sect": "zhongnan",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "칠성낙검",
+    "icon": "zhongnan_starFall",
+    "behavior": "strike",
+    "maxLevel": 6,
+    "base": {
+      "damage": 42,
+      "cooldown": 1.95,
+      "count": 1,
+      "radius": 1.85,
+      "knockback": 0.55,
+      "bossDamageMult": 1.35,
+      "color": "#5ef2e4",
+      "hitstop": 0.04
+    },
+    "levels": [
+      {},
+      {
+        "damage": 7
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 8,
+        "cooldown": -0.14
+      },
+      {
+        "radius": 0.25,
+        "damage": 7
+      },
+      {
+        "count": 1,
+        "damage": 9
+      }
+    ],
+    "descTemplate": "진 근처 가장 강한 적 위로 별빛 검을 꽂아 반경 {base.radius:m}에 큰 피해를 줍니다.",
+    "desc": "진 근처 가장 강한 적 위로 별빛 검을 꽂아 반경 1.85m에 큰 피해를 줍니다."
+  },
+  "zhongnan_wireNet": {
+    "id": "zhongnan_wireNet",
+    "kind": "weapon",
+    "owner": "zhongnan",
+    "sect": "zhongnan",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "crossDraftable": true,
+    "name": "검사진망",
+    "icon": "zhongnan_wireNet",
+    "behavior": "zone",
+    "maxLevel": 6,
+    "base": {
+      "damage": 6.5,
+      "cooldown": 2.4,
+      "count": 1,
+      "radius": 2.3,
+      "duration": 3.2,
+      "tickInterval": 0.45,
+      "knockback": 0.2,
+      "color": "#42d9c8",
+      "hitstop": 0.016
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.4,
+        "value": 0.28
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 1.4
+      },
+      {
+        "radius": 0.25,
+        "duration": 0.4
+      },
+      {
+        "damage": 1.8,
+        "cooldown": -0.15
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 2.4,
+        "radius": 0.25
+      }
+    ],
+    "descTemplate": "바닥에 검실 그물({base.radius:m})을 {base.duration:sec} 깔아 들어온 적의 발을 늦춥니다.",
+    "desc": "바닥에 검실 그물(2.3m)을 3.2초 깔아 들어온 적의 발을 늦춥니다."
+  },
+  "zhongnan_guardPillar": {
+    "id": "zhongnan_guardPillar",
+    "kind": "weapon",
+    "owner": "zhongnan",
+    "sect": "zhongnan",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "전진호법진",
+    "icon": "zhongnan_guardPillar",
+    "behavior": "nova",
+    "maxLevel": 6,
+    "base": {
+      "damage": 28,
+      "cooldown": 3.8,
+      "radius": 3.4,
+      "knockback": 1.25,
+      "color": "#70fff0",
+      "hitstop": 0.032
+    },
+    "levels": [
+      {},
+      {
+        "damage": 6
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 7,
+        "cooldown": -0.25
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 10,
+        "cooldown": -0.25
+      }
+    ],
+    "descTemplate": "검진 기둥에서 파동({base.radius:m})이 퍼져 다가오는 적을 바깥으로 밀쳐 냅니다.",
+    "desc": "검진 기둥에서 파동(3.4m)이 퍼져 다가오는 적을 바깥으로 밀쳐 냅니다."
+  },
+  "qingcheng_bambooSlice": {
+    "id": "qingcheng_bambooSlice",
+    "kind": "weapon",
+    "owner": "qingcheng",
+    "sect": "qingcheng",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "range"
+    ],
+    "crossDraftable": true,
+    "name": "죽림연참",
+    "icon": "qingcheng_bambooSlice",
+    "behavior": "fan",
+    "maxLevel": 6,
+    "base": {
+      "damage": 24,
+      "cooldown": 0.72,
+      "arc": 135,
+      "range": 3.2,
+      "knockback": 0.5,
+      "color": "#68ffca",
+      "hitstop": 0.022
+    },
+    "levels": [
+      {},
+      {
+        "damage": 4
+      },
+      {
+        "range": 0.32,
+        "arc": 18
+      },
+      {
+        "damage": 5,
+        "cooldown": -0.05
+      },
+      {
+        "range": 0.35
+      },
+      {
+        "damage": 7,
+        "arc": 18
+      }
+    ],
+    "descTemplate": "얇고 빠른 풍검({base.range:m})을 연속으로 휘둘러 앞길의 적을 가릅니다.",
+    "desc": "얇고 빠른 풍검(3.2m)을 연속으로 휘둘러 앞길의 적을 가릅니다."
+  },
+  "qingcheng_galeNeedle": {
+    "id": "qingcheng_galeNeedle",
+    "kind": "weapon",
+    "owner": "qingcheng",
+    "sect": "qingcheng",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "질풍일점",
+    "icon": "qingcheng_galeNeedle",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 32,
+      "cooldown": 1.3,
+      "length": 8.2,
+      "width": 0.85,
+      "count": 1,
+      "knockback": 0.45,
+      "bossDamageMult": 1.35,
+      "color": "#8effd9",
+      "hitstop": 0.032
+    },
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "length": 1.1
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.09
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 9
+      }
+    ],
+    "descTemplate": "강적을 향해 초고속 바람 송곳({base.length:m})을 쏘아 일직선으로 꿰뚫습니다.",
+    "desc": "강적을 향해 초고속 바람 송곳(8.2m)을 쏘아 일직선으로 꿰뚫습니다."
+  },
+  "qingcheng_mistStep": {
+    "id": "qingcheng_mistStep",
+    "kind": "weapon",
+    "owner": "qingcheng",
+    "sect": "qingcheng",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "duration"
+    ],
+    "crossDraftable": true,
+    "name": "청풍보",
+    "icon": "qingcheng_mistStep",
+    "behavior": "trail",
+    "maxLevel": 6,
+    "base": {
+      "damage": 13,
+      "cooldown": 1.05,
+      "radius": 1.75,
+      "duration": 2.3,
+      "maxActive": 4,
+      "knockback": 0.45,
+      "color": "#5ef2be",
+      "hitstop": 0.018
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.1,
+        "value": 0.22
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 2.5
+      },
+      {
+        "duration": 0.35,
+        "radius": 0.18
+      },
+      {
+        "damage": 3.5,
+        "cooldown": -0.07
+      },
+      {
+        "maxActive": 1
+      },
+      {
+        "damage": 5
+      }
+    ],
+    "descTemplate": "달리는 길 위로 서늘한 바람 띠가 {base.duration:sec} 남아 추격하는 적을 끊어 냅니다.",
+    "desc": "달리는 길 위로 서늘한 바람 띠가 2.3초 남아 추격하는 적을 끊어 냅니다."
+  },
+  "diancang_fanRays": {
+    "id": "diancang_fanRays",
+    "kind": "weapon",
+    "owner": "diancang",
+    "sect": "diancang",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "창산삼광",
+    "icon": "diancang_fanRays",
+    "behavior": "projectile",
+    "maxLevel": 6,
+    "base": {
+      "damage": 20,
+      "cooldown": 0.88,
+      "count": 3,
+      "pierce": 3,
+      "speed": 17.5,
+      "radius": 0.26,
+      "arc": 42,
+      "knockback": 0.35,
+      "color": "#ff9c6e",
+      "hitstop": 0.022
+    },
+    "levels": [
+      {},
+      {
+        "damage": 4
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 5,
+        "cooldown": -0.06
+      },
+      {
+        "pierce": 2,
+        "damage": 4
+      },
+      {
+        "count": 1,
+        "damage": 6
+      }
+    ],
+    "descTemplate": "{base.count}갈래 얇은 빛줄기를 부채꼴로 쏘아 앞의 무리를 꿰뚫습니다.",
+    "desc": "3갈래 얇은 빛줄기를 부채꼴로 쏘아 앞의 무리를 꿰뚫습니다."
+  },
+  "diancang_markSnipe": {
+    "id": "diancang_markSnipe",
+    "kind": "weapon",
+    "owner": "diancang",
+    "sect": "diancang",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "일점천공",
+    "icon": "diancang_markSnipe",
+    "behavior": "strike",
+    "maxLevel": 6,
+    "base": {
+      "damage": 46,
+      "cooldown": 2.1,
+      "count": 1,
+      "radius": 1.55,
+      "knockback": 0.4,
+      "bossDamageMult": 1.45,
+      "color": "#ff7b3d",
+      "hitstop": 0.044
+    },
+    "levels": [
+      {},
+      {
+        "damage": 8
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 9,
+        "cooldown": -0.15
+      },
+      {
+        "radius": 0.22,
+        "damage": 8
+      },
+      {
+        "damage": 12,
+        "bossDamageMult": 0.15
+      }
+    ],
+    "descTemplate": "가장 강한 적의 급소 위로 빛창을 떨어뜨려 정예·마두 추가 피해 {base.bossDamageMult:bonusPct}를 줍니다.",
+    "desc": "가장 강한 적의 급소 위로 빛창을 떨어뜨려 정예·마두 추가 피해 +45%를 줍니다."
+  },
+  "diancang_mirrorWard": {
+    "id": "diancang_mirrorWard",
+    "kind": "weapon",
+    "owner": "diancang",
+    "sect": "diancang",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "수면경",
+    "icon": "diancang_mirrorWard",
+    "behavior": "nova",
+    "maxLevel": 6,
+    "base": {
+      "damage": 22,
+      "cooldown": 4.5,
+      "radius": 3.6,
+      "knockback": 1.35,
+      "color": "#ffb58a",
+      "hitstop": 0.028
+    },
+    "onHit": [
+      {
+        "status": "vuln",
+        "duration": 2,
+        "value": 0.14
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 4
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 5,
+        "cooldown": -0.3
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 8,
+        "cooldown": -0.3
+      }
+    ],
+    "descTemplate": "호수 물결 파동({base.radius:m})으로 근접한 적을 밀쳐 거리를 벌리고 약화시킵니다.",
+    "desc": "호수 물결 파동(3.6m)으로 근접한 적을 밀쳐 거리를 벌리고 약화시킵니다."
+  },
+  "kongtong_quakeStomp": {
+    "id": "kongtong_quakeStomp",
+    "kind": "weapon",
+    "owner": "kongtong",
+    "sect": "kongtong",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "붕산답보",
+    "icon": "kongtong_quakeStomp",
+    "behavior": "nova",
+    "maxLevel": 6,
+    "base": {
+      "damage": 34,
+      "cooldown": 3.4,
+      "radius": 3.5,
+      "knockback": 1.3,
+      "color": "#e65555",
+      "hitstop": 0.042
+    },
+    "levels": [
+      {},
+      {
+        "damage": 7
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 8,
+        "cooldown": -0.22
+      },
+      {
+        "radius": 0.35
+      },
+      {
+        "damage": 11,
+        "cooldown": -0.22
+      }
+    ],
+    "descTemplate": "땅을 강하게 굴러 사방 반경 {base.radius:m}에 황토 충격파를 퍼뜨립니다.",
+    "desc": "땅을 강하게 굴러 사방 반경 3.5m에 황토 충격파를 퍼뜨립니다."
+  },
+  "kongtong_ironUpper": {
+    "id": "kongtong_ironUpper",
+    "kind": "weapon",
+    "owner": "kongtong",
+    "sect": "kongtong",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "철권파갑",
+    "icon": "kongtong_ironUpper",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 36,
+      "cooldown": 1.35,
+      "length": 6,
+      "width": 1.25,
+      "count": 1,
+      "knockback": 1.2,
+      "bossDamageMult": 1.35,
+      "color": "#ff5e5e",
+      "hitstop": 0.048
+    },
+    "onHit": [
+      {
+        "status": "vuln",
+        "duration": 2,
+        "value": 0.14
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 6
+      },
+      {
+        "length": 0.9,
+        "width": 0.18
+      },
+      {
+        "damage": 7,
+        "cooldown": -0.09
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 10
+      }
+    ],
+    "descTemplate": "정면 강적을 향해 묵직한 직선 권압({base.length:m})을 꽂아 방어를 약화시킵니다.",
+    "desc": "정면 강적을 향해 묵직한 직선 권압(6m)을 꽂아 방어를 약화시킵니다."
+  },
+  "kongtong_gritShell": {
+    "id": "kongtong_gritShell",
+    "kind": "weapon",
+    "owner": "kongtong",
+    "sect": "kongtong",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "강골호신",
+    "icon": "kongtong_gritShell",
+    "behavior": "aura",
+    "maxLevel": 6,
+    "base": {
+      "damage": 9,
+      "cooldown": 0.55,
+      "radius": 2.1,
+      "knockback": 0.75,
+      "color": "#d94848",
+      "hitstop": 0.022
+    },
+    "levels": [
+      {},
+      {
+        "damage": 2
+      },
+      {
+        "radius": 0.22
+      },
+      {
+        "damage": 2.5,
+        "cooldown": -0.04
+      },
+      {
+        "radius": 0.22
+      },
+      {
+        "damage": 3.5
+      }
+    ],
+    "descTemplate": "거친 강기가 반경 {base.radius:m}을 감싸 버티며 근접한 적을 밀어냅니다.",
+    "desc": "거친 강기가 반경 2.1m을 감싸 버티며 근접한 적을 밀어냅니다."
+  },
+  "kunlun_frostWave": {
+    "id": "kunlun_frostWave",
+    "kind": "weapon",
+    "owner": "kunlun",
+    "sect": "kunlun",
+    "sectSkillTier": "sectArt",
+    "role": "utility",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "range"
+    ],
+    "crossDraftable": true,
+    "name": "설풍참",
+    "icon": "kunlun_frostWave",
+    "behavior": "fan",
+    "maxLevel": 6,
+    "base": {
+      "damage": 25,
+      "cooldown": 1.3,
+      "arc": 125,
+      "range": 3.6,
+      "knockback": 0.65,
+      "color": "#8ae0ff",
+      "hitstop": 0.026
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.6,
+        "value": 0.28
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 4
+      },
+      {
+        "range": 0.35,
+        "arc": 15
+      },
+      {
+        "damage": 5,
+        "cooldown": -0.08
+      },
+      {
+        "range": 0.35
+      },
+      {
+        "damage": 7,
+        "arc": 15
+      }
+    ],
+    "descTemplate": "차가운 설풍({base.range:m})을 부채꼴로 날려 적의 이동을 {onHit.0.duration:sec} 늦춥니다.",
+    "desc": "차가운 설풍(3.6m)을 부채꼴로 날려 적의 이동을 1.6초 늦춥니다."
+  },
+  "kunlun_iceSpear": {
+    "id": "kunlun_iceSpear",
+    "kind": "weapon",
+    "owner": "kunlun",
+    "sect": "kunlun",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage"
+    ],
+    "crossDraftable": true,
+    "name": "빙룡창",
+    "icon": "kunlun_iceSpear",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 33,
+      "cooldown": 1.65,
+      "length": 9,
+      "width": 0.9,
+      "count": 1,
+      "knockback": 0.5,
+      "bossDamageMult": 1.35,
+      "color": "#63d2ff",
+      "hitstop": 0.036
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.3,
+        "value": 0.25,
+        "triggerStacks": 4,
+        "triggerStatus": "freeze",
+        "triggerDuration": 0.65
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "length": 1.2
+      },
+      {
+        "damage": 6,
+        "cooldown": -0.1
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 9
+      }
+    ],
+    "descTemplate": "얼음 창({base.length:m})으로 강적을 꿰뚫고 냉기를 쌓아 잠시 얼어붙게 합니다.",
+    "desc": "얼음 창(9m)으로 강적을 꿰뚫고 냉기를 쌓아 잠시 얼어붙게 합니다."
+  },
+  "kunlun_snowOrbit": {
+    "id": "kunlun_snowOrbit",
+    "kind": "weapon",
+    "owner": "kunlun",
+    "sect": "kunlun",
+    "sectSkillTier": "sectArt",
+    "role": "attack",
+    "ownSectBonus": 0.5,
+    "affinityStats": [
+      "damage",
+      "radius"
+    ],
+    "crossDraftable": true,
+    "name": "만년설륜",
+    "icon": "kunlun_snowOrbit",
+    "behavior": "orbit",
+    "maxLevel": 6,
+    "base": {
+      "damage": 15,
+      "cooldown": 0.22,
+      "count": 3,
+      "radius": 2.1,
+      "speed": 4.1,
+      "knockback": 0.6,
+      "color": "#a8ebff",
+      "hitstop": 0.02
+    },
+    "levels": [
+      {},
+      {
+        "damage": 2.5
+      },
+      {
+        "count": 1
+      },
+      {
+        "radius": 0.18,
+        "damage": 2.5
+      },
+      {
+        "count": 1,
+        "speed": 0.35
+      },
+      {
+        "damage": 3.5,
+        "radius": 0.18
+      }
+    ],
+    "descTemplate": "서리 결정 {base.count}개가 반경 {base.radius:m}을 빠르게 돌며 근접한 적을 베어 냅니다.",
+    "desc": "서리 결정 3개가 반경 2.1m을 빠르게 돌며 근접한 적을 베어 냅니다."
+  },
+  "moonChakram": {
+    "id": "moonChakram",
+    "kind": "weapon",
+    "sect": null,
+    "role": "attack",
+    "name": "월륜표",
+    "icon": "moonChakram",
+    "behavior": "boomerang",
+    "maxLevel": 6,
+    "base": {
+      "damage": 21,
+      "cooldown": 0.95,
+      "count": 1,
+      "range": 5.2,
+      "speed": 13,
+      "knockback": 0.45,
+      "color": "#dce8ff",
+      "hitstop": 0.024
+    },
+    "levels": [
+      {},
+      {
+        "damage": 5
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 6,
+        "range": 0.7
+      },
+      {
+        "cooldown": -0.08,
+        "damage": 5
+      },
+      {
+        "count": 1,
+        "damage": 7
+      }
+    ],
+    "evolve": {
+      "needs": "swiftBlade",
+      "into": "eclipseRing"
+    },
+    "evolvePartnerName": "쾌검결",
+    "evolveIntoName": "일월쌍륜",
+    "evolveDisplay": "오의 짝: 쾌검결 → 일월쌍륜",
+    "descTemplate": "초승달 원반 {base.count}개가 사거리 {base.range:m}까지 날아갔다가 돌아오며 두 번 베어 냅니다.",
+    "desc": "초승달 원반 1개가 사거리 5.2m까지 날아갔다가 돌아오며 두 번 베어 냅니다."
+  },
+  "eclipseRing": {
+    "id": "eclipseRing",
+    "kind": "evolution",
+    "sect": null,
+    "role": "attack",
+    "fromWeapon": "moonChakram",
+    "fromPassive": "swiftBlade",
+    "name": "일월쌍륜",
+    "icon": "eclipseRing",
+    "behavior": "boomerang",
+    "maxLevel": 1,
+    "base": {
+      "damage": 48,
+      "cooldown": 0.72,
+      "count": 4,
+      "range": 6.8,
+      "speed": 15.5,
+      "knockback": 0.6,
+      "bossDamageMult": 1.25,
+      "color": "#ffe699",
+      "hitstop": 0.03
+    },
+    "descTemplate": "해와 달을 본뜬 쌍륜 {base.count}개가 {base.range:m}를 오가며 전장을 가릅니다.",
+    "desc": "해와 달을 본뜬 쌍륜 4개가 6.8m를 오가며 전장을 가릅니다."
+  },
+  "caltropTrap": {
+    "id": "caltropTrap",
+    "kind": "weapon",
+    "sect": null,
+    "role": "attack",
+    "name": "철질려",
+    "icon": "caltropTrap",
+    "behavior": "summon",
+    "maxLevel": 6,
+    "base": {
+      "damage": 12,
+      "cooldown": 2.3,
+      "radius": 1.9,
+      "duration": 7,
+      "maxActive": 3,
+      "tickInterval": 0.55,
+      "knockback": 0.3,
+      "color": "#b5c2d1",
+      "hitstop": 0.018
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.2,
+        "value": 0.24
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 3
+      },
+      {
+        "maxActive": 1,
+        "radius": 0.2
+      },
+      {
+        "damage": 4,
+        "cooldown": -0.18
+      },
+      {
+        "duration": 1.5,
+        "radius": 0.2
+      },
+      {
+        "maxActive": 1,
+        "damage": 5
+      }
+    ],
+    "evolve": {
+      "needs": "longevity",
+      "into": "ironMineField"
+    },
+    "evolvePartnerName": "장생결",
+    "evolveIntoName": "천라함정진",
+    "evolveDisplay": "오의 짝: 장생결 → 천라함정진",
+    "descTemplate": "발밑에 쇠가시 함정({base.radius:m})을 {base.duration:sec} 깔아 밟은 적에게 피해와 둔화를 줍니다.",
+    "desc": "발밑에 쇠가시 함정(1.9m)을 7초 깔아 밟은 적에게 피해와 둔화를 줍니다."
+  },
+  "ironMineField": {
+    "id": "ironMineField",
+    "kind": "evolution",
+    "sect": null,
+    "role": "attack",
+    "fromWeapon": "caltropTrap",
+    "fromPassive": "longevity",
+    "name": "천라함정진",
+    "icon": "ironMineField",
+    "behavior": "summon",
+    "maxLevel": 1,
+    "base": {
+      "damage": 30,
+      "cooldown": 1.65,
+      "radius": 2.6,
+      "duration": 9.5,
+      "maxActive": 5,
+      "tickInterval": 0.45,
+      "knockback": 0.45,
+      "color": "#ffd080",
+      "hitstop": 0.024
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.6,
+        "value": 0.3
+      }
+    ],
+    "descTemplate": "최대 {base.maxActive}곳에 쇠가시 진({base.radius:m})을 깔아 몰려드는 무리를 붙잡고 갉아먹습니다.",
+    "desc": "최대 5곳에 쇠가시 진(2.6m)을 깔아 몰려드는 무리를 붙잡고 갉아먹습니다."
+  },
+  "spiritWisp": {
+    "id": "spiritWisp",
+    "kind": "weapon",
+    "sect": null,
+    "role": "attack",
+    "name": "기령등",
+    "icon": "spiritWisp",
+    "behavior": "bounce",
+    "maxLevel": 6,
+    "base": {
+      "damage": 24,
+      "cooldown": 0.92,
+      "count": 2,
+      "bounces": 4,
+      "bounceDecay": 0.9,
+      "speed": 11.5,
+      "radius": 0.28,
+      "knockback": 0.25,
+      "color": "#7de8ff",
+      "hitstop": 0.02
+    },
+    "levels": [
+      {},
+      {
+        "damage": 4
+      },
+      {
+        "count": 1
+      },
+      {
+        "bounces": 1,
+        "damage": 4
+      },
+      {
+        "cooldown": -0.07,
+        "damage": 5
+      },
+      {
+        "count": 1,
+        "bounces": 1
+      }
+    ],
+    "evolve": {
+      "needs": "meditation",
+      "into": "nineLampSpirit"
+    },
+    "evolvePartnerName": "정심결",
+    "evolveIntoName": "구혼기령",
+    "evolveDisplay": "오의 짝: 정심결 → 구혼기령",
+    "descTemplate": "푸른 기령 {base.count}불꽃이 가까운 적을 찾아 최대 {base.bounces}번 연쇄 타격합니다.",
+    "desc": "푸른 기령 2불꽃이 가까운 적을 찾아 최대 4번 연쇄 타격합니다."
+  },
+  "nineLampSpirit": {
+    "id": "nineLampSpirit",
+    "kind": "evolution",
+    "sect": null,
+    "role": "attack",
+    "fromWeapon": "spiritWisp",
+    "fromPassive": "meditation",
+    "name": "구혼기령",
+    "icon": "nineLampSpirit",
+    "behavior": "bounce",
+    "maxLevel": 1,
+    "base": {
+      "damage": 52,
+      "cooldown": 0.72,
+      "count": 5,
+      "bounces": 6,
+      "bounceDecay": 0.93,
+      "speed": 14,
+      "radius": 0.32,
+      "knockback": 0.3,
+      "color": "#a8f5ff",
+      "hitstop": 0.025
+    },
+    "descTemplate": "아홉 기령의 빛이 {base.count}갈래로 흩어져 최대 {base.bounces}번 적을 쫓아가 불태웁니다.",
+    "desc": "아홉 기령의 빛이 5갈래로 흩어져 최대 6번 적을 쫓아가 불태웁니다."
+  },
+  "earthCleave": {
+    "id": "earthCleave",
+    "kind": "weapon",
+    "sect": null,
+    "role": "attack",
+    "name": "지열검기",
+    "icon": "earthCleave",
+    "behavior": "line",
+    "maxLevel": 6,
+    "base": {
+      "damage": 30,
+      "cooldown": 1.4,
+      "length": 7.4,
+      "width": 1.25,
+      "count": 1,
+      "knockback": 1,
+      "bossDamageMult": 1.25,
+      "color": "#e6a85c",
+      "hitstop": 0.04
+    },
+    "levels": [
+      {},
+      {
+        "damage": 7
+      },
+      {
+        "length": 1.1,
+        "width": 0.18
+      },
+      {
+        "damage": 8,
+        "cooldown": -0.1
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 11,
+        "length": 1.2
+      }
+    ],
+    "evolve": {
+      "needs": "heavyBlade",
+      "into": "canyonRift"
+    },
+    "evolvePartnerName": "중검술",
+    "evolveIntoName": "대지분열참",
+    "evolveDisplay": "오의 짝: 중검술 → 대지분열참",
+    "descTemplate": "땅을 갈라 {base.length:m} 길이의 균열을 일으켜 일직선 적에게 묵직한 피해를 줍니다.",
+    "desc": "땅을 갈라 7.4m 길이의 균열을 일으켜 일직선 적에게 묵직한 피해를 줍니다."
+  },
+  "canyonRift": {
+    "id": "canyonRift",
+    "kind": "evolution",
+    "sect": null,
+    "role": "attack",
+    "fromWeapon": "earthCleave",
+    "fromPassive": "heavyBlade",
+    "name": "대지분열참",
+    "icon": "canyonRift",
+    "behavior": "line",
+    "maxLevel": 1,
+    "base": {
+      "damage": 70,
+      "cooldown": 1.05,
+      "length": 11,
+      "width": 1.85,
+      "count": 2,
+      "knockback": 1.35,
+      "bossDamageMult": 1.4,
+      "color": "#ffae42",
+      "hitstop": 0.05
+    },
+    "descTemplate": "대지를 가르는 {base.count}줄기 거대 균열({base.length:m})로 전방의 모든 적을 쓸어 버립니다.",
+    "desc": "대지를 가르는 2줄기 거대 균열(11m)로 전방의 모든 적을 쓸어 버립니다."
+  },
+  "vortexFan": {
+    "id": "vortexFan",
+    "kind": "weapon",
+    "sect": null,
+    "role": "utility",
+    "name": "선풍선",
+    "icon": "vortexFan",
+    "behavior": "zone",
+    "maxLevel": 6,
+    "base": {
+      "damage": 6.8,
+      "cooldown": 2.35,
+      "count": 1,
+      "radius": 2.3,
+      "duration": 2.6,
+      "tickInterval": 0.4,
+      "pullForce": 1.65,
+      "knockback": 0.1,
+      "color": "#70e8d0",
+      "hitstop": 0.018
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.2,
+        "value": 0.24
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 2
+      },
+      {
+        "radius": 0.25,
+        "duration": 0.35
+      },
+      {
+        "damage": 2.5,
+        "cooldown": -0.15
+      },
+      {
+        "count": 1
+      },
+      {
+        "damage": 3.5,
+        "radius": 0.28
+      }
+    ],
+    "evolve": {
+      "needs": "absorb",
+      "into": "typhoonVortex"
+    },
+    "evolvePartnerName": "흡성결",
+    "evolveIntoName": "대선풍진",
+    "evolveDisplay": "오의 짝: 흡성결 → 대선풍진",
+    "descTemplate": "부채 바람 회오리({base.radius:m})가 {base.duration:sec} 동안 적을 한가운데로 끌어 모읍니다.",
+    "desc": "부채 바람 회오리(2.3m)가 2.6초 동안 적을 한가운데로 끌어 모읍니다."
+  },
+  "typhoonVortex": {
+    "id": "typhoonVortex",
+    "kind": "evolution",
+    "sect": null,
+    "role": "utility",
+    "fromWeapon": "vortexFan",
+    "fromPassive": "absorb",
+    "name": "대선풍진",
+    "icon": "typhoonVortex",
+    "behavior": "zone",
+    "maxLevel": 1,
+    "base": {
+      "damage": 17,
+      "cooldown": 1.75,
+      "count": 2,
+      "radius": 3.1,
+      "duration": 3.2,
+      "tickInterval": 0.34,
+      "pullForce": 2.1,
+      "knockback": 0.15,
+      "color": "#99ffe8",
+      "hitstop": 0.024
+    },
+    "onHit": [
+      {
+        "status": "slow",
+        "duration": 1.6,
+        "value": 0.3
+      }
+    ],
+    "descTemplate": "거대한 회오리 {base.count}곳({base.radius:m})이 적을 중심에 가두고 거세게 갈아 냅니다.",
+    "desc": "거대한 회오리 2곳(3.1m)이 적을 중심에 가두고 거세게 갈아 냅니다."
+  },
+  "counterMirror": {
+    "id": "counterMirror",
+    "kind": "weapon",
+    "sect": null,
+    "role": "utility",
+    "name": "반격호경",
+    "icon": "counterMirror",
+    "behavior": "nova",
+    "maxLevel": 6,
+    "base": {
+      "damage": 46,
+      "cooldown": 3.6,
+      "radius": 3.5,
+      "knockback": 1.35,
+      "color": "#ffe8a8",
+      "hitstop": 0.032
+    },
+    "onHit": [
+      {
+        "status": "vuln",
+        "duration": 2.2,
+        "value": 0.16
+      }
+    ],
+    "levels": [
+      {},
+      {
+        "damage": 6
+      },
+      {
+        "radius": 0.32
+      },
+      {
+        "damage": 7,
+        "cooldown": -0.28
+      },
+      {
+        "radius": 0.32
+      },
+      {
+        "damage": 10,
+        "cooldown": -0.28
+      }
+    ],
+    "evolve": {
+      "needs": "ironShirt",
+      "into": "heavenlyMirror"
+    },
+    "evolvePartnerName": "철포삼",
+    "evolveIntoName": "파사신경",
+    "evolveDisplay": "오의 짝: 철포삼 → 파사신경",
+    "descTemplate": "맑은 방패 고리({base.radius:m})가 터져 다가온 적을 밀쳐 내고 받는 피해를 {onHit.0.value:pct} 늘립니다.",
+    "desc": "맑은 방패 고리(3.5m)가 터져 다가온 적을 밀쳐 내고 받는 피해를 16% 늘립니다."
+  },
+  "heavenlyMirror": {
+    "id": "heavenlyMirror",
+    "kind": "evolution",
+    "sect": null,
+    "role": "utility",
+    "fromWeapon": "counterMirror",
+    "fromPassive": "ironShirt",
+    "name": "파사신경",
+    "icon": "heavenlyMirror",
+    "behavior": "nova",
+    "maxLevel": 1,
+    "base": {
+      "damage": 115,
+      "cooldown": 3.2,
+      "radius": 4.6,
+      "knockback": 1.65,
+      "color": "#fff3b8",
+      "hitstop": 0.042
+    },
+    "onHit": [
+      {
+        "status": "vuln",
+        "duration": 2.8,
+        "value": 0.25
+      }
+    ],
+    "descTemplate": "팔각 신광 고리({base.radius:m})가 사방의 적을 밀어내고 받는 피해를 {onHit.0.value:pct} 늘립니다.",
+    "desc": "팔각 신광 고리(4.6m)가 사방의 적을 밀어내고 받는 피해를 25% 늘립니다."
   }
 }

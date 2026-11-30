@@ -6,30 +6,84 @@
   "maxItems": 60,
   "items": {
     "type": "object",
-    "required": ["id", "category", "name", "desc", "condition", "reward"],
+    "required": [
+      "id",
+      "category",
+      "name",
+      "desc",
+      "condition",
+      "reward"
+    ],
     "properties": {
-      "id": { "type": "string", "minLength": 1 },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
       "category": {
         "type": "string",
-        "enum": ["survival", "combat", "stage", "sect", "build", "event", "meta", "challenge"]
+        "enum": [
+          "survival",
+          "combat",
+          "stage",
+          "sect",
+          "build",
+          "event",
+          "meta",
+          "challenge"
+        ]
       },
-      "name": { "type": "string", "minLength": 1 },
-      "desc": { "type": "string", "minLength": 1 },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "desc": {
+        "type": "string",
+        "minLength": 1
+      },
       "condition": {
         "type": "object",
-        "required": ["type"],
+        "required": [
+          "type"
+        ],
         "properties": {
-          "type": { "type": "string", "minLength": 1 }
+          "type": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       },
       "reward": {
         "type": "object",
-        "required": ["type"],
+        "required": [
+          "type"
+        ],
         "properties": {
-          "type": { "type": "string", "enum": ["gold", "unlockCharacter", "unlockSkill", "cosmetic"] },
-          "amount": { "type": "integer", "minimum": 1 },
-          "id": { "type": "string", "minLength": 1 }
+          "type": {
+            "type": "string",
+            "enum": [
+              "gold",
+              "unlockCharacter",
+              "unlockSkill",
+              "cosmetic"
+            ]
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "bonusRerolls": {
+            "type": "integer",
+            "minimum": 1
+          }
         }
+      },
+      "storyLine": {
+        "type": "string",
+        "minLength": 1
       }
     }
   }

@@ -204,18 +204,15 @@
     },
     {
       "id": "reroll",
-      "name": "비급 다시뽑기",
-      "desc": "판당 재추첨 +1회",
+      "name": "혜안",
+      "desc": "레벨업 카드 새로고침 횟수 +1회",
       "stat": "reroll",
-      "maxLevel": 4,
+      "maxLevel": 1,
       "perLevel": 1,
       "costs": [
-        200,
-        540,
-        1200,
-        2300
+        2400
       ],
-      "descTemplate": "판당 재추첨 {perLevel:signed}회"
+      "descTemplate": "레벨업 카드 새로고침 횟수 {perLevel:signed}회"
     },
     {
       "id": "banish",
@@ -546,12 +543,13 @@
     "archerLeadFactor": 0.45
   },
   "solo": {
-    "greed": 0.25,
-    "growth": 0.1,
-    "ultGaugeGain": 0.15,
-    "goldBonus": 0.25,
-    "xpBonus": 0.1,
-    "ultChargeBonus": 0.15
+    "greed": 0,
+    "growth": 0,
+    "ultGaugeGain": 0,
+    "purebloodOwnSectOnly": true,
+    "soloMaxWeaponLevel": 8,
+    "note": "독행은 수치 보너스가 없으며, 무공 카드에 본문 무공 5종만 등장하고 최고 성급이 8성까지 열린다.",
+    "soloLevel78BonusPerLevel": 0.05
   },
   "companion": {
     "skillScale": 0.6,
@@ -561,7 +559,17 @@
       "greed": 0.25,
       "growth": 0.1,
       "ultGaugeGain": 0.15
-    }
+    },
+    "mode": "companionPoolPlusJointStrike",
+    "guaranteedCardInPool": true,
+    "grantFreeLevel": 1,
+    "overlapBonusLevel": 1,
+    "sectSkillScale": 1,
+    "includeCompanionSectSkills": true,
+    "companionSkillMult": 1,
+    "foreignSlotCap": null,
+    "jointStrikeIntervalSec": 180,
+    "jointStrikeDurationSec": 6
   },
   "defeatReward": {
     "minBaseSilver": 110,
@@ -575,5 +583,351 @@
     "earlyLungeDist": 0.42,
     "archerLeadFactor": 0.45
   },
-  "build": "20261130-152557-82b513"
+  "rerollsPerRun": 1,
+  "rerollConfig": {
+    "baseRerollsPerRun": 1,
+    "freeMaxRerolls": 3,
+    "trainingUpgradeId": "reroll",
+    "achievementId": "ach_evolve_3_run"
+  },
+  "monetization": {
+    "enabled": false,
+    "premiumRerolls": 0,
+    "maxTotalRerolls": 3,
+    "policy": "paidIsShortcutNeverExclusive"
+  },
+  "sectSkillMix": {
+    "enabled": true,
+    "mode": "soloPurebloodOrCompanionMix",
+    "appliesTo": [
+      "startSkill",
+      "sectEvolution",
+      "sectArt",
+      "sectSkill",
+      "ultimate"
+    ],
+    "ownSectAffinityBonus": 0.5,
+    "ownSectAdditive": true,
+    "companionSectMult": 1,
+    "commonWeaponMult": 1,
+    "foreignStartWeaponNoCombo3": true,
+    "foreignStartWeaponNoCustomAnim": true,
+    "badgeTextKey": "ui.card.ownSectBadge"
+  },
+  "sectResonances": [
+    {
+      "id": "res_bell_yinyang",
+      "name": "금강음양진",
+      "skills": [
+        "goldenBell",
+        "yinYangField"
+      ],
+      "sects": [
+        "shaolin",
+        "wudang"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "shieldSlowBonus": 0.15,
+        "reflectDamageBonus": 0.12
+      },
+      "desc": "금종조 보호막이 켜진 동안 음양진 감속 효과 +15%, 반사 피해 +12%가 합산됩니다."
+    },
+    {
+      "id": "res_petal_frost",
+      "name": "설화빙결",
+      "skills": [
+        "fallingPetals",
+        "cloudDragonStep"
+      ],
+      "sects": [
+        "huashan",
+        "kunlun"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "freezeStacksAdd": 1,
+        "damageBonus": 0.12
+      },
+      "desc": "낙화 폭발이 운룡보 구역 적에게 빙결 중첩 +1과 추가 피해 +12%를 합산합니다."
+    },
+    {
+      "id": "res_begging_array",
+      "name": "취풍검진",
+      "skills": [
+        "begging",
+        "arrayEye"
+      ],
+      "sects": [
+        "gaibang",
+        "zhongnan"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "dumplingHealBonus": 0.15,
+        "insideDamageBonus": 0.1
+      },
+      "desc": "검진 안에서 만두 회복량 +15%, 진 안 공격 피해 +10%가 합산됩니다."
+    },
+    {
+      "id": "res_buddha_weakpoint",
+      "name": "불광파점",
+      "skills": [
+        "buddhaLight",
+        "weakpointSight"
+      ],
+      "sects": [
+        "emei",
+        "diancang"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "killStackAdd": 1,
+        "weakpointDamageBonus": 0.12
+      },
+      "desc": "약점 표식 적 처치 시 불광 중첩 +1, 약점 추가 피해 +12%가 합산됩니다."
+    },
+    {
+      "id": "res_blood_whirlwind",
+      "name": "혈풍선회",
+      "skills": [
+        "reverseBlood",
+        "whirlwind"
+      ],
+      "sects": [
+        "kongtong",
+        "qingcheng"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "pullDamageBonus": 0.12
+      },
+      "desc": "회오리에 끌려온 적에게 잃은 체력 비례 추가 피해 +12%가 합산됩니다."
+    }
+  ],
+  "damageFormula": {
+    "oneLine": "최종 피해 = 기본 피해(무공 레벨 포함) × (1 + 증가 합계) × 치명타 × 적 약화(상한 +50%)",
+    "mode": "additive",
+    "additiveBonusCap": 3,
+    "vulnBonusCap": 0.5,
+    "critMultMax": 2.5,
+    "cooldownReductionCap": 0.4,
+    "areaBonusCap": 0.6,
+    "durationBonusCap": 0.8,
+    "maxSingleHitBossHpRatio": 0.08,
+    "additiveSources": [
+      "수련장 공격 증가 (+%)",
+      "심법 피해 증가 (+%)",
+      "본문 무공 친화 (+50%)",
+      "독행·동행 보너스 (+%)",
+      "절기 공명 (+10~15%)",
+      "연계 마무리 (+40%)",
+      "경공 뒤 일격 (+50%)",
+      "운기 발경 (+80%) · 파천경 (+200%)",
+      "마두 빈틈 (+30%)",
+      "전장 강화·문파 특성 (+%)"
+    ],
+    "multiplicativeSources": [
+      "치명타 배수 (상한 2.5배)",
+      "적 약화 vuln 합계 (상한 +50%)"
+    ]
+  },
+  "qiChargeNames": {
+    "gather": "운기",
+    "burst1": "발경",
+    "burst2": "파천경",
+    "burst2Help": "하늘을 가르는 기운을 모아 터뜨리는 파천경",
+    "sectBurst2": {
+      "huashan": "매화 만개",
+      "shaolin": "금강 진천",
+      "gaibang": "취룡 포효",
+      "wudang": "태극 개벽",
+      "emei": "금정 서광",
+      "zhongnan": "전진 검뢰",
+      "qingcheng": "청풍 낙엽",
+      "diancang": "사일 관홍",
+      "kongtong": "칠상 붕천",
+      "kunlun": "설령 빙파"
+    }
+  },
+  "couponGuideline": {
+    "welcomeSilverMin": 350,
+    "welcomeSilverMax": 600,
+    "welcomeRerollTickets": 3,
+    "maxEventSilver": 1000,
+    "note": "환영 쿠폰 기준 은자 1~2판 분량(350~600냥)과 새로고침권 3장 이내로 제한해 수련 균형을 흔들지 않는다."
+  },
+  "skillPoolRules": {
+    "weaponSlots": 6,
+    "passiveSlots": 6,
+    "ownSectPriorityWeight": 1.4,
+    "ownedUpgradeCardRatioMin": 0.55,
+    "ownedUpgradeCardRatioMax": 0.65,
+    "minAttackWeaponsGuaranteed": 2,
+    "saturatedOfferKinds": [
+      "upgrade",
+      "branch",
+      "evolution",
+      "fallback"
+    ],
+    "solo": {
+      "ownSectOnly": true,
+      "includeCommonWeapons": false,
+      "includeForeignSectSkills": false,
+      "allowPassivesAndFallback": true,
+      "maxWeaponLevel": 8,
+      "level78BonusPerLevel": 0.05
+    },
+    "companion": {
+      "includeOwnSect": true,
+      "includeCompanionSect": true,
+      "includeOtherSects": false,
+      "includeCommonWeapons": true,
+      "foreignLimit": null,
+      "keepJointStrike": true
+    }
+  },
+  "intraSectResonances": [
+    {
+      "id": "intra_huashan",
+      "sect": "huashan",
+      "name": "낙화일섬",
+      "skills": [
+        "plumSword",
+        "huashan_piercePetal"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "bleedTargetDamageBonus": 0.12
+      },
+      "desc": "매화흔이 쌓인 적에게 일검분화 피해 +12%가 합산됩니다."
+    },
+    {
+      "id": "intra_shaolin",
+      "sect": "shaolin",
+      "name": "금강호법",
+      "skills": [
+        "goldenBell",
+        "shaolin_chantWave"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "shieldWaveDamageBonus": 0.15
+      },
+      "desc": "금종조 보호막 유지 중 대비주파 피해 +15%가 합산됩니다."
+    },
+    {
+      "id": "intra_gaibang",
+      "sect": "gaibang",
+      "name": "취화연염",
+      "skills": [
+        "drunkStaff",
+        "gaibang_fireGourd"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "burnOverlapDamageBonus": 0.12
+      },
+      "desc": "불 장판이 겹친 구역의 적에게 화염 피해 +12%가 합산됩니다."
+    },
+    {
+      "id": "intra_wudang",
+      "sect": "wudang",
+      "name": "태극합일",
+      "skills": [
+        "taijiSword",
+        "wudang_stillLotus"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "insideOrbitDamageBonus": 0.12
+      },
+      "desc": "무극연화 문양 안에서 태극검 궤도 피해 +12%가 합산됩니다."
+    },
+    {
+      "id": "intra_emei",
+      "sect": "emei",
+      "name": "청심불광",
+      "skills": [
+        "buddhaLight",
+        "emei_bellAura"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "shieldAuraDamageBonus": 0.12
+      },
+      "desc": "불광 보호막 보유 중 청심종음과 연화우 피해 +12%가 합산됩니다."
+    },
+    {
+      "id": "intra_zhongnan",
+      "sect": "zhongnan",
+      "name": "칠성합진",
+      "skills": [
+        "swordArray",
+        "zhongnan_starFall"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "insideStarFallDamageBonus": 0.15
+      },
+      "desc": "검진 안의 적에게 칠성낙검 피해 +15%가 합산됩니다."
+    },
+    {
+      "id": "intra_qingcheng",
+      "sect": "qingcheng",
+      "name": "회풍관통",
+      "skills": [
+        "whirlwind",
+        "qingcheng_galeNeedle"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "vortexPierceDamageBonus": 0.14
+      },
+      "desc": "회오리 안의 적에게 질풍일점 피해 +14%가 합산됩니다."
+    },
+    {
+      "id": "intra_diancang",
+      "sect": "diancang",
+      "name": "사일파점",
+      "skills": [
+        "weakpointSight",
+        "diancang_markSnipe"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "markedSnipeDamageBonus": 0.15
+      },
+      "desc": "간파 표식이 쌓인 적에게 일점천공 피해 +15%가 합산됩니다."
+    },
+    {
+      "id": "intra_kongtong",
+      "sect": "kongtong",
+      "name": "혈산붕괴",
+      "skills": [
+        "reverseBlood",
+        "kongtong_quakeStomp"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "lowHpQuakeDamageBonus": 0.15
+      },
+      "desc": "체력이 60% 이하일 때 붕산답보 피해 +15%가 합산됩니다."
+    },
+    {
+      "id": "intra_kunlun",
+      "sect": "kunlun",
+      "name": "설령관통",
+      "skills": [
+        "cloudDragonStep",
+        "kunlun_iceSpear"
+      ],
+      "bonusType": "additive",
+      "effects": {
+        "frostTrailSpearBonus": 0.14
+      },
+      "desc": "운룡보 궤적 위의 적에게 빙룡창 피해 +14%가 합산됩니다."
+    }
+  ],
+  "build": "20261130-161915-068843"
 }

@@ -1,69 +1,918 @@
 [
-  { "id": "ach_first_run", "category": "survival", "name": "첫 야경", "desc": "처음으로 산문 수호에 출전한다.", "condition": { "type": "totalRuns", "target": 1 }, "reward": { "type": "gold", "amount": 60 } },
-  { "id": "ach_survive_3m", "category": "survival", "name": "해시를 넘기다", "desc": "한 판에서 3분 이상 버틴다.", "condition": { "type": "surviveSec", "target": 180 }, "reward": { "type": "gold", "amount": 80 } },
-  { "id": "ach_survive_6m", "category": "survival", "name": "자시의 고비", "desc": "한 판에서 6분 이상 버틴다.", "condition": { "type": "surviveSec", "target": 360 }, "reward": { "type": "unlockSkill", "id": "lionRoar", "amount": 100 } },
-  { "id": "ach_survive_9m", "category": "survival", "name": "축시의 혈전", "desc": "한 판에서 9분 이상 버틴다.", "condition": { "type": "surviveSec", "target": 540 }, "reward": { "type": "gold", "amount": 140 } },
-  { "id": "ach_first_clear", "category": "survival", "name": "동이 튼 밤", "desc": "어느 장이든 처음으로 마두를 쓰러뜨리고 승리한다.", "condition": { "type": "totalClears", "target": 1 }, "reward": { "type": "gold", "amount": 220 } },
-  { "id": "ach_clears_10", "category": "survival", "name": "강호의 버팀목", "desc": "누적 10회 수호에 성공한다.", "condition": { "type": "totalClears", "target": 10 }, "reward": { "type": "gold", "amount": 450 } },
-  { "id": "ach_no_revive_clear", "category": "survival", "name": "무상 승리", "desc": "기사회생을 한 번도 쓰지 않고 판을 끝낸다.", "condition": { "type": "clearNoRevive", "target": 1 }, "reward": { "type": "gold", "amount": 240 } },
-
-  { "id": "ach_kills_run_500", "category": "combat", "name": "백인적", "desc": "한 판에서 적 500마리를 쓰러뜨린다.", "condition": { "type": "runKills", "target": 500 }, "reward": { "type": "unlockSkill", "id": "poisonMist", "amount": 100 } },
-  { "id": "ach_kills_run_2000", "category": "combat", "name": "천인참", "desc": "한 판에서 적 2,000마리를 쓰러뜨린다.", "condition": { "type": "runKills", "target": 2000 }, "reward": { "type": "gold", "amount": 220 } },
-  { "id": "ach_kills_run_5000", "category": "combat", "name": "만마 일소", "desc": "한 판에서 적 5,000마리를 쓰러뜨린다.", "condition": { "type": "runKills", "target": 5000 }, "reward": { "type": "gold", "amount": 380 } },
-  { "id": "ach_kills_total_10000", "category": "combat", "name": "혈천 토벌대", "desc": "누적 적 10,000마리를 처치한다.", "condition": { "type": "totalKills", "target": 10000 }, "reward": { "type": "gold", "amount": 260 } },
-  { "id": "ach_kills_total_50000", "category": "combat", "name": "마교의 악몽", "desc": "누적 적 50,000마리를 처치한다.", "condition": { "type": "totalKills", "target": 50000 }, "reward": { "type": "gold", "amount": 550 } },
-  { "id": "ach_kills_total_150000", "category": "combat", "name": "천하 무쌍", "desc": "누적 적 150,000마리를 처치한다.", "condition": { "type": "totalKills", "target": 150000 }, "reward": { "type": "gold", "amount": 1000 } },
-  { "id": "ach_mass_kill", "category": "combat", "name": "일격 이십참", "desc": "눈 깜짝할 사이에 적 20마리 이상을 한꺼번에 쓰러뜨린다.", "condition": { "type": "massKill", "target": 20 }, "reward": { "type": "gold", "amount": 150 } },
-  { "id": "ach_boss_fast", "category": "combat", "name": "속전속결", "desc": "마두가 나타난 뒤 60초 안에 처치한다.", "condition": { "type": "bossKillUnderSec", "target": 60 }, "reward": { "type": "gold", "amount": 260 } },
-
-  { "id": "ach_clear_ch01", "category": "stage", "name": "매화림의 새벽", "desc": "1장 화산 매화림을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch01" }, "reward": { "type": "unlockCharacter", "id": "wudang", "amount": 150 } },
-  { "id": "ach_clear_ch02", "category": "stage", "name": "낙양의 소문", "desc": "2장 낙양 밤 저잣거리를 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch02" }, "reward": { "type": "unlockCharacter", "id": "emei", "amount": 180 } },
-  { "id": "ach_clear_ch03", "category": "stage", "name": "장경각 수호", "desc": "3장 숭산 소림 산문을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch03" }, "reward": { "type": "unlockCharacter", "id": "zhongnan", "amount": 200 } },
-  { "id": "ach_clear_ch04", "category": "stage", "name": "해검지의 진실", "desc": "4장 무당 해검지를 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch04" }, "reward": { "type": "unlockCharacter", "id": "qingcheng", "amount": 220 } },
-  { "id": "ach_clear_ch05", "category": "stage", "name": "금정의 독안개", "desc": "5장 아미 금정을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch05" }, "reward": { "type": "unlockCharacter", "id": "diancang", "amount": 250 } },
-  { "id": "ach_clear_ch06", "category": "stage", "name": "옛 능의 진혼", "desc": "6장 종남 옛 능 숲을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch06" }, "reward": { "type": "unlockCharacter", "id": "kongtong", "amount": 280 } },
-  { "id": "ach_clear_ch07", "category": "stage", "name": "대숲의 배신자", "desc": "7장 청성 대숲을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch07" }, "reward": { "type": "unlockCharacter", "id": "kunlun", "amount": 320 } },
-  { "id": "ach_clear_ch08", "category": "stage", "name": "호숫가의 화살비", "desc": "8장 점창 창산 호숫가를 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch08" }, "reward": { "type": "gold", "amount": 360 } },
-  { "id": "ach_clear_ch09", "category": "stage", "name": "무너지는 협곡", "desc": "9장 공동 황토 협곡을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch09" }, "reward": { "type": "gold", "amount": 400 } },
-  { "id": "ach_clear_ch10", "category": "stage", "name": "열 제자의 집결", "desc": "10장 곤륜 설산을 지켜 낸다.", "condition": { "type": "clearStage", "stage": "ch10" }, "reward": { "type": "gold", "amount": 500 } },
-  { "id": "ach_clear_ch11", "category": "stage", "name": "혈월 봉인 완성", "desc": "11장 혈월 봉인지에서 혈천교주를 쓰러뜨린다.", "condition": { "type": "clearStage", "stage": "ch11" }, "reward": { "type": "gold", "amount": 1000 } },
-  { "id": "ach_clear_master_any", "category": "stage", "name": "고수의 밤", "desc": "고수 난이도로 어느 장이든 승리한다.", "condition": { "type": "clearDifficulty", "difficulty": "master" }, "reward": { "type": "gold", "amount": 320 } },
-  { "id": "ach_clear_lethal_any", "category": "stage", "name": "생사결 돌파", "desc": "생사 난이도로 어느 장이든 승리한다.", "condition": { "type": "clearDifficulty", "difficulty": "lethal" }, "reward": { "type": "gold", "amount": 600 } },
-  { "id": "ach_clear_lethal_ch11", "category": "stage", "name": "절대 봉인자", "desc": "11장 혈월 봉인지를 생사 난이도로 승리한다.", "condition": { "type": "clearStageDifficulty", "stage": "ch11", "difficulty": "lethal" }, "reward": { "type": "gold", "amount": 1500 } },
-
-  { "id": "ach_sect_huashan", "category": "sect", "name": "화산의 매화", "desc": "화산파 서하로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "huashan" }, "reward": { "type": "gold", "amount": 160 } },
-  { "id": "ach_sect_shaolin", "category": "sect", "name": "소림의 금종", "desc": "소림사 혜강으로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "shaolin" }, "reward": { "type": "gold", "amount": 160 } },
-  { "id": "ach_sect_gaibang", "category": "sect", "name": "개방의 의기", "desc": "개방 막동으로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "gaibang" }, "reward": { "type": "gold", "amount": 160 } },
-  { "id": "ach_sect_wudang", "category": "sect", "name": "무당의 태극", "desc": "무당파 청허로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "wudang" }, "reward": { "type": "gold", "amount": 180 } },
-  { "id": "ach_sect_emei", "category": "sect", "name": "아미의 불광", "desc": "아미파 연화로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "emei" }, "reward": { "type": "gold", "amount": 180 } },
-  { "id": "ach_sect_zhongnan", "category": "sect", "name": "종남의 검진", "desc": "종남파 윤도로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "zhongnan" }, "reward": { "type": "gold", "amount": 180 } },
-  { "id": "ach_sect_qingcheng", "category": "sect", "name": "청성의 청풍", "desc": "청성파 소율로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "qingcheng" }, "reward": { "type": "gold", "amount": 200 } },
-  { "id": "ach_sect_diancang", "category": "sect", "name": "점창의 사일", "desc": "점창파 위진으로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "diancang" }, "reward": { "type": "gold", "amount": 200 } },
-  { "id": "ach_sect_kongtong", "category": "sect", "name": "공동의 철권", "desc": "공동파 철우로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "kongtong" }, "reward": { "type": "gold", "amount": 200 } },
-  { "id": "ach_sect_kunlun", "category": "sect", "name": "곤륜의 운룡", "desc": "곤륜파 설아로 한 판을 끝까지 지켜 낸다.", "condition": { "type": "clearChar", "char": "kunlun" }, "reward": { "type": "gold", "amount": 220 } },
-  { "id": "ach_sect_all10", "category": "sect", "name": "구파일방 집결", "desc": "열 문파 제자 전원으로 각각 1회 이상 승리한다.", "condition": { "type": "uniqueCharClears", "target": 10 }, "reward": { "type": "gold", "amount": 1200 } },
-
-  { "id": "ach_evolve_first", "category": "build", "name": "첫 오의 각성", "desc": "무공 6성과 짝 심법을 모아 처음으로 오의를 각성한다.", "condition": { "type": "totalEvolutions", "target": 1 }, "reward": { "type": "unlockSkill", "id": "afterimage", "amount": 120 } },
-  { "id": "ach_evolve_3_run", "category": "build", "name": "삼대 오의", "desc": "한 판 안에서 오의를 3개 이상 각성한다.", "condition": { "type": "runEvolutions", "target": 3 }, "reward": { "type": "gold", "amount": 250 } },
-  { "id": "ach_evolve_5_run", "category": "build", "name": "절정 무학", "desc": "한 판 안에서 오의를 5개 이상 각성한다.", "condition": { "type": "runEvolutions", "target": 5 }, "reward": { "type": "gold", "amount": 450 } },
-  { "id": "ach_evolve_all22", "category": "build", "name": "천하 무공 통달", "desc": "오의 22종을 모두 각성해 도감을 완성한다.", "condition": { "type": "uniqueEvolutions", "target": 22 }, "reward": { "type": "gold", "amount": 1000 } },
-  { "id": "ach_level_30", "category": "build", "name": "기해 충만", "desc": "한 판에서 레벨 30에 도달한다.", "condition": { "type": "runLevel", "target": 30 }, "reward": { "type": "gold", "amount": 120 } },
-  { "id": "ach_level_50", "category": "build", "name": "화경 입문", "desc": "한 판에서 레벨 50에 도달한다.", "condition": { "type": "runLevel", "target": 50 }, "reward": { "type": "gold", "amount": 320 } },
-  { "id": "ach_full_slots", "category": "build", "name": "육합 무장", "desc": "한 판에서 무공 6칸과 심법 6칸을 모두 채운다.", "condition": { "type": "fullSlots", "target": 12 }, "reward": { "type": "gold", "amount": 160 } },
-
-  { "id": "ach_event_beacon", "category": "event", "name": "꺼지지 않는 불꽃", "desc": "봉화대 지키기 사건을 성공한다.", "condition": { "type": "eventSuccess", "event": "beacon", "target": 1 }, "reward": { "type": "gold", "amount": 140 } },
-  { "id": "ach_event_ally", "category": "event", "name": "동문의 의리", "desc": "사형제 구하기 사건을 성공한다.", "condition": { "type": "eventSuccess", "event": "ally", "target": 1 }, "reward": { "type": "gold", "amount": 140 } },
-  { "id": "ach_event_plaque", "category": "event", "name": "산문의 자존심", "desc": "현판 되찾기 사건을 성공한다.", "condition": { "type": "eventSuccess", "event": "plaque", "target": 1 }, "reward": { "type": "gold", "amount": 140 } },
-  { "id": "ach_event_ward", "category": "event", "name": "삼재 결계", "desc": "결계석 세우기 사건을 성공한다.", "condition": { "type": "eventSuccess", "event": "ward", "target": 1 }, "reward": { "type": "gold", "amount": 140 } },
-  { "id": "ach_event_total_20", "category": "event", "name": "흔들리지 않는 방패", "desc": "수호 사건을 누적 20회 성공한다.", "condition": { "type": "eventSuccessTotal", "target": 20 }, "reward": { "type": "gold", "amount": 420 } },
-
-  { "id": "ach_train_first", "category": "meta", "name": "수련장 첫걸음", "desc": "수련장에서 처음으로 능력치를 1단계 강화한다.", "condition": { "type": "trainingLevelsTotal", "target": 1 }, "reward": { "type": "gold", "amount": 80 } },
-  { "id": "ach_train_20", "category": "meta", "name": "꾸준한 단련", "desc": "수련장 강화를 총 20단계 이상 올린다.", "condition": { "type": "trainingLevelsTotal", "target": 20 }, "reward": { "type": "gold", "amount": 280 } },
-  { "id": "ach_train_max_one", "category": "meta", "name": "한 우물 파기", "desc": "수련장 항목 하나를 최고 단계까지 올린다.", "condition": { "type": "trainingMaxedCount", "target": 1 }, "reward": { "type": "gold", "amount": 240 } },
-  { "id": "ach_mastery_rank4", "category": "meta", "name": "절정 고수", "desc": "어느 문파든 숙련 경지 절정에 도달한다.", "condition": { "type": "anyMasteryRank", "rank": "rank4" }, "reward": { "type": "gold", "amount": 380 } },
-  { "id": "ach_mastery_rank7", "category": "meta", "name": "현경의 경지", "desc": "어느 문파든 숙련 경지 현경에 도달한다.", "condition": { "type": "anyMasteryRank", "rank": "rank7" }, "reward": { "type": "gold", "amount": 900 } },
-
-  { "id": "ach_daily_first", "category": "challenge", "name": "오늘의 시험", "desc": "일일 도전을 처음으로 완주해 승리한다.", "condition": { "type": "dailyClears", "target": 1 }, "reward": { "type": "gold", "amount": 260 } },
-  { "id": "ach_daily_7", "category": "challenge", "name": "칠일 정진", "desc": "일일 도전을 누적 7회 승리한다.", "condition": { "type": "dailyClears", "target": 7 }, "reward": { "type": "gold", "amount": 650 } },
-  { "id": "ach_low_hp_clear", "category": "challenge", "name": "구사일생", "desc": "체력이 25% 이하인 채로 마두를 쓰러뜨려 승리한다.", "condition": { "type": "clearLowHpRatio", "target": 0.25 }, "reward": { "type": "gold", "amount": 400 } }
+  {
+    "id": "ach_first_run",
+    "category": "survival",
+    "name": "첫 야경",
+    "desc": "붉은 달 아래 처음 산문에 서다 — 산문 수호에 1회 출전하라.",
+    "condition": {
+      "type": "totalRuns",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 60
+    },
+    "storyLine": "붉은 달 아래 처음 산문에 서다"
+  },
+  {
+    "id": "ach_survive_3m",
+    "category": "survival",
+    "name": "달이 기울기 전에",
+    "desc": "첫 소두목이 나타나는 밤의 문턱 — 한 판에서 3분을 버텨라.",
+    "condition": {
+      "type": "surviveSec",
+      "target": 180
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 80
+    },
+    "storyLine": "첫 소두목이 나타나는 밤의 문턱"
+  },
+  {
+    "id": "ach_survive_6m",
+    "category": "survival",
+    "name": "자시의 고비",
+    "desc": "어둠이 가장 깊어지는 한밤중 — 한 판에서 6분을 버텨라.",
+    "condition": {
+      "type": "surviveSec",
+      "target": 360
+    },
+    "reward": {
+      "type": "unlockSkill",
+      "id": "lionRoar",
+      "amount": 100
+    },
+    "storyLine": "어둠이 가장 깊어지는 한밤중"
+  },
+  {
+    "id": "ach_survive_9m",
+    "category": "survival",
+    "name": "축시의 혈전",
+    "desc": "새벽을 코앞에 둔 마지막 숨 고르기 — 한 판에서 9분을 버텨라.",
+    "condition": {
+      "type": "surviveSec",
+      "target": 540
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 140
+    },
+    "storyLine": "새벽을 코앞에 둔 마지막 숨 고르기"
+  },
+  {
+    "id": "ach_first_clear",
+    "category": "survival",
+    "name": "동이 튼 밤",
+    "desc": "마침내 첫 새벽빛을 맞이하다 — 어느 장이든 마두를 쓰러뜨려 1회 승리하라.",
+    "condition": {
+      "type": "totalClears",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 220
+    },
+    "storyLine": "마침내 첫 새벽빛을 맞이하다"
+  },
+  {
+    "id": "ach_clears_10",
+    "category": "survival",
+    "name": "강호의 버팀목",
+    "desc": "열 번의 밤을 지켜 낸 이름 — 누적 10회 수호에 성공하라.",
+    "condition": {
+      "type": "totalClears",
+      "target": 10
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 450
+    },
+    "storyLine": "열 번의 밤을 지켜 낸 이름"
+  },
+  {
+    "id": "ach_no_revive_clear",
+    "category": "survival",
+    "name": "한 번의 목숨으로",
+    "desc": "기사회생 없이 끝까지 서다 — 기사회생을 쓰지 않고 1회 승리하라.",
+    "condition": {
+      "type": "clearNoRevive",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 240
+    },
+    "storyLine": "기사회생 없이 끝까지 서다"
+  },
+  {
+    "id": "ach_kills_run_500",
+    "category": "combat",
+    "name": "칼끝에 맺힌 서리",
+    "desc": "수백의 어둠을 홀로 가르다 — 한 판에서 적 500마리를 처치하라.",
+    "condition": {
+      "type": "runKills",
+      "target": 500
+    },
+    "reward": {
+      "type": "unlockSkill",
+      "id": "poisonMist",
+      "amount": 100
+    },
+    "storyLine": "수백의 어둠을 홀로 가르다"
+  },
+  {
+    "id": "ach_kills_run_2000",
+    "category": "combat",
+    "name": "천인참",
+    "desc": "천의 그림자를 넘어 새벽으로 — 한 판에서 적 2,000마리를 처치하라.",
+    "condition": {
+      "type": "runKills",
+      "target": 2000
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 220
+    },
+    "storyLine": "천의 그림자를 넘어 새벽으로"
+  },
+  {
+    "id": "ach_kills_run_5000",
+    "category": "combat",
+    "name": "만마 일소",
+    "desc": "밤의 물결을 단칼에 잠재우다 — 한 판에서 적 5,000마리를 처치하라.",
+    "condition": {
+      "type": "runKills",
+      "target": 5000
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 380
+    },
+    "storyLine": "밤의 물결을 단칼에 잠재우다"
+  },
+  {
+    "id": "ach_kills_total_10000",
+    "category": "combat",
+    "name": "산문의 파수꾼",
+    "desc": "수많은 밤을 건너 쌓인 검흔 — 누적 적 10,000마리를 처치하라.",
+    "condition": {
+      "type": "totalKills",
+      "target": 10000
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 260
+    },
+    "storyLine": "수많은 밤을 건너 쌓인 검흔"
+  },
+  {
+    "id": "ach_kills_total_50000",
+    "category": "combat",
+    "name": "마교가 두려워한 이름",
+    "desc": "어둠 속에서 가장 먼저 들리는 이름 — 누적 적 50,000마리를 처치하라.",
+    "condition": {
+      "type": "totalKills",
+      "target": 50000
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 550
+    },
+    "storyLine": "어둠 속에서 가장 먼저 들리는 이름"
+  },
+  {
+    "id": "ach_kills_total_150000",
+    "category": "combat",
+    "name": "천하 무쌍",
+    "desc": "백 년의 밤을 끝낸 전설 — 누적 적 150,000마리를 처치하라.",
+    "condition": {
+      "type": "totalKills",
+      "target": 150000
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 1000
+    },
+    "storyLine": "백 년의 밤을 끝낸 전설"
+  },
+  {
+    "id": "ach_mass_kill",
+    "category": "combat",
+    "name": "눈 깜짝할 사이에",
+    "desc": "한 번의 호흡으로 무리를 흩다 — 순식간에 적 20마리 이상을 처치하라.",
+    "condition": {
+      "type": "massKill",
+      "target": 20
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 150
+    },
+    "storyLine": "한 번의 호흡으로 무리를 흩다"
+  },
+  {
+    "id": "ach_boss_fast",
+    "category": "combat",
+    "name": "속전속결",
+    "desc": "마두에게 숨 쉴 틈을 주지 마라 — 마두 등장 후 60초 안에 처치하라.",
+    "condition": {
+      "type": "bossKillUnderSec",
+      "target": 60
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 260
+    },
+    "storyLine": "마두에게 숨 쉴 틈을 주지 마라"
+  },
+  {
+    "id": "ach_clear_ch01",
+    "category": "stage",
+    "name": "매화림의 새벽",
+    "desc": "꽃잎이 지기 전에 어둠을 베다 — 1장 화산 매화림을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch01"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "wudang",
+      "amount": 150
+    },
+    "storyLine": "꽃잎이 지기 전에 어둠을 베다"
+  },
+  {
+    "id": "ach_clear_ch02",
+    "category": "stage",
+    "name": "낙양의 전령",
+    "desc": "어두운 골목을 지켜 소식을 잇다 — 2장 낙양 밤 저잣거리를 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch02"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "emei",
+      "amount": 180
+    },
+    "storyLine": "어두운 골목을 지켜 소식을 잇다"
+  },
+  {
+    "id": "ach_clear_ch03",
+    "category": "stage",
+    "name": "장경각의 등불",
+    "desc": "숭산의 돌계단을 끝내 지켜 내다 — 3장 숭산 소림 산문을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch03"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "zhongnan",
+      "amount": 200
+    },
+    "storyLine": "숭산의 돌계단을 끝내 지켜 내다"
+  },
+  {
+    "id": "ach_clear_ch04",
+    "category": "stage",
+    "name": "해검지의 고요",
+    "desc": "갈라진 물결을 다시 하나로 — 4장 무당 해검지를 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch04"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "qingcheng",
+      "amount": 220
+    },
+    "storyLine": "갈라진 물결을 다시 하나로"
+  },
+  {
+    "id": "ach_clear_ch05",
+    "category": "stage",
+    "name": "금정의 맑은 바람",
+    "desc": "독안개 너머 동문들을 지켜 내다 — 5장 아미 금정을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch05"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "diancang",
+      "amount": 250
+    },
+    "storyLine": "독안개 너머 동문들을 지켜 내다"
+  },
+  {
+    "id": "ach_clear_ch06",
+    "category": "stage",
+    "name": "옛 능의 진혼",
+    "desc": "잠들지 못한 이들에게 안식을 — 6장 종남 옛 능 숲을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch06"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "kongtong",
+      "amount": 280
+    },
+    "storyLine": "잠들지 못한 이들에게 안식을"
+  },
+  {
+    "id": "ach_clear_ch07",
+    "category": "stage",
+    "name": "대숲의 맹세",
+    "desc": "배신의 안개를 바람으로 가르다 — 7장 청성 대숲을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch07"
+    },
+    "reward": {
+      "type": "unlockCharacter",
+      "id": "kunlun",
+      "amount": 320
+    },
+    "storyLine": "배신의 안개를 바람으로 가르다"
+  },
+  {
+    "id": "ach_clear_ch08",
+    "category": "stage",
+    "name": "호숫가의 일섬",
+    "desc": "화살비 너머 단 한 치의 빈틈을 — 8장 점창 창산 호숫가를 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch08"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 360
+    },
+    "storyLine": "화살비 너머 단 한 치의 빈틈을"
+  },
+  {
+    "id": "ach_clear_ch09",
+    "category": "stage",
+    "name": "무너지지 않는 협곡",
+    "desc": "갈라지는 바위 앞에 홀로 서다 — 9장 공동 황토 협곡을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch09"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 400
+    },
+    "storyLine": "갈라지는 바위 앞에 홀로 서다"
+  },
+  {
+    "id": "ach_clear_ch10",
+    "category": "stage",
+    "name": "설산의 집결",
+    "desc": "열 산문의 뜻이 눈보라를 넘다 — 10장 곤륜 설산을 지켜 내라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch10"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 500
+    },
+    "storyLine": "열 산문의 뜻이 눈보라를 넘다"
+  },
+  {
+    "id": "ach_clear_ch11",
+    "category": "stage",
+    "name": "백 년의 새벽",
+    "desc": "길었던 밤을 끝내고 해를 부르다 — 11장 혈월 봉인지에서 혈천교주를 쓰러뜨려라.",
+    "condition": {
+      "type": "clearStage",
+      "stage": "ch11"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 1000
+    },
+    "storyLine": "길었던 밤을 끝내고 해를 부르다"
+  },
+  {
+    "id": "ach_clear_master_any",
+    "category": "stage",
+    "name": "고수의 밤",
+    "desc": "더 거센 어둠 속으로 발을 딛다 — 고수 난이도로 1회 승리하라.",
+    "condition": {
+      "type": "clearDifficulty",
+      "difficulty": "master"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 320
+    },
+    "storyLine": "더 거센 어둠 속으로 발을 딛다"
+  },
+  {
+    "id": "ach_clear_lethal_any",
+    "category": "stage",
+    "name": "생사결 돌파",
+    "desc": "목숨을 건 밤을 끝내 넘어서다 — 생사 난이도로 1회 승리하라.",
+    "condition": {
+      "type": "clearDifficulty",
+      "difficulty": "lethal"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 600
+    },
+    "storyLine": "목숨을 건 밤을 끝내 넘어서다"
+  },
+  {
+    "id": "ach_clear_lethal_ch11",
+    "category": "stage",
+    "name": "절대 봉인자",
+    "desc": "가장 깊은 어둠마저 무릎 꿇리다 — 11장을 생사 난이도로 승리하라.",
+    "condition": {
+      "type": "clearStageDifficulty",
+      "stage": "ch11",
+      "difficulty": "lethal"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 1500
+    },
+    "storyLine": "가장 깊은 어둠마저 무릎 꿇리다"
+  },
+  {
+    "id": "ach_sect_huashan",
+    "category": "sect",
+    "name": "화산의 매화",
+    "desc": "서하의 매화검으로 새벽을 열다 — 화산파 서하로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "huashan"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 160
+    },
+    "storyLine": "서하의 매화검으로 새벽을 열다"
+  },
+  {
+    "id": "ach_sect_shaolin",
+    "category": "sect",
+    "name": "소림의 금종",
+    "desc": "혜강의 나한봉으로 산문을 지키다 — 소림사 혜강으로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "shaolin"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 160
+    },
+    "storyLine": "혜강의 나한봉으로 산문을 지키다"
+  },
+  {
+    "id": "ach_sect_gaibang",
+    "category": "sect",
+    "name": "개방의 의기",
+    "desc": "막동의 타구봉으로 골목을 지키다 — 개방 막동으로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "gaibang"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 160
+    },
+    "storyLine": "막동의 타구봉으로 골목을 지키다"
+  },
+  {
+    "id": "ach_sect_wudang",
+    "category": "sect",
+    "name": "무당의 태극",
+    "desc": "청허의 태극검으로 밤을 잠재우다 — 무당파 청허로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "wudang"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 180
+    },
+    "storyLine": "청허의 태극검으로 밤을 잠재우다"
+  },
+  {
+    "id": "ach_sect_emei",
+    "category": "sect",
+    "name": "아미의 불광",
+    "desc": "연화의 불광으로 어둠을 밝히다 — 아미파 연화로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "emei"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 180
+    },
+    "storyLine": "연화의 불광으로 어둠을 밝히다"
+  },
+  {
+    "id": "ach_sect_zhongnan",
+    "category": "sect",
+    "name": "종남의 검진",
+    "desc": "윤도의 검진으로 밤을 가두다 — 종남파 윤도로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "zhongnan"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 180
+    },
+    "storyLine": "윤도의 검진으로 밤을 가두다"
+  },
+  {
+    "id": "ach_sect_qingcheng",
+    "category": "sect",
+    "name": "청성의 청풍",
+    "desc": "소율의 바람으로 안개를 베다 — 청성파 소율로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "qingcheng"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 200
+    },
+    "storyLine": "소율의 바람으로 안개를 베다"
+  },
+  {
+    "id": "ach_sect_diancang",
+    "category": "sect",
+    "name": "점창의 사일",
+    "desc": "위진의 일섬으로 강적을 끊다 — 점창파 위진으로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "diancang"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 200
+    },
+    "storyLine": "위진의 일섬으로 강적을 끊다"
+  },
+  {
+    "id": "ach_sect_kongtong",
+    "category": "sect",
+    "name": "공동의 철권",
+    "desc": "철우의 주먹으로 밤을 뚫다 — 공동파 철우로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "kongtong"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 200
+    },
+    "storyLine": "철우의 주먹으로 밤을 뚫다"
+  },
+  {
+    "id": "ach_sect_kunlun",
+    "category": "sect",
+    "name": "곤륜의 운룡",
+    "desc": "설아의 서리검으로 눈보라를 가르다 — 곤륜파 설아로 1회 승리하라.",
+    "condition": {
+      "type": "clearChar",
+      "char": "kunlun"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 220
+    },
+    "storyLine": "설아의 서리검으로 눈보라를 가르다"
+  },
+  {
+    "id": "ach_sect_all10",
+    "category": "sect",
+    "name": "구파일방 집결",
+    "desc": "열 문파의 이름이 하나의 새벽이 되다 — 열 문파 전원으로 각 1회 이상 승리하라.",
+    "condition": {
+      "type": "uniqueCharClears",
+      "target": 10
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 1200
+    },
+    "storyLine": "열 문파의 이름이 하나의 새벽이 되다"
+  },
+  {
+    "id": "ach_evolve_first",
+    "category": "build",
+    "name": "첫 오의 각성",
+    "desc": "무공과 심법이 비로소 하나가 되다 — 오의를 처음으로 1회 각성하라.",
+    "condition": {
+      "type": "totalEvolutions",
+      "target": 1
+    },
+    "reward": {
+      "type": "unlockSkill",
+      "id": "afterimage",
+      "amount": 120
+    },
+    "storyLine": "무공과 심법이 비로소 하나가 되다"
+  },
+  {
+    "id": "ach_evolve_3_run",
+    "category": "build",
+    "name": "삼대 오의",
+    "desc": "세 갈래 절학이 한 밤에 피어나다 — 한 판에서 오의 3개 이상 각성하라 (영구 새로고침 +1회).",
+    "condition": {
+      "type": "runEvolutions",
+      "target": 3
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 250,
+      "bonusRerolls": 1
+    },
+    "storyLine": "세 갈래 절학이 한 밤에 피어나다"
+  },
+  {
+    "id": "ach_evolve_5_run",
+    "category": "build",
+    "name": "절정 무학",
+    "desc": "다섯 오의로 밤하늘을 수놓다 — 한 판에서 오의 5개 이상 각성하라.",
+    "condition": {
+      "type": "runEvolutions",
+      "target": 5
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 450
+    },
+    "storyLine": "다섯 오의로 밤하늘을 수놓다"
+  },
+  {
+    "id": "ach_evolve_all22",
+    "category": "build",
+    "name": "천하 무공 통달",
+    "desc": "강호의 모든 오의를 손에 익히다 — 오의 22종을 모두 각성하라.",
+    "condition": {
+      "type": "uniqueEvolutions",
+      "target": 22
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 1000
+    },
+    "storyLine": "강호의 모든 오의를 손에 익히다"
+  },
+  {
+    "id": "ach_level_30",
+    "category": "build",
+    "name": "기해 충만",
+    "desc": "단전에 맑은 기운이 차오르다 — 한 판에서 레벨 30에 도달하라.",
+    "condition": {
+      "type": "runLevel",
+      "target": 30
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 120
+    },
+    "storyLine": "단전에 맑은 기운이 차오르다"
+  },
+  {
+    "id": "ach_level_50",
+    "category": "build",
+    "name": "화경 입문",
+    "desc": "움직임 하나가 곧 무공이 되다 — 한 판에서 레벨 50에 도달하라.",
+    "condition": {
+      "type": "runLevel",
+      "target": 50
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 320
+    },
+    "storyLine": "움직임 하나가 곧 무공이 되다"
+  },
+  {
+    "id": "ach_full_slots",
+    "category": "build",
+    "name": "육합 무장",
+    "desc": "열두 비급을 빈틈없이 갖추다 — 한 판에서 무공 6칸과 심법 6칸을 모두 채워라.",
+    "condition": {
+      "type": "fullSlots",
+      "target": 12
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 160
+    },
+    "storyLine": "열두 비급을 빈틈없이 갖추다"
+  },
+  {
+    "id": "ach_event_beacon",
+    "category": "event",
+    "name": "꺼지지 않는 불꽃",
+    "desc": "어둠 속 신호불을 끝까지 지켜라 — 봉화대 지키기 사건을 1회 성공하라.",
+    "condition": {
+      "type": "eventSuccess",
+      "event": "beacon",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 140
+    },
+    "storyLine": "어둠 속 신호불을 끝까지 지켜라"
+  },
+  {
+    "id": "ach_event_ally",
+    "category": "event",
+    "name": "동문의 의리",
+    "desc": "다친 사형의 곁을 끝까지 지키다 — 사형제 구하기 사건을 1회 성공하라.",
+    "condition": {
+      "type": "eventSuccess",
+      "event": "ally",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 140
+    },
+    "storyLine": "다친 사형의 곁을 끝까지 지키다"
+  },
+  {
+    "id": "ach_event_plaque",
+    "category": "event",
+    "name": "산문의 자존심",
+    "desc": "빼앗긴 현판을 어둠에서 되찾다 — 현판 되찾기 사건을 1회 성공하라.",
+    "condition": {
+      "type": "eventSuccess",
+      "event": "plaque",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 140
+    },
+    "storyLine": "빼앗긴 현판을 어둠에서 되찾다"
+  },
+  {
+    "id": "ach_event_ward",
+    "category": "event",
+    "name": "삼재 결계",
+    "desc": "세 결계석에 산문의 기운을 깨우다 — 결계석 세우기 사건을 1회 성공하라.",
+    "condition": {
+      "type": "eventSuccess",
+      "event": "ward",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 140
+    },
+    "storyLine": "세 결계석에 산문의 기운을 깨우다"
+  },
+  {
+    "id": "ach_event_total_20",
+    "category": "event",
+    "name": "흔들리지 않는 방패",
+    "desc": "스무 번의 위기에도 산문은 섰다 — 수호 사건을 누적 20회 성공하라.",
+    "condition": {
+      "type": "eventSuccessTotal",
+      "target": 20
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 420
+    },
+    "storyLine": "스무 번의 위기에도 산문은 섰다"
+  },
+  {
+    "id": "ach_train_first",
+    "category": "meta",
+    "name": "수련장 첫걸음",
+    "desc": "어젯밤의 은자로 내일을 벼리다 — 수련장에서 능력치를 1단계 강화하라.",
+    "condition": {
+      "type": "trainingLevelsTotal",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 80
+    },
+    "storyLine": "어젯밤의 은자로 내일을 벼리다"
+  },
+  {
+    "id": "ach_train_20",
+    "category": "meta",
+    "name": "꾸준한 단련",
+    "desc": "하루하루 쌓인 호흡이 힘이 되다 — 수련장 강화를 총 20단계 이상 올려라.",
+    "condition": {
+      "type": "trainingLevelsTotal",
+      "target": 20
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 280
+    },
+    "storyLine": "하루하루 쌓인 호흡이 힘이 되다"
+  },
+  {
+    "id": "ach_train_max_one",
+    "category": "meta",
+    "name": "한 우물 파기",
+    "desc": "한 길을 끝까지 파고든 집념 — 수련장 항목 1개를 최고 단계까지 올려라.",
+    "condition": {
+      "type": "trainingMaxedCount",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 240
+    },
+    "storyLine": "한 길을 끝까지 파고든 집념"
+  },
+  {
+    "id": "ach_mastery_rank4",
+    "category": "meta",
+    "name": "절정 고수",
+    "desc": "강호에 이름을 떨치는 경지에 서다 — 어느 문파든 숙련 경지 절정에 도달하라.",
+    "condition": {
+      "type": "anyMasteryRank",
+      "rank": "rank4"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 380
+    },
+    "storyLine": "강호에 이름을 떨치는 경지에 서다"
+  },
+  {
+    "id": "ach_mastery_rank7",
+    "category": "meta",
+    "name": "현경의 경지",
+    "desc": "칼과 마음이 둘이 아닌 경지 — 어느 문파든 숙련 경지 현경에 도달하라.",
+    "condition": {
+      "type": "anyMasteryRank",
+      "rank": "rank7"
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 900
+    },
+    "storyLine": "칼과 마음이 둘이 아닌 경지"
+  },
+  {
+    "id": "ach_daily_first",
+    "category": "challenge",
+    "name": "오늘의 시험",
+    "desc": "매일 달라지는 밤을 처음 넘다 — 일일 도전에서 1회 승리하라.",
+    "condition": {
+      "type": "dailyClears",
+      "target": 1
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 260
+    },
+    "storyLine": "매일 달라지는 밤을 처음 넘다"
+  },
+  {
+    "id": "ach_daily_7",
+    "category": "challenge",
+    "name": "칠일 정진",
+    "desc": "이레 동안 어둠을 물러서게 하다 — 일일 도전을 누적 7회 승리하라.",
+    "condition": {
+      "type": "dailyClears",
+      "target": 7
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 650
+    },
+    "storyLine": "이레 동안 어둠을 물러서게 하다"
+  },
+  {
+    "id": "ach_low_hp_clear",
+    "category": "challenge",
+    "name": "구사일생",
+    "desc": "숨이 턱끝에 찬 순간 마두를 베다 — 체력 25% 이하로 마두를 쓰러뜨려 승리하라.",
+    "condition": {
+      "type": "clearLowHpRatio",
+      "target": 0.25
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 400
+    },
+    "storyLine": "숨이 턱끝에 찬 순간 마두를 베다"
+  }
 ]

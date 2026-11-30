@@ -841,7 +841,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "흑풍도객: \"화산의 매화가 아직 시들지 않았군.\""
   },
   "boss_thousandface": {
     "id": "boss_thousandface",
@@ -930,7 +931,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "천면귀: \"웃으면서 덤비는 놈은 처음이군.\""
   },
   "boss_ironrakshasa": {
     "id": "boss_ironrakshasa",
@@ -1021,7 +1023,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "철혈나찰: \"과연 숭산의 바위는 쉽게 깨지지 않는구나.\""
   },
   "boss_yinyangtwins": {
     "id": "boss_yinyangtwins",
@@ -1113,7 +1116,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "음양쌍귀: \"고요한 물결이 끝내 불길을 삼켰군.\""
   },
   "elite_ch05_a": {
     "id": "elite_ch05_a",
@@ -2148,7 +2152,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "독수모모: \"자비로운 손끝이 이리도 매서울 줄이야.\""
   },
   "boss_corpseking": {
     "id": "boss_corpseking",
@@ -2239,7 +2244,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "시해왕: \"결국 내 진법이 종남의 검에 뚫렸군.\""
   },
   "boss_bloodbutterfly": {
     "id": "boss_bloodbutterfly",
@@ -2330,7 +2336,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "혈접부인: \"바람처럼 스쳐 가더니 끝내 날개를 베었군.\""
   },
   "boss_ghostbow": {
     "id": "boss_ghostbow",
@@ -2424,7 +2431,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "귀궁: \"화살비를 뚫고 한 점으로 들어오다니.\""
   },
   "boss_mountainbear": {
     "id": "boss_mountainbear",
@@ -2516,7 +2524,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "파산거웅: \"나보다 더 무식하게 버티는 주먹이 있었군.\""
   },
   "boss_leftenvoy": {
     "id": "boss_leftenvoy",
@@ -2608,7 +2617,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "혈천 좌사: \"열 문파가 끝내 이 관문을 넘는구나.\""
   },
   "boss_bloodlord": {
     "id": "boss_bloodlord",
@@ -2748,7 +2758,8 @@
       }
     ],
     "knockbackResistance": 0.95,
-    "stunImmune": true
+    "stunImmune": true,
+    "deathLine": "혈천교주: \"백 년을 기다린 밤이 이리 허무히 저무는가.\""
   },
   "miniboss_ch01_a": {
     "id": "miniboss_ch01_a",
@@ -2775,7 +2786,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 90,
-    "introLine": "화산 길목은 내가 막는다. 칼을 받으라.",
+    "introLine": "혈풍 선봉장: \"매화림의 첫 피는 내가 거두겠다.\"",
     "patterns": [
       {
         "id": "miniboss_ch01_a_p1",
@@ -2805,7 +2816,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "혈풍 선봉장: \"선봉이 여기서 꺾이다니.\""
   },
   "miniboss_ch01_b": {
     "id": "miniboss_ch01_b",
@@ -2832,7 +2844,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 155,
-    "introLine": "도객 어른 앞에 나서기 전에 네 검을 시험하마.",
+    "introLine": "흑도 부관: \"도객님께 닿기 전에 내 칼부터 넘어라.\"",
     "patterns": [
       {
         "id": "miniboss_ch01_b_p1",
@@ -2863,7 +2875,8 @@
         "count": 5
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "흑도 부관: \"흑풍도객께 전해라. 만만치 않다고.\""
   },
   "miniboss_ch02_a": {
     "id": "miniboss_ch02_a",
@@ -2890,7 +2903,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 100,
-    "introLine": "어느 얼굴이 진짜인지 가려 보라.",
+    "introLine": "백면 암살두목: \"골목 그림자마다 내 칼날이 숨어 있다.\"",
     "patterns": [
       {
         "id": "miniboss_ch02_a_p1",
@@ -2919,7 +2932,8 @@
         "range": 7.5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "백면 암살두목: \"그림자가 들켰군.\""
   },
   "miniboss_ch02_b": {
     "id": "miniboss_ch02_b",
@@ -2946,7 +2960,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "저잣거리째로 불태워 주마.",
+    "introLine": "화약 총관: \"저잣거리째 불바다로 만들어 주마.\"",
     "patterns": [
       {
         "id": "miniboss_ch02_b_p1",
@@ -2976,7 +2990,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "화약 총관: \"불씨가 너무 빨리 꺼졌군.\""
   },
   "miniboss_ch03_a": {
     "id": "miniboss_ch03_a",
@@ -3003,7 +3018,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 110,
-    "introLine": "소림 산문도 내 철곤 앞에선 종잇장이다.",
+    "introLine": "철갑 파문승: \"계율을 버린 주먹이 얼마나 무거운지 알아라.\"",
     "patterns": [
       {
         "id": "miniboss_ch03_a_p1",
@@ -3033,7 +3048,8 @@
         "range": 7.5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "철갑 파문승: \"결국 산문의 벽을 못 넘었군.\""
   },
   "miniboss_ch03_b": {
     "id": "miniboss_ch03_b",
@@ -3060,7 +3076,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 185,
-    "introLine": "한 걸음도 더 들일 수 없다.",
+    "introLine": "혈철 수문장: \"무쇠 빗장 앞에서 발버둥 쳐 보거라.\"",
     "patterns": [
       {
         "id": "miniboss_ch03_b_p1",
@@ -3090,7 +3106,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "혈철 수문장: \"쇠도 끝내 부러지는구나.\""
   },
   "miniboss_ch04_a": {
     "id": "miniboss_ch04_a",
@@ -3117,7 +3134,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 120,
-    "introLine": "검의 호수에 어두운 진을 펼치마.",
+    "introLine": "음기 주술장: \"해검지의 물이 차갑게 얼어붙을 것이다.\"",
     "patterns": [
       {
         "id": "miniboss_ch04_a_p1",
@@ -3148,7 +3165,8 @@
         "count": 5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "음기 주술장: \"음기가 흩어져 버렸군.\""
   },
   "miniboss_ch04_b": {
     "id": "miniboss_ch04_b",
@@ -3175,7 +3193,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 200,
-    "introLine": "음양의 불길 속에서 버틸 수 있겠느냐.",
+    "introLine": "양염 호법: \"불길로 무당의 검을 녹여 주마.\"",
     "patterns": [
       {
         "id": "miniboss_ch04_b_p1",
@@ -3204,7 +3222,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "양염 호법: \"불꽃이 물결에 잠겼구나.\""
   },
   "miniboss_ch05_a": {
     "id": "miniboss_ch05_a",
@@ -3231,7 +3250,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 130,
-    "introLine": "아미 금정의 맑은 공기를 독으로 채워 주마.",
+    "introLine": "녹독 약사: \"숨 한 번 들이마시면 끝이다.\"",
     "patterns": [
       {
         "id": "miniboss_ch05_a_p1",
@@ -3261,7 +3280,8 @@
         "count": 5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "녹독 약사: \"해독도 없이 버텨 내다니.\""
   },
   "miniboss_ch05_b": {
     "id": "miniboss_ch05_b",
@@ -3288,7 +3308,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 215,
-    "introLine": "독안개 속에서 숨 쉴 틈은 없다.",
+    "introLine": "만독 총독: \"금정 전체가 내 독항아리가 되리라.\"",
     "patterns": [
       {
         "id": "miniboss_ch05_b_p1",
@@ -3318,7 +3338,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "만독 총독: \"독안개가 바람에 흩어지는구나.\""
   },
   "miniboss_ch06_a": {
     "id": "miniboss_ch06_a",
@@ -3345,7 +3366,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 140,
-    "introLine": "잠든 능의 주인들이 깨어난다.",
+    "introLine": "석관 강시장: \"돌관 뚜껑이 열렸다. 잠들 차례다.\"",
     "patterns": [
       {
         "id": "miniboss_ch06_a_p1",
@@ -3374,7 +3395,8 @@
         "range": 7.5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "석관 강시장: \"다시 흙으로 돌아가는군.\""
   },
   "miniboss_ch06_b": {
     "id": "miniboss_ch06_b",
@@ -3401,7 +3423,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 230,
-    "introLine": "쓰러진 강시들이 다시 일어설 것이다.",
+    "introLine": "음혼 부적사: \"부적 한 장이면 수백이 다시 일어선다.\"",
     "patterns": [
       {
         "id": "miniboss_ch06_b_p1",
@@ -3430,7 +3452,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "음혼 부적사: \"부적이 재가 되어 버렸군.\""
   },
   "miniboss_ch07_a": {
     "id": "miniboss_ch07_a",
@@ -3457,7 +3480,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 150,
-    "introLine": "대숲의 안개는 내 칼끝을 숨겨 준다.",
+    "introLine": "대숲 배신자: \"청성의 검법 따위 이미 다 꿰뚫고 있다.\"",
     "patterns": [
       {
         "id": "miniboss_ch07_a_p1",
@@ -3487,7 +3510,8 @@
         "count": 5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "대숲 배신자: \"내가 틀렸던 것인가.\""
   },
   "miniboss_ch07_b": {
     "id": "miniboss_ch07_b",
@@ -3514,7 +3538,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 245,
-    "introLine": "붉은 나비의 춤을 피할 수 있겠느냐.",
+    "introLine": "적접 호위장: \"부인의 길 앞에 붉은 가루를 뿌려 주마.\"",
     "patterns": [
       {
         "id": "miniboss_ch07_b_p1",
@@ -3543,7 +3567,8 @@
         "count": 5
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "적접 호위장: \"날개가 꺾였구나.\""
   },
   "miniboss_ch08_a": {
     "id": "miniboss_ch08_a",
@@ -3570,7 +3595,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 160,
-    "introLine": "호수 건너편에서도 네 급소는 보인다.",
+    "introLine": "창산 저격장: \"물결 위에서 숨을 곳은 없다.\"",
     "patterns": [
       {
         "id": "miniboss_ch08_a_p1",
@@ -3601,7 +3626,8 @@
         "count": 5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "창산 저격장: \"화살보다 빠른 검이라니.\""
   },
   "miniboss_ch08_b": {
     "id": "miniboss_ch08_b",
@@ -3628,7 +3654,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 260,
-    "introLine": "하늘을 뒤덮는 화살비를 받아 보라.",
+    "introLine": "철시 총대장: \"쇠화살 비가 다리를 끊어 놓으리라.\"",
     "patterns": [
       {
         "id": "miniboss_ch08_b_p1",
@@ -3657,7 +3683,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "철시 총대장: \"화살통이 바닥났군.\""
   },
   "miniboss_ch09_a": {
     "id": "miniboss_ch09_a",
@@ -3684,7 +3711,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "바위와 함께 부서져라.",
+    "introLine": "황토 철권장: \"협곡 바위처럼 단단한 주먹을 받아라.\"",
     "patterns": [
       {
         "id": "miniboss_ch09_a_p1",
@@ -3714,7 +3741,8 @@
         "range": 7.5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "황토 철권장: \"주먹이 밀릴 줄이야.\""
   },
   "miniboss_ch09_b": {
     "id": "miniboss_ch09_b",
@@ -3741,7 +3769,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 275,
-    "introLine": "협곡의 땅이 갈라지는 소리를 들어라.",
+    "introLine": "균열 거한: \"땅이 갈라지는 소리를 들어라.\"",
     "patterns": [
       {
         "id": "miniboss_ch09_b_p1",
@@ -3771,7 +3799,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "균열 거한: \"큰 몸이 끝내 무너지는군.\""
   },
   "miniboss_ch10_a": {
     "id": "miniboss_ch10_a",
@@ -3798,7 +3827,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 180,
-    "introLine": "설산의 얼음 칼날에 몸이 굳을 것이다.",
+    "introLine": "한빙 마검장: \"서릿발 같은 마검에 베여 얼어붙어라.\"",
     "patterns": [
       {
         "id": "miniboss_ch10_a_p1",
@@ -3827,7 +3856,8 @@
         "count": 5
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "한빙 마검장: \"곤륜의 한기가 더 깊었군.\""
   },
   "miniboss_ch10_b": {
     "id": "miniboss_ch10_b",
@@ -3854,7 +3884,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 290,
-    "introLine": "눈보라 속에서 길을 잃게 해 주마.",
+    "introLine": "설풍 호법장: \"눈보라 속에서 길을 잃어라.\"",
     "patterns": [
       {
         "id": "miniboss_ch10_b_p1",
@@ -3883,7 +3913,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "설풍 호법장: \"바람이 멎어 버렸구나.\""
   },
   "miniboss_ch11_a": {
     "id": "miniboss_ch11_a",
@@ -3910,7 +3941,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 190,
-    "introLine": "백 년 봉인의 제단을 넘보지 마라.",
+    "introLine": "적월 제단장: \"제단의 붉은 빛에 감히 발을 들이느냐.\"",
     "patterns": [
       {
         "id": "miniboss_ch11_a_p1",
@@ -3939,7 +3970,8 @@
         "radius": 3.8
       }
     ],
-    "armor": 5
+    "armor": 5,
+    "deathLine": "적월 제단장: \"제단의 문이 열려 버렸군.\""
   },
   "miniboss_ch11_b": {
     "id": "miniboss_ch11_b",
@@ -3966,7 +3998,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 305,
-    "introLine": "교주 어른의 강림을 막을 자는 없다.",
+    "introLine": "혈천 친위총장: \"교주 앞은 내 목숨으로 막는다.\"",
     "patterns": [
       {
         "id": "miniboss_ch11_b_p1",
@@ -3996,6 +4028,7 @@
         "count": 5
       }
     ],
-    "armor": 4
+    "armor": 4,
+    "deathLine": "혈천 친위총장: \"교주시여, 부디 강호를.\""
   }
 }

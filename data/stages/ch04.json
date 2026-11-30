@@ -38,7 +38,7 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 0.45,
+          "perSec": 0.4,
           "hpMult": 0.21,
           "cap": 6
         }
@@ -59,7 +59,7 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 0.95,
+          "perSec": 0.84,
           "hpMult": 0.23,
           "cap": 10
         }
@@ -80,7 +80,7 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 0.92,
+          "perSec": 0.81,
           "hpMult": 0.28,
           "cap": 18
         }
@@ -101,7 +101,7 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 1.65,
+          "perSec": 1.45,
           "hpMult": 0.31,
           "cap": 30
         }
@@ -122,13 +122,13 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 1.85,
+          "perSec": 1.63,
           "hpMult": 0.31,
           "cap": 49
         },
         {
           "enemy": "wolf",
-          "perSec": 0.62,
+          "perSec": 0.55,
           "hpMult": 0.27,
           "cap": 22
         }
@@ -149,19 +149,19 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 1.55,
+          "perSec": 1.36,
           "hpMult": 0.59,
           "cap": 62
         },
         {
           "enemy": "archer",
-          "perSec": 1.49,
+          "perSec": 1.07,
           "hpMult": 0.48,
           "cap": 34
         },
         {
           "enemy": "shaman",
-          "perSec": 0.66,
+          "perSec": 0.48,
           "hpMult": 0.48,
           "cap": 20
         }
@@ -182,19 +182,19 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 2.98,
+          "perSec": 2.62,
           "hpMult": 0.38,
           "cap": 82
         },
         {
           "enemy": "archer",
-          "perSec": 1.16,
+          "perSec": 0.84,
           "hpMult": 0.32,
           "cap": 48
         },
         {
           "enemy": "shaman",
-          "perSec": 0.47,
+          "perSec": 0.34,
           "hpMult": 0.32,
           "cap": 28
         }
@@ -214,25 +214,25 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 2.13,
+          "perSec": 1.87,
           "hpMult": 0.92,
           "cap": 94
         },
         {
           "enemy": "wolf",
-          "perSec": 1.51,
+          "perSec": 1.33,
           "hpMult": 0.79,
           "cap": 94
         },
         {
           "enemy": "archer",
-          "perSec": 0.3,
+          "perSec": 0.22,
           "hpMult": 0.69,
           "cap": 71
         },
         {
           "enemy": "jiangshi",
-          "perSec": 0.7,
+          "perSec": 0.62,
           "hpMult": 0.75,
           "cap": 94
         }

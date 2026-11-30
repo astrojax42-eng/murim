@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "SHA-256 해시만 저장합니다. 원문 코드는 절대 저장소나 번들에 넣지 마십시오. 생성: node tools/make_coupon.mjs",
+  "coupons": []
+}

@@ -1,5 +1,5 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261130-152557-82b513";
+const BUILD_VERSION = "20261130-161915-068843";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 const CORE_SHELL = [
@@ -63,6 +63,8 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // Never intercept Firebase Auth redirect handler paths if hosted on firebaseapp/web.app
+  if (url.pathname.startsWith('/__/auth/') || url.pathname.startsWith('/__/firebase/')) return;
   // Subpath isolation: never intercept requests outside this app's deployed subfolder (e.g. /gupa/)!
   if (!url.pathname.startsWith(SCOPE_PREFIX)) return;
   if (url.searchParams.has('nosw')) return;

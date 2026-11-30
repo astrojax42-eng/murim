@@ -4,7 +4,7 @@
     128,
     128
   ],
-  "count": 103,
+  "count": 115,
   "icons": {
     "plumSword": "plumSword.webp",
     "arhatStaff": "arhatStaff.webp",
@@ -108,7 +108,19 @@
     "kongtong_gritShell": "kongtong_gritShell.webp",
     "kunlun_frostWave": "kunlun_frostWave.webp",
     "kunlun_iceSpear": "kunlun_iceSpear.webp",
-    "kunlun_snowOrbit": "kunlun_snowOrbit.webp"
+    "kunlun_snowOrbit": "kunlun_snowOrbit.webp",
+    "moonChakram": "moonChakram.webp",
+    "eclipseRing": "eclipseRing.webp",
+    "caltropTrap": "caltropTrap.webp",
+    "ironMineField": "ironMineField.webp",
+    "spiritWisp": "spiritWisp.webp",
+    "nineLampSpirit": "nineLampSpirit.webp",
+    "earthCleave": "earthCleave.webp",
+    "canyonRift": "canyonRift.webp",
+    "vortexFan": "vortexFan.webp",
+    "typhoonVortex": "typhoonVortex.webp",
+    "counterMirror": "counterMirror.webp",
+    "heavenlyMirror": "heavenlyMirror.webp"
   },
   "portraits": {
     "boss_blackwind": "boss_blackwind.webp",

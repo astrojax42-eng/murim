@@ -63,7 +63,7 @@
   {
     "id": "ach_first_clear",
     "category": "survival",
-    "name": "동이 튼 밤",
+    "name": "첫 새벽",
     "desc": "마침내 첫 새벽빛을 맞이하다 — 어느 장이든 마두를 쓰러뜨려 1회 승리하라.",
     "condition": {
       "type": "totalClears",
@@ -71,7 +71,7 @@
     },
     "reward": {
       "type": "gold",
-      "amount": 220
+      "amount": 350
     },
     "storyLine": "마침내 첫 새벽빛을 맞이하다"
   },

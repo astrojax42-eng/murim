@@ -4,7 +4,7 @@
     128,
     128
   ],
-  "count": 74,
+  "count": 84,
   "icons": {
     "plumSword": "plumSword.webp",
     "arhatStaff": "arhatStaff.webp",
@@ -79,7 +79,17 @@
     "bloodFrenzy": "bloodFrenzy.webp",
     "eightDragonFlash": "eightDragonFlash.webp",
     "begging": "begging.webp",
-    "thunderTalisman": "thunderTalisman.webp"
+    "thunderTalisman": "thunderTalisman.webp",
+    "huashan_piercePetal": "huashan_piercePetal.webp",
+    "huashan_blossomRing": "huashan_blossomRing.webp",
+    "huashan_petalStep": "huashan_petalStep.webp",
+    "shaolin_vajraSlam": "shaolin_vajraSlam.webp",
+    "shaolin_prayerBeads": "shaolin_prayerBeads.webp",
+    "shaolin_chantWave": "shaolin_chantWave.webp",
+    "gaibang_fireGourd": "gaibang_fireGourd.webp",
+    "gaibang_dogFang": "gaibang_dogFang.webp",
+    "gaibang_drunkStep": "gaibang_drunkStep.webp",
+    "wudang_cloudPalm": "wudang_cloudPalm.webp"
   },
   "portraits": {
     "boss_blackwind": "boss_blackwind.webp",

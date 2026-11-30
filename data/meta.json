@@ -114,10 +114,10 @@
     {
       "id": "regen",
       "name": "운기 회복",
-      "desc": "초당 체력 재생 +0.01",
+      "desc": "초당 체력 재생 +0.04",
       "stat": "regen",
       "maxLevel": 4,
-      "perLevel": 0.01,
+      "perLevel": 0.04,
       "costs": [
         180,
         480,
@@ -513,13 +513,18 @@
   ],
   "dropRates": {
     "goldChance": 0.036,
-    "dumplingChance": 0.0017,
-    "magnetChance": 0.028,
-    "firecrackerChance": 0.009,
+    "dumplingChance": 0.0045,
+    "magnetChance": 0.016,
+    "firecrackerChance": 0.002,
     "redOrbChance": 0.06,
-    "earlyDumplingMult": 1,
+    "earlyDumplingMult": 1.5,
     "earlyDumplingSec": 180,
-    "dumplingHealPercent": 0.25
+    "dumplingHealPercent": 0.25,
+    "dumplingLowHpThreshold": 0.4,
+    "dumplingLowHpMult": 2,
+    "dumplingPitySec": 60,
+    "dumplingLifetimeSec": 0,
+    "dumplingOffscreenIndicator": true
   },
   "combatTiming": {
     "meleeWindupSec": 0.55,
@@ -724,8 +729,10 @@
       "연계 마무리 (+40%)",
       "경공 뒤 일격 (+50%)",
       "운기 발경 (+80%) · 파천경 (+200%)",
-      "마두 빈틈 (+30%)",
-      "전장 강화·문파 특성 (+%)"
+      "마두 빈틈 (+60%)",
+      "전장 강화·문파 특성 (+%)",
+      "마두 근접 호응 (+25%)",
+      "시작 무공 잡졸 특화 (+45%)"
     ],
     "multiplicativeSources": [
       "치명타 배수 (상한 2.5배)",
@@ -929,5 +936,172 @@
       "desc": "운룡보 궤적 위의 적에게 빙룡창 피해 +14%가 합산됩니다."
     }
   ],
-  "build": "20261130-161915-068843"
+  "bossFight": {
+    "spawnRateMult": 0.15,
+    "maxAdds": 12,
+    "noElites": true,
+    "clearMobsOnSpawn": true,
+    "mobsPassiveNoLunge": true,
+    "bossSummonCap": 5,
+    "hpMilestoneDropInterval": 0.25,
+    "noSimultaneousPatterns": true,
+    "arenaInitialRadius": 14,
+    "arenaShrinkPerStage": 0.75,
+    "arenaMinRadius": 8,
+    "pursuitFarDist": 6,
+    "pursuitFarSec": 2.5,
+    "pursuitTelegraphSec": 0.6,
+    "pursuitLagSec": 0.35,
+    "pursuitRadius": 2.9,
+    "pursuitOpenSec": 1.5,
+    "pursuitDamageMult": 1.35,
+    "pursuitCooldownSec": 3.8,
+    "edgePullRatio": 0.85,
+    "proximityRadius": 4,
+    "proximityBonus": 0.25,
+    "wardDist": 6,
+    "wardDamageMult": 0.65,
+    "enrageStartSec": 60,
+    "bossEnrageStartSec": 150,
+    "enrageStepSec": 10,
+    "enrageAtkSpeedPerStep": 0.08,
+    "enrageMaxStacks": 8,
+    "nearMissOpenSec": 2,
+    "openingDamageBonus": 0.6,
+    "ch01Override": {
+      "wardDamageMult": 0.85,
+      "enrageStartSec": 90,
+      "bossEnrageStartSec": 180,
+      "enrageAtkSpeedPerStep": 0.05,
+      "enrageMaxStacks": 6,
+      "guaranteedDumplingsDuringBoss": 1,
+      "bossDamageRatioRange": [
+        0.15,
+        0.2
+      ],
+      "mobDamageRatioRange": [
+        0.06,
+        0.07
+      ]
+    }
+  },
+  "overtime": {
+    "winCondition": "boss",
+    "deferNextBossWhileAlive": true,
+    "rewardMult": 0.5,
+    "fullMoonAt": 180,
+    "enrageStepSec": 10,
+    "enrageAtkSpeedPerStep": 0.1,
+    "fullMoonAtkSpeedBonus": 1,
+    "fullMoonArenaRadius": 7.5
+  },
+  "clearRewards": {
+    "firstClearSilverMult": 1,
+    "repeatClearSilverMult": 0.6,
+    "ch01FirstClearBonusSilver": 650,
+    "note": "첫 장 첫 돌파 시 수련 3~4회 분량의 은자를 추가로 지급하고, 같은 장 재돌파 시 은자 보상은 60%로 조정한다."
+  },
+  "recommend": {
+    "weights": {
+      "evolutionReady": 200,
+      "evolutionOneStep": 130,
+      "starterUpgradeEarly": 110,
+      "lowHpDefense": 105,
+      "evoPairPassive": 95,
+      "needAttackWeapon": 90,
+      "resonanceMatch": 80,
+      "ownSectAffinity": 75,
+      "slotsFullDeepen": 75,
+      "coreStatPassive": 62,
+      "bossSoonSingleTarget": 52,
+      "needAoeClear": 48,
+      "highLevelPush": 40,
+      "newWeaponDilutePenalty": -30,
+      "utilityOvercapPenalty": -45
+    },
+    "thresholds": {
+      "lowHpRatio": 0.65,
+      "bossSoonWindowSec": 45,
+      "minAttackWeaponsTarget": 2,
+      "earlyStarterLvCap": 6
+    },
+    "reasons": {
+      "evolutionReady": "오의 각성 직전",
+      "evolutionOneStep": "오의까지 한 걸음",
+      "needAttackWeapon": "공격 무공이 모자라다",
+      "ownSectAffinity": "본문 무공 위력 150%",
+      "resonanceMatch": "공명이 맺힌다",
+      "lowHpDefense": "체력이 위태롭다",
+      "bossSoonSingleTarget": "마두가 가깝다",
+      "needAoeClear": "광역 무공이 비었다",
+      "slotsFullDeepen": "칸이 찼다 — 깊게 파라",
+      "starterUpgradeEarly": "주력 무공을 키워라",
+      "evoPairPassive": "오의 짝 심법"
+    }
+  },
+  "healPaths": {
+    "levelUpHealPercent": 0.06,
+    "eliteKillHealPercent": 0.1,
+    "midBossKillHealPercent": 0.3,
+    "xpBurstHeal": false,
+    "note": "체력 회복은 만두·레벨업(6%)·정예 처치(10%)·소두목 처치(30%)·조식 수련(가득 시 분당 약 6%)으로 분산하며 경험 구슬 대량 흡수 회복은 두지 않는다."
+  },
+  "firecracker": {
+    "radius": 9,
+    "normalMobHpRatio": 1,
+    "eliteHpRatio": 0.2,
+    "bossHpRatio": 0.03,
+    "maxOnGround": 2,
+    "note": "폭죽은 화면 전체 즉사가 아니라 반경 9m 잡졸 정리용으로 제한하고 정예 20%·마두 3% 피해만 준다."
+  },
+  "mowingFeel": {
+    "vsMinionAdditiveBonus": 0.45,
+    "vsMinionAppliesTo": "normal",
+    "comboWindowSec": 2,
+    "unstoppableMilestones": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "unstoppableDurationSec": 3,
+    "unstoppableAreaBonus": 0.15,
+    "unstoppableMoveSpeedBonus": 0.1,
+    "unstoppableMagnetRadius": 8.5,
+    "oneSlashMinKills": 8,
+    "oneSlashWindowSec": 0.25,
+    "oneSlashXpBonusRatio": 0.15,
+    "oneSlashUltGain": 4
+  },
+  "actionMechanics": {
+    "combo3": {
+      "hit1Mult": 0.88,
+      "hit2Mult": 0.92,
+      "hit3Mult": 1.4,
+      "hit3AreaMult": 1.45,
+      "hit3StepDist": 0.48,
+      "hit3HitstopSec": 0.055
+    },
+    "dashStrike": {
+      "windowSec": 0.4,
+      "damageMult": 1.5,
+      "nearMissRadius": 2.4,
+      "nearMissSlowSec": 0.3,
+      "nearMissUltGain": 6
+    },
+    "chargeUp": {
+      "stillSec": 1.2,
+      "damageMult": 1.8,
+      "knockbackMult": 2,
+      "cooldownSec": 3,
+      "burst1Radius": 4.4,
+      "burst2Radius": 6.2,
+      "burstVsMinionBonus": 0.5
+    },
+    "finisher": {
+      "slowSec": 0.25,
+      "knockbackMult": 2.2
+    }
+  },
+  "build": "20261130-172720-57aa97"
 }

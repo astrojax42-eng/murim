@@ -20,6 +20,19 @@
     "pcRightDrag": true,
     "note": "모바일·PC 빠른 쓸어넘기기 경공 기준 (화면 짧은 변의 8% 이상·250ms 이내, 민감도 3단계)"
   },
+  "dashAim": {
+    "enabled": true,
+    "holdDelayMs": 80,
+    "maxDurationSec": 1.2,
+    "slowScale": 0.3,
+    "rampInSec": 0.1,
+    "rampOutSec": 0.12,
+    "reenterCooldownSec": 0.5,
+    "timeoutAction": "dash",
+    "cancelDistPx": 16,
+    "pcClickInstantDash": true,
+    "note": "누른 채 0.08초 유지 시 0.3배 느려지며 자유 각도 경공 조준(최대 1.2초, 풀면 0.5초 재조준 대기). 250ms 이내 빠른 쓸어넘기기는 즉시 경공 유지."
+  },
   "qiCharge": {
     "chargeTime": 1.2,
     "decayTime": 0.4,

@@ -10,7 +10,7 @@
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
     />
     <title>구파일방: 혈월의 밤 — 무협 생존 액션</title>
-    <meta name="description" content="해가 뜰 때까지만 버텨라. 구파일방 열 문파와 함께 혈월의 밤을 버티는 한 손 무협 생존 액션 웹 게임." />
+    <meta name="description" content="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다." />
     <meta name="theme-color" content="#0a0e1b" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -25,13 +25,13 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ko_KR" />
     <meta property="og:title" content="구파일방: 혈월의 밤 — 무협 생존 액션" />
-    <meta property="og:description" content="해가 뜰 때까지만 버텨라. 열 문파 · 11장 산문 수호 · 오의 각성." />
+    <meta property="og:description" content="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다." />
     <meta property="og:image" content="./assets/pwa/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="구파일방: 혈월의 밤 — 무협 생존 액션" />
-    <meta name="twitter:description" content="해가 뜰 때까지만 버텨라. 열 문파 · 11장 산문 수호 · 오의 각성." />
+    <meta name="twitter:description" content="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다." />
     <meta name="twitter:image" content="./assets/pwa/og-image.png" />
     <style>
       :root {
@@ -284,11 +284,18 @@
           0 0 28px rgba(214, 54, 56, 0.42);
       }
       .boot-sub {
-        margin-top: 4px;
-        font-size: 13px;
+        margin-top: 8px;
+        font-size: clamp(12px, 3.55vw, 14px);
         font-weight: 700;
-        letter-spacing: 0.22em;
-        color: rgba(245, 214, 162, 0.86);
+        line-height: 1.55;
+        letter-spacing: 0.02em;
+        word-break: keep-all;
+        text-align: center;
+        color: rgba(245, 214, 162, 0.92);
+      }
+      .boot-sub-line {
+        display: block;
+        white-space: nowrap;
       }
       .boot-progress-box {
         width: 100%;
@@ -473,10 +480,10 @@
         transition-duration: 0.01ms !important;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-B-wdnZb9.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/sim-core-BmhETHn2.js">
-    <link rel="modulepreload" crossorigin href="./assets/audio-engine-BDu_VG82.js">
-    <link rel="modulepreload" crossorigin href="./assets/ui-shell-C-9O_ioU.js">
+    <script type="module" crossorigin src="./assets/index-CqfPfGrd.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/sim-core-DRD2JGvQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/audio-engine-BO2ovyFV.js">
+    <link rel="modulepreload" crossorigin href="./assets/ui-shell-CyMicD4h.js">
   </head>
   <body>
     <div id="app">
@@ -496,7 +503,7 @@
         </div>
         <div class="boot-seal">혈월의 밤</div>
         <div class="boot-title">구파일방</div>
-        <div class="boot-sub">해가 뜰 때까지만 버텨라</div>
+        <div class="boot-sub"><span class="boot-sub-line">어둠이 가장 짙은 혈월 아래,</span><span class="boot-sub-line">진짜 고수들의 밤이 시작된다.</span></div>
         <div class="boot-progress-box">
           <div class="boot-progress-head">
             <span class="boot-stage-label" id="boot-stage">문파를 깨우는 중…</span>
@@ -515,7 +522,7 @@
       </div>
       <div class="boot-tip-card">
         <span class="boot-tip-tag">도움말</span>
-        <span class="boot-tip-text" id="boot-tip">빠르게 쓸어넘겨 경공으로 회피하고, 절초가 차면 E 키로 펼치시오.</span>
+        <span class="boot-tip-text" id="boot-tip">어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.</span>
       </div>
     </div>
     <script>

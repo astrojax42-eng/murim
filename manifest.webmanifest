@@ -1,7 +1,7 @@
 {
   "name": "구파일방: 혈월의 밤",
   "short_name": "구파일방",
-  "description": "붉은 달이 뜬 밤, 해가 뜰 때까지 산문을 지키는 무협 생존 액션 웹 게임",
+  "description": "어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",
   "lang": "ko",
   "start_url": "./?source=pwa",
   "scope": "./",

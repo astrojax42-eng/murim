@@ -457,5 +457,23 @@
     ],
     "kb": 242.1,
     "source": "story_ch06_end_a.png"
+  },
+  "ch07_end": {
+    "file": "ch07_end.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 249.9,
+    "source": "story_ch07_end_a.png"
+  },
+  "ch08_end": {
+    "file": "ch08_end.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 227.8,
+    "source": "story_ch08_end_a.png"
   }
 }

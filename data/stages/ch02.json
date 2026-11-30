@@ -155,14 +155,14 @@
         },
         {
           "enemy": "assassin",
-          "perSec": 1.32,
-          "hpMult": 0.43,
+          "perSec": 1.06,
+          "hpMult": 0.36,
           "cap": 34
         },
         {
           "enemy": "bomber",
-          "perSec": 0.59,
-          "hpMult": 0.43,
+          "perSec": 0.48,
+          "hpMult": 0.36,
           "cap": 20
         }
       ]
@@ -188,14 +188,14 @@
         },
         {
           "enemy": "assassin",
-          "perSec": 1.06,
-          "hpMult": 0.24,
+          "perSec": 0.85,
+          "hpMult": 0.2,
           "cap": 55
         },
         {
           "enemy": "bomber",
-          "perSec": 0.43,
-          "hpMult": 0.24,
+          "perSec": 0.35,
+          "hpMult": 0.2,
           "cap": 32
         }
       ]

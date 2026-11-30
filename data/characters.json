@@ -335,7 +335,7 @@
     "color": "#e8eef5",
     "secondaryColor": "#2c4875",
     "stats": {
-      "maxHp": 80,
+      "maxHp": 92,
       "moveSpeed": 3.18,
       "cooldown": 0.92,
       "duration": 1.15,

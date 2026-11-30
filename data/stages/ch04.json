@@ -155,14 +155,14 @@
         },
         {
           "enemy": "archer",
-          "perSec": 1.07,
-          "hpMult": 0.48,
+          "perSec": 0.86,
+          "hpMult": 0.39,
           "cap": 34
         },
         {
           "enemy": "shaman",
-          "perSec": 0.48,
-          "hpMult": 0.48,
+          "perSec": 0.39,
+          "hpMult": 0.39,
           "cap": 20
         }
       ]
@@ -188,14 +188,14 @@
         },
         {
           "enemy": "archer",
-          "perSec": 1.01,
-          "hpMult": 0.32,
+          "perSec": 0.81,
+          "hpMult": 0.26,
           "cap": 55
         },
         {
           "enemy": "shaman",
-          "perSec": 0.41,
-          "hpMult": 0.32,
+          "perSec": 0.33,
+          "hpMult": 0.26,
           "cap": 32
         }
       ]

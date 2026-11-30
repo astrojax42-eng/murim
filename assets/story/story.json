@@ -475,5 +475,41 @@
     ],
     "kb": 227.8,
     "source": "story_ch08_end_a.png"
+  },
+  "ch09_end": {
+    "file": "ch09_end.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 198.2,
+    "source": "story_ch09_end_a.png"
+  },
+  "ch10_end": {
+    "file": "ch10_end.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 243.0,
+    "source": "story_ch10_end_a.png"
+  },
+  "ending_1": {
+    "file": "ending_1.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 226.0,
+    "source": "story_ending_1_a.png"
+  },
+  "ending_2": {
+    "file": "ending_2.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 185.2,
+    "source": "story_ending_2_a.png"
   }
 }

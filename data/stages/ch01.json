@@ -740,5 +740,462 @@
     "atSec": 580,
     "healPercent": 0.15,
     "labelKey": "bossFight.preBossHeal"
-  }
+  },
+  "sectorSize": 56,
+  "props": [
+    {
+      "id": "ch01_gate_0_L",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": -1.95,
+      "z": -9.8,
+      "rotationY": 0,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.38
+      }
+    },
+    {
+      "id": "ch01_gate_0_R",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": 1.95,
+      "z": -9.8,
+      "rotationY": 0,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.38
+      }
+    },
+    {
+      "id": "ch01_gate_1_L",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": -2.05,
+      "z": -19.2,
+      "rotationY": 0,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch01_gate_1_R",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": 2.05,
+      "z": -19.2,
+      "rotationY": 0,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch01_gate_2_L",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": -16.5,
+      "z": -0.33,
+      "rotationY": 1.57,
+      "scale": 0.96,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.36
+      }
+    },
+    {
+      "id": "ch01_gate_2_R",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": -16.5,
+      "z": -4.07,
+      "rotationY": 1.57,
+      "scale": 0.96,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.36
+      }
+    },
+    {
+      "id": "ch01_gate_3_L",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": 17.2,
+      "z": 0.73,
+      "rotationY": -1.57,
+      "scale": 0.96,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.36
+      }
+    },
+    {
+      "id": "ch01_gate_3_R",
+      "kind": "gate_pillar",
+      "category": "building",
+      "x": 17.2,
+      "z": 4.47,
+      "rotationY": -1.57,
+      "scale": 0.96,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.36
+      }
+    },
+    {
+      "id": "ch01_wall_0",
+      "kind": "wall",
+      "category": "wall",
+      "x": -6.8,
+      "z": -9.8,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 2.24,
+        "d": 0.92,
+        "cornerRadius": 0.35
+      }
+    },
+    {
+      "id": "ch01_wall_1",
+      "kind": "wall",
+      "category": "wall",
+      "x": 6.8,
+      "z": -9.8,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 2.24,
+        "d": 0.92,
+        "cornerRadius": 0.35
+      }
+    },
+    {
+      "id": "ch01_wall_2",
+      "kind": "wall",
+      "category": "wall",
+      "x": -7,
+      "z": -19.2,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 2.29,
+        "d": 0.94,
+        "cornerRadius": 0.35
+      }
+    },
+    {
+      "id": "ch01_wall_3",
+      "kind": "wall",
+      "category": "wall",
+      "x": 7,
+      "z": -19.2,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 2.29,
+        "d": 0.94,
+        "cornerRadius": 0.35
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_0",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": -5.2,
+      "z": -4.2,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.6
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_1",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": 5.2,
+      "z": -4,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.59
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_2",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": -5.4,
+      "z": 5.4,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.59
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_3",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": 5.4,
+      "z": 5.4,
+      "scale": 1.06,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.61
+      }
+    },
+    {
+      "id": "ch01_rock_4",
+      "kind": "rock",
+      "category": "rock",
+      "x": -11.4,
+      "z": -2.6,
+      "scale": 1.08,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.71
+      }
+    },
+    {
+      "id": "ch01_rock_5",
+      "kind": "rock",
+      "category": "rock",
+      "x": 11.6,
+      "z": 4.5,
+      "scale": 1.1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.73
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_6",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": -12.6,
+      "z": -14.2,
+      "scale": 1.12,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_7",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": 13,
+      "z": -14.6,
+      "scale": 1.1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.63
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_8",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": -7.8,
+      "z": 13.2,
+      "scale": 1.1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.63
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_9",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": 7.6,
+      "z": 13.4,
+      "scale": 1.12,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_10",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": -15.2,
+      "z": 11.8,
+      "scale": 1.14,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.65
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_11",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": 15.8,
+      "z": 10.6,
+      "scale": 1.12,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch01_rock_12",
+      "kind": "rock",
+      "category": "rock",
+      "x": -4.8,
+      "z": 17.8,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.69
+      }
+    },
+    {
+      "id": "ch01_rock_13",
+      "kind": "rock",
+      "category": "rock",
+      "x": 4.8,
+      "z": 17.8,
+      "scale": 1.08,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.71
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_14",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": -20.2,
+      "z": 19.5,
+      "scale": 1.12,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_15",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": 20,
+      "z": 18.8,
+      "scale": 1.1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.63
+      }
+    },
+    {
+      "id": "ch01_plum_tree_a_16",
+      "kind": "plum_tree_a",
+      "category": "tree",
+      "x": -22.5,
+      "z": -11.2,
+      "scale": 1.1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.63
+      }
+    },
+    {
+      "id": "ch01_plum_tree_b_17",
+      "kind": "plum_tree_b",
+      "category": "tree",
+      "x": 22.8,
+      "z": -10.5,
+      "scale": 1.12,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch01_lantern_18",
+      "kind": "lantern",
+      "category": "lantern_cluster",
+      "x": -11.2,
+      "z": 6.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch01_lantern_19",
+      "kind": "lantern",
+      "category": "lantern_cluster",
+      "x": 11.4,
+      "z": -6.8,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch01_lantern_20",
+      "kind": "lantern",
+      "category": "lantern_cluster",
+      "x": 0,
+      "z": 14.5,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch01_rack_21",
+      "kind": "rack",
+      "category": "decor",
+      "x": 3.55,
+      "z": -0.2,
+      "scale": 1,
+      "solid": false
+    }
+  ]
 }

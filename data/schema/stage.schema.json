@@ -368,6 +368,40 @@
       "items": {
         "type": "object"
       }
+    },
+    "sectorSize": {
+      "type": "number",
+      "minimum": 24,
+      "maximum": 128
+    },
+    "props": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "x", "z", "solid"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "minLength": 1 },
+          "category": { "type": "string" },
+          "x": { "type": "number" },
+          "z": { "type": "number" },
+          "rotationY": { "type": "number" },
+          "scale": { "type": "number", "minimum": 0.2, "maximum": 3.0 },
+          "solid": { "type": "boolean" },
+          "collider": {
+            "type": "object",
+            "required": ["shape"],
+            "properties": {
+              "shape": { "type": "string", "enum": ["circle", "box"] },
+              "r": { "type": "number", "minimum": 0.2, "maximum": 4.0 },
+              "w": { "type": "number", "minimum": 0.4, "maximum": 8.0 },
+              "d": { "type": "number", "minimum": 0.4, "maximum": 8.0 },
+              "cornerRadius": { "type": "number", "minimum": 0, "maximum": 1.5 }
+            }
+          }
+        }
+      }
     }
   }
 }

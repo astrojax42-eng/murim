@@ -679,5 +679,368 @@
     "enrageStepSec": 10,
     "enrageAtkSpeedPerStep": 0.1
   },
-  "repeatClearSilverMult": 0.6
+  "repeatClearSilverMult": 0.6,
+  "sectorSize": 56,
+  "props": [
+    {
+      "id": "ch04_taoist_gate_0",
+      "kind": "taoist_gate",
+      "category": "building",
+      "x": 0,
+      "z": -9.6,
+      "rotationY": 0,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.4,
+        "d": 1.8,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch04_taoist_gate_1",
+      "kind": "taoist_gate",
+      "category": "building",
+      "x": -14.2,
+      "z": 5.6,
+      "rotationY": 0.25,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.4,
+        "d": 1.8,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch04_taoist_gate_2",
+      "kind": "taoist_gate",
+      "category": "building",
+      "x": 14.2,
+      "z": 5.6,
+      "rotationY": -0.25,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.4,
+        "d": 1.8,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch04_tall_0_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": -6.2,
+      "z": -4.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.57
+      }
+    },
+    {
+      "id": "ch04_tall_1_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": 6.4,
+      "z": -3.8,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.56
+      }
+    },
+    {
+      "id": "ch04_tall_2_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": -7,
+      "z": 6.2,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.58
+      }
+    },
+    {
+      "id": "ch04_tall_3_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": 7.2,
+      "z": 6.6,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.57
+      }
+    },
+    {
+      "id": "ch04_tall_4_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": -12.5,
+      "z": -12.5,
+      "scale": 1.06,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.61
+      }
+    },
+    {
+      "id": "ch04_tall_5_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": 12.8,
+      "z": -12,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.59
+      }
+    },
+    {
+      "id": "ch04_tall_6_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": -13.6,
+      "z": 2.5,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch04_tall_7_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": 13.8,
+      "z": -1.8,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.57
+      }
+    },
+    {
+      "id": "ch04_tall_8_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": -9.8,
+      "z": 16.5,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.6
+      }
+    },
+    {
+      "id": "ch04_tall_9_wudang_pine",
+      "kind": "wudang_pine",
+      "category": "tree",
+      "x": 10.2,
+      "z": 16,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.59
+      }
+    },
+    {
+      "id": "ch04_mid_0_wudang_sword_rock",
+      "kind": "wudang_sword_rock",
+      "category": "rock",
+      "x": -4.2,
+      "z": -3.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_1_wudang_crane",
+      "kind": "wudang_crane",
+      "category": "structure",
+      "x": 4.3,
+      "z": -3.4,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_2_wudang_lamp",
+      "kind": "wudang_lamp",
+      "category": "lantern_cluster",
+      "x": -4.8,
+      "z": 3.8,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_3_wudang_go_table",
+      "kind": "wudang_go_table",
+      "category": "structure",
+      "x": 4.9,
+      "z": 4,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_4_wudang_sword_rock",
+      "kind": "wudang_sword_rock",
+      "category": "rock",
+      "x": -4.6,
+      "z": -10.8,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_5_wudang_crane",
+      "kind": "wudang_crane",
+      "category": "structure",
+      "x": 4.6,
+      "z": -11,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_6_wudang_lamp",
+      "kind": "wudang_lamp",
+      "category": "lantern_cluster",
+      "x": -10.2,
+      "z": -4.5,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_7_wudang_go_table",
+      "kind": "wudang_go_table",
+      "category": "structure",
+      "x": 10.4,
+      "z": -4.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_8_wudang_sword_rock",
+      "kind": "wudang_sword_rock",
+      "category": "rock",
+      "x": -10.6,
+      "z": 8.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_9_wudang_crane",
+      "kind": "wudang_crane",
+      "category": "structure",
+      "x": 10.8,
+      "z": 8.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_10_wudang_lamp",
+      "kind": "wudang_lamp",
+      "category": "lantern_cluster",
+      "x": -3.8,
+      "z": 12.6,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.39
+      }
+    },
+    {
+      "id": "ch04_mid_11_wudang_go_table",
+      "kind": "wudang_go_table",
+      "category": "structure",
+      "x": 4.2,
+      "z": 13,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.56
+      }
+    },
+    {
+      "id": "ch04_mid_12_wudang_sword_rock",
+      "kind": "wudang_sword_rock",
+      "category": "rock",
+      "x": -16.2,
+      "z": -8.5,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.69
+      }
+    },
+    {
+      "id": "ch04_mid_13_wudang_crane",
+      "kind": "wudang_crane",
+      "category": "structure",
+      "x": 16.4,
+      "z": -8,
+      "scale": 1.04,
+      "solid": false
+    },
+    {
+      "id": "ch04_mid_14_wudang_lamp",
+      "kind": "wudang_lamp",
+      "category": "lantern_cluster",
+      "x": -16.8,
+      "z": 12.2,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch04_mid_15_wudang_go_table",
+      "kind": "wudang_go_table",
+      "category": "structure",
+      "x": 16.5,
+      "z": 11.8,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.58
+      }
+    },
+    {
+      "id": "ch04_mid_16_wudang_sword_rock",
+      "kind": "wudang_sword_rock",
+      "category": "rock",
+      "x": -6.4,
+      "z": -19.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.66
+      }
+    },
+    {
+      "id": "ch04_mid_17_wudang_crane",
+      "kind": "wudang_crane",
+      "category": "structure",
+      "x": 6.6,
+      "z": -19.5,
+      "scale": 1,
+      "solid": false
+    }
+  ]
 }

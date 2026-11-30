@@ -691,5 +691,372 @@
     "enrageStepSec": 10,
     "enrageAtkSpeedPerStep": 0.1
   },
-  "repeatClearSilverMult": 0.6
+  "repeatClearSilverMult": 0.6,
+  "sectorSize": 56,
+  "props": [
+    {
+      "id": "ch05_ch05_shrine_0",
+      "kind": "ch05_shrine",
+      "category": "building",
+      "x": 0,
+      "z": -10,
+      "rotationY": 0,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.2,
+        "d": 2.2,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch05_ch05_shrine_1",
+      "kind": "ch05_shrine",
+      "category": "building",
+      "x": -12.5,
+      "z": 6,
+      "rotationY": 0.12,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.2,
+        "d": 2.2,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch05_ch05_shrine_2",
+      "kind": "ch05_shrine",
+      "category": "building",
+      "x": 12.5,
+      "z": 6,
+      "rotationY": -0.12,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.2,
+        "d": 2.2,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch05_tall_0_ch05_prayer_flags",
+      "kind": "ch05_prayer_flags",
+      "category": "structure",
+      "x": -6.2,
+      "z": -4.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch05_tall_1_ch05_cliff_pine",
+      "kind": "ch05_cliff_pine",
+      "category": "tree",
+      "x": 6.4,
+      "z": -3.8,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.56
+      }
+    },
+    {
+      "id": "ch05_tall_2_ch05_prayer_flags",
+      "kind": "ch05_prayer_flags",
+      "category": "structure",
+      "x": -7,
+      "z": 6.2,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch05_tall_3_ch05_cliff_pine",
+      "kind": "ch05_cliff_pine",
+      "category": "tree",
+      "x": 7.2,
+      "z": 6.6,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.57
+      }
+    },
+    {
+      "id": "ch05_tall_4_ch05_prayer_flags",
+      "kind": "ch05_prayer_flags",
+      "category": "structure",
+      "x": -12.5,
+      "z": -12.5,
+      "scale": 1.06,
+      "solid": false
+    },
+    {
+      "id": "ch05_tall_5_ch05_cliff_pine",
+      "kind": "ch05_cliff_pine",
+      "category": "tree",
+      "x": 12.8,
+      "z": -12,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.59
+      }
+    },
+    {
+      "id": "ch05_tall_6_ch05_prayer_flags",
+      "kind": "ch05_prayer_flags",
+      "category": "structure",
+      "x": -13.6,
+      "z": 2.5,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch05_tall_7_ch05_cliff_pine",
+      "kind": "ch05_cliff_pine",
+      "category": "tree",
+      "x": 13.8,
+      "z": -1.8,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.57
+      }
+    },
+    {
+      "id": "ch05_tall_8_ch05_prayer_flags",
+      "kind": "ch05_prayer_flags",
+      "category": "structure",
+      "x": -9.8,
+      "z": 16.5,
+      "scale": 1.05,
+      "solid": false
+    },
+    {
+      "id": "ch05_tall_9_ch05_cliff_pine",
+      "kind": "ch05_cliff_pine",
+      "category": "tree",
+      "x": 10.2,
+      "z": 16,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.59
+      }
+    },
+    {
+      "id": "ch05_mid_0_ch05_sage_statue",
+      "kind": "ch05_sage_statue",
+      "category": "structure",
+      "x": -4.2,
+      "z": -3.6,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.62
+      }
+    },
+    {
+      "id": "ch05_mid_1_ch05_bronze_bell",
+      "kind": "ch05_bronze_bell",
+      "category": "structure",
+      "x": 4.3,
+      "z": -3.4,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_2_ch05_lotus_lamp",
+      "kind": "ch05_lotus_lamp",
+      "category": "lantern_cluster",
+      "x": -4.8,
+      "z": 3.8,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.39
+      }
+    },
+    {
+      "id": "ch05_mid_3_ch05_sage_statue",
+      "kind": "ch05_sage_statue",
+      "category": "structure",
+      "x": 4.9,
+      "z": 4,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_4_ch05_bronze_bell",
+      "kind": "ch05_bronze_bell",
+      "category": "structure",
+      "x": -4.6,
+      "z": -10.8,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_5_ch05_lotus_lamp",
+      "kind": "ch05_lotus_lamp",
+      "category": "lantern_cluster",
+      "x": 4.6,
+      "z": -11,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_6_ch05_sage_statue",
+      "kind": "ch05_sage_statue",
+      "category": "structure",
+      "x": -10.2,
+      "z": -4.5,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.62
+      }
+    },
+    {
+      "id": "ch05_mid_7_ch05_bronze_bell",
+      "kind": "ch05_bronze_bell",
+      "category": "structure",
+      "x": 10.4,
+      "z": -4.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_8_ch05_lotus_lamp",
+      "kind": "ch05_lotus_lamp",
+      "category": "lantern_cluster",
+      "x": -10.6,
+      "z": 8.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_9_ch05_sage_statue",
+      "kind": "ch05_sage_statue",
+      "category": "structure",
+      "x": 10.8,
+      "z": 8.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch05_mid_10_ch05_bronze_bell",
+      "kind": "ch05_bronze_bell",
+      "category": "structure",
+      "x": -3.8,
+      "z": 12.6,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.69
+      }
+    },
+    {
+      "id": "ch05_mid_11_ch05_lotus_lamp",
+      "kind": "ch05_lotus_lamp",
+      "category": "lantern_cluster",
+      "x": 4.2,
+      "z": 13,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.39
+      }
+    },
+    {
+      "id": "ch05_mid_12_ch05_sage_statue",
+      "kind": "ch05_sage_statue",
+      "category": "structure",
+      "x": -16.2,
+      "z": -8.5,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch05_mid_13_ch05_bronze_bell",
+      "kind": "ch05_bronze_bell",
+      "category": "structure",
+      "x": 16.4,
+      "z": -8,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.73
+      }
+    },
+    {
+      "id": "ch05_mid_14_ch05_lotus_lamp",
+      "kind": "ch05_lotus_lamp",
+      "category": "lantern_cluster",
+      "x": -16.8,
+      "z": 12.2,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    },
+    {
+      "id": "ch05_mid_15_ch05_sage_statue",
+      "kind": "ch05_sage_statue",
+      "category": "structure",
+      "x": 16.5,
+      "z": 11.8,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.63
+      }
+    },
+    {
+      "id": "ch05_mid_16_ch05_bronze_bell",
+      "kind": "ch05_bronze_bell",
+      "category": "structure",
+      "x": -6.4,
+      "z": -19.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.7
+      }
+    },
+    {
+      "id": "ch05_mid_17_ch05_lotus_lamp",
+      "kind": "ch05_lotus_lamp",
+      "category": "lantern_cluster",
+      "x": 6.6,
+      "z": -19.5,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.4
+      }
+    }
+  ]
 }

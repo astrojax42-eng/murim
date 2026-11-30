@@ -3,14 +3,29 @@
   "bracket": {
     "size": 8,
     "rounds": [
-      { "id": "qf", "order": 1, "name": "8강", "aiTier": "qf" },
-      { "id": "sf", "order": 2, "name": "4강", "aiTier": "sf" },
-      { "id": "final", "order": 3, "name": "결승", "aiTier": "final" }
+      {
+        "id": "qf",
+        "order": 1,
+        "name": "8강",
+        "aiTier": "qf"
+      },
+      {
+        "id": "sf",
+        "order": 2,
+        "name": "4강",
+        "aiTier": "sf"
+      },
+      {
+        "id": "final",
+        "order": 3,
+        "name": "결승",
+        "aiTier": "final"
+      }
     ],
-    "arenaRadius": 9.0,
+    "arenaRadius": 9,
     "roundDurationSec": 90,
     "overtimeSec": 15,
-    "overtimeDamageMult": 2.0,
+    "overtimeDamageMult": 2,
     "countdownSec": 3,
     "ignoreMetaTraining": true,
     "fixedSkillLevel": 4,
@@ -28,16 +43,16 @@
     ]
   },
   "pvpScaling": {
-    "hpMult": 10.0,
+    "hpMult": 10,
     "moveSpeedMult": 1.05,
     "healMult": 0.5,
     "primaryCombo12Mult": 1.35,
     "primaryCombo3Mult": 1.65,
     "skillDamageMult": 1.5,
-    "orbitMaxHitsPerSec": 2.0,
+    "orbitMaxHitsPerSec": 2,
     "orbitHitIntervalSec": 0.5,
     "chargeStage1Mult": 1.4,
-    "chargeStage2Mult": 2.0,
+    "chargeStage2Mult": 2,
     "chargeStage1MaxHpRatio": 0.1,
     "chargeStage2MaxHpRatio": 0.16,
     "chargeTelegraphSec": 0.6,
@@ -48,22 +63,52 @@
     "dashInvulnSec": 0.28,
     "dashDistance": 3.4,
     "ccDurationMult": 0.5,
-    "ccReImmunitySec": 3.0,
+    "ccReImmunitySec": 3,
     "ultChargePerSec": 2.2,
-    "ultChargeOnHit": 3.0,
-    "ultChargeOnDamaged": 2.0,
-    "ultChargeOnNearMiss": 8.0,
+    "ultChargeOnHit": 3,
+    "ultChargeOnDamaged": 2,
+    "ultChargeOnNearMiss": 8,
     "sectBalanceAdjust": {
-      "huashan": { "hpMult": 1.0, "damageMult": 1.0 },
-      "shaolin": { "hpMult": 1.0, "damageMult": 1.0 },
-      "gaibang": { "hpMult": 1.0, "damageMult": 1.0 },
-      "wudang": { "hpMult": 1.0, "damageMult": 1.0 },
-      "emei": { "hpMult": 1.0, "damageMult": 1.0 },
-      "zhongnan": { "hpMult": 1.0, "damageMult": 1.0 },
-      "qingcheng": { "hpMult": 1.0, "damageMult": 1.0 },
-      "diancang": { "hpMult": 1.0, "damageMult": 1.0 },
-      "kongtong": { "hpMult": 1.0, "damageMult": 1.0 },
-      "kunlun": { "hpMult": 1.0, "damageMult": 1.0 }
+      "huashan": {
+        "hpMult": 0.94,
+        "damageMult": 0.94
+      },
+      "shaolin": {
+        "hpMult": 0.86,
+        "damageMult": 0.86
+      },
+      "gaibang": {
+        "hpMult": 1,
+        "damageMult": 1
+      },
+      "wudang": {
+        "hpMult": 1.2,
+        "damageMult": 1.28
+      },
+      "emei": {
+        "hpMult": 0.92,
+        "damageMult": 0.92
+      },
+      "zhongnan": {
+        "hpMult": 1,
+        "damageMult": 1
+      },
+      "qingcheng": {
+        "hpMult": 1.01,
+        "damageMult": 1.02
+      },
+      "diancang": {
+        "hpMult": 1.08,
+        "damageMult": 1.1
+      },
+      "kongtong": {
+        "hpMult": 0.93,
+        "damageMult": 0.92
+      },
+      "kunlun": {
+        "hpMult": 1.2,
+        "damageMult": 1.27
+      }
     }
   },
   "masters": {
@@ -75,7 +120,11 @@
       "winLine": "검끝이 조금 더 빨랐을 뿐이오. 다음 비무에서 다시 겨루세.",
       "loseLine": "매화의 빈틈을 정확히 찔렀군. 훌륭한 검이었소.",
       "styleDesc": "근접 돌진과 빠른 연속 베기로 파고드는 화산의 고수",
-      "skills": ["huashan_piercePetal", "huashan_petalStep", "afterimage"],
+      "skills": [
+        "huashan_piercePetal",
+        "huashan_petalStep",
+        "afterimage"
+      ],
       "aiVector": {
         "preferredDist": 2.4,
         "aggression": 0.85,
@@ -92,7 +141,11 @@
       "winLine": "마음이 흔들리지 않으면 방어도 무너지지 않는 법이오.",
       "loseLine": "단단한 수비를 뚫어 냈소. 아미타불, 좋은 수련이었소.",
       "styleDesc": "비무대 중앙을 버티며 근접 충격파로 반격하는 소림의 고수",
-      "skills": ["shaolin_vajraSlam", "shaolin_prayerBeads", "lionRoar"],
+      "skills": [
+        "shaolin_vajraSlam",
+        "shaolin_prayerBeads",
+        "lionRoar"
+      ],
       "aiVector": {
         "preferredDist": 2.2,
         "aggression": 0.62,
@@ -109,7 +162,11 @@
       "winLine": "하하, 술기운이 오르기도 전에 끝나 버렸구먼.",
       "loseLine": "제법 매운 손맛이네. 다음엔 좋은 술부터 한 잔 나누세.",
       "styleDesc": "화염 술병으로 길을 막고 난전으로 몰아붙이는 개방의 고수",
-      "skills": ["gaibang_fireGourd", "gaibang_dogFang", "fistGale"],
+      "skills": [
+        "gaibang_fireGourd",
+        "gaibang_dogFang",
+        "fistGale"
+      ],
       "aiVector": {
         "preferredDist": 2.8,
         "aggression": 0.78,
@@ -126,7 +183,11 @@
       "winLine": "힘으로 밀어붙인 틈을 되돌려 주었을 뿐이오.",
       "loseLine": "태극의 흐름을 끝까지 읽어 냈군. 참으로 맑은 수였소.",
       "styleDesc": "중거리에서 궤도 검기와 반격으로 흐름을 잡는 무당의 고수",
-      "skills": ["wudang_cloudPalm", "wudang_stillLotus", "counterMirror"],
+      "skills": [
+        "wudang_cloudPalm",
+        "wudang_stillLotus",
+        "counterMirror"
+      ],
       "aiVector": {
         "preferredDist": 4.2,
         "aggression": 0.5,
@@ -143,7 +204,11 @@
       "winLine": "차분히 거리를 지켜 낸 쪽이 끝내 웃는 법이오.",
       "loseLine": "끈질긴 수비를 뚫고 들어왔군. 맑은 기운이 느껴졌소.",
       "styleDesc": "중거리를 선회하며 회복과 지속 화력으로 압박하는 아미의 고수",
-      "skills": ["emei_lotusRain", "emei_bellAura", "spiritWisp"],
+      "skills": [
+        "emei_lotusRain",
+        "emei_bellAura",
+        "spiritWisp"
+      ],
       "aiVector": {
         "preferredDist": 4.5,
         "aggression": 0.52,
@@ -160,7 +225,11 @@
       "winLine": "발밑을 보지 못하면 검진 밖으로 나갈 수 없소.",
       "loseLine": "검진의 눈을 정확히 깨뜨렸군. 진법을 아는 무인이오.",
       "styleDesc": "바닥에 검진과 덫을 깔아 상대를 유인하는 종남의 고수",
-      "skills": ["zhongnan_starFall", "zhongnan_wireNet", "caltropTrap"],
+      "skills": [
+        "zhongnan_starFall",
+        "zhongnan_wireNet",
+        "caltropTrap"
+      ],
       "aiVector": {
         "preferredDist": 4.6,
         "aggression": 0.48,
@@ -177,7 +246,11 @@
       "winLine": "그림자만 베어서는 승부를 뒤집을 수 없소.",
       "loseLine": "내 발걸음보다 한 박자 먼저 읽혔군. 쾌검이었소.",
       "styleDesc": "빠른 경공으로 측면을 파고들며 치고 빠지는 청성의 고수",
-      "skills": ["qingcheng_bambooSlice", "qingcheng_mistStep", "moonChakram"],
+      "skills": [
+        "qingcheng_bambooSlice",
+        "qingcheng_mistStep",
+        "moonChakram"
+      ],
       "aiVector": {
         "preferredDist": 3.6,
         "aggression": 0.76,
@@ -194,7 +267,11 @@
       "winLine": "거리만 열리면 승부는 이미 끝난 것이오.",
       "loseLine": "빛줄기를 뚫고 품까지 들어왔군. 만만치 않은 상대였소.",
       "styleDesc": "먼 거리에서 직선 빛줄기로 꿰뚫고 밀쳐 내는 점창의 고수",
-      "skills": ["diancang_fanRays", "diancang_mirrorWard", "flyingDagger"],
+      "skills": [
+        "diancang_fanRays",
+        "diancang_mirrorWard",
+        "flyingDagger"
+      ],
       "aiVector": {
         "preferredDist": 5.6,
         "aggression": 0.64,
@@ -211,7 +288,11 @@
       "winLine": "정면 승부에서 내 주먹을 버틸 자는 드물지.",
       "loseLine": "호쾌한 싸움이었다. 네 뼈대는 인정해 주마.",
       "styleDesc": "체력이 줄수록 거세게 밀어붙이는 정면 돌파형 공동의 고수",
-      "skills": ["kongtong_quakeStomp", "kongtong_ironUpper", "earthCleave"],
+      "skills": [
+        "kongtong_quakeStomp",
+        "kongtong_ironUpper",
+        "earthCleave"
+      ],
       "aiVector": {
         "preferredDist": 2.1,
         "aggression": 0.92,
@@ -228,7 +309,11 @@
       "winLine": "발이 얼어붙은 뒤에는 어떤 검도 닿지 못하오.",
       "loseLine": "눈보라를 정면으로 뚫어 냈군. 뜨거운 기세였소.",
       "styleDesc": "외곽을 고속 선회하며 빙결 둔화로 발을 묶는 곤륜의 고수",
-      "skills": ["kunlun_frostWave", "kunlun_iceSpear", "frostPalm"],
+      "skills": [
+        "kunlun_frostWave",
+        "kunlun_iceSpear",
+        "frostPalm"
+      ],
       "aiVector": {
         "preferredDist": 4.8,
         "aggression": 0.7,
@@ -251,9 +336,12 @@
       "dashExtraCdSec": 1.5,
       "chargeUseRate": 0.15,
       "allowStage2Charge": false,
-      "ultDelaySec": 3.0,
+      "ultDelaySec": 3,
       "ultTelegraphSec": 0.7,
-      "targetHumanWinRate": [0.8, 0.9]
+      "targetHumanWinRate": [
+        0.8,
+        0.9
+      ]
     },
     "sf": {
       "id": "sf",
@@ -269,7 +357,10 @@
       "allowStage2Charge": false,
       "ultDelaySec": 1.2,
       "ultTelegraphSec": 0.7,
-      "targetHumanWinRate": [0.6, 0.75]
+      "targetHumanWinRate": [
+        0.6,
+        0.75
+      ]
     },
     "final": {
       "id": "final",
@@ -280,18 +371,30 @@
       "dodgeErrChance": 0.06,
       "aiTelegraphSec": 0.55,
       "dashUseRate": 0.85,
-      "dashExtraCdSec": 0.0,
+      "dashExtraCdSec": 0,
       "chargeUseRate": 0.55,
       "allowStage2Charge": true,
       "ultDelaySec": 0.3,
       "ultTelegraphSec": 0.7,
-      "targetHumanWinRate": [0.45, 0.6]
+      "targetHumanWinRate": [
+        0.45,
+        0.6
+      ]
     }
   },
   "rewards": {
-    "qfExit": { "silver": 120, "label": "8강 참가 보상" },
-    "sfExit": { "silver": 260, "label": "4강 진출 보상" },
-    "runnerUp": { "silver": 480, "label": "준우승 보상" },
+    "qfExit": {
+      "silver": 120,
+      "label": "8강 참가 보상"
+    },
+    "sfExit": {
+      "silver": 260,
+      "label": "4강 진출 보상"
+    },
+    "runnerUp": {
+      "silver": 480,
+      "label": "준우승 보상"
+    },
     "champion": {
       "silver": 850,
       "label": "비무대회 우승 보상",
@@ -299,6 +402,10 @@
       "grantSectSeal": true
     },
     "dailyFirstWinBonus": 600,
-    "streakMilestones": [3, 5, 10]
+    "streakMilestones": [
+      3,
+      5,
+      10
+    ]
   }
 }

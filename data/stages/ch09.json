@@ -690,5 +690,370 @@
     "enrageStepSec": 10,
     "enrageAtkSpeedPerStep": 0.1
   },
-  "repeatClearSilverMult": 0.6
+  "repeatClearSilverMult": 0.6,
+  "sectorSize": 56,
+  "props": [
+    {
+      "id": "ch09_ch09_canyon_gate_0",
+      "kind": "ch09_canyon_gate",
+      "category": "building",
+      "x": 0,
+      "z": -10,
+      "rotationY": 0,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.6,
+        "d": 2,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch09_ch09_canyon_gate_1",
+      "kind": "ch09_canyon_gate",
+      "category": "building",
+      "x": -12.5,
+      "z": 6,
+      "rotationY": 0.12,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.6,
+        "d": 2,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch09_ch09_canyon_gate_2",
+      "kind": "ch09_canyon_gate",
+      "category": "building",
+      "x": 12.5,
+      "z": 6,
+      "rotationY": -0.12,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.6,
+        "d": 2,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch09_tall_0_ch09_desert_tree",
+      "kind": "ch09_desert_tree",
+      "category": "tree",
+      "x": -6.2,
+      "z": -4.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.53
+      }
+    },
+    {
+      "id": "ch09_tall_1_ch09_beacon_tower",
+      "kind": "ch09_beacon_tower",
+      "category": "structure",
+      "x": 6.4,
+      "z": -3.8,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.69
+      }
+    },
+    {
+      "id": "ch09_tall_2_ch09_desert_tree",
+      "kind": "ch09_desert_tree",
+      "category": "tree",
+      "x": -7,
+      "z": 6.2,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.54
+      }
+    },
+    {
+      "id": "ch09_tall_3_ch09_beacon_tower",
+      "kind": "ch09_beacon_tower",
+      "category": "structure",
+      "x": 7.2,
+      "z": 6.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_tall_4_ch09_desert_tree",
+      "kind": "ch09_desert_tree",
+      "category": "tree",
+      "x": -12.5,
+      "z": -12.5,
+      "scale": 1.06,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.56
+      }
+    },
+    {
+      "id": "ch09_tall_5_ch09_beacon_tower",
+      "kind": "ch09_beacon_tower",
+      "category": "structure",
+      "x": 12.8,
+      "z": -12,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.73
+      }
+    },
+    {
+      "id": "ch09_tall_6_ch09_desert_tree",
+      "kind": "ch09_desert_tree",
+      "category": "tree",
+      "x": -13.6,
+      "z": 2.5,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch09_tall_7_ch09_beacon_tower",
+      "kind": "ch09_beacon_tower",
+      "category": "structure",
+      "x": 13.8,
+      "z": -1.8,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.7
+      }
+    },
+    {
+      "id": "ch09_tall_8_ch09_desert_tree",
+      "kind": "ch09_desert_tree",
+      "category": "tree",
+      "x": -9.8,
+      "z": 16.5,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.55
+      }
+    },
+    {
+      "id": "ch09_tall_9_ch09_beacon_tower",
+      "kind": "ch09_beacon_tower",
+      "category": "structure",
+      "x": 10.2,
+      "z": 16,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.73
+      }
+    },
+    {
+      "id": "ch09_mid_0_ch09_sandstone_rocks",
+      "kind": "ch09_sandstone_rocks",
+      "category": "rock",
+      "x": -4.2,
+      "z": -3.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_1_ch09_cave_door",
+      "kind": "ch09_cave_door",
+      "category": "structure",
+      "x": 4.3,
+      "z": -3.4,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_2_ch09_clay_jars",
+      "kind": "ch09_clay_jars",
+      "category": "structure",
+      "x": -4.8,
+      "z": 3.8,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_3_ch09_sandstone_rocks",
+      "kind": "ch09_sandstone_rocks",
+      "category": "rock",
+      "x": 4.9,
+      "z": 4,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.73
+      }
+    },
+    {
+      "id": "ch09_mid_4_ch09_cave_door",
+      "kind": "ch09_cave_door",
+      "category": "structure",
+      "x": -4.6,
+      "z": -10.8,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_5_ch09_clay_jars",
+      "kind": "ch09_clay_jars",
+      "category": "structure",
+      "x": 4.6,
+      "z": -11,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_6_ch09_sandstone_rocks",
+      "kind": "ch09_sandstone_rocks",
+      "category": "rock",
+      "x": -10.2,
+      "z": -4.5,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_7_ch09_cave_door",
+      "kind": "ch09_cave_door",
+      "category": "structure",
+      "x": 10.4,
+      "z": -4.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_8_ch09_clay_jars",
+      "kind": "ch09_clay_jars",
+      "category": "structure",
+      "x": -10.6,
+      "z": 8.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_9_ch09_sandstone_rocks",
+      "kind": "ch09_sandstone_rocks",
+      "category": "rock",
+      "x": 10.8,
+      "z": 8.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_10_ch09_cave_door",
+      "kind": "ch09_cave_door",
+      "category": "structure",
+      "x": -3.8,
+      "z": 12.6,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 1.76,
+        "d": 0.98,
+        "cornerRadius": 0.4
+      }
+    },
+    {
+      "id": "ch09_mid_11_ch09_clay_jars",
+      "kind": "ch09_clay_jars",
+      "category": "structure",
+      "x": 4.2,
+      "z": 13,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_12_ch09_sandstone_rocks",
+      "kind": "ch09_sandstone_rocks",
+      "category": "rock",
+      "x": -16.2,
+      "z": -8.5,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.78
+      }
+    },
+    {
+      "id": "ch09_mid_13_ch09_cave_door",
+      "kind": "ch09_cave_door",
+      "category": "structure",
+      "x": 16.4,
+      "z": -8,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 1.87,
+        "d": 1.04,
+        "cornerRadius": 0.4
+      }
+    },
+    {
+      "id": "ch09_mid_14_ch09_clay_jars",
+      "kind": "ch09_clay_jars",
+      "category": "structure",
+      "x": -16.8,
+      "z": 12.2,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch09_mid_15_ch09_sandstone_rocks",
+      "kind": "ch09_sandstone_rocks",
+      "category": "rock",
+      "x": 16.5,
+      "z": 11.8,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.76
+      }
+    },
+    {
+      "id": "ch09_mid_16_ch09_cave_door",
+      "kind": "ch09_cave_door",
+      "category": "structure",
+      "x": -6.4,
+      "z": -19.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 1.8,
+        "d": 1,
+        "cornerRadius": 0.4
+      }
+    },
+    {
+      "id": "ch09_mid_17_ch09_clay_jars",
+      "kind": "ch09_clay_jars",
+      "category": "structure",
+      "x": 6.6,
+      "z": -19.5,
+      "scale": 1,
+      "solid": false
+    }
+  ]
 }

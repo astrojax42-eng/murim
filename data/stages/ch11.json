@@ -1033,5 +1033,360 @@
     "enrageStepSec": 10,
     "enrageAtkSpeedPerStep": 0.1
   },
-  "repeatClearSilverMult": 0.6
+  "repeatClearSilverMult": 0.6,
+  "sectorSize": 56,
+  "props": [
+    {
+      "id": "ch11_ch11_seal_altar_0",
+      "kind": "ch11_seal_altar",
+      "category": "building",
+      "x": 0,
+      "z": -10.6,
+      "rotationY": 0,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.4,
+        "d": 3.4,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch11_ch11_seal_altar_1",
+      "kind": "ch11_seal_altar",
+      "category": "building",
+      "x": -12.5,
+      "z": 6,
+      "rotationY": 0.12,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.4,
+        "d": 3.4,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch11_ch11_seal_altar_2",
+      "kind": "ch11_seal_altar",
+      "category": "building",
+      "x": 12.5,
+      "z": 6,
+      "rotationY": -0.12,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "box",
+        "w": 3.4,
+        "d": 3.4,
+        "cornerRadius": 0.45
+      }
+    },
+    {
+      "id": "ch11_tall_0_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": -6.2,
+      "z": -4.2,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.62
+      }
+    },
+    {
+      "id": "ch11_tall_1_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": 6.4,
+      "z": -3.8,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.6
+      }
+    },
+    {
+      "id": "ch11_tall_2_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": -7,
+      "z": 6.2,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.63
+      }
+    },
+    {
+      "id": "ch11_tall_3_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": 7.2,
+      "z": 6.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_tall_4_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": -12.5,
+      "z": -12.5,
+      "scale": 1.06,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.65
+      }
+    },
+    {
+      "id": "ch11_tall_5_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": 12.8,
+      "z": -12,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch11_tall_6_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": -13.6,
+      "z": 2.5,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch11_tall_7_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": 13.8,
+      "z": -1.8,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.62
+      }
+    },
+    {
+      "id": "ch11_tall_8_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": -9.8,
+      "z": 16.5,
+      "scale": 1.05,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.65
+      }
+    },
+    {
+      "id": "ch11_tall_9_ch11_seal_pillar",
+      "kind": "ch11_seal_pillar",
+      "category": "structure",
+      "x": 10.2,
+      "z": 16,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.64
+      }
+    },
+    {
+      "id": "ch11_mid_0_ch11_torn_banner",
+      "kind": "ch11_torn_banner",
+      "category": "structure",
+      "x": -4.2,
+      "z": -3.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_1_ch11_ritual_brazier",
+      "kind": "ch11_ritual_brazier",
+      "category": "lantern_cluster",
+      "x": 4.3,
+      "z": -3.4,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_2_ch11_floating_shards",
+      "kind": "ch11_floating_shards",
+      "category": "structure",
+      "x": -4.8,
+      "z": 3.8,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_3_ch11_memorial_sword",
+      "kind": "ch11_memorial_sword",
+      "category": "structure",
+      "x": 4.9,
+      "z": 4,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.47
+      }
+    },
+    {
+      "id": "ch11_mid_4_ch11_torn_banner",
+      "kind": "ch11_torn_banner",
+      "category": "structure",
+      "x": -4.6,
+      "z": -10.8,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_5_ch11_ritual_brazier",
+      "kind": "ch11_ritual_brazier",
+      "category": "lantern_cluster",
+      "x": 4.6,
+      "z": -11,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_6_ch11_floating_shards",
+      "kind": "ch11_floating_shards",
+      "category": "structure",
+      "x": -10.2,
+      "z": -4.5,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_7_ch11_memorial_sword",
+      "kind": "ch11_memorial_sword",
+      "category": "structure",
+      "x": 10.4,
+      "z": -4.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_8_ch11_torn_banner",
+      "kind": "ch11_torn_banner",
+      "category": "structure",
+      "x": -10.6,
+      "z": 8.6,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_9_ch11_ritual_brazier",
+      "kind": "ch11_ritual_brazier",
+      "category": "lantern_cluster",
+      "x": 10.8,
+      "z": 8.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_10_ch11_floating_shards",
+      "kind": "ch11_floating_shards",
+      "category": "structure",
+      "x": -3.8,
+      "z": 12.6,
+      "scale": 0.98,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_11_ch11_memorial_sword",
+      "kind": "ch11_memorial_sword",
+      "category": "structure",
+      "x": 4.2,
+      "z": 13,
+      "scale": 0.98,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.47
+      }
+    },
+    {
+      "id": "ch11_mid_12_ch11_torn_banner",
+      "kind": "ch11_torn_banner",
+      "category": "structure",
+      "x": -16.2,
+      "z": -8.5,
+      "scale": 1.04,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_13_ch11_ritual_brazier",
+      "kind": "ch11_ritual_brazier",
+      "category": "lantern_cluster",
+      "x": 16.4,
+      "z": -8,
+      "scale": 1.04,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.55
+      }
+    },
+    {
+      "id": "ch11_mid_14_ch11_floating_shards",
+      "kind": "ch11_floating_shards",
+      "category": "structure",
+      "x": -16.8,
+      "z": 12.2,
+      "scale": 1.02,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_15_ch11_memorial_sword",
+      "kind": "ch11_memorial_sword",
+      "category": "structure",
+      "x": 16.5,
+      "z": 11.8,
+      "scale": 1.02,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.49
+      }
+    },
+    {
+      "id": "ch11_mid_16_ch11_torn_banner",
+      "kind": "ch11_torn_banner",
+      "category": "structure",
+      "x": -6.4,
+      "z": -19.2,
+      "scale": 1,
+      "solid": false
+    },
+    {
+      "id": "ch11_mid_17_ch11_ritual_brazier",
+      "kind": "ch11_ritual_brazier",
+      "category": "lantern_cluster",
+      "x": 6.6,
+      "z": -19.5,
+      "scale": 1,
+      "solid": true,
+      "collider": {
+        "shape": "circle",
+        "r": 0.53
+      }
+    }
+  ]
 }

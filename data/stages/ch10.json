@@ -641,19 +641,22 @@
   ],
   "events": [
     {
-      "at": 200,
+      "at": 260,
       "type": "beacon",
       "duration": 38,
       "hp": 3420,
       "radius": 1.4,
-      "reward": "chest_and_wipe"
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     },
     {
-      "at": 400,
+      "at": 465,
       "type": "ward",
       "duration": 54,
       "radius": 2.1,
-      "reward": "invuln_12s"
+      "reward": "invuln_12s",
+      "spawnDistance": 6.8
     }
   ],
   "damageMult": 0.9,

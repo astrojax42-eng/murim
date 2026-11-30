@@ -244,6 +244,16 @@
             "type": "number",
             "minimum": 0.2
           },
+          "spawnDistance": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "guardRadius": {
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 15
+          },
           "reward": {
             "type": "string"
           }

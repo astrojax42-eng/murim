@@ -335,7 +335,7 @@
     "behavior": "orbit",
     "maxLevel": 6,
     "base": {
-      "damage": 17,
+      "damage": 26,
       "cooldown": 0.4,
       "count": 4,
       "radius": 2.16,
@@ -346,28 +346,28 @@
       "vsMinionMult": 1.85,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.62
+      "vsBossMult": 0.8
     },
     "levels": [
       {},
       {
-        "damage": 3,
+        "damage": 4,
         "speed": 0.15
       },
       {
         "count": 1,
-        "damage": 3
+        "damage": 4
       },
       {
         "radius": 0.25,
-        "damage": 4
+        "damage": 5
       },
       {
         "count": 1,
-        "damage": 4
+        "damage": 5
       },
       {
-        "damage": 5,
+        "damage": 6,
         "cooldown": -0.02
       }
     ],
@@ -457,28 +457,28 @@
       "vsMinionMult": 1.65,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.8
+      "vsBossMult": 0.5
     },
     "levels": [
       {},
       {
-        "damage": 5,
+        "damage": 3,
         "bounces": 1
       },
       {
         "cooldown": -0.04,
-        "damage": 5
+        "damage": 3
       },
       {
-        "damage": 6,
+        "damage": 3,
         "bounces": 1
       },
       {
-        "damage": 6,
+        "damage": 3,
         "cooldown": -0.04
       },
       {
-        "damage": 7,
+        "damage": 4,
         "count": 1
       }
     ],
@@ -783,7 +783,7 @@
       "hitstop": 0.052,
       "vsMinionMult": 1.75,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.65
+      "vsBossMult": 0.45
     },
     "levels": [
       {},
@@ -1586,8 +1586,7 @@
         "pierce": 1
       },
       {
-        "count": 1,
-        "damage": 5
+        "damage": 17
       }
     ],
     "evolve": {
@@ -1739,8 +1738,7 @@
         "radius": 0.28
       },
       {
-        "count": 1,
-        "damage": 7
+        "damage": 17
       }
     ],
     "evolve": {
@@ -2423,7 +2421,7 @@
     "fromPassive": "swiftBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 68,
+      "damage": 78,
       "cooldown": 0.68,
       "arc": 360,
       "range": 3.15,
@@ -2465,7 +2463,7 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 46,
+      "damage": 48,
       "cooldown": 1.24,
       "radius": 2.94,
       "knockback": 1.32,
@@ -2498,7 +2496,7 @@
     "fromPassive": "fate",
     "maxLevel": 1,
     "base": {
-      "damage": 46,
+      "damage": 62,
       "cooldown": 0.76,
       "range": 2.95,
       "arc": 134,
@@ -2525,16 +2523,16 @@
     "kind": "evolution",
     "owner": "wudang",
     "name": "태극혜검",
-    "desc": "검기 6개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다.",
+    "desc": "검기 4개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다.",
     "icon": "taijiComet",
     "behavior": "orbit",
     "fromWeapon": "taijiSword",
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 46,
-      "cooldown": 0.36,
-      "count": 6,
+      "damage": 92,
+      "cooldown": 0.42,
+      "count": 4,
       "radius": 2.25,
       "speed": 3.6,
       "pullForce": 1.15,
@@ -2545,7 +2543,7 @@
       "hitstop": 0.028,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.62,
+      "vsBossMult": 0.82,
       "vsMinionMult": 1.85
     },
     "descTemplate": "검기 {base.count}개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다.",
@@ -2568,7 +2566,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 48,
+      "damage": 34,
       "cooldown": 0.72,
       "count": 4,
       "bounces": 6,
@@ -2581,7 +2579,7 @@
       "hitstop": 0.022,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.72,
+      "vsBossMult": 0.5,
       "vsMinionMult": 1.65
     },
     "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",
@@ -2649,7 +2647,7 @@
       "bossDamageMult": 1,
       "hitstop": 0.032,
       "maxHitsPerTarget": 2,
-      "vsBossMult": 0.58,
+      "vsBossMult": 0.62,
       "vsMinionMult": 1.9
     },
     "descTemplate": "{base.count}장의 바람 칼날과 회오리가 합쳐져 화면을 누비는 태풍이 됩니다.",
@@ -2672,7 +2670,7 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 54,
+      "damage": 38,
       "cooldown": 0.64,
       "count": 4,
       "pierce": 99,
@@ -2684,7 +2682,7 @@
       "color": "#ff9e52",
       "hitstop": 0.055,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.62,
+      "vsBossMult": 0.48,
       "vsMinionMult": 1.85
     },
     "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
@@ -2707,7 +2705,7 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 44,
+      "damage": 28,
       "cooldown": 0.6,
       "arc": 140,
       "range": 2.75,
@@ -2718,7 +2716,7 @@
       "color": "#ff4d4d",
       "comboEvery": 7,
       "waves": 3,
-      "bossDamageMult": 1.25,
+      "bossDamageMult": 1.15,
       "hitstop": 0.06
     },
     "descTemplate": "{base.comboEvery}타마다 체력 {base.hpCost}을 소모해 폭발이 연쇄로 {base.waves}번 터집니다.",
@@ -2769,16 +2767,16 @@
     "id": "thousandDaggers",
     "kind": "evolution",
     "name": "만천비도",
-    "desc": "부채꼴로 11자루의 비도를 쏟아부어 적 무리를 꿰뚫습니다.",
+    "desc": "부채꼴로 5자루의 비도를 쏟아부어 적 무리를 꿰뚫습니다.",
     "icon": "thousandDaggers",
     "behavior": "projectile",
     "fromWeapon": "flyingDagger",
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 26,
-      "cooldown": 0.62,
-      "count": 11,
+      "damage": 72,
+      "cooldown": 0.78,
+      "count": 5,
       "pierce": 4,
       "speed": 15.2,
       "radius": 0.26,
@@ -2842,16 +2840,16 @@
     "id": "flyingSwordTenK",
     "kind": "evolution",
     "name": "어검 만리",
-    "desc": "6자루 검기가 고속 회전하며 주변 적에게 검기를 날립니다.",
+    "desc": "4자루 검기가 고속 회전하며 주변 적에게 검기를 날립니다.",
     "icon": "flyingSwordTenK",
     "behavior": "orbit",
     "fromWeapon": "swordOrbit",
     "fromPassive": "swiftBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 44,
-      "cooldown": 0.38,
-      "count": 6,
+      "damage": 66,
+      "cooldown": 0.44,
+      "count": 4,
       "radius": 3.05,
       "speed": 5.2,
       "knockback": 0.78,
@@ -2869,16 +2867,16 @@
     "id": "nineHeavenThunder",
     "kind": "evolution",
     "name": "구천 응뢰",
-    "desc": "강력한 낙뢰 5줄기가 떨어져 주변 적으로 2회 연쇄됩니다.",
+    "desc": "강력한 낙뢰 3줄기가 떨어져 주변 적으로 2회 연쇄됩니다.",
     "icon": "nineHeavenThunder",
     "behavior": "strike",
     "fromWeapon": "thunderTalisman",
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 64,
-      "cooldown": 1.02,
-      "count": 5,
+      "damage": 120,
+      "cooldown": 1.15,
+      "count": 3,
       "radius": 2.05,
       "chainCount": 2,
       "stunDuration": 0.2,
@@ -3293,7 +3291,7 @@
     "kind": "ultimate",
     "owner": "diancang",
     "name": "낙일",
-    "desc": "화면을 가르는 굵은 빛줄기 발사.\n정예·마두 추가 피해 +100%",
+    "desc": "화면을 가르는 굵은 빛줄기 발사.\n정예·마두 추가 피해 +40%",
     "icon": "settingSunBeam",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -3304,7 +3302,7 @@
       "length": 14,
       "width": 3,
       "knockback": 1.6,
-      "bossDamageMult": 2,
+      "bossDamageMult": 1.4,
       "color": "#ff884d"
     },
     "descTemplate": "화면을 가르는 굵은 빛줄기 발사.\n정예·마두 추가 피해 {base.bossDamageMult:bonusPct}",
@@ -3320,7 +3318,7 @@
     "kind": "ultimate",
     "owner": "kongtong",
     "name": "혈기 폭주",
-    "desc": "4초간 체력 소모 없이 광폭화.\n공격 속도 +45% · 흡혈 0.3%",
+    "desc": "4초간 체력 소모 없이 광폭화.\n공격 속도 +35% · 흡혈 0.3%",
     "icon": "bloodFrenzy",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -3330,7 +3328,7 @@
       "damage": 130,
       "radius": 6.8,
       "duration": 4,
-      "attackSpeedBonus": 0.45,
+      "attackSpeedBonus": 0.35,
       "lifesteal": 0.003,
       "knockback": 1.4,
       "color": "#ff4040",
@@ -5199,9 +5197,9 @@
     "behavior": "bounce",
     "maxLevel": 1,
     "base": {
-      "damage": 52,
-      "cooldown": 0.72,
-      "count": 5,
+      "damage": 102,
+      "cooldown": 0.85,
+      "count": 3,
       "bounces": 6,
       "bounceDecay": 0.93,
       "speed": 14,
@@ -5213,7 +5211,7 @@
       "maxHitsPerTarget": 1
     },
     "descTemplate": "아홉 기령의 빛이 {base.count}갈래로 흩어져 최대 {base.bounces}번 적을 쫓아가 불태웁니다.",
-    "desc": "아홉 기령의 빛이 5갈래로 흩어져 최대 6번 적을 쫓아가 불태웁니다."
+    "desc": "아홉 기령의 빛이 3갈래로 흩어져 최대 6번 적을 쫓아가 불태웁니다."
   },
   "earthCleave": {
     "id": "earthCleave",

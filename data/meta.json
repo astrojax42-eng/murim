@@ -276,22 +276,24 @@
     "beacon": {
       "id": "beacon",
       "name": "봉화대 지키기",
-      "desc": "45초 동안 봉화대의 체력이 남도록 지켜 내면 화면의 적을 일소하고 비급 상자를 얻는다.",
-      "duration": 45,
-      "hp": 300,
+      "desc": "봉화대를 38초 동안 지켜라\n보상 · 상자와 주변 적 일소",
+      "duration": 38,
+      "hp": 2700,
       "radius": 1.4,
-      "spawnDistance": 4.2,
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8,
+      "guardDamageMult": 0.7,
       "rewardType": "chest_and_wipe",
       "wipeRadius": 12
     },
     "ally": {
       "id": "ally",
       "name": "사형제 구하기",
-      "desc": "다친 사형 곁의 원 안에 30초 동안 머물러 지켜 내면 사형이 60초간 함께 싸운다.",
-      "duration": 50,
+      "desc": "다친 사형 곁을 30초 지켜라\n보상 · 60초 동행 전투",
+      "duration": 45,
       "holdRequired": 30,
-      "radius": 2.5,
-      "spawnDistance": 4.2,
+      "radius": 2.4,
+      "spawnDistance": 7,
       "rewardType": "ally_companion_60s",
       "companionDuration": 60,
       "companionDamage": 24,
@@ -300,24 +302,24 @@
     "plaque": {
       "id": "plaque",
       "name": "현판 되찾기",
-      "desc": "현판을 들고 달아나는 정예를 40초 안에 쓰러뜨리면 이번 판 은자 획득이 30% 늘고 상자를 얻는다.",
+      "desc": "현판 도둑을 40초 안에 막아라\n보상 · 은자 +30%와 상자",
       "duration": 40,
       "carrierSpeed": 2,
       "carrierHpMult": 0.75,
       "radius": 0.9,
-      "spawnDistance": 5.5,
+      "spawnDistance": 8,
       "rewardType": "silver_bonus_30pct",
       "goldBonusMult": 1.3
     },
     "ward": {
       "id": "ward",
       "name": "결계석 세우기",
-      "desc": "전장 세 곳의 결계석을 차례로 5초씩 밟아 깨우면 12초 동안 무적 결계가 펼쳐진다.",
-      "duration": 48,
+      "desc": "결계석 셋을 5초씩 밟아라\n보상 · 12초 무적 결계",
+      "duration": 54,
       "stones": 3,
       "holdPerStone": 5,
-      "radius": 1.9,
-      "spawnDistance": 4.5,
+      "radius": 2.1,
+      "spawnDistance": 6.8,
       "rewardType": "invuln_barrier_12s",
       "invulnDuration": 12
     }
@@ -737,7 +739,8 @@
     "multiplicativeSources": [
       "치명타 배수 (상한 2.5배)",
       "적 약화 vuln 합계 (상한 +50%)"
-    ]
+    ],
+    "attackSpeedBonusCap": 0.6
   },
   "qiChargeNames": {
     "gather": "운기",
@@ -1135,5 +1138,25 @@
       "stillPenaltyPerPct": -0.6
     }
   },
-  "build": "20261130-191940-52b965"
+  "visualCalm": {
+    "attackSpeedBonusCap": 0.6,
+    "areaBonusCap": 0.6,
+    "minWeaponCooldownSec": 0.35,
+    "minTickIntervalSec": 0.3,
+    "maxLevelCountBonus": 2,
+    "maxNonUltProjectilesPerCast": 5,
+    "note": "발사·회전 빈도를 낮추고 한 발 위력을 높여 초당 이펙트 발생을 줄이되 분당 화력은 유지한다."
+  },
+  "defenseEventRules": {
+    "minBossGapSec": 45,
+    "spawnDistanceMin": 6,
+    "spawnDistanceMax": 9,
+    "cameraPeekSec": 0.8,
+    "guideLineSec": 5,
+    "hpWarnThresholds": [
+      0.5,
+      0.25
+    ]
+  },
+  "build": "20261130-193650-0ceaa7"
 }

@@ -642,19 +642,22 @@
   ],
   "events": [
     {
-      "at": 200,
+      "at": 260,
       "type": "ally",
       "duration": 45,
       "radius": 2.5,
-      "reward": "ally_companion"
+      "reward": "ally_companion",
+      "spawnDistance": 7
     },
     {
-      "at": 400,
+      "at": 465,
       "type": "beacon",
       "duration": 38,
       "hp": 3150,
       "radius": 1.4,
-      "reward": "chest_and_wipe"
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     }
   ],
   "damageMult": 0.84,

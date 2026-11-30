@@ -113,6 +113,16 @@
             "type": "number",
             "minimum": 1
           },
+          "healReceivedMult": {
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 2
+          },
+          "lowHpDamageBonus": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
           "pickup": {
             "type": "number",
             "minimum": 0.2

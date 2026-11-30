@@ -643,18 +643,20 @@
   ],
   "events": [
     {
-      "at": 200,
+      "at": 260,
       "type": "ward",
       "duration": 54,
       "radius": 2.1,
-      "reward": "invuln_12s"
+      "reward": "invuln_12s",
+      "spawnDistance": 6.8
     },
     {
-      "at": 400,
+      "at": 465,
       "type": "ally",
       "duration": 45,
       "radius": 2.4,
-      "reward": "ally_companion"
+      "reward": "ally_companion",
+      "spawnDistance": 7
     }
   ],
   "damageMult": 0.84,

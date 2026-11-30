@@ -632,17 +632,19 @@
   ],
   "events": [
     {
-      "at": 200,
+      "at": 260,
       "type": "ally",
       "duration": 45,
       "radius": 2.4,
-      "reward": "ally_companion"
+      "reward": "ally_companion",
+      "spawnDistance": 7
     },
     {
-      "at": 400,
+      "at": 465,
       "type": "plaque",
       "duration": 40,
-      "reward": "silver_bonus_30"
+      "reward": "silver_bonus_30",
+      "spawnDistance": 8
     }
   ],
   "damageMult": 0.68,

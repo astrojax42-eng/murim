@@ -642,18 +642,21 @@
   ],
   "events": [
     {
-      "at": 200,
+      "at": 260,
       "type": "beacon",
       "duration": 38,
       "hp": 3240,
       "radius": 1.4,
-      "reward": "chest_and_wipe"
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     },
     {
-      "at": 400,
+      "at": 465,
       "type": "plaque",
       "duration": 40,
-      "reward": "silver_bonus_30"
+      "reward": "silver_bonus_30",
+      "spawnDistance": 8
     }
   ],
   "damageMult": 0.82,

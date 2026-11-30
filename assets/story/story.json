@@ -331,5 +331,77 @@
     ],
     "kb": 211.7,
     "source": "story_ch07_3_a.png"
+  },
+  "ch08_2": {
+    "file": "ch08_2.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 229.1,
+    "source": "story_ch08_2_a.png"
+  },
+  "ch08_3": {
+    "file": "ch08_3.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 208.2,
+    "source": "story_ch08_3_a.png"
+  },
+  "ch09_2": {
+    "file": "ch09_2.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 229.9,
+    "source": "story_ch09_2_a.png"
+  },
+  "ch09_3": {
+    "file": "ch09_3.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 206.4,
+    "source": "story_ch09_3_a.png"
+  },
+  "ch10_2": {
+    "file": "ch10_2.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 227.7,
+    "source": "story_ch10_2_a.png"
+  },
+  "ch10_3": {
+    "file": "ch10_3.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 249.0,
+    "source": "story_ch10_3_a.png"
+  },
+  "ch11_2": {
+    "file": "ch11_2.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 207.9,
+    "source": "story_ch11_2_a.png"
+  },
+  "ch11_3": {
+    "file": "ch11_3.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 215.5,
+    "source": "story_ch11_3_a.png"
   }
 }

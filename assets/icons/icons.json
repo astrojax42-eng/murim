@@ -4,7 +4,7 @@
     128,
     128
   ],
-  "count": 84,
+  "count": 103,
   "icons": {
     "plumSword": "plumSword.webp",
     "arhatStaff": "arhatStaff.webp",
@@ -89,7 +89,26 @@
     "gaibang_fireGourd": "gaibang_fireGourd.webp",
     "gaibang_dogFang": "gaibang_dogFang.webp",
     "gaibang_drunkStep": "gaibang_drunkStep.webp",
-    "wudang_cloudPalm": "wudang_cloudPalm.webp"
+    "wudang_cloudPalm": "wudang_cloudPalm.webp",
+    "wudang_poleBeam": "wudang_poleBeam.webp",
+    "wudang_stillLotus": "wudang_stillLotus.webp",
+    "emei_lotusRain": "emei_lotusRain.webp",
+    "emei_mercyLance": "emei_mercyLance.webp",
+    "emei_bellAura": "emei_bellAura.webp",
+    "zhongnan_wireNet": "zhongnan_wireNet.webp",
+    "zhongnan_guardPillar": "zhongnan_guardPillar.webp",
+    "qingcheng_bambooSlice": "qingcheng_bambooSlice.webp",
+    "qingcheng_galeNeedle": "qingcheng_galeNeedle.webp",
+    "qingcheng_mistStep": "qingcheng_mistStep.webp",
+    "diancang_fanRays": "diancang_fanRays.webp",
+    "diancang_markSnipe": "diancang_markSnipe.webp",
+    "diancang_mirrorWard": "diancang_mirrorWard.webp",
+    "kongtong_quakeStomp": "kongtong_quakeStomp.webp",
+    "kongtong_ironUpper": "kongtong_ironUpper.webp",
+    "kongtong_gritShell": "kongtong_gritShell.webp",
+    "kunlun_frostWave": "kunlun_frostWave.webp",
+    "kunlun_iceSpear": "kunlun_iceSpear.webp",
+    "kunlun_snowOrbit": "kunlun_snowOrbit.webp"
   },
   "portraits": {
     "boss_blackwind": "boss_blackwind.webp",

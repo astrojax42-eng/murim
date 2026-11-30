@@ -330,30 +330,30 @@
     "kind": "weapon",
     "owner": "wudang",
     "name": "태극검",
-    "desc": "검기 5개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다.",
+    "desc": "검기 4개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다.",
     "icon": "taijiSword",
     "behavior": "orbit",
     "maxLevel": 6,
     "base": {
-      "damage": 12.5,
+      "damage": 9.8,
       "cooldown": 0.175,
-      "count": 5,
+      "count": 4,
       "radius": 2.16,
       "speed": 3.4,
       "knockback": 0.85,
       "color": "#cfe2ff",
       "hitstop": 0.024,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.5
     },
     "levels": [
       {},
       {
-        "damage": 4.5,
+        "damage": 1.5,
         "speed": 0.18
       },
       {
         "count": 1,
-        "damage": 5.5
+        "damage": 1.8
       },
       {
         "damage": 1.33,
@@ -436,32 +436,32 @@
     "kind": "weapon",
     "owner": "emei",
     "name": "금정자",
-    "desc": "금정자 3발을 날려 주변 적으로 5번 튕깁니다.",
+    "desc": "금정자 2발을 날려 주변 적으로 4번 튕깁니다.",
     "icon": "goldenNeedle",
     "behavior": "bounce",
     "maxLevel": 6,
     "base": {
-      "damage": 29,
+      "damage": 22.7,
       "cooldown": 0.7,
-      "count": 3,
-      "bounces": 5,
+      "count": 2,
+      "bounces": 4,
       "bounceDecay": 0.88,
       "speed": 11.2,
       "radius": 0.26,
       "knockback": 0.22,
       "color": "#d5b0ff",
       "hitstop": 0.018,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.5
     },
     "levels": [
       {},
       {
-        "damage": 10,
+        "damage": 3,
         "bounces": 1
       },
       {
         "cooldown": -0.04,
-        "damage": 13
+        "damage": 3.5
       },
       {
         "damage": 4,
@@ -548,7 +548,7 @@
     "behavior": "summon",
     "maxLevel": 6,
     "base": {
-      "damage": 18,
+      "damage": 13.5,
       "cooldown": 2.15,
       "radius": 3.3,
       "duration": 8,
@@ -557,17 +557,17 @@
       "color": "#45d1c3",
       "knockback": 1.05,
       "hitstop": 0.035,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.5
     },
     "levels": [
       {},
       {
-        "damage": 6
+        "damage": 1.5
       },
       {
         "maxActive": 1,
         "duration": 1,
-        "damage": 8
+        "damage": 2
       },
       {
         "damage": 1,
@@ -650,30 +650,30 @@
     "kind": "weapon",
     "owner": "qingcheng",
     "name": "청풍인",
-    "desc": "바람 칼날 3장이 조준 방향으로 4.85m 나갔다가 돌아오며 관통합니다.",
+    "desc": "바람 칼날 2장이 조준 방향으로 4.85m 나갔다가 돌아오며 관통합니다.",
     "icon": "azureWindBlade",
     "behavior": "boomerang",
     "maxLevel": 6,
     "base": {
-      "damage": 23,
+      "damage": 17.5,
       "cooldown": 0.59,
-      "count": 3,
+      "count": 2,
       "range": 4.85,
       "speed": 13.5,
       "knockback": 0.62,
       "color": "#5ef2be",
       "bossDamageMult": 1.15,
       "hitstop": 0.028,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.5
     },
     "levels": [
       {},
       {
-        "damage": 8,
+        "damage": 2.8,
         "range": 0.35
       },
       {
-        "damage": 11,
+        "damage": 5,
         "range": 0.4
       },
       {
@@ -762,7 +762,7 @@
     "behavior": "projectile",
     "maxLevel": 6,
     "base": {
-      "damage": 36,
+      "damage": 30.7,
       "cooldown": 0.66,
       "count": 2,
       "pierce": 99,
@@ -772,17 +772,17 @@
       "bossDamageMult": 1.35,
       "color": "#ff8552",
       "hitstop": 0.052,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.5
     },
     "levels": [
       {},
       {
-        "damage": 11
+        "damage": 4.5
       },
       {
         "count": 1,
         "radius": 0.07,
-        "damage": 14
+        "damage": 6.5
       },
       {
         "cooldown": -0.05,
@@ -982,7 +982,7 @@
     "behavior": "projectile",
     "maxLevel": 6,
     "base": {
-      "damage": 30,
+      "damage": 22.5,
       "cooldown": 0.77,
       "count": 2,
       "pierce": 99,
@@ -993,17 +993,17 @@
       "arc": 92,
       "bossDamageMult": 1.2,
       "hitstop": 0.035,
-      "vsMinionMult": 1.45
+      "vsMinionMult": 1.5
     },
     "levels": [
       {},
       {
         "count": 1,
-        "damage": 10
+        "damage": 2.5
       },
       {
         "cooldown": -0.06,
-        "damage": 13
+        "damage": 3.5
       },
       {
         "damage": 3.33,

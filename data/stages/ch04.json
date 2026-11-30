@@ -645,10 +645,17 @@
       "duration": 45,
       "radius": 2.4,
       "reward": "ally_companion",
-      "spawnDistance": 7
+      "spawnDistance": 7,
+      "hp": 1350,
+      "attackerCount": 5,
+      "guardRadius": 3.4,
+      "companionDuration": 60,
+      "companionDps": 46,
+      "allySect": "wudang",
+      "allyName": "무당 사형 도현"
     }
   ],
-  "damageMult": 0.74,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 180,

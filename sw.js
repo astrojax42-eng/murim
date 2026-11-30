@@ -1,5 +1,5 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261130-201932-4ef4ba";
+const BUILD_VERSION = "20261130-205212-3ebbc0";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 const CORE_SHELL = [
@@ -71,10 +71,14 @@ self.addEventListener('fetch', (event) => {
 
   const relPath = url.pathname.slice(SCOPE_PREFIX.length);
 
-  // Never cache sw.js, version.json, or VERSION.txt — always hit network directly (no-store)
-  if (relPath === 'sw.js') return;
-  if (relPath === 'VERSION.txt' || relPath === 'version.json') {
-    event.respondWith(fetch(req, { cache: 'no-store' }));
+  // Never intercept or cache sw.js, version.json, or VERSION.txt — let browser hit network directly (no-store)!
+  if (
+    relPath === 'sw.js' ||
+    relPath === 'VERSION.txt' ||
+    relPath === 'version.json' ||
+    relPath.endsWith('/version.json') ||
+    relPath.endsWith('/VERSION.txt')
+  ) {
     return;
   }
 

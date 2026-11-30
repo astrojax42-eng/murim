@@ -647,7 +647,14 @@
       "duration": 45,
       "radius": 2.5,
       "reward": "ally_companion",
-      "spawnDistance": 7
+      "spawnDistance": 7,
+      "hp": 1450,
+      "attackerCount": 6,
+      "guardRadius": 3.4,
+      "companionDuration": 60,
+      "companionDps": 48,
+      "allySect": "emei",
+      "allyName": "아미 사저 소청"
     },
     {
       "at": 465,
@@ -660,7 +667,7 @@
       "guardRadius": 3.8
     }
   ],
-  "damageMult": 0.84,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 180,

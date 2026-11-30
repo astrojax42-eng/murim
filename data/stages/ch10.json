@@ -659,7 +659,7 @@
       "spawnDistance": 6.8
     }
   ],
-  "damageMult": 0.9,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 180,

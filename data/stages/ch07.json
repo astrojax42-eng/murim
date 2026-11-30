@@ -653,10 +653,17 @@
       "duration": 45,
       "radius": 2.4,
       "reward": "ally_companion",
-      "spawnDistance": 7
+      "spawnDistance": 7,
+      "hp": 1550,
+      "attackerCount": 6,
+      "guardRadius": 3.4,
+      "companionDuration": 60,
+      "companionDps": 52,
+      "allySect": "qingcheng",
+      "allyName": "청성 사형 송운"
     }
   ],
-  "damageMult": 0.84,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 180,

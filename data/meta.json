@@ -322,8 +322,86 @@
       "spawnDistance": 7,
       "rewardType": "ally_companion_60s",
       "companionDuration": 60,
-      "companionDamage": 24,
-      "companionCooldown": 0.9
+      "companionDamage": 38,
+      "companionCooldown": 0.9,
+      "hp": 1200,
+      "attackerCount": 5,
+      "guardRadius": 3.4,
+      "companionDps": 42,
+      "byStage": {
+        "ch02": {
+          "hp": 1200,
+          "attackerCount": 5,
+          "guardRadius": 3.4,
+          "companionDuration": 60,
+          "companionDps": 42,
+          "allySect": "gaibang",
+          "allyName": "개방 사형 장걸",
+          "helpLine": "다리를 다쳐 발이 묶였다. 잠시만 곁을 막아 다오.",
+          "riseLine": "숨을 골랐다. 이제 내 봉도 힘을 보태마.",
+          "leaveLine": "기력이 다해 먼저 물러난다. 끝까지 버텨 다오."
+        },
+        "ch04": {
+          "hp": 1350,
+          "attackerCount": 5,
+          "guardRadius": 3.4,
+          "companionDuration": 60,
+          "companionDps": 46,
+          "allySect": "wudang",
+          "allyName": "무당 사형 도현",
+          "helpLine": "검기가 흐트러져 움직일 수 없다. 숨 고를 틈만 지켜 다오.",
+          "riseLine": "내공이 돌아왔다. 태극검으로 등을 맡아주마.",
+          "leaveLine": "산문 쪽을 살피러 먼저 가겠다. 무운을 빈다."
+        },
+        "ch05": {
+          "hp": 1450,
+          "attackerCount": 6,
+          "guardRadius": 3.4,
+          "companionDuration": 60,
+          "companionDps": 48,
+          "allySect": "emei",
+          "allyName": "아미 사저 소청",
+          "helpLine": "독기에 발목이 잡혔다. 조금만 적을 막아 주시오.",
+          "riseLine": "독기를 몰아냈다. 금침으로 앞길을 열어 주겠소.",
+          "leaveLine": "다른 동문들을 도우러 간다. 부디 살아남으시오."
+        },
+        "ch07": {
+          "hp": 1550,
+          "attackerCount": 6,
+          "guardRadius": 3.4,
+          "companionDuration": 60,
+          "companionDps": 52,
+          "allySect": "qingcheng",
+          "allyName": "청성 사형 송운",
+          "helpLine": "대숲 매복에 어깨를 베였다. 잠시만 버텨 다오.",
+          "riseLine": "칼을 다시 쥐었다. 바람처럼 곁을 베어 주마.",
+          "leaveLine": "상처가 깊어 이만 물러난다. 남은 길은 맡기마."
+        },
+        "ch09": {
+          "hp": 1650,
+          "attackerCount": 6,
+          "guardRadius": 3.4,
+          "companionDuration": 60,
+          "companionDps": 56,
+          "allySect": "kongtong",
+          "allyName": "공동 사형 석철",
+          "helpLine": "협곡 낙석에 무릎을 다쳤다. 놈들이 못 붙게 막아 다오.",
+          "riseLine": "이제 일어섰다. 주먹이 부서져도 함께 뚫어 보자.",
+          "leaveLine": "내 몫은 여기까지다. 마두의 목을 꼭 거두어라."
+        },
+        "ch11": {
+          "hp": 1800,
+          "attackerCount": 7,
+          "guardRadius": 3.5,
+          "companionDuration": 60,
+          "companionDps": 64,
+          "allySect": "huashan",
+          "allyName": "화산 사형 진우",
+          "helpLine": "붉은 달 아래 기력이 다했다. 마지막 숨만 지켜 다오.",
+          "riseLine": "매화검이 다시 피었다. 오늘 밤을 함께 끝내자.",
+          "leaveLine": "구파일방의 뜻을 믿는다. 먼저 산문으로 물러난다."
+        }
+      }
     },
     "plaque": {
       "id": "plaque",
@@ -466,10 +544,10 @@
   },
   "ultGauge": {
     "maxGauge": 100,
-    "perSecond": 0.65,
-    "perNormalKill": 0.38,
-    "perEliteKill": 8,
-    "minIntervalSec": 66,
+    "perSecond": 1.1,
+    "perNormalKill": 0.24,
+    "perEliteKill": 12,
+    "minIntervalSec": 8,
     "threeBar": {
       "maxBars": 3,
       "maxBarsWithTraining": 4,
@@ -505,7 +583,9 @@
         25,
         35
       ]
-    }
+    },
+    "perBossHit": 0.3,
+    "perBossDamage100": 0.8
   },
   "levelUpWeights": {
     "upgradePoolChance": 0.6,
@@ -577,16 +657,16 @@
   ],
   "dropRates": {
     "goldChance": 0.036,
-    "dumplingChance": 0.0045,
+    "dumplingChance": 0.002,
     "magnetChance": 0.016,
     "firecrackerChance": 0,
     "redOrbChance": 0.06,
-    "earlyDumplingMult": 1.5,
+    "earlyDumplingMult": 1,
     "earlyDumplingSec": 180,
-    "dumplingHealPercent": 0.25,
+    "dumplingHealPercent": 0.2,
     "dumplingLowHpThreshold": 0.4,
-    "dumplingLowHpMult": 2,
-    "dumplingPitySec": 60,
+    "dumplingLowHpMult": 2.2,
+    "dumplingPitySec": 85,
     "dumplingLifetimeSec": 0,
     "dumplingOffscreenIndicator": true,
     "ultOrbChance": 0.0042
@@ -1112,11 +1192,11 @@
     }
   },
   "healPaths": {
-    "levelUpHealPercent": 0.06,
-    "eliteKillHealPercent": 0.1,
-    "midBossKillHealPercent": 0.3,
+    "levelUpHealPercent": 0.02,
+    "eliteKillHealPercent": 0.04,
+    "midBossKillHealPercent": 0.15,
     "xpBurstHeal": false,
-    "note": "체력 회복은 만두·레벨업(6%)·정예 처치(10%)·소두목 처치(30%)·조식 수련(가득 시 분당 약 6%)으로 분산하며 경험 구슬 대량 흡수 회복은 두지 않는다."
+    "note": "체력 회복은 위기 만두·레벨업(2%)·정예(4%)·소두목(15%)·조식 수련으로 절제해 긴장감을 유지한다."
   },
   "firecracker": {
     "enabled": false,
@@ -1575,5 +1655,5 @@
       "offerWeight": 0.12
     }
   ],
-  "build": "20261130-201932-4ef4ba"
+  "build": "20261130-205212-3ebbc0"
 }

@@ -881,7 +881,14 @@
       "duration": 45,
       "radius": 2.5,
       "reward": "ally_companion",
-      "spawnDistance": 7
+      "spawnDistance": 7,
+      "hp": 1800,
+      "attackerCount": 7,
+      "guardRadius": 3.5,
+      "companionDuration": 60,
+      "companionDps": 64,
+      "allySect": "huashan",
+      "allyName": "화산 사형 진우"
     }
   ],
   "bossRefights": [
@@ -1002,7 +1009,7 @@
       "duration": 6
     }
   ],
-  "damageMult": 0.92,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 360,

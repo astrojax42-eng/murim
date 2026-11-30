@@ -656,10 +656,17 @@
       "duration": 45,
       "radius": 2.4,
       "reward": "ally_companion",
-      "spawnDistance": 7
+      "spawnDistance": 7,
+      "hp": 1650,
+      "attackerCount": 6,
+      "guardRadius": 3.4,
+      "companionDuration": 60,
+      "companionDps": 56,
+      "allySect": "kongtong",
+      "allyName": "공동 사형 석철"
     }
   ],
-  "damageMult": 0.84,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 180,

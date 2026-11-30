@@ -658,7 +658,7 @@
       "guardRadius": 3.8
     }
   ],
-  "damageMult": 0.88,
+  "damageMult": 0.82,
   "midBosses": [
     {
       "at": 180,

@@ -1,10 +1,10 @@
-import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h as aa,j as Xi,k as Is,l as yi,s as Ue,m as Bs,n as zs,o as Ps,p as Ds,q as oe,t as Ns,u as qs,v as Os,w as Hs,x as _s,y as js,z as Fs,E as Us}from"./sim-core-BGmXgOYo.js";const wi=2,Ne=8,ba=["취권","매화","청풍","혈월","태극","금강","낙화","백운","천뢰","빙백","비도","적월","운무","자하","흑풍","설매","옥봉","화경","청명","일섬","만천","칠성","현빙","무극","호신","신검","유성","벽력","창공","송풍"],xa=["소협","낭자","검객","도사","행자","무승","협객","검수","산인","거사","유협","방랑","수사","낭인","고수","제자","검선","풍객","달인","무인","수호","기협","선객","장로","초수","영웅","맹주","신수","의협","화객"],Gs=["운영자","관리자","어드민","시스템","공지","개발자","테스트서버","시발","씨발","씨팔","시팔","병신","븅신","개새","개세","지랄","존나","좆","미친놈","미친년","닥쳐","꺼져","창녀","걸레","섹스","야동","자지","보지","느금","니애미","엠창","한남","한녀","admin","gm","staff","moderator","system","fuck","shit","bitch","asshole","bastard","dick","pussy","porn","sex","nazi","slut"],Vs=/^[가-힣a-zA-Z0-9]+$/;function Bt(i){return Array.from(i).length}function Qe(i){if(i){let t=2166136261;for(let r=0;r<i.length;r+=1)t^=i.charCodeAt(r),t=Math.imul(t,16777619);return`무명객${1e3+(t>>>0)%9e3}`}return`무명객${Math.floor(1e3+Math.random()*9e3)}`}function Ji(i){for(let e=0;e<8;e+=1){const t=ba[Math.floor(Math.random()*ba.length)]??"매화",a=xa[Math.floor(Math.random()*xa.length)]??"소협",r=`${t}${a}`;if(r!==i)return r}return`${ba[0]}${xa[0]}`}function Fe(i){const e=typeof i=="string"?i:"",t=Bt(e);if(t===0)return{valid:!1,cleaned:e,length:t,error:"닉네임을 입력하시오"};if(/\s/.test(e))return{valid:!1,cleaned:e,length:t,error:"공백은 넣을 수 없다"};if(t<wi)return{valid:!1,cleaned:e,length:t,error:`닉네임은 ${wi}~${Ne}자로 입력하시오`};if(t>Ne)return{valid:!1,cleaned:e,length:t,error:`닉네임은 ${Ne}자 이하로 입력하시오`};if(!Vs.test(e))return{valid:!1,cleaned:e,length:t,error:"한글·영문·숫자만 사용할 수 있다"};const a=e.toLowerCase();for(const r of Gs)if(a.includes(r))return{valid:!1,cleaned:e,length:t,error:"사용할 수 없는 낱말이 포함되어 있다"};return{valid:!0,cleaned:e,length:t}}const va="gupa_survivors_account_v1",Xt={googleEnabled:!1,serverLabel:"TEST 서버",buildVersion:"v0.1"};function Ks(i){const e=i??{},t=e.config&&typeof e.config=="object"?e.config:null,a=t?.auth&&typeof t.auth=="object"?t.auth:null;return{googleEnabled:typeof a?.googleEnabled=="boolean"?a.googleEnabled:Xt.googleEnabled,serverLabel:typeof a?.serverLabel=="string"&&a.serverLabel.trim().length>0?a.serverLabel.trim():Xt.serverLabel,buildVersion:typeof a?.buildVersion=="string"&&a.buildVersion.trim().length>0?a.buildVersion.trim():Xt.buildVersion}}function Et(){return`guest_${Math.floor(1e3+Math.random()*9e3)}`}function ya(){try{const i=window,e=i.__game?.authProvider??i.__game?.auth??i.__GUPA_AUTH_PROVIDER__;if(e&&typeof e=="object")return e}catch{}return null}function Ut(i,e){const a=((i&&typeof i=="object"&&"code"in i?String(i.code??""):"")||String(e??"")).toLowerCase();return a.includes("popup-closed")||a.includes("cancelled")||a.includes("canceled")?{code:"CANCELLED",message:"로그인이 취소되었다"}:a.includes("popup-blocked")||a.includes("popup_blocked")?{code:"POPUP_BLOCKED",message:"팝업이 막혔다 — 다시 누르시오"}:a.includes("already-in-use")||a.includes("already_linked")?{code:"ALREADY_LINKED",message:"이미 다른 기록과 연결된 구글 계정입니다"}:{code:"ERROR",message:"잠시 후 다시 시도하시오"}}class Ws{config;listeners=new Set;session;constructor(e,t){this.config={...Xt,...e},this.session=this.readStoredSession(t)}getConfig(){return{...this.config}}getSession(){return{...this.session}}hasEnteredOnce(){return this.session.mode!=="none"}async signInGoogle(){const e=ya();if(e&&typeof e.signInGoogle=="function")try{const t=await e.signInGoogle();if(t.ok){const r=t.session??(typeof e.getSession=="function"?e.getSession():void 0),o=this.session.displayName,s=r?.displayName&&Fe(r.displayName).valid?r.displayName:o,d=!!(t.hasNickname??r?.hasNickname)||!!s&&!/^무명객\d{4}$/.test(s),c={...this.session,...r,mode:"google",displayName:s,hasNickname:d,signedInAt:Date.now()};return this.session=c,this.persistSession(c),this.emit(),{ok:!0,session:this.getSession(),hasNickname:d}}const a=Ut(t,t.code);return{ok:!1,code:a.code,session:this.getSession(),message:t.message||a.message}}catch(t){const a=Ut(t);return{ok:!1,code:a.code,session:this.getSession(),message:a.message}}return{ok:!1,code:"ERROR",session:this.getSession(),message:"잠시 후 다시 시도하시오"}}async signInGuest(e){const t=this.session.guestId||Et();let a=this.session.displayName||Qe(t);if(typeof e=="string"&&e.length>0){const o=Fe(e);o.valid&&(a=o.cleaned)}const r={mode:"guest",displayName:a,guestId:t,signedInAt:Date.now()};return this.session=r,this.persistSession(r),this.emit(),{ok:!0,session:this.getSession()}}async signOut(){const e=ya();if(e&&typeof e.signOut=="function")try{await e.signOut()}catch{}const t=Et();this.session={mode:"none",displayName:Qe(t),guestId:t};try{window.localStorage.removeItem(va)}catch{}this.emit()}async linkGuestToGoogle(){const e=ya();if(e&&typeof e.linkGuestToGoogle=="function")try{const t=await e.linkGuestToGoogle();if(t.ok){const r=t.session??(typeof e.getSession=="function"?e.getSession():void 0),o={...this.session,...r,mode:"google",displayName:this.session.displayName||r?.displayName||Qe(this.session.guestId),hasNickname:!0,signedInAt:Date.now()};return this.session=o,this.persistSession(o),this.emit(),{ok:!0,session:this.getSession(),message:"구글 계정에 연결되었습니다"}}const a=Ut(t,t.code);return{ok:!1,code:a.code,session:this.getSession(),message:t.message||a.message}}catch(t){const a=Ut(t);return{ok:!1,code:a.code,session:this.getSession(),message:a.message}}return{ok:!1,code:"ERROR",session:this.getSession(),message:"잠시 후 다시 시도하시오"}}async checkNicknameAvailability(e){const t=Fe(e);return t.valid?{available:!0}:{available:!1,reason:t.error}}async setNickname(e){const t=Fe(e);if(!t.valid)return{ok:!1,error:t.error};const a=await this.checkNicknameAvailability(t.cleaned);if(!a.available)return{ok:!1,error:a.reason||"이미 사용 중인 닉네임이다"};const r=this.session.guestId||Et(),o={...this.session,guestId:r,displayName:t.cleaned};return this.session=o,o.mode!=="none"&&this.persistSession(o),this.emit(),{ok:!0,nickname:t.cleaned}}onChange(e){return this.listeners.add(e),()=>this.listeners.delete(e)}emit(){const e=this.getSession();this.listeners.forEach(t=>{try{t(e)}catch{}})}readStoredSession(e){try{const r=window.localStorage.getItem(va);if(r){const o=JSON.parse(r);if(o&&(o.mode==="guest"||o.mode==="google")){const s=typeof o.guestId=="string"&&o.guestId?o.guestId:Et(),d=typeof o.displayName=="string"&&o.displayName!=="게스트"&&Fe(o.displayName).valid?o.displayName:e&&Fe(e).valid?e:Qe(s);return{mode:o.mode,displayName:d,guestId:s,uid:typeof o.uid=="string"?o.uid:void 0,hasNickname:o.hasNickname,signedInAt:typeof o.signedInAt=="number"?o.signedInAt:Date.now()}}}}catch{}const t=Et();return{mode:"none",displayName:e&&Fe(e).valid?e:Qe(t),guestId:t}}persistSession(e){try{window.localStorage.setItem(va,JSON.stringify(e))}catch{}}}function wa(i,e){if(!i||typeof i!="object")return null;const t=i;if(typeof t.characterId!="string"||typeof t.stageId!="string")return null;const a=typeof t.elapsedSec=="number"?t.elapsedSec:typeof t.survivalSec=="number"?t.survivalSec:typeof t.clearTimeSec=="number"?t.clearTimeSec:0,r=typeof t.trainingLevels=="number"?Math.max(0,Math.floor(t.trainingLevels)):typeof t.trainingLevelSum=="number"?Math.max(0,Math.floor(t.trainingLevelSum)):void 0;return{id:typeof t.id=="string"&&t.id?t.id:`e1_${e}`,timestamp:typeof t.timestamp=="number"&&Number.isFinite(t.timestamp)?t.timestamp:Date.now(),characterId:t.characterId,companionId:typeof t.companionId=="string"&&t.companionId?t.companionId:null,stageId:t.stageId,difficultyId:typeof t.difficultyId=="string"&&t.difficultyId?t.difficultyId:"normal",victory:!!t.victory,elapsedSec:Math.max(0,a),kills:typeof t.kills=="number"&&Number.isFinite(t.kills)?Math.max(0,Math.floor(t.kills)):0,silverEarned:typeof t.silverEarned=="number"&&Number.isFinite(t.silverEarned)?Math.max(0,Math.floor(t.silverEarned)):0,level:typeof t.level=="number"&&Number.isFinite(t.level)?Math.max(1,Math.floor(t.level)):1,trainingLevels:r,isDaily:!!t.isDaily,isLegacyBuild:!!t.isLegacyBuild,versionUnverified:!!t.versionUnverified,versionNote:typeof t.versionNote=="string"?t.versionNote:void 0}}function Ys(){const i=[];try{const e=window,t=e.__game?.leaderboard?.recent?.(100);if(Array.isArray(t))for(const r of t){const o=wa(r,i.length);o&&i.push(o)}const a=e.__game?.getLocalRecords?.();if(Array.isArray(a))for(const r of a){const o=wa(r,i.length);o&&i.push(o)}if(typeof window<"u"&&window.localStorage){const r=window.localStorage.getItem("gupa_survivors_leaderboard_v1");if(r){const o=JSON.parse(r),s=Array.isArray(o)?o:o&&typeof o=="object"&&Array.isArray(o.entries)?o.entries:[];for(const d of s){const c=wa(d,i.length);c&&i.push(c)}}}}catch{}return i}function Qs(i){const e=new Set,t=new Set,a=[],r=[...Ys(),...i.bestRecords??[]],o=Object.values(i.upgrades??{}).reduce((s,d)=>s+Math.max(0,Math.floor(d||0)),0);for(const s of r){const d=`${s.characterId}:${s.stageId}:${Math.round(s.elapsedSec)}:${s.kills}:${s.victory?1:0}`;s.id&&e.has(s.id)||t.has(d)||(s.id&&e.add(s.id),t.add(d),a.push({...s,companionId:s.companionId??null,trainingLevels:typeof s.trainingLevels=="number"?s.trainingLevels:o}))}return a}function Tt(i,e,t){let r=Qs(i).slice();return t.category==="fastestClear"?(r=r.filter(o=>o.victory),t.stageId&&t.stageId!=="all"&&(r=r.filter(o=>o.stageId===t.stageId)),r.sort((o,s)=>o.elapsedSec-s.elapsedSec||s.kills-o.kills||s.timestamp-o.timestamp)):t.category==="bestTime"?(t.stageId&&t.stageId!=="all"&&(r=r.filter(o=>o.stageId===t.stageId)),r.sort((o,s)=>s.elapsedSec-o.elapsedSec||Number(s.victory)-Number(o.victory)||s.kills-o.kills||s.timestamp-o.timestamp)):t.category==="mostKills"?(t.stageId&&t.stageId!=="all"&&(r=r.filter(o=>o.stageId===t.stageId)),r.sort((o,s)=>s.kills-o.kills||s.elapsedSec-o.elapsedSec||s.timestamp-o.timestamp)):(t.characterId&&t.characterId!=="all"&&(r=r.filter(o=>o.characterId===t.characterId)),r.sort((o,s)=>Number(s.victory)-Number(o.victory)||s.elapsedSec-o.elapsedSec||s.kills-o.kills||s.timestamp-o.timestamp)),r.map((o,s)=>({rank:s+1,id:o.id,nickname:e,characterId:o.characterId,companionId:o.companionId??null,stageId:o.stageId,difficultyId:o.difficultyId,victory:o.victory,elapsedSec:o.elapsedSec,kills:o.kills,level:o.level,trainingLevels:o.trainingLevels??0,timestamp:o.timestamp,isMe:!0,isLegacyBuild:!!o.isLegacyBuild,versionUnverified:!!o.versionUnverified,versionNote:o.versionNote||""}))}function Zs(i,e,t){const a=Tt(i,e,{category:"bestTime",stageId:"all"}),r=Tt(i,e,{category:"mostKills",stageId:"all"}),o=t.victory?Tt(i,e,{category:"fastestClear",stageId:t.stageId}):[],s=g=>g.characterId===t.characterId&&g.stageId===t.stageId&&g.victory===t.victory&&Math.abs(g.elapsedSec-t.elapsedSec)<1.5&&g.kills===t.kills,d=g=>{const h=g.find(s);return h?h.rank:null},c=d(a),u=d(r),p=t.victory?d(o):null;return{totalLocalRuns:a.length,bestTimeRank:c,mostKillsRank:u,fastestClearRank:p,isNewPersonalBest:c===1||u===1||p===1}}const es="gupa_survivors_coupons_v1",Ra=4,Xa=20,Xs=5,ki=3e4;function At(i){return i.replace(/\s+/g,"").toUpperCase().replace(/[^A-Z0-9-]/g,"").slice(0,Xa)}function ts(i){return i.length>=Ra&&i.length<=Xa&&/^[A-Z0-9-]+$/.test(i)}function Js(i){return!i||i.length===0?"보상 지급":i.map(e=>e.label?e.label:e.type==="silver"||e.type==="gold"?`은자 ${e.amount.toLocaleString("ko-KR")}냥`:e.type==="reroll"||e.type==="rerollTicket"?`새로고침권 ${e.amount}장`:`${e.type} +${e.amount}`).join(" · ")}function Ja(i){const e=[];if(Array.isArray(i.rewards))for(const t of i.rewards)!t||typeof t.amount!="number"||t.amount<=0||e.push({type:t.type==="gold"?"silver":t.type,amount:Math.floor(t.amount),label:t.label});if(e.length===0){const t=Math.floor(i.silver??i.gold??0);t>0&&e.push({type:"silver",amount:t});const a=Math.floor(i.rerolls??0);a>0&&e.push({type:"reroll",amount:a})}return e}function as(){try{const i=window.localStorage.getItem(es);if(!i)return[];const e=JSON.parse(i);return Array.isArray(e)?e.filter(t=>!!(t&&typeof t=="object"&&typeof t.prefix4=="string")).slice(0,30):[]}catch{return[]}}function en(i,e,t=Date.now()){const a=as(),o=[{prefix4:At(i).slice(0,4),redeemedAt:t,rewardSummary:Js(e),rewards:e},...a].slice(0,30);try{window.localStorage.setItem(es,JSON.stringify(o))}catch{}return o}function tn(){try{const i=window,e=i.__game?.couponProvider??i.__game?.coupons??i.__GUPA_COUPON_PROVIDER__;if(e&&typeof e.redeem=="function")return e}catch{}return null}async function is(i){const e=At(i);if(!ts(e))return{ok:!1,code:e,reason:"invalid_format"};const t=tn();if(t)try{const a=await t.redeem(e);return{...a,code:e,rewards:Ja(a)}}catch{return{ok:!1,code:e,reason:"error"}}return{ok:!1,code:e,reason:"not_found"}}const an=[{id:"all",label:"전체"},{id:"survival",label:"생존"},{id:"combat",label:"전투"},{id:"stage",label:"장"},{id:"sect",label:"문파"},{id:"build",label:"빌드"},{id:"event",label:"사건"},{id:"meta",label:"수련"},{id:"challenge",label:"도전"}];let mt=null,ka=null;async function Si(){return mt||(ka||(ka=fetch("./data/achievements.json",{cache:"no-store"}).then(i=>i.ok?i.json():[]).then(i=>(mt=Array.isArray(i)?i:[],mt)).catch(()=>(mt=[],[]))),ka)}function sn(){return mt??[]}const $i={rank1:1,rank2:2,rank3:3,rank4:4,rank5:5,rank6:6,rank7:7};function nn(i,e,t){const a=i.condition,r=Math.max(1,a.target??1);let o=0;switch(a.type){case"totalRuns":o=e.stats.totalRuns;break;case"surviveSec":o=Math.floor(e.stats.bestSurvivalSec);break;case"totalClears":o=e.stats.totalClears;break;case"runKills":o=e.stats.bestKills;break;case"totalKills":o=e.stats.totalKills;break;case"clearStage":o=a.stage&&e.clearedStages[a.stage]?.cleared?1:0;break;case"clearStageDifficulty":o=a.stage&&a.difficulty&&e.clearedStages[a.stage]?.clearedDifficulties.includes(a.difficulty)?1:0;break;case"clearDifficulty":o=Object.values(e.clearedStages).some(c=>a.difficulty?c.clearedDifficulties.includes(a.difficulty):!1)?1:0;break;case"clearStagesDifficultyCount":o=Object.values(e.clearedStages).filter(c=>a.difficulty?c.clearedDifficulties.includes(a.difficulty):!1).length;break;case"clearChar":o=a.char&&(e.characterMastery[a.char]?.clears??0)>0?1:0;break;case"uniqueCharClears":o=Object.values(e.characterMastery).filter(c=>c.clears>0).length;break;case"totalEvolutions":o=e.stats.totalEvolutions;break;case"runEvolutions":o=e.stats.bestRunEvolutions;break;case"uniqueEvolutions":o=e.discoveredEvolutions.length;break;case"runLevel":o=e.stats.bestLevel;break;case"eventSuccess":o=a.event?e.stats.eventSuccessCounts[a.event]??0:0;break;case"eventSuccessTotal":o=Object.values(e.stats.eventSuccessCounts).reduce((c,u)=>c+u,0);break;case"trainingLevelsTotal":o=Object.values(e.upgrades).reduce((c,u)=>c+u,0);break;case"trainingMaxedCount":{o=Ya(t).filter(u=>Qa(e,u.id)>=u.maxLevel).length;break}case"totalGoldEarned":o=e.stats.totalSilverEarned;break;case"anyMasteryRank":{const c=$i[a.rank??"rank4"]??4;o=Math.max(1,...Object.values(e.characterMastery).map(p=>$i[dt(p.score).id]??1))>=c?1:0;break}case"dailyClears":o=e.stats.dailyClears;break;default:o=e.claimedAchievements.includes(i.id)?r:0;break}const s=o>=r,d=e.claimedAchievements.includes(i.id);return{def:i,current:Math.min(r,Math.max(0,o)),target:r,completed:s,claimed:d}}function on(i,e){if(i.claimedAchievements.includes(e.id))return null;let t=i.silver;const a=[...i.unlockedCharacters];return e.reward.type==="gold"&&typeof e.reward.amount=="number"?t+=Math.max(0,Math.floor(e.reward.amount)):e.reward.type==="unlockCharacter"&&e.reward.id&&(a.includes(e.reward.id)||a.push(e.reward.id)),{...i,updatedAt:Date.now(),silver:t,unlockedCharacters:a,claimedAchievements:[...i.claimedAchievements,e.id]}}function n(i){return i.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function rn(i){const e=(i||"").replace(/[\s「」『』()\[\]'".,!?·…~]+$/g,"");if(!e)return"을";const t=e[e.length-1],a=t.charCodeAt(0);return a>=44032&&a<=55203?(a-44032)%28!==0?"을":"를":"013678".includes(t)?"을":"2459".includes(t)?"를":"을"}function le(i){const e=Math.max(0,Math.floor(i)),t=Math.floor(e/60),a=e%60;return`${String(t).padStart(2,"0")}:${String(a).padStart(2,"0")}`}function F(i){return Math.round(i).toLocaleString("ko-KR")}function ot(i){const e=Math.max(0,Math.round(i));return e>=1e6?`${(e/1e6).toFixed(1)}백만`:e>=1e4?`${(e/1e4).toFixed(1)}만`:e.toLocaleString("ko-KR")}function Ia(i,e){const t=Math.max(0,Math.min(e,i));return`${"★".repeat(t)}${"☆".repeat(Math.max(0,e-t))}`}function yt(i){const e=i.replace("#","");if(e.length!==6)return"#ffffff";const t=parseInt(e.slice(0,2),16),a=parseInt(e.slice(2,4),16),r=parseInt(e.slice(4,6),16);return(.299*t+.587*a+.114*r)/255>.62?"#121622":"#ffffff"}function ut(i,e){const t=i.replace("#","");if(t.length!==6)return`rgba(229, 138, 165, ${e})`;const a=parseInt(t.slice(0,2),16),r=parseInt(t.slice(2,4),16),o=parseInt(t.slice(4,6),16);return`rgba(${a}, ${r}, ${o}, ${e})`}function zt(i){return i&&i.replace(/고정 시드/g,"오늘 판 번호").replace(/쿨다운/g,"재사용 대기")}function ei(i,e=22){if(!i)return"";const t=zt(i).replace(/\r\n/g,`
+import{g as $t,r as xi,c as vi,i as ra,d as Ke,D as _n,e as yi,M as Ai,f as Ri,h as Ca,j as Za,k as un,l as Fn,s as Je,m as jn,n as Un,o as Gn,p as Vn,q as ce,t as Kn,u as Wn,v as Yn,w as Qn,x as Zn,y as Xn,z as Jn,E as es}from"./sim-core-BTBspCHU.js";const Ii=2,Ve=8,qa=["취권","매화","청풍","혈월","태극","금강","낙화","백운","천뢰","빙백","비도","적월","운무","자하","흑풍","설매","옥봉","화경","청명","일섬","만천","칠성","현빙","무극","호신","신검","유성","벽력","창공","송풍"],Oa=["소협","낭자","검객","도사","행자","무승","협객","검수","산인","거사","유협","방랑","수사","낭인","고수","제자","검선","풍객","달인","무인","수호","기협","선객","장로","초수","영웅","맹주","신수","의협","화객"],ts=["운영자","관리자","어드민","시스템","공지","개발자","테스트서버","시발","씨발","씨팔","시팔","병신","븅신","개새","개세","지랄","존나","좆","미친놈","미친년","닥쳐","꺼져","창녀","걸레","섹스","야동","자지","보지","느금","니애미","엠창","한남","한녀","admin","gm","staff","moderator","system","fuck","shit","bitch","asshole","bastard","dick","pussy","porn","sex","nazi","slut"],as=/^[가-힣a-zA-Z0-9]+$/;function ia(i){return Array.from(i).length}function lt(i){if(i){let t=2166136261;for(let r=0;r<i.length;r+=1)t^=i.charCodeAt(r),t=Math.imul(t,16777619);return`무명객${1e3+(t>>>0)%9e3}`}return`무명객${Math.floor(1e3+Math.random()*9e3)}`}function pn(i){for(let e=0;e<8;e+=1){const t=qa[Math.floor(Math.random()*qa.length)]??"매화",a=Oa[Math.floor(Math.random()*Oa.length)]??"소협",r=`${t}${a}`;if(r!==i)return r}return`${qa[0]}${Oa[0]}`}function Xe(i){const e=typeof i=="string"?i:"",t=ia(e);if(t===0)return{valid:!1,cleaned:e,length:t,error:"닉네임을 입력하시오"};if(/\s/.test(e))return{valid:!1,cleaned:e,length:t,error:"공백은 넣을 수 없다"};if(t<Ii)return{valid:!1,cleaned:e,length:t,error:`닉네임은 ${Ii}~${Ve}자로 입력하시오`};if(t>Ve)return{valid:!1,cleaned:e,length:t,error:`닉네임은 ${Ve}자 이하로 입력하시오`};if(!as.test(e))return{valid:!1,cleaned:e,length:t,error:"한글·영문·숫자만 사용할 수 있다"};const a=e.toLowerCase();for(const r of ts)if(a.includes(r))return{valid:!1,cleaned:e,length:t,error:"사용할 수 없는 낱말이 포함되어 있다"};return{valid:!0,cleaned:e,length:t}}const Ha="gupa_survivors_account_v1",ka={googleEnabled:!1,serverLabel:"TEST 서버",buildVersion:"v0.1"};function is(i){const e=i??{},t=e.config&&typeof e.config=="object"?e.config:null,a=t?.auth&&typeof t.auth=="object"?t.auth:null;return{googleEnabled:typeof a?.googleEnabled=="boolean"?a.googleEnabled:ka.googleEnabled,serverLabel:typeof a?.serverLabel=="string"&&a.serverLabel.trim().length>0?a.serverLabel.trim():ka.serverLabel,buildVersion:typeof a?.buildVersion=="string"&&a.buildVersion.trim().length>0?a.buildVersion.trim():ka.buildVersion}}function Zt(){return`guest_${Math.floor(1e3+Math.random()*9e3)}`}function _a(){try{const i=window,e=i.__game?.authProvider??i.__game?.auth??i.__GUPA_AUTH_PROVIDER__;if(e&&typeof e=="object")return e}catch{}return null}function ga(i,e){const a=((i&&typeof i=="object"&&"code"in i?String(i.code??""):"")||String(e??"")).toLowerCase();return a.includes("popup-closed")||a.includes("cancelled")||a.includes("canceled")?{code:"CANCELLED",message:"로그인이 취소되었다"}:a.includes("popup-blocked")||a.includes("popup_blocked")?{code:"POPUP_BLOCKED",message:"팝업이 막혔다 — 다시 누르시오"}:a.includes("already-in-use")||a.includes("already_linked")?{code:"ALREADY_LINKED",message:"이미 다른 기록과 연결된 구글 계정입니다"}:{code:"ERROR",message:"잠시 후 다시 시도하시오"}}class ns{config;listeners=new Set;session;constructor(e,t){this.config={...ka,...e},this.session=this.readStoredSession(t)}getConfig(){return{...this.config}}getSession(){return{...this.session}}hasEnteredOnce(){return this.session.mode!=="none"}async signInGoogle(){const e=_a();if(e&&typeof e.signInGoogle=="function")try{const t=await e.signInGoogle();if(t.ok){const r=t.session??(typeof e.getSession=="function"?e.getSession():void 0),o=this.session.displayName,s=r?.displayName&&Xe(r.displayName).valid?r.displayName:o,c=!!(t.hasNickname??r?.hasNickname)||!!s&&!/^무명객\d{4}$/.test(s),d={...this.session,...r,mode:"google",displayName:s,hasNickname:c,signedInAt:Date.now()};return this.session=d,this.persistSession(d),this.emit(),{ok:!0,session:this.getSession(),hasNickname:c}}const a=ga(t,t.code);return{ok:!1,code:a.code,session:this.getSession(),message:t.message||a.message}}catch(t){const a=ga(t);return{ok:!1,code:a.code,session:this.getSession(),message:a.message}}return{ok:!1,code:"ERROR",session:this.getSession(),message:"잠시 후 다시 시도하시오"}}async signInGuest(e){const t=this.session.guestId||Zt();let a=this.session.displayName||lt(t);if(typeof e=="string"&&e.length>0){const o=Xe(e);o.valid&&(a=o.cleaned)}const r={mode:"guest",displayName:a,guestId:t,signedInAt:Date.now()};return this.session=r,this.persistSession(r),this.emit(),{ok:!0,session:this.getSession()}}async signOut(){const e=_a();if(e&&typeof e.signOut=="function")try{await e.signOut()}catch{}const t=Zt();this.session={mode:"none",displayName:lt(t),guestId:t};try{window.localStorage.removeItem(Ha)}catch{}this.emit()}async linkGuestToGoogle(){const e=_a();if(e&&typeof e.linkGuestToGoogle=="function")try{const t=await e.linkGuestToGoogle();if(t.ok){const r=t.session??(typeof e.getSession=="function"?e.getSession():void 0),o={...this.session,...r,mode:"google",displayName:this.session.displayName||r?.displayName||lt(this.session.guestId),hasNickname:!0,signedInAt:Date.now()};return this.session=o,this.persistSession(o),this.emit(),{ok:!0,session:this.getSession(),message:"구글 계정에 연결되었습니다"}}const a=ga(t,t.code);return{ok:!1,code:a.code,session:this.getSession(),message:t.message||a.message}}catch(t){const a=ga(t);return{ok:!1,code:a.code,session:this.getSession(),message:a.message}}return{ok:!1,code:"ERROR",session:this.getSession(),message:"잠시 후 다시 시도하시오"}}async checkNicknameAvailability(e){const t=Xe(e);return t.valid?{available:!0}:{available:!1,reason:t.error}}async setNickname(e){const t=Xe(e);if(!t.valid)return{ok:!1,error:t.error};const a=await this.checkNicknameAvailability(t.cleaned);if(!a.available)return{ok:!1,error:a.reason||"이미 사용 중인 닉네임이다"};const r=this.session.guestId||Zt(),o={...this.session,guestId:r,displayName:t.cleaned};return this.session=o,o.mode!=="none"&&this.persistSession(o),this.emit(),{ok:!0,nickname:t.cleaned}}onChange(e){return this.listeners.add(e),()=>this.listeners.delete(e)}emit(){const e=this.getSession();this.listeners.forEach(t=>{try{t(e)}catch{}})}readStoredSession(e){try{const r=window.localStorage.getItem(Ha);if(r){const o=JSON.parse(r);if(o&&(o.mode==="guest"||o.mode==="google")){const s=typeof o.guestId=="string"&&o.guestId?o.guestId:Zt(),c=typeof o.displayName=="string"&&o.displayName!=="게스트"&&Xe(o.displayName).valid?o.displayName:e&&Xe(e).valid?e:lt(s);return{mode:o.mode,displayName:c,guestId:s,uid:typeof o.uid=="string"?o.uid:void 0,hasNickname:o.hasNickname,signedInAt:typeof o.signedInAt=="number"?o.signedInAt:Date.now()}}}}catch{}const t=Zt();return{mode:"none",displayName:e&&Xe(e).valid?e:lt(t),guestId:t}}persistSession(e){try{window.localStorage.setItem(Ha,JSON.stringify(e))}catch{}}}function Fa(i,e){if(!i||typeof i!="object")return null;const t=i;if(typeof t.characterId!="string"||typeof t.stageId!="string")return null;const a=typeof t.elapsedSec=="number"?t.elapsedSec:typeof t.survivalSec=="number"?t.survivalSec:typeof t.clearTimeSec=="number"?t.clearTimeSec:0,r=typeof t.trainingLevels=="number"?Math.max(0,Math.floor(t.trainingLevels)):typeof t.trainingLevelSum=="number"?Math.max(0,Math.floor(t.trainingLevelSum)):void 0;return{id:typeof t.id=="string"&&t.id?t.id:`e1_${e}`,timestamp:typeof t.timestamp=="number"&&Number.isFinite(t.timestamp)?t.timestamp:Date.now(),characterId:t.characterId,companionId:typeof t.companionId=="string"&&t.companionId?t.companionId:null,stageId:t.stageId,difficultyId:typeof t.difficultyId=="string"&&t.difficultyId?t.difficultyId:"normal",victory:!!t.victory,elapsedSec:Math.max(0,a),kills:typeof t.kills=="number"&&Number.isFinite(t.kills)?Math.max(0,Math.floor(t.kills)):0,silverEarned:typeof t.silverEarned=="number"&&Number.isFinite(t.silverEarned)?Math.max(0,Math.floor(t.silverEarned)):0,level:typeof t.level=="number"&&Number.isFinite(t.level)?Math.max(1,Math.floor(t.level)):1,trainingLevels:r,isDaily:!!t.isDaily,isLegacyBuild:!!t.isLegacyBuild,versionUnverified:!!t.versionUnverified,versionNote:typeof t.versionNote=="string"?t.versionNote:void 0}}function ss(){const i=[];try{const e=window,t=e.__game?.leaderboard?.recent?.(100);if(Array.isArray(t))for(const r of t){const o=Fa(r,i.length);o&&i.push(o)}const a=e.__game?.getLocalRecords?.();if(Array.isArray(a))for(const r of a){const o=Fa(r,i.length);o&&i.push(o)}if(typeof window<"u"&&window.localStorage){const r=window.localStorage.getItem("gupa_survivors_leaderboard_v1");if(r){const o=JSON.parse(r),s=Array.isArray(o)?o:o&&typeof o=="object"&&Array.isArray(o.entries)?o.entries:[];for(const c of s){const d=Fa(c,i.length);d&&i.push(d)}}}}catch{}return i}function os(i){const e=new Set,t=new Set,a=[],r=[...ss(),...i.bestRecords??[]],o=Object.values(i.upgrades??{}).reduce((s,c)=>s+Math.max(0,Math.floor(c||0)),0);for(const s of r){const c=`${s.characterId}:${s.stageId}:${Math.round(s.elapsedSec)}:${s.kills}:${s.victory?1:0}`;s.id&&e.has(s.id)||t.has(c)||(s.id&&e.add(s.id),t.add(c),a.push({...s,companionId:s.companionId??null,trainingLevels:typeof s.trainingLevels=="number"?s.trainingLevels:o}))}return a}function Jt(i,e,t){let r=os(i).slice();return t.category==="fastestClear"?(r=r.filter(o=>o.victory),t.stageId&&t.stageId!=="all"&&(r=r.filter(o=>o.stageId===t.stageId)),r.sort((o,s)=>o.elapsedSec-s.elapsedSec||s.kills-o.kills||s.timestamp-o.timestamp)):t.category==="bestTime"?(t.stageId&&t.stageId!=="all"&&(r=r.filter(o=>o.stageId===t.stageId)),r.sort((o,s)=>s.elapsedSec-o.elapsedSec||Number(s.victory)-Number(o.victory)||s.kills-o.kills||s.timestamp-o.timestamp)):t.category==="mostKills"?(t.stageId&&t.stageId!=="all"&&(r=r.filter(o=>o.stageId===t.stageId)),r.sort((o,s)=>s.kills-o.kills||s.elapsedSec-o.elapsedSec||s.timestamp-o.timestamp)):(t.characterId&&t.characterId!=="all"&&(r=r.filter(o=>o.characterId===t.characterId)),r.sort((o,s)=>Number(s.victory)-Number(o.victory)||s.elapsedSec-o.elapsedSec||s.kills-o.kills||s.timestamp-o.timestamp)),r.map((o,s)=>({rank:s+1,id:o.id,nickname:e,characterId:o.characterId,companionId:o.companionId??null,stageId:o.stageId,difficultyId:o.difficultyId,victory:o.victory,elapsedSec:o.elapsedSec,kills:o.kills,level:o.level,trainingLevels:o.trainingLevels??0,timestamp:o.timestamp,isMe:!0,isLegacyBuild:!!o.isLegacyBuild,versionUnverified:!!o.versionUnverified,versionNote:o.versionNote||""}))}function rs(i,e,t){const a=Jt(i,e,{category:"bestTime",stageId:"all"}),r=Jt(i,e,{category:"mostKills",stageId:"all"}),o=t.victory?Jt(i,e,{category:"fastestClear",stageId:t.stageId}):[],s=g=>g.characterId===t.characterId&&g.stageId===t.stageId&&g.victory===t.victory&&Math.abs(g.elapsedSec-t.elapsedSec)<1.5&&g.kills===t.kills,c=g=>{const h=g.find(s);return h?h.rank:null},d=c(a),u=c(r),p=t.victory?c(o):null;return{totalLocalRuns:a.length,bestTimeRank:d,mostKillsRank:u,fastestClearRank:p,isNewPersonalBest:d===1||u===1||p===1}}const gn="gupa_survivors_coupons_v1",Xa=4,wi=20,ls=5,Bi=3e4;function ea(i){return i.replace(/\s+/g,"").toUpperCase().replace(/[^A-Z0-9-]/g,"").slice(0,wi)}function hn(i){return i.length>=Xa&&i.length<=wi&&/^[A-Z0-9-]+$/.test(i)}function cs(i){return!i||i.length===0?"보상 지급":i.map(e=>e.label?e.label:e.type==="silver"||e.type==="gold"?`은자 ${e.amount.toLocaleString("ko-KR")}냥`:e.type==="reroll"||e.type==="rerollTicket"?`새로고침권 ${e.amount}장`:`${e.type} +${e.amount}`).join(" · ")}function ki(i){const e=[];if(Array.isArray(i.rewards))for(const t of i.rewards)!t||typeof t.amount!="number"||t.amount<=0||e.push({type:t.type==="gold"?"silver":t.type,amount:Math.floor(t.amount),label:t.label});if(e.length===0){const t=Math.floor(i.silver??i.gold??0);t>0&&e.push({type:"silver",amount:t});const a=Math.floor(i.rerolls??0);a>0&&e.push({type:"reroll",amount:a})}return e}function fn(){try{const i=window.localStorage.getItem(gn);if(!i)return[];const e=JSON.parse(i);return Array.isArray(e)?e.filter(t=>!!(t&&typeof t=="object"&&typeof t.prefix4=="string")).slice(0,30):[]}catch{return[]}}function ds(i,e,t=Date.now()){const a=fn(),o=[{prefix4:ea(i).slice(0,4),redeemedAt:t,rewardSummary:cs(e),rewards:e},...a].slice(0,30);try{window.localStorage.setItem(gn,JSON.stringify(o))}catch{}return o}function us(){try{const i=window,e=i.__game?.couponProvider??i.__game?.coupons??i.__GUPA_COUPON_PROVIDER__;if(e&&typeof e.redeem=="function")return e}catch{}return null}async function mn(i){const e=ea(i);if(!hn(e))return{ok:!1,code:e,reason:"invalid_format"};const t=us();if(t)try{const a=await t.redeem(e);return{...a,code:e,rewards:ki(a)}}catch{return{ok:!1,code:e,reason:"error"}}return{ok:!1,code:e,reason:"not_found"}}const ps=[{id:"all",label:"전체"},{id:"survival",label:"생존"},{id:"combat",label:"전투"},{id:"stage",label:"장"},{id:"sect",label:"문파"},{id:"build",label:"빌드"},{id:"event",label:"사건"},{id:"meta",label:"수련"},{id:"challenge",label:"도전"}];let Dt=null,ja=null;async function zi(){return Dt||(ja||(ja=fetch("./data/achievements.json",{cache:"no-store"}).then(i=>i.ok?i.json():[]).then(i=>(Dt=Array.isArray(i)?i:[],Dt)).catch(()=>(Dt=[],[]))),ja)}function gs(){return Dt??[]}const Pi={rank1:1,rank2:2,rank3:3,rank4:4,rank5:5,rank6:6,rank7:7};function hs(i,e,t){const a=i.condition,r=Math.max(1,a.target??1);let o=0;switch(a.type){case"totalRuns":o=e.stats.totalRuns;break;case"surviveSec":o=Math.floor(e.stats.bestSurvivalSec);break;case"totalClears":o=e.stats.totalClears;break;case"runKills":o=e.stats.bestKills;break;case"totalKills":o=e.stats.totalKills;break;case"clearStage":o=a.stage&&e.clearedStages[a.stage]?.cleared?1:0;break;case"clearStageDifficulty":o=a.stage&&a.difficulty&&e.clearedStages[a.stage]?.clearedDifficulties.includes(a.difficulty)?1:0;break;case"clearDifficulty":o=Object.values(e.clearedStages).some(d=>a.difficulty?d.clearedDifficulties.includes(a.difficulty):!1)?1:0;break;case"clearStagesDifficultyCount":o=Object.values(e.clearedStages).filter(d=>a.difficulty?d.clearedDifficulties.includes(a.difficulty):!1).length;break;case"clearChar":o=a.char&&(e.characterMastery[a.char]?.clears??0)>0?1:0;break;case"uniqueCharClears":o=Object.values(e.characterMastery).filter(d=>d.clears>0).length;break;case"totalEvolutions":o=e.stats.totalEvolutions;break;case"runEvolutions":o=e.stats.bestRunEvolutions;break;case"uniqueEvolutions":o=e.discoveredEvolutions.length;break;case"runLevel":o=e.stats.bestLevel;break;case"eventSuccess":o=a.event?e.stats.eventSuccessCounts[a.event]??0:0;break;case"eventSuccessTotal":o=Object.values(e.stats.eventSuccessCounts).reduce((d,u)=>d+u,0);break;case"trainingLevelsTotal":o=Object.values(e.upgrades).reduce((d,u)=>d+u,0);break;case"trainingMaxedCount":{o=xi(t).filter(u=>vi(e,u.id)>=u.maxLevel).length;break}case"totalGoldEarned":o=e.stats.totalSilverEarned;break;case"anyMasteryRank":{const d=Pi[a.rank??"rank4"]??4;o=Math.max(1,...Object.values(e.characterMastery).map(p=>Pi[$t(p.score).id]??1))>=d?1:0;break}case"dailyClears":o=e.stats.dailyClears;break;default:o=e.claimedAchievements.includes(i.id)?r:0;break}const s=o>=r,c=e.claimedAchievements.includes(i.id);return{def:i,current:Math.min(r,Math.max(0,o)),target:r,completed:s,claimed:c}}function fs(i,e){if(i.claimedAchievements.includes(e.id))return null;let t=i.silver;const a=[...i.unlockedCharacters];return e.reward.type==="gold"&&typeof e.reward.amount=="number"?t+=Math.max(0,Math.floor(e.reward.amount)):e.reward.type==="unlockCharacter"&&e.reward.id&&(a.includes(e.reward.id)||a.push(e.reward.id)),{...i,updatedAt:Date.now(),silver:t,unlockedCharacters:a,claimedAchievements:[...i.claimedAchievements,e.id]}}function n(i){return i.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function ms(i){const e=(i||"").replace(/[\s「」『』()\[\]'".,!?·…~]+$/g,"");if(!e)return"을";const t=e[e.length-1],a=t.charCodeAt(0);return a>=44032&&a<=55203?(a-44032)%28!==0?"을":"를":"013678".includes(t)?"을":"2459".includes(t)?"를":"을"}function me(i){const e=Math.max(0,Math.floor(i)),t=Math.floor(e/60),a=e%60;return`${String(t).padStart(2,"0")}:${String(a).padStart(2,"0")}`}function U(i){return Math.round(i).toLocaleString("ko-KR")}function yt(i){const e=Math.max(0,Math.round(i));return e>=1e6?`${(e/1e6).toFixed(1)}백만`:e>=1e4?`${(e/1e4).toFixed(1)}만`:e.toLocaleString("ko-KR")}function Ja(i,e){const t=Math.max(0,Math.min(e,i));return`${"★".repeat(t)}${"☆".repeat(Math.max(0,e-t))}`}function Ht(i){const e=i.replace("#","");if(e.length!==6)return"#ffffff";const t=parseInt(e.slice(0,2),16),a=parseInt(e.slice(2,4),16),r=parseInt(e.slice(4,6),16);return(.299*t+.587*a+.114*r)/255>.62?"#121622":"#ffffff"}function Mt(i,e){const t=i.replace("#","");if(t.length!==6)return`rgba(229, 138, 165, ${e})`;const a=parseInt(t.slice(0,2),16),r=parseInt(t.slice(2,4),16),o=parseInt(t.slice(4,6),16);return`rgba(${a}, ${r}, ${o}, ${e})`}function na(i){return i&&i.replace(/고정 시드/g,"오늘 판 번호").replace(/쿨다운/g,"재사용 대기")}function Si(i,e=22){if(!i)return"";const t=na(i).replace(/\r\n/g,`
 `).trim();if(!t)return"";const a=[];for(const r of t.split(`
-`)){const o=r.trim();if(o){if(o.length<=e){a.push(o);continue}if(o.includes(" — ")){const s=o.split(" — ").map(d=>d.trim()).filter(Boolean);for(const d of s)a.push(...Ba(d,e));continue}a.push(...Ba(o,e))}}return a.join(`
-`)}function Ba(i,e){if(i.length<=e)return[i];const t=i.replace(/([.!?])\s+/g,`$1
+`)){const o=r.trim();if(o){if(o.length<=e){a.push(o);continue}if(o.includes(" — ")){const s=o.split(" — ").map(c=>c.trim()).filter(Boolean);for(const c of s)a.push(...ei(c,e));continue}a.push(...ei(o,e))}}return a.join(`
+`)}function ei(i,e){if(i.length<=e)return[i];const t=i.replace(/([.!?])\s+/g,`$1
 `).split(`
-`).map(r=>r.trim()).filter(Boolean),a=[];for(const r of t){if(r.length<=e){a.push(r);continue}const o=r.indexOf(", ");o>=6&&r.length-o-2>=6?(a.push(r.slice(0,o+1).trim()),a.push(...Ba(r.slice(o+2).trim(),e))):a.push(r)}return a}function ra(i,e=24){const t=ei(i,e);return n(t).replace(/((?:Lv\s*\d+\s*→\s*\d+)|(?:\d+성\s*→\s*\d+성)|(?:[가-힣]{1,6}\([+-]?\d[\d.,]*(?:%|냥|초|분|회|명|개|장|점|m|성|단계|중첩|자루|발|타)\)(?:에서|으로|까지|부터|을|를|이|가|은|는|의|에|로|과|와|도|만)?)|(?:\([+-]?\d[\d.,]*(?:%|냥|초|분|회|명|개|장|점|m|성|단계|중첩|자루|발|타)\)(?:에서|으로|까지|부터|을|를|이|가|은|는|의|에|로|과|와|도|만)?)|(?:[+-]?\d[\d.,]*(?:%|냥|초|분|회|명|개|장|점|m|성|단계|중첩|자루|발|타)(?:에서|으로|까지|부터|을|를|이|가|은|는|의|에|로|과|와|도|만)?)|(?:\d{1,2}:\d{2}))/g,'<span class="u1-nowrap">$1</span>')}function Sa(i){const e=zt(i||"").trim();if(!e)return{descText:"",statRows:[]};const t=e.split(/\s*[·\n]\s*/).map(s=>s.trim()).filter(Boolean),a=[],r=[],o=/^([가-힣A-Za-z\s]{1,12}?)\s+((?:[+-]?\d[\d.,]*(?:%|초|m|회|개|발)?)(?:\s*→\s*[+-]?\d[\d.,]*(?:%|초|m|회|개|발)?)?)$/;for(const s of t){const d=s.match(o);d&&s.length<=24?a.push({label:d[1].trim(),value:d[2].trim()}):r.push(s)}return{descText:r.join(`
-`),statRows:a}}function Mi(i,e=12){if(i&&typeof navigator<"u"&&typeof navigator.vibrate=="function")try{navigator.vibrate(e)}catch{}}function L(i,e=20){const t=`width="${e}" height="${e}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"`;switch(i){case"pause":return`<svg ${t}><rect x="6.5" y="5" width="3.8" height="14" rx="1.6" fill="currentColor" stroke="none"/><rect x="13.7" y="5" width="3.8" height="14" rx="1.6" fill="currentColor" stroke="none"/></svg>`;case"play":return`<svg ${t}><path d="M7.5 4.8L19.5 12L7.5 19.2Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>`;case"back":return`<svg ${t}><path d="M15 5l-7 7 7 7"/></svg>`;case"chevronLeft":return`<svg ${t}><path d="M15 6l-6 6 6 6"/></svg>`;case"chevronRight":return`<svg ${t}><path d="M9 6l6 6-6 6"/></svg>`;case"check":return`<svg ${t}><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/></svg>`;case"tap":return`<svg ${t}><path d="M9 11V5.8a1.5 1.5 0 0 1 3 0V10"/><path d="M12 10V8.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 11V9.8a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.2a5.5 5.5 0 0 1-4.8-2.9l-1.9-3.6a1.5 1.5 0 0 1 2.5-1.6L9 14.5"/><circle cx="10.5" cy="4.2" r="2.6" stroke-width="1.3" opacity="0.45"/></svg>`;case"close":return`<svg ${t}><path d="M6 6l12 12M18 6L6 18"/></svg>`;case"settings":return`<svg ${t}><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.2M12 19v2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M2.8 12H5M19 12h2.2M5.2 18.8l1.6-1.6M17.2 6.8l1.6-1.6"/></svg>`;case"records":return`<svg ${t}><path d="M6 4h9a3 3 0 0 1 3 3v13l-6-3-6 3V7a3 3 0 0 1 3-3z"/><path d="M9.5 9h5M9.5 12.5h3.5"/></svg>`;case"dash":return`<svg ${t}><path d="M4 15c3-5 7-8 14-9-2 5-4 8-8 10"/><path d="M5 19c4-1 8-2 13-1"/><path d="M3 10h5"/></svg>`;case"ultimate":return`<svg ${t}><path d="M12 2.5l2.5 5.9 6.3 1.2-4.6 4.3 1.2 6.3L12 17l-5.4 3.2 1.2-6.3-4.6-4.3 6.3-1.2z" fill="currentColor" opacity="0.22"/><path d="M12 2.5l2.5 5.9 6.3 1.2-4.6 4.3 1.2 6.3L12 17l-5.4 3.2 1.2-6.3-4.6-4.3 6.3-1.2z"/></svg>`;case"moon":return`<svg ${t}><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7z" fill="currentColor" stroke="none"/></svg>`;case"sun":return`<svg ${t}><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.5v2.6M12 18.9v2.6M5.2 5.2l1.8 1.8M17 17l1.8 1.8M2.5 12h2.6M18.9 12h2.6M5.2 18.8L7 17M17 7l1.8-1.8"/></svg>`;case"skull":return`<svg ${t}><path d="M5 11a7 7 0 1 1 14 0c0 2.5-1.2 4.3-2.5 5.2V19a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-2.8C6.2 15.3 5 13.5 5 11z" fill="currentColor" opacity="0.16"/><path d="M5 11a7 7 0 1 1 14 0c0 2.5-1.2 4.3-2.5 5.2V19a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-2.8C6.2 15.3 5 13.5 5 11z"/><circle cx="9.2" cy="11.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="14.8" cy="11.5" r="1.2" fill="currentColor" stroke="none"/></svg>`;case"silver":return`<svg ${t}><circle cx="12" cy="12" r="8.2" fill="currentColor" opacity="0.2"/><circle cx="12" cy="12" r="8.2"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.8"/></svg>`;case"lock":return`<svg ${t}><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`;case"reroll":return`<svg ${t}><path d="M20 11a8 8 0 1 0-2.1 5.4"/><path d="M20 4v7h-7"/></svg>`;case"banish":return`<svg ${t}><circle cx="12" cy="12" r="8.5"/><path d="M6.5 6.5l11 11"/></svg>`;case"beacon":return`<svg ${t}><path d="M8 20h8M9.5 20l1-8h3l1 8"/><path d="M12 3c2 2.4 3 4.3 2 6.2-.7 1.3-3.3 1.3-4 0-1-1.9 0-3.8 2-6.2z" fill="currentColor" opacity="0.3"/><path d="M12 3c2 2.4 3 4.3 2 6.2-.7 1.3-3.3 1.3-4 0-1-1.9 0-3.8 2-6.2z"/></svg>`;case"ally":return`<svg ${t}><circle cx="12" cy="7.5" r="3.2"/><path d="M5.5 19.5c.8-3.6 3.2-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg>`;case"plaque":return`<svg ${t}><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 10h8M9 14h6"/></svg>`;case"ward":return`<svg ${t}><polygon points="12,3 20,12 12,21 4,12"/><circle cx="12" cy="12" r="2.3" fill="currentColor" stroke="none"/></svg>`;case"training":return`<svg ${t}><path d="M5 19L19 5M14 5h5v5"/><path d="M7.5 13.5l3 3M4.5 16.5l3 3"/></svg>`;case"arrow":return`<svg ${t}><path d="M12 4l6 8h-4v8h-4v-8H6z" fill="currentColor" stroke="none"/></svg>`;case"chest":return`<svg ${t}><rect x="3.5" y="7" width="17" height="12" rx="2.2" fill="currentColor" opacity="0.2"/><rect x="3.5" y="7" width="17" height="12" rx="2.2"/><path d="M3.5 11.5h17M10.5 11.5v2.5h3v-2.5"/></svg>`;case"download":return`<svg ${t}><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>`;case"upload":return`<svg ${t}><path d="M12 15V4M8 8l4-4 4 4M5 19h14"/></svg>`;case"fullscreen":return`<svg ${t}><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>`;case"musicOn":return`<svg ${t}><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor" opacity="0.28"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5" fill="currentColor" opacity="0.28"/><circle cx="17.5" cy="16" r="2.5"/></svg>`;case"musicOff":return`<svg ${t}><path d="M9 18V9.5M9 6l11-2v9.5" opacity="0.6"/><circle cx="6.5" cy="18" r="2.5" opacity="0.6"/><circle cx="17.5" cy="16" r="2.5" opacity="0.6"/><path d="M3.5 3.5l17 17" stroke-width="2.3"/></svg>`;case"sfxOn":return`<svg ${t}><path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor" opacity="0.25"/><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.8 5.8a9 9 0 0 1 0 12.4"/></svg>`;case"sfxOff":return`<svg ${t}><path d="M11 5L6 9H3v6h3l5 4V5z" opacity="0.6"/><path d="M3.5 3.5l17 17" stroke-width="2.3"/></svg>`;case"plumSword":case"plum24":case"petalStorm":case"fallingPetals":return`<svg ${t}><path d="M4 20L19 5M14 5h5v5"/><circle cx="16.5" cy="14.5" r="2.2" fill="currentColor" opacity="0.4"/><circle cx="9" cy="8" r="1.8" fill="currentColor" opacity="0.4"/></svg>`;case"arhatStaff":case"shaolinStaff":case"buddhaPalm":case"ironBell":case"staff":return`<svg ${t}><path d="M5 19L19 5" stroke-width="2.5"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="4 3"/></svg>`;case"drunkenStaff":case"fireBomb":case"flame":return`<svg ${t}><path d="M12 3c3.5 3.6 5.5 6.8 4.2 10.6A5.6 5.6 0 0 1 12 19a5.6 5.6 0 0 1-4.2-5.4C6.8 10 9 6.6 12 3z" fill="currentColor" opacity="0.28"/><path d="M12 3c3.5 3.6 5.5 6.8 4.2 10.6A5.6 5.6 0 0 1 12 19a5.6 5.6 0 0 1-4.2-5.4C6.8 10 9 6.6 12 3z"/></svg>`;case"taijiSword":case"swordOrbit":case"orbit":return`<svg ${t}><circle cx="12" cy="12" r="8"/><path d="M12 4a4 4 0 0 1 0 8 4 4 0 0 0 0 8"/><circle cx="12" cy="8" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none"/></svg>`;case"flyingDagger":case"chainDart":case"projSpeed":return`<svg ${t}><path d="M4 18l5-5m0 0l9-7-7 9m-2-2l4 4"/></svg>`;case"palmWind":case"fistGale":case"lionRoar":case"heavyBlade":case"area":return`<svg ${t}><path d="M4 12h8M12 6c4 1.5 6 4 6 6s-2 4.5-6 6"/><path d="M15 4c3.5 2 5 4.7 5 8s-1.5 6-5 8" opacity="0.55"/></svg>`;case"guardAura":case"ironShirt":case"armor":return`<svg ${t}><path d="M12 3l7 3v5.5c0 4.6-3 7.8-7 9.5-4-1.7-7-4.9-7-9.5V6z" fill="currentColor" opacity="0.2"/><path d="M12 3l7 3v5.5c0 4.6-3 7.8-7 9.5-4-1.7-7-4.9-7-9.5V6z"/></svg>`;case"thunderTalisman":case"lightningSlash":case"crit":return`<svg ${t}><path d="M13 2L5 13h6l-1 9 9-12h-6z" fill="currentColor" opacity="0.24"/><path d="M13 2L5 13h6l-1 9 9-12h-6z"/></svg>`;case"frostPalm":return`<svg ${t}><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/><circle cx="12" cy="12" r="2.4"/></svg>`;case"poisonMist":return`<svg ${t}><circle cx="9" cy="14" r="4" fill="currentColor" opacity="0.22"/><circle cx="15" cy="13" r="4.5" fill="currentColor" opacity="0.22"/><path d="M6 16a3.5 3.5 0 0 1 2-6.5 4.5 4.5 0 0 1 8.5 1A3.2 3.2 0 0 1 18 16.5H6z"/></svg>`;case"afterimage":case"lightStep":case"speed":case"swiftBlade":case"cooldown":return`<svg ${t}><path d="M3 8h10M5 12h13M7 16h11"/><path d="M16 9l4 3-4 3"/></svg>`;case"innerPower":case"might":return`<svg ${t}><circle cx="12" cy="12" r="3.5" fill="currentColor" opacity="0.3"/><circle cx="12" cy="12" r="7.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22"/></svg>`;case"meditation":case"regen":case"longevity":case"hp":case"revival":return`<svg ${t}><path d="M12 20s-7-4.4-7-10a4.2 4.2 0 0 1 7-3.1A4.2 4.2 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor" opacity="0.22"/><path d="M12 20s-7-4.4-7-10a4.2 4.2 0 0 1 7-3.1A4.2 4.2 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>`;case"absorb":case"pickup":return`<svg ${t}><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M5 12a7 7 0 0 1 7-7M19 12a7 7 0 0 1-7 7M8 12a4 4 0 0 1 4-4M16 12a4 4 0 0 1-4 4"/></svg>`;case"chain":case"fate":case"growth":case"startLevel":return`<svg ${t}><path d="M12 3l2.2 4.8L19 9l-3.6 3.5.9 5-4.3-2.4-4.3 2.4.9-5L5 9l4.8-1.2z"/></svg>`;case"greed":return`<svg ${t}><circle cx="12" cy="12" r="8" fill="currentColor" opacity="0.2"/><circle cx="12" cy="12" r="8"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.8"/></svg>`;default:return`<svg ${t}><path d="M5 19L18 6M14 5l5 5M6 14l4 4"/></svg>`}}function ln(i,e,t="#e6ecf8"){const a={huashan:`
+`).map(r=>r.trim()).filter(Boolean),a=[];for(const r of t){if(r.length<=e){a.push(r);continue}const o=r.indexOf(", ");o>=6&&r.length-o-2>=6?(a.push(r.slice(0,o+1).trim()),a.push(...ei(r.slice(o+2).trim(),e))):a.push(r)}return a}function Ia(i,e=24){const t=Si(i,e);return n(t).replace(/((?:Lv\s*\d+\s*→\s*\d+)|(?:\d+성\s*→\s*\d+성)|(?:[가-힣]{1,6}\([+-]?\d[\d.,]*(?:%|냥|초|분|회|명|개|장|점|m|성|단계|중첩|자루|발|타)\)(?:에서|으로|까지|부터|을|를|이|가|은|는|의|에|로|과|와|도|만)?)|(?:\([+-]?\d[\d.,]*(?:%|냥|초|분|회|명|개|장|점|m|성|단계|중첩|자루|발|타)\)(?:에서|으로|까지|부터|을|를|이|가|은|는|의|에|로|과|와|도|만)?)|(?:[+-]?\d[\d.,]*(?:%|냥|초|분|회|명|개|장|점|m|성|단계|중첩|자루|발|타)(?:에서|으로|까지|부터|을|를|이|가|은|는|의|에|로|과|와|도|만)?)|(?:\d{1,2}:\d{2}))/g,'<span class="u1-nowrap">$1</span>')}function ha(i){const e=na(i||"").trim();if(!e)return{descText:"",statRows:[]};const t=e.split(/\s*[·\n]\s*/).map(s=>s.trim()).filter(Boolean),a=[],r=[],o=/^([가-힣A-Za-z\s]{1,12}?)\s+((?:[+-]?\d[\d.,]*(?:%|초|m|회|개|발)?)(?:\s*→\s*[+-]?\d[\d.,]*(?:%|초|m|회|개|발)?)?)$/;for(const s of t){const c=s.match(o);c&&s.length<=24?a.push({label:c[1].trim(),value:c[2].trim()}):r.push(s)}return{descText:r.join(`
+`),statRows:a}}function Di(i,e=12){if(i&&typeof navigator<"u"&&typeof navigator.vibrate=="function")try{navigator.vibrate(e)}catch{}}function E(i,e=20){const t=`width="${e}" height="${e}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"`;switch(i){case"pause":return`<svg ${t}><rect x="6.5" y="5" width="3.8" height="14" rx="1.6" fill="currentColor" stroke="none"/><rect x="13.7" y="5" width="3.8" height="14" rx="1.6" fill="currentColor" stroke="none"/></svg>`;case"play":return`<svg ${t}><path d="M7.5 4.8L19.5 12L7.5 19.2Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>`;case"back":return`<svg ${t}><path d="M15 5l-7 7 7 7"/></svg>`;case"chevronLeft":return`<svg ${t}><path d="M15 6l-6 6 6 6"/></svg>`;case"chevronRight":return`<svg ${t}><path d="M9 6l6 6-6 6"/></svg>`;case"check":return`<svg ${t}><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/></svg>`;case"tap":return`<svg ${t}><path d="M9 11V5.8a1.5 1.5 0 0 1 3 0V10"/><path d="M12 10V8.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 11V9.8a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.2a5.5 5.5 0 0 1-4.8-2.9l-1.9-3.6a1.5 1.5 0 0 1 2.5-1.6L9 14.5"/><circle cx="10.5" cy="4.2" r="2.6" stroke-width="1.3" opacity="0.45"/></svg>`;case"info":return`<svg ${t}><circle cx="12" cy="12" r="9"/><path d="M12 16v-4.2"/><circle cx="12" cy="8.2" r="0.9" fill="currentColor" stroke="none"/></svg>`;case"close":return`<svg ${t}><path d="M6 6l12 12M18 6L6 18"/></svg>`;case"settings":return`<svg ${t}><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.2M12 19v2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M2.8 12H5M19 12h2.2M5.2 18.8l1.6-1.6M17.2 6.8l1.6-1.6"/></svg>`;case"records":return`<svg ${t}><path d="M6 4h9a3 3 0 0 1 3 3v13l-6-3-6 3V7a3 3 0 0 1 3-3z"/><path d="M9.5 9h5M9.5 12.5h3.5"/></svg>`;case"dash":return`<svg ${t}><path d="M4 15c3-5 7-8 14-9-2 5-4 8-8 10"/><path d="M5 19c4-1 8-2 13-1"/><path d="M3 10h5"/></svg>`;case"ultimate":return`<svg ${t}><path d="M12 2.5l2.5 5.9 6.3 1.2-4.6 4.3 1.2 6.3L12 17l-5.4 3.2 1.2-6.3-4.6-4.3 6.3-1.2z" fill="currentColor" opacity="0.22"/><path d="M12 2.5l2.5 5.9 6.3 1.2-4.6 4.3 1.2 6.3L12 17l-5.4 3.2 1.2-6.3-4.6-4.3 6.3-1.2z"/></svg>`;case"moon":return`<svg ${t}><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7z" fill="currentColor" stroke="none"/></svg>`;case"sun":return`<svg ${t}><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.5v2.6M12 18.9v2.6M5.2 5.2l1.8 1.8M17 17l1.8 1.8M2.5 12h2.6M18.9 12h2.6M5.2 18.8L7 17M17 7l1.8-1.8"/></svg>`;case"skull":return`<svg ${t}><path d="M5 11a7 7 0 1 1 14 0c0 2.5-1.2 4.3-2.5 5.2V19a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-2.8C6.2 15.3 5 13.5 5 11z" fill="currentColor" opacity="0.16"/><path d="M5 11a7 7 0 1 1 14 0c0 2.5-1.2 4.3-2.5 5.2V19a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-2.8C6.2 15.3 5 13.5 5 11z"/><circle cx="9.2" cy="11.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="14.8" cy="11.5" r="1.2" fill="currentColor" stroke="none"/></svg>`;case"silver":return`<svg ${t}><circle cx="12" cy="12" r="8.2" fill="currentColor" opacity="0.2"/><circle cx="12" cy="12" r="8.2"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.8"/></svg>`;case"lock":return`<svg ${t}><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`;case"reroll":return`<svg ${t}><path d="M20 11a8 8 0 1 0-2.1 5.4"/><path d="M20 4v7h-7"/></svg>`;case"banish":return`<svg ${t}><circle cx="12" cy="12" r="8.5"/><path d="M6.5 6.5l11 11"/></svg>`;case"beacon":return`<svg ${t}><path d="M8 20h8M9.5 20l1-8h3l1 8"/><path d="M12 3c2 2.4 3 4.3 2 6.2-.7 1.3-3.3 1.3-4 0-1-1.9 0-3.8 2-6.2z" fill="currentColor" opacity="0.3"/><path d="M12 3c2 2.4 3 4.3 2 6.2-.7 1.3-3.3 1.3-4 0-1-1.9 0-3.8 2-6.2z"/></svg>`;case"ally":return`<svg ${t}><circle cx="12" cy="7.5" r="3.2"/><path d="M5.5 19.5c.8-3.6 3.2-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg>`;case"plaque":return`<svg ${t}><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 10h8M9 14h6"/></svg>`;case"ward":return`<svg ${t}><polygon points="12,3 20,12 12,21 4,12"/><circle cx="12" cy="12" r="2.3" fill="currentColor" stroke="none"/></svg>`;case"training":return`<svg ${t}><path d="M5 19L19 5M14 5h5v5"/><path d="M7.5 13.5l3 3M4.5 16.5l3 3"/></svg>`;case"arrow":return`<svg ${t}><path d="M12 4l6 8h-4v8h-4v-8H6z" fill="currentColor" stroke="none"/></svg>`;case"chest":return`<svg ${t}><rect x="3.5" y="7" width="17" height="12" rx="2.2" fill="currentColor" opacity="0.2"/><rect x="3.5" y="7" width="17" height="12" rx="2.2"/><path d="M3.5 11.5h17M10.5 11.5v2.5h3v-2.5"/></svg>`;case"download":return`<svg ${t}><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>`;case"upload":return`<svg ${t}><path d="M12 15V4M8 8l4-4 4 4M5 19h14"/></svg>`;case"fullscreen":return`<svg ${t}><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>`;case"musicOn":return`<svg ${t}><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor" opacity="0.28"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5" fill="currentColor" opacity="0.28"/><circle cx="17.5" cy="16" r="2.5"/></svg>`;case"musicOff":return`<svg ${t}><path d="M9 18V9.5M9 6l11-2v9.5" opacity="0.6"/><circle cx="6.5" cy="18" r="2.5" opacity="0.6"/><circle cx="17.5" cy="16" r="2.5" opacity="0.6"/><path d="M3.5 3.5l17 17" stroke-width="2.3"/></svg>`;case"sfxOn":return`<svg ${t}><path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor" opacity="0.25"/><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.8 5.8a9 9 0 0 1 0 12.4"/></svg>`;case"sfxOff":return`<svg ${t}><path d="M11 5L6 9H3v6h3l5 4V5z" opacity="0.6"/><path d="M3.5 3.5l17 17" stroke-width="2.3"/></svg>`;case"plumSword":case"plum24":case"petalStorm":case"fallingPetals":return`<svg ${t}><path d="M4 20L19 5M14 5h5v5"/><circle cx="16.5" cy="14.5" r="2.2" fill="currentColor" opacity="0.4"/><circle cx="9" cy="8" r="1.8" fill="currentColor" opacity="0.4"/></svg>`;case"arhatStaff":case"shaolinStaff":case"buddhaPalm":case"ironBell":case"staff":return`<svg ${t}><path d="M5 19L19 5" stroke-width="2.5"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="4 3"/></svg>`;case"drunkenStaff":case"fireBomb":case"flame":return`<svg ${t}><path d="M12 3c3.5 3.6 5.5 6.8 4.2 10.6A5.6 5.6 0 0 1 12 19a5.6 5.6 0 0 1-4.2-5.4C6.8 10 9 6.6 12 3z" fill="currentColor" opacity="0.28"/><path d="M12 3c3.5 3.6 5.5 6.8 4.2 10.6A5.6 5.6 0 0 1 12 19a5.6 5.6 0 0 1-4.2-5.4C6.8 10 9 6.6 12 3z"/></svg>`;case"taijiSword":case"swordOrbit":case"orbit":return`<svg ${t}><circle cx="12" cy="12" r="8"/><path d="M12 4a4 4 0 0 1 0 8 4 4 0 0 0 0 8"/><circle cx="12" cy="8" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none"/></svg>`;case"flyingDagger":case"chainDart":case"projSpeed":return`<svg ${t}><path d="M4 18l5-5m0 0l9-7-7 9m-2-2l4 4"/></svg>`;case"palmWind":case"fistGale":case"lionRoar":case"heavyBlade":case"area":return`<svg ${t}><path d="M4 12h8M12 6c4 1.5 6 4 6 6s-2 4.5-6 6"/><path d="M15 4c3.5 2 5 4.7 5 8s-1.5 6-5 8" opacity="0.55"/></svg>`;case"guardAura":case"ironShirt":case"armor":return`<svg ${t}><path d="M12 3l7 3v5.5c0 4.6-3 7.8-7 9.5-4-1.7-7-4.9-7-9.5V6z" fill="currentColor" opacity="0.2"/><path d="M12 3l7 3v5.5c0 4.6-3 7.8-7 9.5-4-1.7-7-4.9-7-9.5V6z"/></svg>`;case"thunderTalisman":case"lightningSlash":case"crit":return`<svg ${t}><path d="M13 2L5 13h6l-1 9 9-12h-6z" fill="currentColor" opacity="0.24"/><path d="M13 2L5 13h6l-1 9 9-12h-6z"/></svg>`;case"frostPalm":return`<svg ${t}><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/><circle cx="12" cy="12" r="2.4"/></svg>`;case"poisonMist":return`<svg ${t}><circle cx="9" cy="14" r="4" fill="currentColor" opacity="0.22"/><circle cx="15" cy="13" r="4.5" fill="currentColor" opacity="0.22"/><path d="M6 16a3.5 3.5 0 0 1 2-6.5 4.5 4.5 0 0 1 8.5 1A3.2 3.2 0 0 1 18 16.5H6z"/></svg>`;case"afterimage":case"lightStep":case"speed":case"swiftBlade":case"cooldown":return`<svg ${t}><path d="M3 8h10M5 12h13M7 16h11"/><path d="M16 9l4 3-4 3"/></svg>`;case"innerPower":case"might":return`<svg ${t}><circle cx="12" cy="12" r="3.5" fill="currentColor" opacity="0.3"/><circle cx="12" cy="12" r="7.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22"/></svg>`;case"meditation":case"regen":case"longevity":case"hp":case"revival":return`<svg ${t}><path d="M12 20s-7-4.4-7-10a4.2 4.2 0 0 1 7-3.1A4.2 4.2 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor" opacity="0.22"/><path d="M12 20s-7-4.4-7-10a4.2 4.2 0 0 1 7-3.1A4.2 4.2 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>`;case"absorb":case"pickup":return`<svg ${t}><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M5 12a7 7 0 0 1 7-7M19 12a7 7 0 0 1-7 7M8 12a4 4 0 0 1 4-4M16 12a4 4 0 0 1-4 4"/></svg>`;case"chain":case"fate":case"growth":case"startLevel":return`<svg ${t}><path d="M12 3l2.2 4.8L19 9l-3.6 3.5.9 5-4.3-2.4-4.3 2.4.9-5L5 9l4.8-1.2z"/></svg>`;case"greed":return`<svg ${t}><circle cx="12" cy="12" r="8" fill="currentColor" opacity="0.2"/><circle cx="12" cy="12" r="8"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.8"/></svg>`;default:return`<svg ${t}><path d="M5 19L18 6M14 5l5 5M6 14l4 4"/></svg>`}}function bs(i,e,t="#e6ecf8"){const a={huashan:`
       <path d="M54 190 L168 48" stroke="#f8f2e8" stroke-width="5" stroke-linecap="round"/>
       <path d="M148 58 L174 40 L164 68" fill="${e}"/>
       <path d="M40 165 Q98 118 178 96" stroke="${e}" stroke-width="3" fill="none" opacity="0.65"/>
@@ -66,7 +66,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <circle cx="110" cy="112" r="82" fill="none" stroke="${t}" stroke-opacity="0.12" stroke-width="1.5"/>
       ${r}
     </svg>
-  `}function cn(){return`
+  `}function xs(){return`
     <svg class="u1-title-bg-svg" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
         <linearGradient id="tSky" x1="0" y1="0" x2="0" y2="1">
@@ -148,21 +148,21 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <!-- Clean dark bottom grounding for CTA & dock -->
       <rect y="580" width="390" height="264" fill="url(#tBottomFade)"/>
     </svg>
-  `}const dn="gupa_e1_last_cloud_sync_v1";function za(i=15){return`<svg class="u1-google-g-svg" width="${i}" height="${i}" viewBox="0 0 24 24" aria-hidden="true">
+  `}const vs="gupa_e1_last_cloud_sync_v1";function ti(i=15){return`<svg class="u1-google-g-svg" width="${i}" height="${i}" viewBox="0 0 24 24" aria-hidden="true">
     <circle cx="12" cy="12" r="11.5" fill="#ffffff"/>
     <path fill="#EA4335" d="M12 6.6c1.5 0 2.8.52 3.85 1.52l2.88-2.88C16.96 3.6 14.68 2.6 12 2.6 8.33 2.6 5.16 4.7 3.62 7.77l3.35 2.6C7.77 8.15 9.72 6.6 12 6.6z"/>
     <path fill="#4285F4" d="M21.1 12.22c0-.66-.06-1.3-.17-1.92H12v3.68h5.1c-.22 1.18-.9 2.18-1.92 2.86l2.98 2.31c1.74-1.6 2.94-3.97 2.94-6.93z"/>
     <path fill="#FBBC05" d="M6.97 14.37a5.4 5.4 0 0 1 0-4.74l-3.35-2.6a9.42 9.42 0 0 0 0 9.94l3.35-2.6z"/>
     <path fill="#34A853" d="M12 21.4c2.55 0 4.7-.84 6.26-2.25l-2.98-2.31c-.85.57-1.94.92-3.28.92-2.28 0-4.23-1.55-5.03-3.39l-3.35 2.6C5.16 19.3 8.33 21.4 12 21.4z"/>
-  </svg>`}function Ei(i=14){return`<svg width="${i}" height="${i}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  </svg>`}function Ni(i=14){return`<svg width="${i}" height="${i}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M6.5 18.5h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.3 4 4 0 0 0 6.5 18.5z" fill="currentColor" opacity="0.16"/>
     <path d="M6.5 18.5h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.3 4 4 0 0 0 6.5 18.5z"/>
     <path d="M9.5 13.3l1.9 1.9 3.6-3.7" stroke-width="2.2"/>
-  </svg>`}function un(i){if(!i||typeof i!="string")return"";const e=i.trim(),t=e.indexOf("@");if(t<=0||t>=e.length-1)return"";const a=e.slice(0,t),r=e.slice(t+1),o=a.length>=3?3:Math.max(1,a.length-1);return`${a.slice(0,o)}***@${r}`}function $a(i){try{const e=new Date(i),t=String(e.getHours()).padStart(2,"0"),a=String(e.getMinutes()).padStart(2,"0");return`${t}:${a}`}catch{return"--:--"}}function pn(){try{const i=window.localStorage.getItem(dn);if(!i)return null;const e=JSON.parse(i);return!e||typeof e!="object"?null:{at:typeof e.at=="number"&&Number.isFinite(e.at)?e.at:0,uid:typeof e.uid=="string"?e.uid:null,saveOk:!!e.saveOk,saveError:typeof e.saveError=="string"&&e.saveError?e.saveError:null,rankingOk:!!e.rankingOk,writtenBoards:Array.isArray(e.writtenBoards)?e.writtenBoards.map(String):[],skippedBoards:Array.isArray(e.skippedBoards)?e.skippedBoards.map(String):[],rankingError:typeof e.rankingError=="string"&&e.rankingError?e.rankingError:null}}catch{return null}}function ss(i){const e=pn(),t=i.mode==="google",r=window.__GUPA_LEADERBOARD_PROVIDER__?.lastSubmitLog??null;let o=null,s=!1,d=!1,c=t?"다음 판 완료 시 자동 저장":"이 기기에만 저장됨 (구글 연결 시 서버 저장)";if(e&&e.at>0){o=e.at;const h=$a(e.at),f=Date.now()-e.at<12e4;e.saveError?(d=!0,s=!1,c=`저장 실패: ${e.saveError}`):e.saveOk&&(s=!0,c=f?`방금 저장됨 · ${h}`:`마지막 서버 저장 · ${h}`)}let u=!1,p=!1,g="아직 순위 등록 기록 없음";if(e&&(e.rankingError||e.rankingOk)){const h=e.at>0?` · ${$a(e.at)}`:"";if(e.rankingError)p=!0,g=`순위 등록 실패: ${e.rankingError}`;else if(e.rankingOk){u=!0;const f=e.writtenBoards.length||e.skippedBoards.length;g=f>0?`최근 순위 등록 완료 (${f}개 보드${h})`:`최근 순위 등록 완료${h}`}}else if(r&&r.at>0){const h=` · ${$a(r.at)}`;if(r.error)p=!0,g=`순위 등록 실패: ${r.error}`;else{u=!0;const f=r.writtenBoards.length||r.skippedBoards.length;g=f>0?`최근 순위 등록 완료 (${f}개 보드${h})`:`최근 순위 등록 완료${h}`}}return{hasRecord:!!(e&&e.at>0),savedAt:o,saveOk:s,saveIsError:d,saveText:c,rankingOk:u,rankingIsError:p,rankingText:g}}function ia(i=""){return{nickEditing:!1,nickDraft:i,nickComposing:!1,nickNotice:"",nickNoticeErr:!1,linking:!1,confirmSignOut:!1,accountNotice:"",accountNoticeErr:!1}}function ns(i,e,t,a,r){const o=i.mode==="google",s=i.displayName||a("ui.settings.accountGuest"),d=o?un(i.email):"",c=ss(i),u=e?.serverLabel||"",p=o?"구글 계정으로 연결됨":"손님 (이 기기에만 저장)",g=t.nickDraft||s,h=Bt(g),f=t.nickEditing&&r.onChangeNickname?`
+  </svg>`}function ys(i){if(!i||typeof i!="string")return"";const e=i.trim(),t=e.indexOf("@");if(t<=0||t>=e.length-1)return"";const a=e.slice(0,t),r=e.slice(t+1),o=a.length>=3?3:Math.max(1,a.length-1);return`${a.slice(0,o)}***@${r}`}function Ua(i){try{const e=new Date(i),t=String(e.getHours()).padStart(2,"0"),a=String(e.getMinutes()).padStart(2,"0");return`${t}:${a}`}catch{return"--:--"}}function ws(){try{const i=window.localStorage.getItem(vs);if(!i)return null;const e=JSON.parse(i);return!e||typeof e!="object"?null:{at:typeof e.at=="number"&&Number.isFinite(e.at)?e.at:0,uid:typeof e.uid=="string"?e.uid:null,saveOk:!!e.saveOk,saveError:typeof e.saveError=="string"&&e.saveError?e.saveError:null,rankingOk:!!e.rankingOk,writtenBoards:Array.isArray(e.writtenBoards)?e.writtenBoards.map(String):[],skippedBoards:Array.isArray(e.skippedBoards)?e.skippedBoards.map(String):[],rankingError:typeof e.rankingError=="string"&&e.rankingError?e.rankingError:null}}catch{return null}}function bn(i){const e=ws(),t=i.mode==="google",r=window.__GUPA_LEADERBOARD_PROVIDER__?.lastSubmitLog??null;let o=null,s=!1,c=!1,d=t?"다음 판 완료 시 자동 저장":"이 기기에만 저장됨 (구글 연결 시 서버 저장)";if(e&&e.at>0){o=e.at;const h=Ua(e.at),f=Date.now()-e.at<12e4;e.saveError?(c=!0,s=!1,d=`저장 실패: ${e.saveError}`):e.saveOk&&(s=!0,d=f?`방금 저장됨 · ${h}`:`마지막 서버 저장 · ${h}`)}let u=!1,p=!1,g="아직 순위 등록 기록 없음";if(e&&(e.rankingError||e.rankingOk)){const h=e.at>0?` · ${Ua(e.at)}`:"";if(e.rankingError)p=!0,g=`순위 등록 실패: ${e.rankingError}`;else if(e.rankingOk){u=!0;const f=e.writtenBoards.length||e.skippedBoards.length;g=f>0?`최근 순위 등록 완료 (${f}개 보드${h})`:`최근 순위 등록 완료${h}`}}else if(r&&r.at>0){const h=` · ${Ua(r.at)}`;if(r.error)p=!0,g=`순위 등록 실패: ${r.error}`;else{u=!0;const f=r.writtenBoards.length||r.skippedBoards.length;g=f>0?`최근 순위 등록 완료 (${f}개 보드${h})`:`최근 순위 등록 완료${h}`}}return{hasRecord:!!(e&&e.at>0),savedAt:o,saveOk:s,saveIsError:c,saveText:d,rankingOk:u,rankingIsError:p,rankingText:g}}function Ea(i=""){return{nickEditing:!1,nickDraft:i,nickComposing:!1,nickNotice:"",nickNoticeErr:!1,linking:!1,confirmSignOut:!1,accountNotice:"",accountNoticeErr:!1}}function xn(i,e,t,a,r){const o=i.mode==="google",s=i.displayName||a("ui.settings.accountGuest"),c=o?ys(i.email):"",d=bn(i),u=e?.serverLabel||"",p=o?"구글 계정으로 연결됨":"손님 (이 기기에만 저장)",g=t.nickDraft||s,h=ia(g),f=t.nickEditing&&r.onChangeNickname?`
         <div class="u1-acc-nick-editor">
           <div class="u1-settings-nick-head">
             <span class="u1-setting-name">${n(a("ui.nickname.editLabel"))}</span>
-            <span class="u1-nick-count ${h>Ne?"over":""}" data-ref="accNickCount">${h} / ${Ne}자</span>
+            <span class="u1-nick-count ${h>Ve?"over":""}" data-ref="accNickCount">${h} / ${Ve}자</span>
           </div>
           <div class="u1-settings-nick-row">
             <input
@@ -185,7 +185,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </div>
           <div class="u1-setting-desc">${n(a("ui.nickname.ruleHint"))}</div>
         </div>
-      `:"",x=t.nickNotice?`<div class="u1-settings-notice ${t.nickNoticeErr?"error":""}" data-ref="accNickNotice">${n(t.nickNotice)}</div>`:"",v=t.accountNotice?`<div class="u1-settings-notice ${t.accountNoticeErr?"error":""}" data-ref="accStatusNotice">${n(t.accountNotice)}</div>`:"",k=o?t.confirmSignOut?`
+      `:"",b=t.nickNotice?`<div class="u1-settings-notice ${t.nickNoticeErr?"error":""}" data-ref="accNickNotice">${n(t.nickNotice)}</div>`:"",v=t.accountNotice?`<div class="u1-settings-notice ${t.accountNoticeErr?"error":""}" data-ref="accStatusNotice">${n(t.accountNotice)}</div>`:"",k=o?t.confirmSignOut?`
         <div class="u1-acc-signout-confirm" role="alert">
           <div class="u1-acc-signout-q">로그아웃하시겠습니까? 이 기기의 기록은 그대로 남는다.</div>
           <div class="u1-acc-signout-btns">
@@ -206,7 +206,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       `:`
       <div class="u1-acc-link-wrap">
         <button type="button" class="u1-btn u1-btn-cta u1-compact-btn u1-acc-link-cta" data-acc-action="link-google" ${t.linking?"disabled":""}>
-          ${za(16)}
+          ${ti(16)}
           <span>${n(t.linking?"구글 계정 연결 중...":"구글 계정에 연결")}</span>
         </button>
         <div class="u1-acc-link-hint">지금까지의 기록을 구글 계정으로 옮긴다</div>
@@ -215,12 +215,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
     <div class="u1-acc-panel-card ${o?"is-google":"is-guest"}" data-ref="accountCard">
       <div class="u1-acc-status-hero">
         <div class="u1-acc-status-badge ${o?"google":"guest"}">
-          ${o?`${za(20)}<span class="u1-acc-online-dot" aria-hidden="true"></span>`:'<span class="u1-acc-guest-badge-pill">손님</span>'}
+          ${o?`${ti(20)}<span class="u1-acc-online-dot" aria-hidden="true"></span>`:'<span class="u1-acc-guest-badge-pill">손님</span>'}
         </div>
         <div class="u1-acc-status-text">
           <div class="u1-acc-status-headline">${n(p)}</div>
           <div class="u1-acc-status-sub">
-            ${d?`<span class="u1-acc-masked-email">${n(d)}</span>`:""}
+            ${c?`<span class="u1-acc-masked-email">${n(c)}</span>`:""}
             ${u?`<span class="u1-test-server-badge compact">${n(u)}</span>`:""}
           </div>
         </div>
@@ -239,34 +239,34 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
         <div class="u1-acc-meta-row">
           <span class="u1-acc-meta-k">서버 저장</span>
-          <span class="u1-acc-meta-v u1-tabular-num ${c.saveIsError?"err":c.saveOk?"ok":"muted"}" data-ref="accSaveStatus">${n(c.saveText)}</span>
+          <span class="u1-acc-meta-v u1-tabular-num ${d.saveIsError?"err":d.saveOk?"ok":"muted"}" data-ref="accSaveStatus">${n(d.saveText)}</span>
         </div>
 
         <div class="u1-acc-meta-row">
           <span class="u1-acc-meta-k">순위 등록</span>
-          <span class="u1-acc-meta-v u1-tabular-num ${c.rankingIsError?"err":c.rankingOk?"ok":"muted"}" data-ref="accRankingStatus">${n(c.rankingText)}</span>
+          <span class="u1-acc-meta-v u1-tabular-num ${d.rankingIsError?"err":d.rankingOk?"ok":"muted"}" data-ref="accRankingStatus">${n(d.rankingText)}</span>
         </div>
       </div>
 
       ${f}
-      ${x}
+      ${b}
       ${k}
       ${v}
     </div>
-  `}function os(i,e,t,a,r){i.querySelector('[data-acc-action="toggle-nick-edit"]')?.addEventListener("click",()=>{e.nickEditing=!e.nickEditing,e.nickNotice="",e.nickNoticeErr=!1,r(),e.nickEditing&&i.querySelector('[data-ref="accNickInput"]')?.focus()});const o=i.querySelector('[data-ref="accNickInput"]'),s=i.querySelector('[data-ref="accNickCount"]');if(o){const d=()=>{e.nickDraft=o.value;const c=Bt(o.value);s&&(s.textContent=`${c} / ${Ne}자`,s.classList.toggle("over",c>Ne))};o.addEventListener("compositionstart",()=>{e.nickComposing=!0}),o.addEventListener("compositionend",()=>{e.nickComposing=!1,d()}),o.addEventListener("input",d),o.addEventListener("keydown",c=>{c.key==="Enter"&&!e.nickComposing&&(c.preventDefault(),i.querySelector('[data-acc-action="nick-save"]')?.click())})}i.querySelector('[data-acc-action="nick-random"]')?.addEventListener("click",()=>{e.nickDraft=Ji(),e.nickNotice="",e.nickNoticeErr=!1,r()}),i.querySelector('[data-acc-action="nick-save"]')?.addEventListener("click",()=>{if(!a.onChangeNickname)return;const d=o?o.value:e.nickDraft,c=Fe(d);if(!c.valid){e.nickNotice=c.error||t("ui.nickname.errInvalid"),e.nickNoticeErr=!0,r();return}Promise.resolve(a.onChangeNickname(c.cleaned)).then(u=>{u.ok&&u.nickname?(e.nickDraft=u.nickname,e.nickEditing=!1,e.nickNotice=t("ui.nickname.savedToast",{name:u.nickname}),e.nickNoticeErr=!1):(e.nickNotice=u.error||t("ui.nickname.errInvalid"),e.nickNoticeErr=!0),r()})}),i.querySelector('[data-acc-action="link-google"]')?.addEventListener("click",()=>{!a.onLinkGoogle||e.linking||(e.linking=!0,e.accountNotice="",e.accountNoticeErr=!1,r(),Promise.resolve(a.onLinkGoogle()).then(d=>{e.linking=!1,typeof d=="string"?(e.accountNotice=d,e.accountNoticeErr=!1):(e.accountNotice=d.message||"",e.accountNoticeErr=!d.ok),r()}).catch(()=>{e.linking=!1,e.accountNotice=t("ui.auth.errRetry"),e.accountNoticeErr=!0,r()}))}),i.querySelector('[data-acc-action="signout-ask"]')?.addEventListener("click",()=>{e.confirmSignOut=!0,e.accountNotice="",r()}),i.querySelector('[data-acc-action="signout-cancel"]')?.addEventListener("click",()=>{e.confirmSignOut=!1,r()}),i.querySelector('[data-acc-action="signout-confirm"]')?.addEventListener("click",()=>{e.confirmSignOut=!1,Promise.resolve(a.onSignOut?.()).then(()=>{e.accountNotice="로그아웃했다 — 이 기기의 기록은 그대로 남아 있다",e.accountNoticeErr=!1,r()})})}class gn{el;t;callbacks;openState=!1;state=ia();constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="46",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label","계정 정보"),this.el.addEventListener("click",a=>{a.target===this.el&&this.close()})}isOpenModal(){return this.openState}open(){const e=this.callbacks.getAuthInfo();this.state=ia(e.session.displayName||""),this.openState=!0,this.el.style.display="flex",this.render()}refresh(){if(!this.openState)return;const e=this.callbacks.getAuthInfo();this.state.nickEditing||(this.state.nickDraft=e.session.displayName||""),this.render()}close(){this.openState&&(this.openState=!1,this.state.confirmSignOut=!1,this.state.nickEditing=!1,this.el.style.display="none",this.el.innerHTML="",this.callbacks.onClose())}render(){const{session:e,config:t}=this.callbacks.getAuthInfo(),a=ns(e,t,this.state,this.t,this.callbacks);this.el.innerHTML=`
+  `}function vn(i,e,t,a,r){i.querySelector('[data-acc-action="toggle-nick-edit"]')?.addEventListener("click",()=>{e.nickEditing=!e.nickEditing,e.nickNotice="",e.nickNoticeErr=!1,r(),e.nickEditing&&i.querySelector('[data-ref="accNickInput"]')?.focus()});const o=i.querySelector('[data-ref="accNickInput"]'),s=i.querySelector('[data-ref="accNickCount"]');if(o){const c=()=>{e.nickDraft=o.value;const d=ia(o.value);s&&(s.textContent=`${d} / ${Ve}자`,s.classList.toggle("over",d>Ve))};o.addEventListener("compositionstart",()=>{e.nickComposing=!0}),o.addEventListener("compositionend",()=>{e.nickComposing=!1,c()}),o.addEventListener("input",c),o.addEventListener("keydown",d=>{d.key==="Enter"&&!e.nickComposing&&(d.preventDefault(),i.querySelector('[data-acc-action="nick-save"]')?.click())})}i.querySelector('[data-acc-action="nick-random"]')?.addEventListener("click",()=>{e.nickDraft=pn(),e.nickNotice="",e.nickNoticeErr=!1,r()}),i.querySelector('[data-acc-action="nick-save"]')?.addEventListener("click",()=>{if(!a.onChangeNickname)return;const c=o?o.value:e.nickDraft,d=Xe(c);if(!d.valid){e.nickNotice=d.error||t("ui.nickname.errInvalid"),e.nickNoticeErr=!0,r();return}Promise.resolve(a.onChangeNickname(d.cleaned)).then(u=>{u.ok&&u.nickname?(e.nickDraft=u.nickname,e.nickEditing=!1,e.nickNotice=t("ui.nickname.savedToast",{name:u.nickname}),e.nickNoticeErr=!1):(e.nickNotice=u.error||t("ui.nickname.errInvalid"),e.nickNoticeErr=!0),r()})}),i.querySelector('[data-acc-action="link-google"]')?.addEventListener("click",()=>{!a.onLinkGoogle||e.linking||(e.linking=!0,e.accountNotice="",e.accountNoticeErr=!1,r(),Promise.resolve(a.onLinkGoogle()).then(c=>{e.linking=!1,typeof c=="string"?(e.accountNotice=c,e.accountNoticeErr=!1):(e.accountNotice=c.message||"",e.accountNoticeErr=!c.ok),r()}).catch(()=>{e.linking=!1,e.accountNotice=t("ui.auth.errRetry"),e.accountNoticeErr=!0,r()}))}),i.querySelector('[data-acc-action="signout-ask"]')?.addEventListener("click",()=>{e.confirmSignOut=!0,e.accountNotice="",r()}),i.querySelector('[data-acc-action="signout-cancel"]')?.addEventListener("click",()=>{e.confirmSignOut=!1,r()}),i.querySelector('[data-acc-action="signout-confirm"]')?.addEventListener("click",()=>{e.confirmSignOut=!1,Promise.resolve(a.onSignOut?.()).then(()=>{e.accountNotice="로그아웃했다 — 이 기기의 기록은 그대로 남아 있다",e.accountNoticeErr=!1,r()})})}class ks{el;t;callbacks;openState=!1;state=Ea();constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="46",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label","계정 정보"),this.el.addEventListener("click",a=>{a.target===this.el&&this.close()})}isOpenModal(){return this.openState}open(){const e=this.callbacks.getAuthInfo();this.state=Ea(e.session.displayName||""),this.openState=!0,this.el.style.display="flex",this.render()}refresh(){if(!this.openState)return;const e=this.callbacks.getAuthInfo();this.state.nickEditing||(this.state.nickDraft=e.session.displayName||""),this.render()}close(){this.openState&&(this.openState=!1,this.state.confirmSignOut=!1,this.state.nickEditing=!1,this.el.style.display="none",this.el.innerHTML="",this.callbacks.onClose())}render(){const{session:e,config:t}=this.callbacks.getAuthInfo(),a=xn(e,t,this.state,this.t,this.callbacks);this.el.innerHTML=`
       <div class="u1-sheet-panel u1-account-modal-panel">
         <div class="u1-sheet-handle"></div>
         <div class="u1-sheet-head">
           <div class="u1-sheet-title">${n(this.t("ui.settings.accountSection")||"계정")}</div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(this.t("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
         <div class="u1-sheet-body">
           ${a}
         </div>
       </div>
-    `,this.el.querySelector('[data-action="close"]')?.addEventListener("click",()=>this.close()),os(this.el,this.state,this.t,this.callbacks,()=>this.render())}}const Pt=new Map,Rt=new Map,It=new Map,Pa=new Set,Da=new Set;let Na=!1,la=!1,sa={completed:0,total:3,ratio:0,failed:!1,label:"문파를 깨우는 중…"};function hn(i){const e=i.replace(/\\/g,"/").replace(/^\/?assets\//,"");if(e.startsWith("story/")&&/\.(webp|png|jpg|jpeg)$/i.test(e)){const t=e.slice(6),a=t.replace(/\.[^.]+$/,"");Pt.set(a,`./assets/story/${t}`)}else if(e.startsWith("icons/")&&/\.(webp|png)$/i.test(e)){const t=e.slice(6),a=t.replace(/\.[^.]+$/,"");Rt.set(a,`./assets/icons/${t}`)}else if(e.startsWith("portraits/")&&/\.(webp|png|jpg|jpeg)$/i.test(e)){const t=e.slice(10),a=t.replace(/\.[^.]+$/,"");It.set(a,`./assets/portraits/${t}`)}}function rs(i){if(!(!i||typeof i!="object")){for(const[e,t]of Object.entries(i))if(typeof t=="string")Pt.set(e,t.startsWith("/")?t:`./assets/story/${t}`);else if(t&&typeof t=="object"&&typeof t.file=="string"){const a=t.file;Pt.set(e,a.startsWith("/")?a:`./assets/story/${a}`)}}}function Jt(i){if(!i||typeof i!="object")return;const e=i;if(Array.isArray(e.files))for(const t of e.files)typeof t=="string"&&hn(t);if(Array.isArray(e.story)){for(const t of e.story)if(typeof t=="string"){const a=t.includes(".")?t:`${t}.webp`,r=a.replace(/^.*\/|\.[^.]+$/g,"");Pt.set(r,a.startsWith("/")?a:`./assets/story/${a.replace(/^story\//,"")}`)}}else e.story&&typeof e.story=="object"&&rs(e.story);if(Array.isArray(e.icons)){for(const t of e.icons)if(typeof t=="string"){const a=t.includes(".")?t:`${t}.webp`,r=a.replace(/^.*\/|\.[^.]+$/g,"");Rt.set(r,a.startsWith("/")?a:`./assets/icons/${a.replace(/^icons\//,"")}`)}}else if(e.icons&&typeof e.icons=="object"){for(const[t,a]of Object.entries(e.icons))if(typeof a=="string")Rt.set(t,a.startsWith("/")?a:`./assets/icons/${a}`);else if(a&&typeof a=="object"&&typeof a.file=="string"){const r=a.file;Rt.set(t,r.startsWith("/")?r:`./assets/icons/${r}`)}}if(Array.isArray(e.portraits)){for(const t of e.portraits)if(typeof t=="string"){const a=t.includes(".")?t:`${t}.webp`,r=a.replace(/^.*\/|\.[^.]+$/g,"");It.set(r,a.startsWith("/")?a:`./assets/portraits/${a.replace(/^portraits\//,"")}`)}}else if(e.portraits&&typeof e.portraits=="object"){for(const[t,a]of Object.entries(e.portraits))if(typeof a=="string")It.set(t,a.startsWith("/")?a:`./assets/portraits/${a}`);else if(a&&typeof a=="object"&&typeof a.file=="string"){const r=a.file;It.set(t,r.startsWith("/")?r:`./assets/portraits/${r}`)}}}async function fn(i){try{const e=await fetch(i,{cache:"no-store"});return e.ok?await e.json():null}catch{return null}}function ls(){Pa.forEach(i=>{try{i()}catch{}})}function Ma(i,e,t,a=!1){sa={completed:i,total:Math.max(1,e),ratio:Math.max(0,Math.min(1,i/Math.max(1,e))),failed:a,label:t},Da.forEach(r=>{try{r(sa)}catch{}})}function mn(i){return i(sa),Da.add(i),()=>Da.delete(i)}function bn(){return sa}function xn(){Na=!1,la=!1,cs()}function vn(i){Jt(i),la&&ls()}function cs(){if(Na||typeof fetch>"u")return;Na=!0;const i=window;i.__GUPA_REGISTER_ASSETS__=vn;const e=i.__GUPA_ASSET_MANIFEST__;e&&Jt(e);const t=[{url:"./assets/story/story.json",label:"강호를 그리는 중…",ingest:c=>rs(c)},{url:"./assets/icons/icons.json",label:"산문과 비급을 불러오는 중…",ingest:c=>Jt(c)},{url:"./assets/sprites/manifest.json",label:"열 문파를 깨우는 중…",ingest:()=>{}}],a=typeof i.__GUPA_ASSET_MANIFEST_URL__=="string"?i.__GUPA_ASSET_MANIFEST_URL__:"";a&&t.push({url:a,label:"전장 기운을 가다듬는 중…",ingest:c=>Jt(c)});let r=0,o=0;const s=t.length;Ma(0,s,"문파를 깨우는 중…",!1);const d=t.map(c=>fn(c.url).then(u=>{u!==null&&(o+=1,c.ingest(u)),r+=1,Ma(r,s,c.label,!1)}));Promise.all(d).then(()=>{la=!0,Ma(s,s,"혈월의 밤이 열린다",o===0),ls()})}function pt(i){return la?(i(),()=>{}):(Pa.add(i),()=>Pa.delete(i))}function Be(i){return Pt.get(i)??null}function ti(i){return Rt.get(i)??null}function vt(i){return It.get(i)??null}const yn=50,wn=300;let xe={reduceMotion:!1,lowSpec:!1,muted:!1,sfxVolume:.8};function kn(i){const e=typeof window<"u"&&typeof window.matchMedia=="function"&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;xe={...xe,...i,reduceMotion:!!((i.reduceMotion??xe.reduceMotion)||e)}}function wt(){return xe}function qa(i){const e=Math.max(0,Math.min(1,i));return 1-Math.pow(1-e,4)}let Ct=null,Oa=null,Ci=!1,Li=0,Ti=0;function ai(){if(typeof window>"u")return null;const i=window.AudioContext||window.webkitAudioContext;if(!i)return null;if(!Ct)try{Ct=new i}catch{return null}return Ct.state==="suspended"&&Ct.resume().catch(()=>{}),Ct}function Sn(){Ci||typeof fetch!="function"||(Ci=!0,fetch("./assets/audio/manifest.json").then(i=>i.ok?i.json():null).then(i=>{const e=i?.sfx?.sfx_ui_confirm;if(!Array.isArray(e)||e.length===0)return null;const t=e.find(a=>a.endsWith(".mp3"))??e[0];return t?fetch(`./assets/audio/sfx/${t}`):null}).then(i=>i&&i.ok?i.arrayBuffer():null).then(i=>{if(!i)return null;const e=ai();return e?e.decodeAudioData(i):null}).then(i=>{i&&(Oa=i)}).catch(()=>{}))}function $n(i=performance.now()){if(xe.muted||xe.sfxVolume<=.01||i-Li<yn)return;Li=i;const e=ai();if(!(!e||e.state!=="running"))try{const t=e.currentTime,a=e.createOscillator(),r=e.createGain();a.type="triangle",a.frequency.setValueAtTime(340,t),a.frequency.exponentialRampToValueAtTime(220,t+.022);const o=Math.min(.06,.045*xe.sfxVolume);r.gain.setValueAtTime(o,t),r.gain.exponentialRampToValueAtTime(8e-4,t+.026),a.connect(r),r.connect(e.destination),a.start(t),a.stop(t+.028)}catch{}}function Mn(i=performance.now()){if(xe.muted||xe.sfxVolume<=.01||i-Ti<65)return;Ti=i,Sn();const e=ai();if(!(!e||e.state!=="running"))try{const t=Math.min(.2,.16*xe.sfxVolume);if(Oa){const s=e.createBufferSource(),d=e.createGain();s.buffer=Oa,d.gain.setValueAtTime(t,e.currentTime),s.connect(d),d.connect(e.destination),s.start(e.currentTime);return}const a=e.currentTime,r=e.createOscillator(),o=e.createGain();r.type="sine",r.frequency.setValueAtTime(660,a),r.frequency.exponentialRampToValueAtTime(310,a+.055),o.gain.setValueAtTime(t,a),o.gain.exponentialRampToValueAtTime(8e-4,a+.068),r.connect(o),o.connect(e.destination),r.start(a),r.stop(a+.072)}catch{}}let En=1;const Ee=new Map,na=new Map;let ct=null;function Cn(){ct!==null||Ee.size===0||(ct=window.requestAnimationFrame(ds))}function oa(){Ee.size===0&&ct!==null&&(window.cancelAnimationFrame(ct),ct=null)}function ds(i){ct=null;const e=[];for(const t of Ee.values()){const a=i-t.startTime-t.delayMs;if(a<0)continue;const r=t.durationMs<=0?1:Math.min(1,a/t.durationMs);try{t.onStep(r,i)}catch{}r>=1&&e.push(t)}for(const t of e){Ee.delete(t.id);try{t.onFinish(!1)}catch{}}Ee.size>0&&(ct=window.requestAnimationFrame(ds))}function Dt(i){const e=En++,t={id:e,scope:i.scope,startTime:performance.now(),durationMs:Math.max(0,i.durationMs),delayMs:Math.max(0,i.delayMs??0),onStep:i.onStep,onFinish:i.onFinish??(()=>{})};return Ee.set(e,t),Cn(),{cancel:()=>{Ee.delete(e),oa()},finishNow:()=>{if(Ee.has(e)){Ee.delete(e);try{t.onStep(1,performance.now()),t.onFinish(!0)}catch{}oa()}}}}function qt(i,e){let t=na.get(i);return t||(t=new Set,na.set(i,t)),t.add(e),()=>{t?.delete(e)}}function us(i){for(const e of Ee.values())if(e.scope===i)return!0;return!1}function ea(i){const e=[];for(const r of Ee.values())r.scope===i&&e.push(r);const t=na.get(i),a=e.length>0||!!(t&&t.size>0);for(const r of e){Ee.delete(r.id);try{r.onStep(1,performance.now()),r.onFinish(!0)}catch{}}if(t){const r=Array.from(t);t.clear();for(const o of r)try{o()}catch{}}return oa(),a}function ne(i){for(const[e,t]of Ee.entries())t.scope===i&&Ee.delete(e);na.delete(i),oa()}function Ln(i){xe.reduceMotion||!i.isConnected||(i.classList.remove("u1-num-pop"),i.offsetWidth,i.classList.add("u1-num-pop"))}function be(i){const e=i.el;e.classList.add("u1-tabular-num");const t=Number.isFinite(i.from)?i.from:0,a=Number.isFinite(i.to)?i.to:0,r=i.format??(h=>Math.round(h).toLocaleString("ko-KR")),o=i.scope??"global",s=i.popOnFinish!==!1,d=i.sound??"tickAndConfirm",c=xe.reduceMotion,u=c?wn:Math.max(120,i.durationMs??950),p=c?0:Math.max(0,i.delayMs??0);if(t===a)return e.textContent=r(a),i.onUpdate?.(a,1),i.onComplete?.(),{cancel:()=>{},finishNow:()=>{}};e.textContent=r(t);let g=e.textContent;return Dt({scope:o,durationMs:u,delayMs:p,onStep:(h,f)=>{if(!e.isConnected)return;const x=qa(h),v=h>=1?a:t+(a-t)*x,k=r(v);k!==g&&(g=k,e.textContent=k,h<1&&(d==="tickOnly"||d==="tickAndConfirm")&&$n(f)),i.onUpdate?.(v,h)},onFinish:h=>{e.isConnected&&(e.textContent=r(a),s&&!h&&Ln(e)),!h&&(d==="confirmOnly"||d==="tickAndConfirm")&&Mn(),i.onComplete?.()}})}function Tn(i){const{el:e,baseTo:t,finalTo:a,badgeEl:r,format:o}=i,s=i.scope??"result",d=xe.reduceMotion;if(a<=t)return r&&r.classList.add("shown"),be({el:e,from:0,to:a,durationMs:i.baseDurationMs??900,delayMs:i.delayMs??0,format:o,scope:s,sound:"tickAndConfirm",onComplete:i.onComplete});let c=null,u=!1,p=!1;const g=()=>{p||(p=!0,f.cancel(),c?.cancel(),e.isConnected&&(e.textContent=o(a)),r&&r.isConnected&&r.classList.add("shown"),i.onComplete?.())},h=qt(s,g),f=be({el:e,from:0,to:t,durationMs:d?160:i.baseDurationMs??780,delayMs:i.delayMs??0,format:o,scope:s,popOnFinish:!1,sound:"tickOnly",onComplete:()=>{u||p||(i.onBaseReach?.(),r&&r.isConnected&&(r.classList.add("shown"),d||(r.classList.remove("u1-bonus-pop"),r.offsetWidth,r.classList.add("u1-bonus-pop"))),c=be({el:e,from:t,to:a,durationMs:d?140:i.bonusDurationMs??500,delayMs:d?0:140,format:o,scope:s,popOnFinish:!0,sound:"tickAndConfirm",onComplete:()=>{p||(p=!0,h(),i.onComplete?.())}}))}});return{cancel:()=>{u=!0,h(),f.cancel(),c?.cancel()},finishNow:g}}function An(i,e,t=9,a="result"){if(xe.reduceMotion||xe.lowSpec||!e||!i.isConnected)return;const r=i.getBoundingClientRect(),o=e.getBoundingClientRect();if(r.width<=0||o.width<=0)return;const s=document.createElement("div");s.className="u1-fx-layer",s.setAttribute("aria-hidden","true"),i.appendChild(s);const d=o.left-r.left+o.width*.52,c=o.top-r.top+o.height*.48,u=r.width*.5,p=Math.min(r.height*.28,Math.max(80,c-120));for(let h=0;h<t;h+=1){const f=document.createElement("span");f.className="u1-coin-particle";const x=(Math.random()-.5)*140,v=(Math.random()-.5)*44,k=u+x,b=p+v,A=d-k,$=c-b,T=h*58;f.style.left=`${k.toFixed(1)}px`,f.style.top=`${b.toFixed(1)}px`,f.style.setProperty("--coin-dx",`${A.toFixed(1)}px`),f.style.setProperty("--coin-dy",`${$.toFixed(1)}px`),f.style.animationDelay=`${T}ms`,s.appendChild(f)}const g=()=>{s.remove()};qt(a,g),Dt({scope:a,durationMs:1150+t*58,onStep:()=>{},onFinish:g})}function Rn(i,e=18,t="result"){if(xe.reduceMotion||xe.lowSpec||!i.isConnected)return;const a=document.createElement("div");a.className="u1-fx-layer",a.setAttribute("aria-hidden","true"),i.appendChild(a);const r=["#f5c66c","#ffe8a3","#e58aa5","#fff4e0","#e04742"];for(let s=0;s<e;s+=1){const d=document.createElement("span");d.className="u1-confetti-piece";const c=6+s/Math.max(1,e-1)*88+(Math.random()-.5)*6,u=(Math.random()-.5)*70,p=Math.round((Math.random()-.5)*540),g=Math.round(Math.random()*480),h=1600+Math.round(Math.random()*700);d.style.left=`${Math.max(2,Math.min(98,c)).toFixed(1)}%`,d.style.background=r[s%r.length],d.style.setProperty("--cf-x",`${u.toFixed(1)}px`),d.style.setProperty("--cf-rot",`${p}deg`),d.style.animationDelay=`${g}ms`,d.style.animationDuration=`${h}ms`,a.appendChild(d)}const o=()=>{a.remove()};qt(t,o),Dt({scope:t,durationMs:2600,onStep:()=>{},onFinish:o})}const In={heukpung:"화산의 매화가 붉은 달 아래 시드는 꼴을 보러 왔다.",blackWind:"화산의 매화가 붉은 달 아래 시드는 꼴을 보러 왔다.",boss_blackwind:"화산의 매화가 붉은 달 아래 시드는 꼴을 보러 왔다.",cheonmyeon:"천 개의 얼굴 중 어느 것이 진짜인지 죽기 전에 맞춰 보거라.",boss_thousandface:"천 개의 얼굴 중 어느 것이 진짜인지 죽기 전에 맞춰 보거라.",cheolhyeol:"쇠보다 단단한 몸으로 소림의 산문을 짓밟아 주마.",boss_ironrakshasa:"쇠보다 단단한 몸으로 소림의 산문을 짓밟아 주마.",eumyang:"음과 양이 뒤집히는 밤, 무당의 검도 부러지리라.",boss_yinyangtwins:"음과 양이 뒤집히는 밤, 무당의 검도 부러지리라.",boss_poisoncrone:"독안개가 금정을 덮기 전에 숨을 거두게 해 주마.",boss_corpseking:"천 년 무덤의 주인을 깨운 대가를 치르거라.",boss_bloodbutterfly:"대숲의 안개 속에서 붉은 날개에 베여 보아라.",boss_ghostbow:"호수 위에서 내 화살비를 피할 곳은 없다.",boss_mountainbear:"협곡째로 무너뜨려 짓이겨 주마.",boss_leftenvoy:"교주 앞을 지나가려면 내 시체를 넘어라.",boss_bloodlord:"백 년의 봉인은 끝났다. 구파일방의 모든 산문을 피로 물들이리라."};function Bn(){return`
+    `,this.el.querySelector('[data-action="close"]')?.addEventListener("click",()=>this.close()),vn(this.el,this.state,this.t,this.callbacks,()=>this.render())}}const sa=new Map,ta=new Map,aa=new Map,ai=new Set,ii=new Set;let ni=!1,Ba=!1,La={completed:0,total:3,ratio:0,failed:!1,label:"문파를 깨우는 중…"};function Ss(i){const e=i.replace(/\\/g,"/").replace(/^\/?assets\//,"");if(e.startsWith("story/")&&/\.(webp|png|jpg|jpeg)$/i.test(e)){const t=e.slice(6),a=t.replace(/\.[^.]+$/,"");sa.set(a,`./assets/story/${t}`)}else if(e.startsWith("icons/")&&/\.(webp|png)$/i.test(e)){const t=e.slice(6),a=t.replace(/\.[^.]+$/,"");ta.set(a,`./assets/icons/${t}`)}else if(e.startsWith("portraits/")&&/\.(webp|png|jpg|jpeg)$/i.test(e)){const t=e.slice(10),a=t.replace(/\.[^.]+$/,"");aa.set(a,`./assets/portraits/${t}`)}}function yn(i){if(!(!i||typeof i!="object")){for(const[e,t]of Object.entries(i))if(typeof t=="string")sa.set(e,t.startsWith("/")?t:`./assets/story/${t}`);else if(t&&typeof t=="object"&&typeof t.file=="string"){const a=t.file;sa.set(e,a.startsWith("/")?a:`./assets/story/${a}`)}}}function Sa(i){if(!i||typeof i!="object")return;const e=i;if(Array.isArray(e.files))for(const t of e.files)typeof t=="string"&&Ss(t);if(Array.isArray(e.story)){for(const t of e.story)if(typeof t=="string"){const a=t.includes(".")?t:`${t}.webp`,r=a.replace(/^.*\/|\.[^.]+$/g,"");sa.set(r,a.startsWith("/")?a:`./assets/story/${a.replace(/^story\//,"")}`)}}else e.story&&typeof e.story=="object"&&yn(e.story);if(Array.isArray(e.icons)){for(const t of e.icons)if(typeof t=="string"){const a=t.includes(".")?t:`${t}.webp`,r=a.replace(/^.*\/|\.[^.]+$/g,"");ta.set(r,a.startsWith("/")?a:`./assets/icons/${a.replace(/^icons\//,"")}`)}}else if(e.icons&&typeof e.icons=="object"){for(const[t,a]of Object.entries(e.icons))if(typeof a=="string")ta.set(t,a.startsWith("/")?a:`./assets/icons/${a}`);else if(a&&typeof a=="object"&&typeof a.file=="string"){const r=a.file;ta.set(t,r.startsWith("/")?r:`./assets/icons/${r}`)}}if(Array.isArray(e.portraits)){for(const t of e.portraits)if(typeof t=="string"){const a=t.includes(".")?t:`${t}.webp`,r=a.replace(/^.*\/|\.[^.]+$/g,"");aa.set(r,a.startsWith("/")?a:`./assets/portraits/${a.replace(/^portraits\//,"")}`)}}else if(e.portraits&&typeof e.portraits=="object"){for(const[t,a]of Object.entries(e.portraits))if(typeof a=="string")aa.set(t,a.startsWith("/")?a:`./assets/portraits/${a}`);else if(a&&typeof a=="object"&&typeof a.file=="string"){const r=a.file;aa.set(t,r.startsWith("/")?r:`./assets/portraits/${r}`)}}}async function $s(i){try{const e=await fetch(i,{cache:"no-store"});return e.ok?await e.json():null}catch{return null}}function wn(){ai.forEach(i=>{try{i()}catch{}})}function Ga(i,e,t,a=!1){La={completed:i,total:Math.max(1,e),ratio:Math.max(0,Math.min(1,i/Math.max(1,e))),failed:a,label:t},ii.forEach(r=>{try{r(La)}catch{}})}function Ms(i){return i(La),ii.add(i),()=>ii.delete(i)}function Cs(){return La}function Es(){ni=!1,Ba=!1,kn()}function Ls(i){Sa(i),Ba&&wn()}function kn(){if(ni||typeof fetch>"u")return;ni=!0;const i=window;i.__GUPA_REGISTER_ASSETS__=Ls;const e=i.__GUPA_ASSET_MANIFEST__;e&&Sa(e);const t=[{url:"./assets/story/story.json",label:"강호를 그리는 중…",ingest:d=>yn(d)},{url:"./assets/icons/icons.json",label:"산문과 비급을 불러오는 중…",ingest:d=>Sa(d)},{url:"./assets/sprites/manifest.json",label:"열 문파를 깨우는 중…",ingest:()=>{}}],a=typeof i.__GUPA_ASSET_MANIFEST_URL__=="string"?i.__GUPA_ASSET_MANIFEST_URL__:"";a&&t.push({url:a,label:"전장 기운을 가다듬는 중…",ingest:d=>Sa(d)});let r=0,o=0;const s=t.length;Ga(0,s,"문파를 깨우는 중…",!1);const c=t.map(d=>$s(d.url).then(u=>{u!==null&&(o+=1,d.ingest(u)),r+=1,Ga(r,s,d.label,!1)}));Promise.all(c).then(()=>{Ba=!0,Ga(s,s,"혈월의 밤이 열린다",o===0),wn()})}function Ct(i){return Ba?(i(),()=>{}):(ai.add(i),()=>ai.delete(i))}function qe(i){return sa.get(i)??null}function $i(i){return ta.get(i)??null}function Ot(i){return aa.get(i)??null}const Ts=50,As=300;let $e={reduceMotion:!1,lowSpec:!1,muted:!1,sfxVolume:.8};function Rs(i){const e=typeof window<"u"&&typeof window.matchMedia=="function"&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;$e={...$e,...i,reduceMotion:!!((i.reduceMotion??$e.reduceMotion)||e)}}function _t(){return $e}function si(i){const e=Math.max(0,Math.min(1,i));return 1-Math.pow(1-e,4)}let Xt=null,oi=null,qi=!1,Oi=0,Hi=0;function Mi(){if(typeof window>"u")return null;const i=window.AudioContext||window.webkitAudioContext;if(!i)return null;if(!Xt)try{Xt=new i}catch{return null}return Xt.state==="suspended"&&Xt.resume().catch(()=>{}),Xt}function Is(){qi||typeof fetch!="function"||(qi=!0,fetch("./assets/audio/manifest.json").then(i=>i.ok?i.json():null).then(i=>{const e=i?.sfx?.sfx_ui_confirm;if(!Array.isArray(e)||e.length===0)return null;const t=e.find(a=>a.endsWith(".mp3"))??e[0];return t?fetch(`./assets/audio/sfx/${t}`):null}).then(i=>i&&i.ok?i.arrayBuffer():null).then(i=>{if(!i)return null;const e=Mi();return e?e.decodeAudioData(i):null}).then(i=>{i&&(oi=i)}).catch(()=>{}))}function Bs(i=performance.now()){if($e.muted||$e.sfxVolume<=.01||i-Oi<Ts)return;Oi=i;const e=Mi();if(!(!e||e.state!=="running"))try{const t=e.currentTime,a=e.createOscillator(),r=e.createGain();a.type="triangle",a.frequency.setValueAtTime(340,t),a.frequency.exponentialRampToValueAtTime(220,t+.022);const o=Math.min(.06,.045*$e.sfxVolume);r.gain.setValueAtTime(o,t),r.gain.exponentialRampToValueAtTime(8e-4,t+.026),a.connect(r),r.connect(e.destination),a.start(t),a.stop(t+.028)}catch{}}function zs(i=performance.now()){if($e.muted||$e.sfxVolume<=.01||i-Hi<65)return;Hi=i,Is();const e=Mi();if(!(!e||e.state!=="running"))try{const t=Math.min(.2,.16*$e.sfxVolume);if(oi){const s=e.createBufferSource(),c=e.createGain();s.buffer=oi,c.gain.setValueAtTime(t,e.currentTime),s.connect(c),c.connect(e.destination),s.start(e.currentTime);return}const a=e.currentTime,r=e.createOscillator(),o=e.createGain();r.type="sine",r.frequency.setValueAtTime(660,a),r.frequency.exponentialRampToValueAtTime(310,a+.055),o.gain.setValueAtTime(t,a),o.gain.exponentialRampToValueAtTime(8e-4,a+.068),r.connect(o),o.connect(e.destination),r.start(a),r.stop(a+.072)}catch{}}let Ps=1;const Re=new Map,Ta=new Map;let St=null;function Ds(){St!==null||Re.size===0||(St=window.requestAnimationFrame(Sn))}function Aa(){Re.size===0&&St!==null&&(window.cancelAnimationFrame(St),St=null)}function Sn(i){St=null;const e=[];for(const t of Re.values()){const a=i-t.startTime-t.delayMs;if(a<0)continue;const r=t.durationMs<=0?1:Math.min(1,a/t.durationMs);try{t.onStep(r,i)}catch{}r>=1&&e.push(t)}for(const t of e){Re.delete(t.id);try{t.onFinish(!1)}catch{}}Re.size>0&&(St=window.requestAnimationFrame(Sn))}function oa(i){const e=Ps++,t={id:e,scope:i.scope,startTime:performance.now(),durationMs:Math.max(0,i.durationMs),delayMs:Math.max(0,i.delayMs??0),onStep:i.onStep,onFinish:i.onFinish??(()=>{})};return Re.set(e,t),Ds(),{cancel:()=>{Re.delete(e),Aa()},finishNow:()=>{if(Re.has(e)){Re.delete(e);try{t.onStep(1,performance.now()),t.onFinish(!0)}catch{}Aa()}}}}function la(i,e){let t=Ta.get(i);return t||(t=new Set,Ta.set(i,t)),t.add(e),()=>{t?.delete(e)}}function ri(i){for(const e of Re.values())if(e.scope===i)return!0;return!1}function $a(i){const e=[];for(const r of Re.values())r.scope===i&&e.push(r);const t=Ta.get(i),a=e.length>0||!!(t&&t.size>0);for(const r of e){Re.delete(r.id);try{r.onStep(1,performance.now()),r.onFinish(!0)}catch{}}if(t){const r=Array.from(t);t.clear();for(const o of r)try{o()}catch{}}return Aa(),a}function re(i){for(const[e,t]of Re.entries())t.scope===i&&Re.delete(e);Ta.delete(i),Aa()}function Ns(i){$e.reduceMotion||!i.isConnected||(i.classList.remove("u1-num-pop"),i.offsetWidth,i.classList.add("u1-num-pop"))}function Se(i){const e=i.el;e.classList.add("u1-tabular-num");const t=Number.isFinite(i.from)?i.from:0,a=Number.isFinite(i.to)?i.to:0,r=i.format??(h=>Math.round(h).toLocaleString("ko-KR")),o=i.scope??"global",s=i.popOnFinish!==!1,c=i.sound??"tickAndConfirm",d=$e.reduceMotion,u=d?As:Math.max(120,i.durationMs??950),p=d?0:Math.max(0,i.delayMs??0);if(t===a)return e.textContent=r(a),i.onUpdate?.(a,1),i.onComplete?.(),{cancel:()=>{},finishNow:()=>{}};e.textContent=r(t);let g=e.textContent;return oa({scope:o,durationMs:u,delayMs:p,onStep:(h,f)=>{if(!e.isConnected)return;const b=si(h),v=h>=1?a:t+(a-t)*b,k=r(v);k!==g&&(g=k,e.textContent=k,h<1&&(c==="tickOnly"||c==="tickAndConfirm")&&Bs(f)),i.onUpdate?.(v,h)},onFinish:h=>{e.isConnected&&(e.textContent=r(a),s&&!h&&Ns(e)),!h&&(c==="confirmOnly"||c==="tickAndConfirm")&&zs(),i.onComplete?.()}})}function qs(i){const{el:e,baseTo:t,finalTo:a,badgeEl:r,format:o}=i,s=i.scope??"result",c=$e.reduceMotion;if(a<=t)return r&&r.classList.add("shown"),Se({el:e,from:0,to:a,durationMs:i.baseDurationMs??900,delayMs:i.delayMs??0,format:o,scope:s,sound:"tickAndConfirm",onComplete:i.onComplete});let d=null,u=!1,p=!1;const g=()=>{p||(p=!0,f.cancel(),d?.cancel(),e.isConnected&&(e.textContent=o(a)),r&&r.isConnected&&r.classList.add("shown"),i.onComplete?.())},h=la(s,g),f=Se({el:e,from:0,to:t,durationMs:c?160:i.baseDurationMs??780,delayMs:i.delayMs??0,format:o,scope:s,popOnFinish:!1,sound:"tickOnly",onComplete:()=>{u||p||(i.onBaseReach?.(),r&&r.isConnected&&(r.classList.add("shown"),c||(r.classList.remove("u1-bonus-pop"),r.offsetWidth,r.classList.add("u1-bonus-pop"))),d=Se({el:e,from:t,to:a,durationMs:c?140:i.bonusDurationMs??500,delayMs:c?0:140,format:o,scope:s,popOnFinish:!0,sound:"tickAndConfirm",onComplete:()=>{p||(p=!0,h(),i.onComplete?.())}}))}});return{cancel:()=>{u=!0,h(),f.cancel(),d?.cancel()},finishNow:g}}function Os(i,e,t=9,a="result"){if($e.reduceMotion||$e.lowSpec||!e||!i.isConnected)return;const r=i.getBoundingClientRect(),o=e.getBoundingClientRect();if(r.width<=0||o.width<=0)return;const s=document.createElement("div");s.className="u1-fx-layer",s.setAttribute("aria-hidden","true"),i.appendChild(s);const c=o.left-r.left+o.width*.52,d=o.top-r.top+o.height*.48,u=r.width*.5,p=Math.min(r.height*.28,Math.max(80,d-120));for(let h=0;h<t;h+=1){const f=document.createElement("span");f.className="u1-coin-particle";const b=(Math.random()-.5)*140,v=(Math.random()-.5)*44,k=u+b,x=p+v,T=c-k,$=d-x,A=h*58;f.style.left=`${k.toFixed(1)}px`,f.style.top=`${x.toFixed(1)}px`,f.style.setProperty("--coin-dx",`${T.toFixed(1)}px`),f.style.setProperty("--coin-dy",`${$.toFixed(1)}px`),f.style.animationDelay=`${A}ms`,s.appendChild(f)}const g=()=>{s.remove()};la(a,g),oa({scope:a,durationMs:1150+t*58,onStep:()=>{},onFinish:g})}function Hs(i,e=18,t="result"){if($e.reduceMotion||$e.lowSpec||!i.isConnected)return;const a=document.createElement("div");a.className="u1-fx-layer",a.setAttribute("aria-hidden","true"),i.appendChild(a);const r=["#f5c66c","#ffe8a3","#e58aa5","#fff4e0","#e04742"];for(let s=0;s<e;s+=1){const c=document.createElement("span");c.className="u1-confetti-piece";const d=6+s/Math.max(1,e-1)*88+(Math.random()-.5)*6,u=(Math.random()-.5)*70,p=Math.round((Math.random()-.5)*540),g=Math.round(Math.random()*480),h=1600+Math.round(Math.random()*700);c.style.left=`${Math.max(2,Math.min(98,d)).toFixed(1)}%`,c.style.background=r[s%r.length],c.style.setProperty("--cf-x",`${u.toFixed(1)}px`),c.style.setProperty("--cf-rot",`${p}deg`),c.style.animationDelay=`${g}ms`,c.style.animationDuration=`${h}ms`,a.appendChild(c)}const o=()=>{a.remove()};la(t,o),oa({scope:t,durationMs:2600,onStep:()=>{},onFinish:o})}const _s={heukpung:"화산의 매화가 붉은 달 아래 시드는 꼴을 보러 왔다.",blackWind:"화산의 매화가 붉은 달 아래 시드는 꼴을 보러 왔다.",boss_blackwind:"화산의 매화가 붉은 달 아래 시드는 꼴을 보러 왔다.",cheonmyeon:"천 개의 얼굴 중 어느 것이 진짜인지 죽기 전에 맞춰 보거라.",boss_thousandface:"천 개의 얼굴 중 어느 것이 진짜인지 죽기 전에 맞춰 보거라.",cheolhyeol:"쇠보다 단단한 몸으로 소림의 산문을 짓밟아 주마.",boss_ironrakshasa:"쇠보다 단단한 몸으로 소림의 산문을 짓밟아 주마.",eumyang:"음과 양이 뒤집히는 밤, 무당의 검도 부러지리라.",boss_yinyangtwins:"음과 양이 뒤집히는 밤, 무당의 검도 부러지리라.",boss_poisoncrone:"독안개가 금정을 덮기 전에 숨을 거두게 해 주마.",boss_corpseking:"천 년 무덤의 주인을 깨운 대가를 치르거라.",boss_bloodbutterfly:"대숲의 안개 속에서 붉은 날개에 베여 보아라.",boss_ghostbow:"호수 위에서 내 화살비를 피할 곳은 없다.",boss_mountainbear:"협곡째로 무너뜨려 짓이겨 주마.",boss_leftenvoy:"교주 앞을 지나가려면 내 시체를 넘어라.",boss_bloodlord:"백 년의 봉인은 끝났다. 구파일방의 모든 산문을 피로 물들이리라."};function Fs(){return`
     <svg class="u1-boss-crest-svg" viewBox="0 0 84 84" fill="none" aria-hidden="true">
       <defs>
         <radialGradient id="bossHalo" cx="50%" cy="42%" r="54%">
@@ -283,10 +283,10 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <path d="M35 31 L39 32.5 M49 31 L45 32.5" stroke="#ff5048" stroke-width="2.6" stroke-linecap="round"/>
       <path d="M16 58 L30 48 M68 58 L54 48" stroke="#ffd166" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
     </svg>
-  `}class zn{el;t;timer=null;typeTimer=null;unsubManifest=null;constructor(e){this.t=e,this.el=document.createElement("div"),this.el.className="u1-boss-intro-layer",this.el.style.display="none",this.el.setAttribute("aria-live","assertive")}show(e){this.hide();const t=e.id.startsWith("miniboss_")||e.id.includes("midboss")||e.id.startsWith("elite_");let a=e.introLine&&e.introLine.trim()||In[e.id]||(t?this.t("ui.bossIntro.midBossQuote"):this.t("ui.bossIntro.defaultQuote"));e.name&&a.startsWith(e.name)&&(a=a.slice(e.name.length).replace(/^\s*[:：]\s*/,"").replace(/^["'“”‘’]+|["'“”‘’]+$/g,"").trim());const r=ei(a,22),o=t||e.id.startsWith("boss_")?e.id:`boss_${e.id}`,s=t?this.t("ui.hud.midBossTag"):this.t("ui.hud.bossTag");this.el.classList.toggle("is-midboss",t),this.el.innerHTML=`
+  `}class js{el;t;timer=null;typeTimer=null;unsubManifest=null;constructor(e){this.t=e,this.el=document.createElement("div"),this.el.className="u1-boss-intro-layer",this.el.style.display="none",this.el.setAttribute("aria-live","assertive")}show(e){this.hide();const t=e.id.startsWith("miniboss_")||e.id.includes("midboss")||e.id.startsWith("elite_");let a=e.introLine&&e.introLine.trim()||_s[e.id]||(t?this.t("ui.bossIntro.midBossQuote"):this.t("ui.bossIntro.defaultQuote"));e.name&&a.startsWith(e.name)&&(a=a.slice(e.name.length).replace(/^\s*[:：]\s*/,"").replace(/^["'“”‘’]+|["'“”‘’]+$/g,"").trim());const r=Si(a,22),o=t||e.id.startsWith("boss_")?e.id:`boss_${e.id}`,s=t?this.t("ui.hud.midBossTag"):this.t("ui.hud.bossTag");this.el.classList.toggle("is-midboss",t),this.el.innerHTML=`
       <div class="u1-boss-intro-card ${t?"midboss":""}" role="status" data-boss-id="${n(e.id)}">
         <div class="u1-boss-intro-portrait" data-ref="bossPortrait">
-          ${Bn()}
+          ${Fs()}
         </div>
         <div class="u1-boss-intro-copy">
           <div class="u1-boss-intro-seal">
@@ -297,7 +297,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-boss-intro-quote" data-ref="bossQuote">“${n(r)}”</div>
         </div>
       </div>
-    `,this.el.style.display="flex";const d=this.el.querySelector('[data-ref="bossQuote"]'),c=`“${r}”`,u=wt().reduceMotion;if(d&&!u&&c.length>2){let h=0;d.textContent="",this.typeTimer=window.setInterval(()=>{if(!d.isConnected){this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null);return}h+=1,d.textContent=c.slice(0,h),h>=c.length&&this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null)},45),this.el.querySelector(".u1-boss-intro-card")?.addEventListener("click",()=>{this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null,d.textContent=c)})}const p=this.el.querySelector('[data-ref="bossPortrait"]'),g=()=>{if(!p||!p.isConnected)return;const h=vt(`${o}_face`)??vt(o)??vt(e.id);if(!h||p.querySelector("img"))return;const f=document.createElement("img");f.className="u1-boss-intro-img",f.alt=e.name,f.decoding="async";const x=()=>{f.classList.add("loaded"),p.classList.add("has-real-portrait"),p.querySelector(".u1-boss-crest-svg")?.remove()};f.onload=x,f.onerror=()=>{p.classList.remove("has-real-portrait"),f.remove()},f.src=h,p.appendChild(f),f.complete&&f.naturalWidth>0&&x()};this.unsubManifest=pt(g),this.timer=window.setTimeout(()=>{this.hide()},t?2200:2600)}hide(){this.timer!==null&&(window.clearTimeout(this.timer),this.timer=null),this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null),this.unsubManifest&&(this.unsubManifest(),this.unsubManifest=null),this.el.style.display="none",this.el.innerHTML=""}destroy(){this.hide(),this.el.remove()}}const ps="gupa_last_seen_version_v1",gs={current:"v0.005",entries:[{v:"v0.005",notes:["도입 문구 붓글씨 연출 및 전 화면 줄바꿈·열 정렬 개선","레벨업 카드 가운데 정렬·잘림 제거·상황별 추천 표시 추가","무공 도감·종합 도움말·쿠폰·구글 로그인·강호 순위 통합"]},{v:"v0.004",notes:["운기·발경·파천경 및 문파 이펙트 정리"]},{v:"v0.003",notes:["소두목·조작 개선 및 전투 감각 다듬기"]}]};function ii(i){const e=(i||"").trim();if(!e)return{display:"v0.001",base:"v0.001"};const t=e.split("+")[0]?.trim()||e,a=t.startsWith("v")?t:`v${t}`,r=a.match(/^v\d+\.\d+(?:\.\d+)?/),o=r?r[0]:a;return{display:a,base:o}}function hs(){const i=window,e=i.__GUPA_BUILD_INFO__,t=e?.semver||e?.version||i.__GUPA_APP_VERSION__||e?.buildVersion||"";if(!t)return{version:"",baseVersion:"",label:e?.buildLabel||e?.label||"",build:e?.build||"",time:e?.time||""};const a=ii(t);return{version:a.display,baseVersion:a.base,label:e?.buildLabel||e?.label||"",build:e?.build||"",time:e?.time||""}}let Ie=hs(),rt=null,Gt=null,Ha=!1,Vt=null;const _a=new Set;function Ge(){if(!Ha&&!Ie.version){const i=hs();i.version&&(Ie=i)}if(!Ie.version&&rt?.current){const i=ii(rt.current);return{...Ie,version:i.display,baseVersion:i.base}}return Ie}function Ai(){return rt??gs}function Pn(i){_a.add(i);const e=Ge();return e.version&&i(e),si(),()=>{_a.delete(i)}}async function si(i=!1){if(Ha&&!i)return Ge();if(Gt&&!i)return Gt;const e=(async()=>{try{const t=await fetch(`./version.json?t=${Date.now()}`,{cache:"no-store"});if(t.ok){const a=await t.json(),r=a.semver||a.version||Ie.version;if(r){const o=ii(r);Ie={version:o.display,baseVersion:o.base,label:a.label||Ie.label,build:a.build||Ie.build,time:a.time||Ie.time},Ha=!0;for(const s of _a)try{s(Ie)}catch{}}}}catch{}finally{Gt=null}return Ge()})();return Gt=e,e}async function Dn(i=!1){if(rt&&!i)return rt;if(Vt&&!i)return Vt;const e=(async()=>{try{const t=await fetch(`./data/changelog.json?t=${Date.now()}`,{cache:"no-store"});if(t.ok){const a=await t.json();Array.isArray(a.entries)&&a.entries.length>0&&(rt={current:typeof a.current=="string"?a.current:Ie.baseVersion||a.entries[0].v,updatedAt:typeof a.updatedAt=="string"?a.updatedAt:void 0,entries:a.entries.filter(r=>!!(r&&typeof r.v=="string"&&Array.isArray(r.notes)))})}}catch{}finally{Vt=null}return rt??gs})();return Vt=e,e}function Nn(){try{return localStorage.getItem(ps)||""}catch{return""}}function Ri(i){try{i&&localStorage.setItem(ps,i)}catch{}}function qn(i){const e=i.baseVersion||i.version;return e?Nn()!==e:!1}class On{el;t;onCloseCb;isOpen=!1;versionInfo=Ge();changelog=Ai();constructor(e,t){this.t=e,this.onCloseCb=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop u1-changelog-backdrop",this.el.style.zIndex="48",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.close()})}isOpenModal(){return this.isOpen}open(){this.isOpen=!0,this.versionInfo=Ge(),this.changelog=Ai(),Ri(this.versionInfo.baseVersion||this.versionInfo.version),this.el.style.display="flex",this.render(),Promise.all([si(!0),Dn(!0)]).then(([e,t])=>{this.versionInfo=e,this.changelog=t,Ri(e.baseVersion||t.current||e.version),this.isOpen&&this.render()})}close(){this.isOpen&&(this.isOpen=!1,this.el.style.display="none",this.el.innerHTML="",this.onCloseCb?.())}render(){const e=this.t,t=this.versionInfo,a=this.changelog.entries??[],r=t.baseVersion||this.changelog.current||a[0]?.v||"",o=t.version||this.changelog.current||a[0]?.v||"v0.001",s=a.findIndex(u=>u.v===r),d=s>=0?s:0,c=a.map((u,p)=>{const g=p===d,h=u.notes.slice(0,6).map(x=>`<li class="u1-cl-note">${ra(x,24)}</li>`).join(""),f=u.time?u.time.replace(/\s*KST$/,"").slice(5,16):"";return`
+    `,this.el.style.display="flex";const c=this.el.querySelector('[data-ref="bossQuote"]'),d=`“${r}”`,u=_t().reduceMotion;if(c&&!u&&d.length>2){let h=0;c.textContent="",this.typeTimer=window.setInterval(()=>{if(!c.isConnected){this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null);return}h+=1,c.textContent=d.slice(0,h),h>=d.length&&this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null)},45),this.el.querySelector(".u1-boss-intro-card")?.addEventListener("click",()=>{this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null,c.textContent=d)})}const p=this.el.querySelector('[data-ref="bossPortrait"]'),g=()=>{if(!p||!p.isConnected)return;const h=Ot(`${o}_face`)??Ot(o)??Ot(e.id);if(!h||p.querySelector("img"))return;const f=document.createElement("img");f.className="u1-boss-intro-img",f.alt=e.name,f.decoding="async";const b=()=>{f.classList.add("loaded"),p.classList.add("has-real-portrait"),p.querySelector(".u1-boss-crest-svg")?.remove()};f.onload=b,f.onerror=()=>{p.classList.remove("has-real-portrait"),f.remove()},f.src=h,p.appendChild(f),f.complete&&f.naturalWidth>0&&b()};this.unsubManifest=Ct(g),this.timer=window.setTimeout(()=>{this.hide()},t?2200:2600)}hide(){this.timer!==null&&(window.clearTimeout(this.timer),this.timer=null),this.typeTimer!==null&&(window.clearInterval(this.typeTimer),this.typeTimer=null),this.unsubManifest&&(this.unsubManifest(),this.unsubManifest=null),this.el.style.display="none",this.el.innerHTML=""}destroy(){this.hide(),this.el.remove()}}const $n="gupa_last_seen_version_v1",Mn={current:"v0.005",entries:[{v:"v0.005",notes:["도입 문구 붓글씨 연출 및 전 화면 줄바꿈·열 정렬 개선","레벨업 카드 가운데 정렬·잘림 제거·상황별 추천 표시 추가","무공 도감·종합 도움말·쿠폰·구글 로그인·강호 순위 통합"]},{v:"v0.004",notes:["운기·발경·파천경 및 문파 이펙트 정리"]},{v:"v0.003",notes:["소두목·조작 개선 및 전투 감각 다듬기"]}]};function Ci(i){const e=(i||"").trim();if(!e)return{display:"v0.001",base:"v0.001"};const t=e.split("+")[0]?.trim()||e,a=t.startsWith("v")?t:`v${t}`,r=a.match(/^v\d+\.\d+(?:\.\d+)?/),o=r?r[0]:a;return{display:a,base:o}}function Cn(){const i=window,e=i.__GUPA_BUILD_INFO__,t=e?.semver||e?.version||i.__GUPA_APP_VERSION__||e?.buildVersion||"";if(!t)return{version:"",baseVersion:"",label:e?.buildLabel||e?.label||"",build:e?.build||"",time:e?.time||""};const a=Ci(t);return{version:a.display,baseVersion:a.base,label:e?.buildLabel||e?.label||"",build:e?.build||"",time:e?.time||""}}let Ne=Cn(),wt=null,fa=null,li=!1,ma=null;const ci=new Set;function We(){if(!li&&!Ne.version){const i=Cn();i.version&&(Ne=i)}if(!Ne.version&&wt?.current){const i=Ci(wt.current);return{...Ne,version:i.display,baseVersion:i.base}}return Ne}function _i(){return wt??Mn}function Us(i){ci.add(i);const e=We();return e.version&&i(e),Ra(),()=>{ci.delete(i)}}async function Ra(i=!1){if(li&&!i)return We();if(fa&&!i)return fa;const e=(async()=>{try{const t=await fetch(`./version.json?t=${Date.now()}`,{cache:"no-store"});if(t.ok){const a=await t.json(),r=a.semver||a.version||Ne.version;if(r){const o=Ci(r);Ne={version:o.display,baseVersion:o.base,label:a.label||Ne.label,build:a.build||Ne.build,time:a.time||Ne.time},li=!0;for(const s of ci)try{s(Ne)}catch{}}}}catch{}finally{fa=null}return We()})();return fa=e,e}async function Gs(i=!1){if(wt&&!i)return wt;if(ma&&!i)return ma;const e=(async()=>{try{const t=await fetch(`./data/changelog.json?t=${Date.now()}`,{cache:"no-store"});if(t.ok){const a=await t.json();Array.isArray(a.entries)&&a.entries.length>0&&(wt={current:typeof a.current=="string"?a.current:Ne.baseVersion||a.entries[0].v,updatedAt:typeof a.updatedAt=="string"?a.updatedAt:void 0,entries:a.entries.filter(r=>!!(r&&typeof r.v=="string"&&Array.isArray(r.notes)))})}}catch{}finally{ma=null}return wt??Mn})();return ma=e,e}function Vs(){try{return localStorage.getItem($n)||""}catch{return""}}function Fi(i){try{i&&localStorage.setItem($n,i)}catch{}}function Ks(i){const e=i.baseVersion||i.version;return e?Vs()!==e:!1}class Ws{el;t;onCloseCb;isOpen=!1;versionInfo=We();changelog=_i();constructor(e,t){this.t=e,this.onCloseCb=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop u1-changelog-backdrop",this.el.style.zIndex="48",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.close()})}isOpenModal(){return this.isOpen}open(){this.isOpen=!0,this.versionInfo=We(),this.changelog=_i(),Fi(this.versionInfo.baseVersion||this.versionInfo.version),this.el.style.display="flex",this.render(),Promise.all([Ra(!0),Gs(!0)]).then(([e,t])=>{this.versionInfo=e,this.changelog=t,Fi(e.baseVersion||t.current||e.version),this.isOpen&&this.render()})}close(){this.isOpen&&(this.isOpen=!1,this.el.style.display="none",this.el.innerHTML="",this.onCloseCb?.())}render(){const e=this.t,t=this.versionInfo,a=this.changelog.entries??[],r=t.baseVersion||this.changelog.current||a[0]?.v||"",o=t.version||this.changelog.current||a[0]?.v||"v0.001",s=a.findIndex(u=>u.v===r),c=s>=0?s:0,d=a.map((u,p)=>{const g=p===c,h=u.notes.slice(0,6).map(b=>`<li class="u1-cl-note">${Ia(b,24)}</li>`).join(""),f=u.time?u.time.replace(/\s*KST$/,"").slice(5,16):"";return`
           <article class="u1-cl-entry ${g?"current":""}">
             <div class="u1-cl-entry-head">
               <div class="u1-cl-ver-group">
@@ -317,12 +317,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <div class="u1-sheet-sub u1-tabular-num">현재 판본 ${n(o)}${t.label?` · ${n(t.label)}`:""}</div>
           </div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(e("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
 
         <div class="u1-sheet-body">
-          <div class="u1-cl-list">${c}</div>
+          <div class="u1-cl-list">${d}</div>
         </div>
 
         <div class="u1-sheet-foot">
@@ -331,12 +331,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
         </div>
       </div>
-    `,this.el.querySelectorAll('[data-action="close"]').forEach(u=>{u.addEventListener("click",()=>this.close())})}}const Hn=["huashan","shaolin","gaibang","wudang","emei","zhongnan","qingcheng","diancang","kongtong","kunlun"],se={huashan:{id:"huashan",name:"서하",sect:"화산파",title:"매화검수",gender:"f",weaponName:"장검",playstyle:"쾌검·출혈 중첩·치명타",difficulty:1,color:"#e58aa5",secondaryColor:"#2a2427",stats:{maxHp:90,moveSpeed:3.2,critChance:.15},startSkill:"plumSword",sectSkill:"fallingPetals",ultimate:"petalStorm",sprite:"huashan",unlock:{type:"default"}},shaolin:{id:"shaolin",name:"혜강",sect:"소림사",title:"무승",gender:"m",weaponName:"봉",playstyle:"360도 휩쓸기·밀쳐내기·단단함",difficulty:1,color:"#d98a3c",secondaryColor:"#4c2c16",stats:{maxHp:130,moveSpeed:3,damageTakenMult:.9},startSkill:"arhatStaff",sectSkill:"ironBell",ultimate:"buddhaPalm",sprite:"shaolin",unlock:{type:"default"}},gaibang:{id:"gaibang",name:"막동",sect:"개방",title:"취걸",gender:"m",weaponName:"타구봉·술병",playstyle:"불 장판·행운·은자",difficulty:1,color:"#6b9952",secondaryColor:"#5a4431",stats:{maxHp:110,moveSpeed:3.2,luck:1.2,greed:1.15},startSkill:"drunkenStaff",sectSkill:"begging",ultimate:"dragonPalm",sprite:"gaibang",unlock:{type:"default"}},wudang:{id:"wudang",name:"청허",sect:"무당파",title:"도사",gender:"m",weaponName:"송문검",playstyle:"도는 검기·태극 장판(느려짐·반사)",difficulty:2,color:"#4e6b9c",secondaryColor:"#eceae4",stats:{maxHp:100,moveSpeed:3.2,cooldown:.92,duration:1.15},startSkill:"taijiSword",sectSkill:"yinYangZone",ultimate:"wuji",sprite:"wudang",unlock:{type:"clearStage",stage:"ch01"}},emei:{id:"emei",name:"연화",sect:"아미파",title:"검객",gender:"f",weaponName:"세검·아미자",playstyle:"적 사이를 튀는 연쇄·회복",difficulty:2,color:"#a884c9",secondaryColor:"#d9d8e2",stats:{maxHp:95,moveSpeed:3.2,regen:.3},startSkill:"goldenNeedle",sectSkill:"buddhaLight",ultimate:"radiantLight",sprite:"emei",unlock:{type:"clearStage",stage:"ch02"}},zhongnan:{id:"zhongnan",name:"윤도",sect:"종남파",title:"검진사",gender:"m",weaponName:"쌍검",playstyle:"땅에 꽂는 검진(설치)·진 안에서 강함",difficulty:2,color:"#348c84",secondaryColor:"#1f2326",stats:{maxHp:100,moveSpeed:3.1,summonDurationMult:1.25},startSkill:"swordArray",sectSkill:"arrayEye",ultimate:"myriadSwords",sprite:"zhongnan",unlock:{type:"clearStage",stage:"ch03"}},qingcheng:{id:"qingcheng",name:"소율",sect:"청성파",title:"풍검",gender:"f",weaponName:"연검",playstyle:"돌아오는 바람 칼날·적 모으기",difficulty:2,color:"#46a88a",secondaryColor:"#eef3f1",stats:{maxHp:100,moveSpeed:3.2,projSpeed:1.15,pickup:1.44},startSkill:"windBlade",sectSkill:"whirlwind",ultimate:"stormThunder",sprite:"qingcheng",unlock:{type:"clearStage",stage:"ch04"}},diancang:{id:"diancang",name:"위진",sect:"점창파",title:"사일검",gender:"m",weaponName:"세장검",playstyle:"먼 적·정예 저격, 일직선 관통",difficulty:3,color:"#d48238",secondaryColor:"#25314d",stats:{maxHp:90,moveSpeed:3.2,eliteDamageMult:1.25},startSkill:"sunPiercer",sectSkill:"weakSpot",ultimate:"settingSun",sprite:"diancang",unlock:{type:"clearStage",stage:"ch05"}},kongtong:{id:"kongtong",name:"철우",sect:"공동파",title:"권사",gender:"m",weaponName:"맨주먹(철 팔찌)",playstyle:"체력을 깎아 폭발, 맞을수록 강함",difficulty:3,color:"#a63a35",secondaryColor:"#8d5b3e",stats:{maxHp:140,moveSpeed:3.1,armor:2},startSkill:"heartbreakerFist",sectSkill:"reverseBlood",ultimate:"bloodRampage",sprite:"kongtong",unlock:{type:"clearStage",stage:"ch06"}},kunlun:{id:"kunlun",name:"설아",sect:"곤륜파",title:"운룡객",gender:"f",weaponName:"한광검",playstyle:"질주할수록 강함·번개 직선 베기",difficulty:3,color:"#5faee3",secondaryColor:"#e6eff7",stats:{maxHp:85,moveSpeed:3.6,stillDamagePenalty:.2},startSkill:"lightningSlash",sectSkill:"cloudDragonStep",ultimate:"eightFoldDragon",sprite:"kunlun",unlock:{type:"clearStage",stage:"ch07"}}},Ze={plumSword:"매화검",fallingPetals:"낙화",petalStorm:"만천화우",arhatStaff:"나한봉",ironBell:"금종조",buddhaPalm:"금강 여래장",drunkenStaff:"취타봉",begging:"동냥",dragonPalm:"용음 파천장",taijiSword:"태극검",yinYangZone:"양의진",wuji:"무극",goldenNeedle:"금정자",buddhaLight:"불광",radiantLight:"불광 보조",swordArray:"검진",arrayEye:"진안",myriadSwords:"만검귀종",windBlade:"청풍인",whirlwind:"선풍",stormThunder:"풍뢰",sunPiercer:"사일검",weakSpot:"약점 간파",settingSun:"낙일",heartbreakerFist:"파심권",reverseBlood:"역혈",bloodRampage:"혈기 폭주",lightningSlash:"섬전참",cloudDragonStep:"운룡보",eightFoldDragon:"운룡 팔전"},_n={ch01:["혈풍 선봉장","흑도 부관"],ch02:["백면 암살두목","화약 총관"],ch03:["철갑 파문승","혈철 수문장"],ch04:["음기 주술장","양염 호법"],ch05:["녹독 약사","만독 총독"],ch06:["석관 강시장","음혼 부적사"],ch07:["대숲 배신자","적접 호위장"],ch08:["창산 저격장","철시 총대장"],ch09:["황토 철권장","균열 거한"],ch10:["한빙 마검장","설풍 호법장"],ch11:["적월 제단장","혈천 친위총장"]},Ae=[{id:"ch01",order:1,name:"화산 매화림",guardianSect:"화산파",bossName:"흑풍도객",storyLine:"붉은 달이 뜨고 첫 습격. 산문 앞 매화림을 지켜라.",durationSec:600,playableInCurrentBuild:!0},{id:"ch02",order:2,name:"낙양 밤 저잣거리",guardianSect:"개방",bossName:"천면귀",storyLine:"거지들 소문으로 열 곳이 동시에 당했음을 안다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch03",order:3,name:"숭산 소림 산문",guardianSect:"소림사",bossName:"철혈나찰",storyLine:"장경각을 노리는 무리. 봉인의 정체가 드러난다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch04",order:4,name:"무당 해검지",guardianSect:"무당파",bossName:"음양쌍귀",storyLine:"봉인은 열 산문의 기운으로 서 있었다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch05",order:5,name:"아미 금정",guardianSect:"아미파",bossName:"독수모모",storyLine:"독안개 속 다친 제자들을 지키는 밤.",durationSec:600,playableInCurrentBuild:!0},{id:"ch06",order:6,name:"종남 옛 능 숲",guardianSect:"종남파",bossName:"시해왕",storyLine:"강시의 근원인 옛 무덤을 봉쇄하라.",durationSec:600,playableInCurrentBuild:!0},{id:"ch07",order:7,name:"청성 대숲",guardianSect:"청성파",bossName:"혈접부인",storyLine:"안개 낀 대숲과 문파 안의 배신자.",durationSec:600,playableInCurrentBuild:!0},{id:"ch08",order:8,name:"점창 창산 호숫가",guardianSect:"점창파",bossName:"귀궁",storyLine:"물 위의 싸움과 쏟아지는 화살비.",durationSec:600,playableInCurrentBuild:!0},{id:"ch09",order:9,name:"공동 황토 협곡",guardianSect:"공동파",bossName:"파산거웅",storyLine:"무너지는 협곡, 봉인이 반쯤 깨진다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch10",order:10,name:"곤륜 설산",guardianSect:"곤륜파",bossName:"혈천 좌사",storyLine:"봉인지 바로 앞. 열 제자가 모인다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch11",order:11,name:"혈월 봉인지",guardianSect:"구파일방 전원",bossName:"혈천교주",storyLine:"마지막 밤. 20분 특별 결전.",durationSec:1200,playableInCurrentBuild:!0}];function ca(i,e,t){const a=Ae.find(h=>h.id===i)??Ae[0],r=e?.[i],o=r?.duration||a.durationSec||600,s=r?.bossAt||o,d=r?.boss||`boss_${i}`,c=r?.boss&&t?.[r.boss]?.name||a.bossName,u=[],p=r?.midBosses,g=_n[i]??["첫 소두목","둘째 소두목"];return Array.isArray(p)&&p.length>0?p.forEach((h,f)=>{const x=t?.[h.enemy]?.name||g[f]||`소두목 ${f+1}`;u.push({atSec:Math.max(1,Math.round(h.at)),enemyId:h.enemy,name:x,kind:"midboss",ordinal:f+1})}):(u.push({atSec:180,enemyId:`miniboss_${i}_a`,name:t?.[`miniboss_${i}_a`]?.name||g[0],kind:"midboss",ordinal:1}),u.push({atSec:390,enemyId:`miniboss_${i}_b`,name:t?.[`miniboss_${i}_b`]?.name||g[1],kind:"midboss",ordinal:2})),u.push({atSec:Math.max(1,Math.round(s)),enemyId:d,name:c,kind:"boss",ordinal:0}),u.sort((h,f)=>h.atSec-f.atSec),u}function jn(i){const e=Math.max(1,Math.round(i)),t=Math.floor(e/60),a=e%60;return t<=0?`${a}초`:a===0?`${t}분`:`${t}분 ${a}초`}function gt(i){const e=[];for(const t of Hn){const a=se[t],r=i?.[t];e.push({...a,...r??{},id:t,stats:r?.stats?{...r.stats}:{...a.stats},unlock:r?.unlock??a.unlock})}return e}function fs(i){return Ae.map(e=>{const t=i?.[e.id];return t?{...e,name:t.name||e.name,durationSec:t.duration||e.durationSec,playableInCurrentBuild:!0}:e})}function Oe(i){const e=Ae.find(t=>t.id===i);return e?`${e.order}장 ${e.name}`:i}const ta=new Map;function Fn(i,e="hero"){const t=e==="avatar"?"_face":"";return`./assets/portraits/${encodeURIComponent(i)}${t}.webp`}function de(i,e,t,a,r,o=!1){const s=Fn(i,a),d=ta.get(s);let c="u1-portrait-avatar";a==="fullbleed"?c="u1-portrait-fullbleed":a==="hero"&&(c="u1-portrait-hero-box"),o&&(c+=" locked");const u=d==="missing"?"":`<img class="u1-portrait-img ${d==="loaded"?"loaded":""}" data-portrait-src="${n(s)}" alt="${n(r)}" decoding="async" />`;return`
-    <div class="${c}" style="--p-color:${n(e)}">
-      <div class="u1-portrait-fallback">${ln(i,e,t)}</div>
+    `,this.el.querySelectorAll('[data-action="close"]').forEach(u=>{u.addEventListener("click",()=>this.close())})}}const Ys=["huashan","shaolin","gaibang","wudang","emei","zhongnan","qingcheng","diancang","kongtong","kunlun"],ne={huashan:{id:"huashan",name:"서하",sect:"화산파",title:"매화검수",gender:"f",weaponName:"장검",playstyle:"쾌검·출혈 중첩·치명타",difficulty:1,color:"#e58aa5",secondaryColor:"#2a2427",stats:{maxHp:90,moveSpeed:3.2,critChance:.15},startSkill:"plumSword",sectSkill:"fallingPetals",ultimate:"petalStorm",sprite:"huashan",unlock:{type:"default"}},shaolin:{id:"shaolin",name:"혜강",sect:"소림사",title:"무승",gender:"m",weaponName:"봉",playstyle:"360도 휩쓸기·밀쳐내기·단단함",difficulty:1,color:"#d98a3c",secondaryColor:"#4c2c16",stats:{maxHp:130,moveSpeed:3,damageTakenMult:.9},startSkill:"arhatStaff",sectSkill:"ironBell",ultimate:"buddhaPalm",sprite:"shaolin",unlock:{type:"default"}},gaibang:{id:"gaibang",name:"막동",sect:"개방",title:"취걸",gender:"m",weaponName:"타구봉·술병",playstyle:"불 장판·행운·은자",difficulty:1,color:"#6b9952",secondaryColor:"#5a4431",stats:{maxHp:110,moveSpeed:3.2,luck:1.2,greed:1.15},startSkill:"drunkenStaff",sectSkill:"begging",ultimate:"dragonPalm",sprite:"gaibang",unlock:{type:"default"}},wudang:{id:"wudang",name:"청허",sect:"무당파",title:"도사",gender:"m",weaponName:"송문검",playstyle:"도는 검기·태극 장판(느려짐·반사)",difficulty:2,color:"#4e6b9c",secondaryColor:"#eceae4",stats:{maxHp:100,moveSpeed:3.2,cooldown:.92,duration:1.15},startSkill:"taijiSword",sectSkill:"yinYangZone",ultimate:"wuji",sprite:"wudang",unlock:{type:"clearStage",stage:"ch01"}},emei:{id:"emei",name:"연화",sect:"아미파",title:"검객",gender:"f",weaponName:"세검·아미자",playstyle:"적 사이를 튀는 연쇄·회복",difficulty:2,color:"#a884c9",secondaryColor:"#d9d8e2",stats:{maxHp:95,moveSpeed:3.2,regen:.3},startSkill:"goldenNeedle",sectSkill:"buddhaLight",ultimate:"radiantLight",sprite:"emei",unlock:{type:"clearStage",stage:"ch02"}},zhongnan:{id:"zhongnan",name:"윤도",sect:"종남파",title:"검진사",gender:"m",weaponName:"쌍검",playstyle:"땅에 꽂는 검진(설치)·진 안에서 강함",difficulty:2,color:"#348c84",secondaryColor:"#1f2326",stats:{maxHp:100,moveSpeed:3.1,summonDurationMult:1.25},startSkill:"swordArray",sectSkill:"arrayEye",ultimate:"myriadSwords",sprite:"zhongnan",unlock:{type:"clearStage",stage:"ch03"}},qingcheng:{id:"qingcheng",name:"소율",sect:"청성파",title:"풍검",gender:"f",weaponName:"연검",playstyle:"돌아오는 바람 칼날·적 모으기",difficulty:2,color:"#46a88a",secondaryColor:"#eef3f1",stats:{maxHp:100,moveSpeed:3.2,projSpeed:1.15,pickup:1.44},startSkill:"windBlade",sectSkill:"whirlwind",ultimate:"stormThunder",sprite:"qingcheng",unlock:{type:"clearStage",stage:"ch04"}},diancang:{id:"diancang",name:"위진",sect:"점창파",title:"사일검",gender:"m",weaponName:"세장검",playstyle:"먼 적·정예 저격, 일직선 관통",difficulty:3,color:"#d48238",secondaryColor:"#25314d",stats:{maxHp:90,moveSpeed:3.2,eliteDamageMult:1.25},startSkill:"sunPiercer",sectSkill:"weakSpot",ultimate:"settingSun",sprite:"diancang",unlock:{type:"clearStage",stage:"ch05"}},kongtong:{id:"kongtong",name:"철우",sect:"공동파",title:"권사",gender:"m",weaponName:"맨주먹(철 팔찌)",playstyle:"체력을 깎아 폭발, 맞을수록 강함",difficulty:3,color:"#a63a35",secondaryColor:"#8d5b3e",stats:{maxHp:140,moveSpeed:3.1,armor:2},startSkill:"heartbreakerFist",sectSkill:"reverseBlood",ultimate:"bloodRampage",sprite:"kongtong",unlock:{type:"clearStage",stage:"ch06"}},kunlun:{id:"kunlun",name:"설아",sect:"곤륜파",title:"운룡객",gender:"f",weaponName:"한광검",playstyle:"질주할수록 강함·번개 직선 베기",difficulty:3,color:"#5faee3",secondaryColor:"#e6eff7",stats:{maxHp:85,moveSpeed:3.6,stillDamagePenalty:.2},startSkill:"lightningSlash",sectSkill:"cloudDragonStep",ultimate:"eightFoldDragon",sprite:"kunlun",unlock:{type:"clearStage",stage:"ch07"}}},ct={plumSword:"매화검",fallingPetals:"낙화",petalStorm:"만천화우",arhatStaff:"나한봉",ironBell:"금종조",buddhaPalm:"금강 여래장",drunkenStaff:"취타봉",begging:"동냥",dragonPalm:"용음 파천장",taijiSword:"태극검",yinYangZone:"양의진",wuji:"무극",goldenNeedle:"금정자",buddhaLight:"불광",radiantLight:"불광 보조",swordArray:"검진",arrayEye:"진안",myriadSwords:"만검귀종",windBlade:"청풍인",whirlwind:"선풍",stormThunder:"풍뢰",sunPiercer:"사일검",weakSpot:"약점 간파",settingSun:"낙일",heartbreakerFist:"파심권",reverseBlood:"역혈",bloodRampage:"혈기 폭주",lightningSlash:"섬전참",cloudDragonStep:"운룡보",eightFoldDragon:"운룡 팔전"},Qs={ch01:["혈풍 선봉장","흑도 부관"],ch02:["백면 암살두목","화약 총관"],ch03:["철갑 파문승","혈철 수문장"],ch04:["음기 주술장","양염 호법"],ch05:["녹독 약사","만독 총독"],ch06:["석관 강시장","음혼 부적사"],ch07:["대숲 배신자","적접 호위장"],ch08:["창산 저격장","철시 총대장"],ch09:["황토 철권장","균열 거한"],ch10:["한빙 마검장","설풍 호법장"],ch11:["적월 제단장","혈천 친위총장"]},Ce=[{id:"ch01",order:1,name:"화산 매화림",guardianSect:"화산파",bossName:"흑풍도객",storyLine:"붉은 달이 뜨고 첫 습격. 산문 앞 매화림을 지켜라.",durationSec:600,playableInCurrentBuild:!0},{id:"ch02",order:2,name:"낙양 밤 저잣거리",guardianSect:"개방",bossName:"천면귀",storyLine:"거지들 소문으로 열 곳이 동시에 당했음을 안다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch03",order:3,name:"숭산 소림 산문",guardianSect:"소림사",bossName:"철혈나찰",storyLine:"장경각을 노리는 무리. 봉인의 정체가 드러난다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch04",order:4,name:"무당 해검지",guardianSect:"무당파",bossName:"음양쌍귀",storyLine:"봉인은 열 산문의 기운으로 서 있었다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch05",order:5,name:"아미 금정",guardianSect:"아미파",bossName:"독수모모",storyLine:"독안개 속 다친 제자들을 지키는 밤.",durationSec:600,playableInCurrentBuild:!0},{id:"ch06",order:6,name:"종남 옛 능 숲",guardianSect:"종남파",bossName:"시해왕",storyLine:"강시의 근원인 옛 무덤을 봉쇄하라.",durationSec:600,playableInCurrentBuild:!0},{id:"ch07",order:7,name:"청성 대숲",guardianSect:"청성파",bossName:"혈접부인",storyLine:"안개 낀 대숲과 문파 안의 배신자.",durationSec:600,playableInCurrentBuild:!0},{id:"ch08",order:8,name:"점창 창산 호숫가",guardianSect:"점창파",bossName:"귀궁",storyLine:"물 위의 싸움과 쏟아지는 화살비.",durationSec:600,playableInCurrentBuild:!0},{id:"ch09",order:9,name:"공동 황토 협곡",guardianSect:"공동파",bossName:"파산거웅",storyLine:"무너지는 협곡, 봉인이 반쯤 깨진다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch10",order:10,name:"곤륜 설산",guardianSect:"곤륜파",bossName:"혈천 좌사",storyLine:"봉인지 바로 앞. 열 제자가 모인다.",durationSec:600,playableInCurrentBuild:!0},{id:"ch11",order:11,name:"혈월 봉인지",guardianSect:"구파일방 전원",bossName:"혈천교주",storyLine:"마지막 밤. 20분 특별 결전.",durationSec:1200,playableInCurrentBuild:!0}];function za(i,e,t){const a=Ce.find(h=>h.id===i)??Ce[0],r=e?.[i],o=r?.duration||a.durationSec||600,s=r?.bossAt||o,c=r?.boss||`boss_${i}`,d=r?.boss&&t?.[r.boss]?.name||a.bossName,u=[],p=r?.midBosses,g=Qs[i]??["첫 소두목","둘째 소두목"];return Array.isArray(p)&&p.length>0?p.forEach((h,f)=>{const b=t?.[h.enemy]?.name||g[f]||`소두목 ${f+1}`;u.push({atSec:Math.max(1,Math.round(h.at)),enemyId:h.enemy,name:b,kind:"midboss",ordinal:f+1})}):(u.push({atSec:180,enemyId:`miniboss_${i}_a`,name:t?.[`miniboss_${i}_a`]?.name||g[0],kind:"midboss",ordinal:1}),u.push({atSec:390,enemyId:`miniboss_${i}_b`,name:t?.[`miniboss_${i}_b`]?.name||g[1],kind:"midboss",ordinal:2})),u.push({atSec:Math.max(1,Math.round(s)),enemyId:c,name:d,kind:"boss",ordinal:0}),u.sort((h,f)=>h.atSec-f.atSec),u}function Zs(i){const e=Math.max(1,Math.round(i)),t=Math.floor(e/60),a=e%60;return t<=0?`${a}초`:a===0?`${t}분`:`${t}분 ${a}초`}function Et(i){const e=[];for(const t of Ys){const a=ne[t],r=i?.[t];e.push({...a,...r??{},id:t,stats:r?.stats?{...r.stats}:{...a.stats},unlock:r?.unlock??a.unlock})}return e}function En(i){return Ce.map(e=>{const t=i?.[e.id];return t?{...e,name:t.name||e.name,durationSec:t.duration||e.durationSec,playableInCurrentBuild:!0}:e})}function Oe(i){const e=Ce.find(t=>t.id===i);return e?`${e.order}장 ${e.name}`:i}const Ma=new Map;function Xs(i,e="hero"){const t=e==="avatar"?"_face":"";return`./assets/portraits/${encodeURIComponent(i)}${t}.webp`}function xe(i,e,t,a,r,o=!1){const s=Xs(i,a),c=Ma.get(s);let d="u1-portrait-avatar";a==="fullbleed"?d="u1-portrait-fullbleed":a==="hero"&&(d="u1-portrait-hero-box"),o&&(d+=" locked");const u=c==="missing"?"":`<img class="u1-portrait-img ${c==="loaded"?"loaded":""}" data-portrait-src="${n(s)}" alt="${n(r)}" decoding="async" />`;return`
+    <div class="${d}" style="--p-color:${n(e)}">
+      <div class="u1-portrait-fallback">${bs(i,e,t)}</div>
       ${u}
     </div>
-  `}function ze(i){i.querySelectorAll("img[data-portrait-src]").forEach(t=>{const a=t.dataset.portraitSrc;if(!a)return;const r=ta.get(a);if(r==="missing"){t.remove();return}if(r==="loaded"){t.src=a,t.classList.add("loaded"),t.parentElement?.classList.add("has-photo");return}const o=()=>{ta.set(a,"loaded"),t.isConnected&&(t.classList.add("loaded"),t.parentElement?.classList.add("has-photo"))};t.onload=o,t.onerror=()=>{ta.set(a,"missing"),t.isConnected&&t.remove()},t.src=a,t.complete&&t.naturalWidth>0&&o()})}const Un="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",Gn=["ui.loading.quote1","ui.guide.dash","ui.guide.move.pc","ui.guide.autoAttack","ui.guide.ultimate","ui.guide.levelUp","ui.guide.evolution","ui.guide.telegraph","ui.guide.qiCharge","ui.guide.postDash","ui.guide.event.beacon","ui.guide.event.ally","ui.guide.event.plaque","ui.guide.event.ward"],Ii=["빠르게 쓸어넘겨 경공으로 회피하고, 절초가 차면 E 키로 펼치시오.","무공 6성과 짝 심법을 모은 뒤 비급 상자를 열면 오의로 각성한다.","잠시 멈춰 서면 기운이 모여 다음 공격이 한층 강해진다.","경공 회피 직후 이어지는 첫 타격에 강한 일격이 실린다.","동행 없이 독행으로 출진하면 은자·경험·절초 충전 보너스를 얻는다.","동행 문파를 데려가면 절기 60%를 공유하고 3분마다 합격기로 돕는다.","화산파는 빠른 쾌검과 출혈 매화 폭발로 몰려드는 적을 베어 넘긴다.","소림사는 묵직한 봉술과 금종조 방어로 버티기에 능하다.","바닥에 붉은 예고선이 뜨면 곧 강한 공격이 떨어진다. 경공으로 피하시오.","봉화대·사형제·현판·결계석 사건을 지켜 내면 은자와 비급 상자를 얻는다."];function ms(i){const e=new Set,t=[],a=i("ui.loading.quote1"),r=a&&a!=="ui.loading.quote1"?a:Un;e.add(r),t.push(r);for(const o of Gn){let s=i(o);o==="ui.guide.dash"&&s.includes("경공 단추로")&&(s=Ii[0]),s&&s!==o&&!e.has(s)&&(e.add(s),t.push(s))}for(const o of Ii)e.has(o)||(e.add(o),t.push(o));return t}function Bi(i,e){return i>=100?"혈월의 밤이 열린다":e&&i>8&&i<98?e:i<28?"문파를 깨우는 중…":i<58?"강호를 그리는 중…":i<86?"산문과 비급을 불러오는 중…":"혈월 아래 결전을 준비하는 중…"}function Vn(){try{const i=new URLSearchParams(window.location.search);if(i.get("splash")==="1"||i.get("splash")==="true")return!0;const e=["char","stage","bot","t","god","rule","perf","stacktest","screen"];for(const t of e)if(i.has(t))return!1;return!0}catch{return!0}}function Kn(i,e,t=!1){const a=document.getElementById("boot-loader");if(!Vn())return a&&(a.classList.add("boot-hidden"),a.remove()),{setReduceMotion(){},setExternalProgress(){},showError(){},dismiss(){},destroy(){}};let r=!1,o=null,s=!1;try{const V=new URLSearchParams(window.location.search);r=V.get("splash")==="1"||V.get("splash")==="true";const Q=V.get("splashPct");if(r&&Q!==null&&Q!==""){const ve=Number(Q);Number.isFinite(ve)&&(o=Math.max(0,Math.min(100,ve)))}s=V.get("loaderError")==="1"}catch{}const d=a??document.createElement("div");a||(d.id="boot-loader",d.setAttribute("role","status"),d.setAttribute("aria-live","polite"),d.innerHTML=`
+  `}function He(i){i.querySelectorAll("img[data-portrait-src]").forEach(t=>{const a=t.dataset.portraitSrc;if(!a)return;const r=Ma.get(a);if(r==="missing"){t.remove();return}if(r==="loaded"){t.src=a,t.classList.add("loaded"),t.parentElement?.classList.add("has-photo");return}const o=()=>{Ma.set(a,"loaded"),t.isConnected&&(t.classList.add("loaded"),t.parentElement?.classList.add("has-photo"))};t.onload=o,t.onerror=()=>{Ma.set(a,"missing"),t.isConnected&&t.remove()},t.src=a,t.complete&&t.naturalWidth>0&&o()})}const Js="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",eo=["ui.loading.quote1","ui.guide.dash","ui.guide.move.pc","ui.guide.autoAttack","ui.guide.ultimate","ui.guide.levelUp","ui.guide.evolution","ui.guide.telegraph","ui.guide.qiCharge","ui.guide.postDash","ui.guide.event.beacon","ui.guide.event.ally","ui.guide.event.plaque","ui.guide.event.ward"],ji=["빠르게 쓸어넘겨 경공으로 회피하고, 절초가 차면 E 키로 펼치시오.","무공 6성과 짝 심법을 모은 뒤 비급 상자를 열면 오의로 각성한다.","잠시 멈춰 서면 기운이 모여 다음 공격이 한층 강해진다.","경공 회피 직후 이어지는 첫 타격에 강한 일격이 실린다.","동행 없이 독행으로 출진하면 은자·경험·절초 충전 보너스를 얻는다.","동행 문파를 데려가면 절기 60%를 공유하고 3분마다 합격기로 돕는다.","화산파는 빠른 쾌검과 출혈 매화 폭발로 몰려드는 적을 베어 넘긴다.","소림사는 묵직한 봉술과 금종조 방어로 버티기에 능하다.","바닥에 붉은 예고선이 뜨면 곧 강한 공격이 떨어진다. 경공으로 피하시오.","봉화대·사형제·현판·결계석 사건을 지켜 내면 은자와 비급 상자를 얻는다."];function Ln(i){const e=new Set,t=[],a=i("ui.loading.quote1"),r=a&&a!=="ui.loading.quote1"?a:Js;e.add(r),t.push(r);for(const o of eo){let s=i(o);o==="ui.guide.dash"&&s.includes("경공 단추로")&&(s=ji[0]),s&&s!==o&&!e.has(s)&&(e.add(s),t.push(s))}for(const o of ji)e.has(o)||(e.add(o),t.push(o));return t}function Ui(i,e){return i>=100?"혈월의 밤이 열린다":e&&i>8&&i<98?e:i<28?"문파를 깨우는 중…":i<58?"강호를 그리는 중…":i<86?"산문과 비급을 불러오는 중…":"혈월 아래 결전을 준비하는 중…"}function to(){try{const i=new URLSearchParams(window.location.search);if(i.get("splash")==="1"||i.get("splash")==="true")return!0;const e=["char","stage","bot","t","god","rule","perf","stacktest","screen"];for(const t of e)if(i.has(t))return!1;return!0}catch{return!0}}function ao(i,e,t=!1){const a=document.getElementById("boot-loader");if(!to())return a&&(a.classList.add("boot-hidden"),a.remove()),{setReduceMotion(){},setExternalProgress(){},showError(){},dismiss(){},destroy(){}};let r=!1,o=null,s=!1;try{const G=new URLSearchParams(window.location.search);r=G.get("splash")==="1"||G.get("splash")==="true";const Q=G.get("splashPct");if(r&&Q!==null&&Q!==""){const pe=Number(Q);Number.isFinite(pe)&&(o=Math.max(0,Math.min(100,pe)))}s=G.get("loaderError")==="1"}catch{}const c=a??document.createElement("div");a||(c.id="boot-loader",c.setAttribute("role","status"),c.setAttribute("aria-live","polite"),c.innerHTML=`
       <div class="boot-bg-art" aria-hidden="true"></div>
       <div class="boot-bg-vignette" aria-hidden="true"></div>
       <div class="boot-top-spacer">구파일방 · 무협 생존 액션</div>
@@ -365,8 +365,8 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <span class="boot-tip-tag">도움말</span>
         <span class="boot-tip-text" id="boot-tip"></span>
       </div>
-    `,document.body.appendChild(d)),d.classList.remove("boot-hidden"),d.classList.toggle("reduce-motion",t);const c=d.querySelector("#boot-fill"),u=d.querySelector("#boot-pct"),p=d.querySelector("#boot-stage"),g=d.querySelector("#boot-slow"),h=d.querySelector("#boot-retry"),f=d.querySelector("#boot-tip"),x=ms(e);let v=0;f&&x[v]&&(f.textContent=x[v]);let k=!1,b=!1,A=!1,$=o!==null?o:12,T=o!==null?o:22,q=Bi($),S=null,y=null,C=null,z=null,N=null,O=null;const I=window,P=I.__GUPA_BOOT_START_MS__??Date.now();typeof I.__GUPA_BOOT_SLOW_TIMER__=="number"&&(window.clearTimeout(I.__GUPA_BOOT_SLOW_TIMER__),I.__GUPA_BOOT_SLOW_TIMER__=void 0);const D=()=>{const V=Math.max(0,Math.min(100,$)),Q=Math.round(V);c&&(c.style.width=`${V.toFixed(1)}%`),u&&(u.textContent=`${Q}%`),p&&!b&&(p.textContent=Bi(Q,q))},G=V=>{b=!0,p&&(p.textContent=V||"불러오기에 실패했습니다. 통신 상태를 확인해 주세요."),g&&g.classList.remove("visible"),h&&h.classList.add("visible")},w=()=>{k||b||(k=!0,T=100,$=100,q="혈월의 밤이 열린다",D(),S!==null&&(window.cancelAnimationFrame(S),S=null),z!==null&&(window.clearTimeout(z),z=null),N!==null&&(window.clearInterval(N),N=null),y=window.setTimeout(()=>{d.classList.add("boot-fade-out"),C=window.setTimeout(()=>{d.remove()},310)},180))},M=()=>{if(k||b)return;if(o!==null){$=o,D();return}const V=A?100:Math.min(96,Math.max(T,$+.08)),Q=V-$;if(Math.abs(Q)>.05?$+=Q*(A?.24:.12):$=V,D(),A&&$>=99.4&&!r){w();return}S=window.requestAnimationFrame(M)},j=Math.max(50,8e3-(Date.now()-P));z=window.setTimeout(()=>{!k&&!b&&g&&g.classList.add("visible")},j),x.length>1&&f&&(N=window.setInterval(()=>{k||!f.isConnected||(f.classList.add("swapping"),window.setTimeout(()=>{v=(v+1)%x.length,f.textContent=x[v],f.classList.remove("swapping")},210))},3200));const U=V=>{if(k||o!==null)return;if(V.failed){G();return}const Q=20+V.ratio*75;T=Math.max(T,Q),q=V.label};U(bn());const H=mn(U),ie=pt(()=>{b||(A=!0,o===null&&(T=100,r||(O=window.setTimeout(w,260))))}),ee=V=>{if(k||o!==null)return;const Q=V.detail;if(Q){if(Q.error){G(Q.error);return}typeof Q.ratio=="number"&&Number.isFinite(Q.ratio)&&(T=Math.max(T,Math.max(0,Math.min(100,Q.ratio*100)))),Q.stage&&(q=Q.stage)}};return window.addEventListener("gupa:load-progress",ee),h?.addEventListener("click",V=>{V.stopPropagation(),b=!1,h.classList.remove("visible"),g&&g.classList.remove("visible"),T=20,$=15,q="다시 불러오는 중…",D(),xn(),S=window.requestAnimationFrame(M)}),D(),s?G():S=window.requestAnimationFrame(M),{setReduceMotion(V){d.classList.toggle("reduce-motion",V)},setExternalProgress(V,Q){k||o!==null||(T=Math.max(T,Math.max(0,Math.min(100,V*100))),Q&&(q=Q))},showError(V){G(V)},dismiss(){w()},destroy(){k=!0,H(),ie(),window.removeEventListener("gupa:load-progress",ee),S!==null&&window.cancelAnimationFrame(S),y!==null&&window.clearTimeout(y),C!==null&&window.clearTimeout(C),z!==null&&window.clearTimeout(z),N!==null&&window.clearInterval(N),O!==null&&window.clearTimeout(O),d.remove()}}}class Wn{el;t;active=!1;displayedPct=0;targetPct=0;shownAt=0;readyPending=!1;rafId=null;slowTimer=null;fadeTimer=null;maxSafetyTimer=null;fillEl=null;pctEl=null;stageEl=null;slowEl=null;retryBtn=null;constructor(e){this.t=e,this.el=document.createElement("div"),this.el.className="u1-chap-loader",this.el.style.display="none",this.el.setAttribute("role","status"),this.el.setAttribute("aria-live","polite")}isActive(){return this.active}show(e){this.clearTimers(),this.active=!0,this.readyPending=!1,this.displayedPct=10,this.targetPct=42,this.shownAt=Date.now();const t=Ae.find(h=>h.id===e.stageId)??Ae[0],a=e.data.characters[e.characterId]??se[e.characterId]??se.huashan,r=e.companionId?e.data.characters[e.companionId]??se[e.companionId]??null:null,o=this.t(`ui.stageSelect.diff.${e.difficultyId}`),s=Be(`${e.stageId}_1`)??Be(`${e.stageId}_thumb`),d=ms(this.t),c=d[Math.floor(Date.now()/1e3)%d.length]??d[0],u=de(e.characterId,a.color,a.secondaryColor,"avatar",a.name),p=r&&e.companionId?`<div class="u1-chap-ally-chip" style="--ally-color:${n(r.color)}">
-           <span class="u1-chap-ally-avatar">${de(e.companionId,r.color,r.secondaryColor,"avatar",r.name)}</span>
+    `,document.body.appendChild(c)),c.classList.remove("boot-hidden"),c.classList.toggle("reduce-motion",t);const d=c.querySelector("#boot-fill"),u=c.querySelector("#boot-pct"),p=c.querySelector("#boot-stage"),g=c.querySelector("#boot-slow"),h=c.querySelector("#boot-retry"),f=c.querySelector("#boot-tip"),b=Ln(e);let v=0;f&&b[v]&&(f.textContent=b[v]);let k=!1,x=!1,T=!1,$=o!==null?o:12,A=o!==null?o:22,q=Ui($),S=null,y=null,P=null,O=null,F=null,L=null;const I=window,D=I.__GUPA_BOOT_START_MS__??Date.now();typeof I.__GUPA_BOOT_SLOW_TIMER__=="number"&&(window.clearTimeout(I.__GUPA_BOOT_SLOW_TIMER__),I.__GUPA_BOOT_SLOW_TIMER__=void 0);const N=()=>{const G=Math.max(0,Math.min(100,$)),Q=Math.round(G);d&&(d.style.width=`${G.toFixed(1)}%`),u&&(u.textContent=`${Q}%`),p&&!x&&(p.textContent=Ui(Q,q))},j=G=>{x=!0,p&&(p.textContent=G||"불러오기에 실패했습니다. 통신 상태를 확인해 주세요."),g&&g.classList.remove("visible"),h&&h.classList.add("visible")},w=()=>{k||x||(k=!0,A=100,$=100,q="혈월의 밤이 열린다",N(),S!==null&&(window.cancelAnimationFrame(S),S=null),O!==null&&(window.clearTimeout(O),O=null),F!==null&&(window.clearInterval(F),F=null),y=window.setTimeout(()=>{c.classList.add("boot-fade-out"),P=window.setTimeout(()=>{c.remove()},310)},180))},C=()=>{if(k||x)return;if(o!==null){$=o,N();return}const G=T?100:Math.min(96,Math.max(A,$+.08)),Q=G-$;if(Math.abs(Q)>.05?$+=Q*(T?.24:.12):$=G,N(),T&&$>=99.4&&!r){w();return}S=window.requestAnimationFrame(C)},_=Math.max(50,8e3-(Date.now()-D));O=window.setTimeout(()=>{!k&&!x&&g&&g.classList.add("visible")},_),b.length>1&&f&&(F=window.setInterval(()=>{k||!f.isConnected||(f.classList.add("swapping"),window.setTimeout(()=>{v=(v+1)%b.length,f.textContent=b[v],f.classList.remove("swapping")},210))},3200));const V=G=>{if(k||o!==null)return;if(G.failed){j();return}const Q=20+G.ratio*75;A=Math.max(A,Q),q=G.label};V(Cs());const H=Ms(V),te=Ct(()=>{x||(T=!0,o===null&&(A=100,r||(L=window.setTimeout(w,260))))}),Z=G=>{if(k||o!==null)return;const Q=G.detail;if(Q){if(Q.error){j(Q.error);return}typeof Q.ratio=="number"&&Number.isFinite(Q.ratio)&&(A=Math.max(A,Math.max(0,Math.min(100,Q.ratio*100)))),Q.stage&&(q=Q.stage)}};return window.addEventListener("gupa:load-progress",Z),h?.addEventListener("click",G=>{G.stopPropagation(),x=!1,h.classList.remove("visible"),g&&g.classList.remove("visible"),A=20,$=15,q="다시 불러오는 중…",N(),Es(),S=window.requestAnimationFrame(C)}),N(),s?j():S=window.requestAnimationFrame(C),{setReduceMotion(G){c.classList.toggle("reduce-motion",G)},setExternalProgress(G,Q){k||o!==null||(A=Math.max(A,Math.max(0,Math.min(100,G*100))),Q&&(q=Q))},showError(G){j(G)},dismiss(){w()},destroy(){k=!0,H(),te(),window.removeEventListener("gupa:load-progress",Z),S!==null&&window.cancelAnimationFrame(S),y!==null&&window.clearTimeout(y),P!==null&&window.clearTimeout(P),O!==null&&window.clearTimeout(O),F!==null&&window.clearInterval(F),L!==null&&window.clearTimeout(L),c.remove()}}}class io{el;t;active=!1;displayedPct=0;targetPct=0;shownAt=0;readyPending=!1;rafId=null;slowTimer=null;fadeTimer=null;maxSafetyTimer=null;fillEl=null;pctEl=null;stageEl=null;slowEl=null;retryBtn=null;constructor(e){this.t=e,this.el=document.createElement("div"),this.el.className="u1-chap-loader",this.el.style.display="none",this.el.setAttribute("role","status"),this.el.setAttribute("aria-live","polite")}isActive(){return this.active}show(e){this.clearTimers(),this.active=!0,this.readyPending=!1,this.displayedPct=10,this.targetPct=42,this.shownAt=Date.now();const t=Ce.find(h=>h.id===e.stageId)??Ce[0],a=e.data.characters[e.characterId]??ne[e.characterId]??ne.huashan,r=e.companionId?e.data.characters[e.companionId]??ne[e.companionId]??null:null,o=this.t(`ui.stageSelect.diff.${e.difficultyId}`),s=qe(`${e.stageId}_1`)??qe(`${e.stageId}_thumb`),c=Ln(this.t),d=c[Math.floor(Date.now()/1e3)%c.length]??c[0],u=xe(e.characterId,a.color,a.secondaryColor,"avatar",a.name),p=r&&e.companionId?`<div class="u1-chap-ally-chip" style="--ally-color:${n(r.color)}">
+           <span class="u1-chap-ally-avatar">${xe(e.companionId,r.color,r.secondaryColor,"avatar",r.name)}</span>
            <span>동행 · ${n(r.sect)} ${n(r.name)}</span>
          </div>`:'<div class="u1-chap-ally-chip solo"><span>독행 출진</span></div>';this.el.innerHTML=`
       <div class="u1-chap-loader-bg"${s?` style="background-image:url('${n(s)}')"`:""} aria-hidden="true"></div>
@@ -398,9 +398,9 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       </div>
       <div class="boot-tip-card u1-chap-tip">
         <span class="boot-tip-tag">도움말</span>
-        <span class="boot-tip-text">${n(c)}</span>
+        <span class="boot-tip-text">${n(d)}</span>
       </div>
-    `,ze(this.el),this.fillEl=this.el.querySelector('[data-ref="fill"]'),this.pctEl=this.el.querySelector('[data-ref="pct"]'),this.stageEl=this.el.querySelector('[data-ref="stage"]'),this.slowEl=this.el.querySelector('[data-ref="slow"]'),this.retryBtn=this.el.querySelector('[data-ref="retry"]'),this.retryBtn?.addEventListener("click",()=>{e.onRetry?e.onRetry():window.location.reload()}),this.el.classList.remove("visible","leaving"),this.el.style.display="flex",window.requestAnimationFrame(()=>{this.active&&this.el.classList.add("visible")}),this.slowTimer=window.setTimeout(()=>{this.active&&this.slowEl&&this.slowEl.classList.add("visible")},8e3),this.maxSafetyTimer=window.setTimeout(()=>{this.active&&this.markReady()},12e3);const g=()=>{if(!this.active)return;const f=(this.readyPending?100:Math.min(92,Math.max(this.targetPct,this.displayedPct+.45)))-this.displayedPct;this.displayedPct+=Math.abs(f)>.1?f*(this.readyPending?.28:.14):f;const x=Math.max(0,Math.min(100,Math.round(this.displayedPct)));if(this.fillEl&&(this.fillEl.style.width=`${this.displayedPct.toFixed(1)}%`),this.pctEl&&(this.pctEl.textContent=`${x}%`),this.stageEl&&(x>=100?this.stageEl.textContent="출진 준비 완료":x>=65?this.stageEl.textContent="강호와 적 무리를 배치하는 중…":this.stageEl.textContent="전장으로 향하는 중…"),this.readyPending&&this.displayedPct>=99.2&&Date.now()-this.shownAt>=320){this.fadeOutAndHide();return}this.rafId=window.requestAnimationFrame(g)};this.rafId=window.requestAnimationFrame(g)}markReady(){!this.active||this.readyPending||(this.readyPending=!0,this.targetPct=100)}showError(e){this.active&&(this.stageEl&&(this.stageEl.textContent=e||"전장을 불러오지 못했습니다."),this.slowEl&&this.slowEl.classList.remove("visible"),this.retryBtn&&this.retryBtn.classList.add("visible"))}hideImmediate(){this.clearTimers(),this.active=!1,this.readyPending=!1,this.el.classList.remove("visible","leaving"),this.el.style.display="none",this.el.innerHTML=""}fadeOutAndHide(){this.clearTimers(),this.active=!1,this.fillEl&&(this.fillEl.style.width="100%"),this.pctEl&&(this.pctEl.textContent="100%"),this.stageEl&&(this.stageEl.textContent="출진 준비 완료"),this.el.classList.remove("visible"),this.el.classList.add("leaving"),this.fadeTimer=window.setTimeout(()=>{this.el.style.display="none",this.el.classList.remove("leaving"),this.el.innerHTML=""},310)}clearTimers(){this.rafId!==null&&(window.cancelAnimationFrame(this.rafId),this.rafId=null),this.slowTimer!==null&&(window.clearTimeout(this.slowTimer),this.slowTimer=null),this.fadeTimer!==null&&(window.clearTimeout(this.fadeTimer),this.fadeTimer=null),this.maxSafetyTimer!==null&&(window.clearTimeout(this.maxSafetyTimer),this.maxSafetyTimer=null)}destroy(){this.hideImmediate(),this.el.remove()}}const Yn={plumSword:{bg1:"#e58aa5",bg2:"#6e2340",kind:"weapon",glyph:'<path d="M5 19L18 6M14 5l5 1-1 5M7 14l3 3"/><circle cx="8" cy="7" r="2.2" fill="#fff" stroke="none"/><circle cx="17.5" cy="15.5" r="1.6" fill="#ffd9e6" stroke="none"/>'},arhatStaff:{bg1:"#e09a42",bg2:"#6b3810",kind:"weapon",glyph:'<path d="M5 19L19 5"/><circle cx="12" cy="12" r="8" stroke-dasharray="10 4"/><circle cx="17.5" cy="6.5" r="2" fill="#fff"/>'},drunkStaff:{bg1:"#7ab356",bg2:"#2d4f1d",kind:"weapon",glyph:'<path d="M4 19L13 5"/><path d="M16 9a2.5 2.5 0 0 1 2 4.2 3.2 3.2 0 1 1-4.2 0A2.5 2.5 0 0 1 16 9Z" fill="rgba(255,255,255,0.22)"/>'},taijiSword:{bg1:"#5982ba",bg2:"#1b2f52",kind:"weapon",glyph:'<circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a3.75 3.75 0 0 1 0 7.5 3.75 3.75 0 0 0 0 7.5"/><circle cx="12" cy="8.2" r="1.2" fill="#fff" stroke="none"/><circle cx="12" cy="15.8" r="1.2" fill="#1b2f52" stroke="#fff"/>'},goldenNeedle:{bg1:"#c59be8",bg2:"#4d2775",kind:"weapon",glyph:'<path d="M4 18L11 11L9 7L20 5"/><path d="M6 20l4-4M14 14l6-6"/><circle cx="19" cy="6" r="1.5" fill="#ffe899" stroke="none"/>'},swordArray:{bg1:"#2fa89c",bg2:"#0f4742",kind:"weapon",glyph:'<ellipse cx="12" cy="18" rx="8" ry="2.8"/><path d="M9 4v13M15 5v12M7 8h4M13 9h4"/>'},azureWindBlade:{bg1:"#4fd1a5",bg2:"#125943",kind:"weapon",glyph:'<path d="M5 15c2-7 10-10 15-7-4 2-6 6-5 11-4-1-8-2-10-4Z" fill="rgba(255,255,255,0.22)"/><path d="M4 9c3-3 8-4 12-3"/>'},sunPiercer:{bg1:"#e8703c",bg2:"#6e230d",kind:"weapon",glyph:'<circle cx="12" cy="12" r="5" fill="rgba(255,255,255,0.18)"/><path d="M3 12h18M17 8l4 4-4 4"/>'},heartBreakerFist:{bg1:"#bd3333",bg2:"#4d0e12",kind:"weapon",glyph:'<path d="M7 13V8a1.5 1.5 0 0 1 3 0v2M10 10V7a1.5 1.5 0 0 1 3 0v3M13 10V8a1.5 1.5 0 0 1 3 0v5c0 4-2.5 6-5.5 6S6 17 6 13Z" fill="rgba(255,255,255,0.2)"/><path d="M17 5l3-1M18 10l3 1"/>'},lightningSlash:{bg1:"#4dbef0",bg2:"#104970",kind:"weapon",glyph:'<path d="M15 3L6 13h5l-2 8 9-10h-5l2-8Z" fill="rgba(255,255,255,0.24)"/>'},fallingPetals:{bg1:"#f082a8",bg2:"#7a1f45",kind:"sect",glyph:'<circle cx="12" cy="7" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="16.8" cy="10.5" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="15" cy="16.2" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="9" cy="16.2" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="7.2" cy="10.5" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="12" r="1.8" fill="#fff" stroke="none"/>'},goldenBell:{bg1:"#e6a53e",bg2:"#70410b",kind:"sect",glyph:'<path d="M7 16c0-5 2-9 5-9s5 4 5 9H7Z" fill="rgba(255,255,255,0.24)"/><path d="M5 16h14M10 19h4M12 5v2"/>'},begging:{bg1:"#72b851",bg2:"#274d18",kind:"sect",glyph:'<path d="M7 11c-2 2-2 8 5 8s7-6 5-8l-2-3H9l-2 3Z" fill="rgba(255,255,255,0.22)"/><path d="M9 6l3 2 3-2"/><circle cx="12" cy="14" r="2"/>'},yinYangField:{bg1:"#5b88c9",bg2:"#1a2e52",kind:"sect",glyph:'<ellipse cx="12" cy="14" rx="8.5" ry="5"/><path d="M12 9c2 1.8-2 8.2 0 10M8 5l2 3M16 5l-2 3"/>'},buddhaLight:{bg1:"#c799f0",bg2:"#4f247a",kind:"sect",glyph:'<path d="M12 5c2.5 3 2.5 7 0 10-2.5-3-2.5-7 0-10Z" fill="rgba(255,255,255,0.28)"/><path d="M12 15c3-2 7-2 8 1-3 2-6 2-8 1-2 1-5 1-8-1 1-3 5-3 8-1Z" fill="rgba(255,255,255,0.18)"/>'},arrayEye:{bg1:"#2db5a7",bg2:"#0c4743",kind:"sect",glyph:'<path d="M3 12c2.5-4.2 5.8-6 9-6s6.5 1.8 9 6c-2.5 4.2-5.8 6-9 6s-6.5-1.8-9-6Z"/><circle cx="12" cy="12" r="2.8" fill="#fff"/>'},whirlwind:{bg1:"#44cf9e",bg2:"#10543e",kind:"sect",glyph:'<path d="M4 7h15M6 11h12M8 15h8M10 19h4"/>'},weakpointSight:{bg1:"#e36934",bg2:"#6b200a",kind:"sect",glyph:'<circle cx="12" cy="12" r="7"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="2" fill="#fff" stroke="none"/>'},reverseBlood:{bg1:"#b82828",bg2:"#47090d",kind:"sect",glyph:'<path d="M12 19.5s-7-4.4-7-9.3A4.1 4.1 0 0 1 12 7.5a4.1 4.1 0 0 1 7 2.7c0 4.9-7 9.3-7 9.3Z" fill="rgba(255,255,255,0.22)"/><path d="M8 12h2l1.5-2.5L13 14l1.5-2H16"/>'},cloudDragonStep:{bg1:"#54c2f2",bg2:"#13476b",kind:"sect",glyph:'<path d="M5 17c3 0 4-3 7-3h7l-2 4H6"/><path d="M7 10l4-4 2 2 5-3"/>'},flyingDagger:{bg1:"#6fa6eb",bg2:"#1f3b6e",kind:"weapon",glyph:'<path d="M4 20l5-5M9 15l10-10-4 10-6 0Z" fill="rgba(255,255,255,0.28)"/>'},palmWind:{bg1:"#50b8f0",bg2:"#16446e",kind:"weapon",glyph:'<path d="M6 14v-5M9 13V7M12 13V7M15 14V9"/><path d="M6 14c0 3 2.5 5 5.5 5s5-2 5.5-5"/><path d="M18 8c1.6 2 1.6 6 0 8"/>'},guardAura:{bg1:"#49c79b",bg2:"#124d3b",kind:"weapon",glyph:'<circle cx="12" cy="12" r="8" stroke-dasharray="8 3"/><circle cx="12" cy="12" r="4.5" fill="rgba(255,255,255,0.22)"/>'},swordOrbit:{bg1:"#5ec9f2",bg2:"#16456b",kind:"weapon",glyph:'<circle cx="12" cy="12" r="7" stroke-dasharray="5 3"/><path d="M12 3v5M19 15l-4-2M5 15l4-2"/>'},thunderTalisman:{bg1:"#e6c235",bg2:"#63490b",kind:"weapon",glyph:'<rect x="7" y="4" width="10" height="16" rx="2" fill="rgba(255,255,255,0.16)"/><path d="M13 7l-3 5h3l-2 5"/>'},fireBomb:{bg1:"#f26538",bg2:"#6e1c0a",kind:"weapon",glyph:'<circle cx="11" cy="14" r="5.5" fill="rgba(255,255,255,0.24)"/><path d="M14.5 9.5c1-2.5 3-3.5 4.5-3.5"/><circle cx="19" cy="6" r="1.4" fill="#ffe680" stroke="none"/>'},chainDart:{bg1:"#8598b8",bg2:"#29354d",kind:"weapon",glyph:'<path d="M5 18c3-1 5-3 6-6s3-5 6-6"/><path d="M15 5l5 1-3 4-2-5Z" fill="#fff"/><circle cx="6" cy="18" r="2"/>'},frostPalm:{bg1:"#47ccf0",bg2:"#114a6b",kind:"weapon",glyph:'<path d="M12 4v16M4 12h16M6.5 6.5l11 11M17.5 6.5l-11 11"/><circle cx="12" cy="12" r="2.2" fill="#fff"/>'},poisonMist:{bg1:"#65c445",bg2:"#1f4f14",kind:"weapon",glyph:'<path d="M7 17h10a3.5 3.5 0 0 0 .5-6.9A4.8 4.8 0 0 0 8.2 9 3.6 3.6 0 0 0 7 17Z" fill="rgba(255,255,255,0.22)"/><circle cx="10.5" cy="13" r="1" fill="#fff" stroke="none"/><circle cx="13.5" cy="13" r="1" fill="#fff" stroke="none"/>'},lionRoar:{bg1:"#e8b941",bg2:"#6b450c",kind:"weapon",glyph:'<circle cx="9" cy="12" r="4" fill="rgba(255,255,255,0.24)"/><path d="M15 8.5c2 2 2 5 0 7M18 6c3 3.5 3 8.5 0 12"/>'},fistGale:{bg1:"#f09446",bg2:"#6e320c",kind:"weapon",glyph:'<rect x="4" y="8" width="9" height="8" rx="3" fill="rgba(255,255,255,0.24)"/><path d="M14 9h6M14 12h7M14 15h5"/>'},afterimage:{bg1:"#9b74e8",bg2:"#371d6e",kind:"weapon",glyph:'<circle cx="8" cy="8" r="2.2" opacity="0.55"/><path d="M5 18c0-3 2-5 4-5" opacity="0.55"/><circle cx="14" cy="8" r="2.4" fill="rgba(255,255,255,0.3)"/><path d="M10 19c0-3.5 2.5-5.5 5-5.5s4 2 4 5.5"/>'},innerPower:{bg1:"#d95773",bg2:"#5c172b",kind:"passive",glyph:'<circle cx="12" cy="12" r="4" fill="#fff"/><circle cx="12" cy="12" r="8" stroke-dasharray="4 3"/>'},lightStep:{bg1:"#42c4b4",bg2:"#104a46",kind:"passive",glyph:'<path d="M19 5C12 6 7 11 5 19c5-2 10-5 14-14Z" fill="rgba(255,255,255,0.26)"/><path d="M5 19l8-8"/>'},ironShirt:{bg1:"#7d98bd",bg2:"#24354f",kind:"passive",glyph:'<path d="M12 4l7 3v5c0 4.5-3 7.2-7 8.5C8 19.2 5 16.5 5 12V7l7-3Z" fill="rgba(255,255,255,0.22)"/><path d="M12 7v10"/>'},meditation:{bg1:"#3ec77e",bg2:"#0f4d2e",kind:"passive",glyph:'<circle cx="12" cy="7" r="2.2" fill="#fff"/><path d="M6 18c2-2 4-3 6-3s4 1 6 3M8 14c1-2 2.5-3 4-3s3 1 4 3"/>'},absorb:{bg1:"#8e63e8",bg2:"#33196b",kind:"passive",glyph:'<path d="M12 12m-7 0a7 7 0 1 0 14 0a5 5 0 1 0-10 0a3 3 0 1 0 6 0"/>'},swiftBlade:{bg1:"#4fa8f0",bg2:"#153d6e",kind:"passive",glyph:'<path d="M5 18L17 6M7 10L15 18M4 7h5M15 17h5"/>'},heavyBlade:{bg1:"#de8c3e",bg2:"#63340c",kind:"passive",glyph:'<path d="M12 4v16M5 12h14M8 7l4-3 4 3M8 17l4 3 4-3"/>'},chain:{bg1:"#e6ae3c",bg2:"#63430c",kind:"passive",glyph:'<path d="M4 12h16M13 6l6 6-6 6M9 7l5 5-5 5"/>'},longevity:{bg1:"#38bd80",bg2:"#0e4a31",kind:"passive",glyph:'<path d="M8 5h8M8 19h8M9 5c0 4 3 5 3 7s-3 3-3 7M15 5c0 4-3 5-3 7s3 3 3 7"/>'},fate:{bg1:"#b882f0",bg2:"#461e73",kind:"passive",glyph:'<path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z" fill="rgba(255,255,255,0.28)"/>'},plum24:{bg1:"#ff6fa5",bg2:"#7a1743",kind:"evolution",glyph:'<circle cx="12" cy="12" r="7.5" stroke-dasharray="4 2"/><path d="M5 19L19 5M5 5l14 14"/><circle cx="12" cy="12" r="2.8" fill="#fff"/>'},dharma18:{bg1:"#ffc642",bg2:"#7a3f06",kind:"evolution",glyph:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.5"/><path d="M6 18L18 6"/>'},drunk8:{bg1:"#ff8a33",bg2:"#6b2508",kind:"evolution",glyph:'<path d="M12 4c3 3 5 6 5 9a5 5 0 0 1-10 0c0-3 2-6 5-9Z" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="14" r="2.2" fill="#ffe880" stroke="none"/>'},taijiComet:{bg1:"#69a6ff",bg2:"#1a366b",kind:"evolution",glyph:'<circle cx="12" cy="12" r="5"/><path d="M12 7a2.5 2.5 0 0 1 0 5 2.5 2.5 0 0 0 0 5"/><path d="M12 2v3M21 12h-3M12 22v-3M3 12h3M18.5 5.5l-2 2M5.5 18.5l2-2"/>'},thousandNeedles:{bg1:"#d99eff",bg2:"#551e85",kind:"evolution",glyph:'<path d="M12 19L5 6M12 19L9 4M12 19l3-15M12 19l7-13M12 19l8-7M12 19L4 12"/>'},bigDipperArray:{bg1:"#3ae3d2",bg2:"#0b4f4d",kind:"evolution",glyph:'<path d="M4 10l4-2 4 2 3 4 4-1 1 4-4 1-1-4"/><circle cx="4" cy="10" r="1.2" fill="#fff" stroke="none"/><circle cx="8" cy="8" r="1.2" fill="#fff" stroke="none"/><circle cx="12" cy="10" r="1.2" fill="#fff" stroke="none"/><circle cx="15" cy="14" r="1.2" fill="#fff" stroke="none"/><circle cx="19" cy="13" r="1.2" fill="#fff" stroke="none"/><circle cx="20" cy="17" r="1.2" fill="#fff" stroke="none"/>'},greatTyphoon:{bg1:"#42f0be",bg2:"#0d5945",kind:"evolution",glyph:'<path d="M12 4c5 0 8 3 8 7s-4 7-9 7c-4 0-7-2.5-7-6 0-3 2.5-5 6-5 2.5 0 4.5 1.5 4.5 3.5"/>'},nineSunsPierce:{bg1:"#ff7e38",bg2:"#731e08",kind:"evolution",glyph:'<circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/>'},sevenInjuriesShatter:{bg1:"#ff3b3b",bg2:"#5e0a0e",kind:"evolution",glyph:'<path d="M12 3l2 5 5-2-2 5 5 2-5 2 2 5-5-2-2 5-2-5-5 2 2-5-5-2 5-2-2-5 5 2 2-5Z" fill="rgba(255,255,255,0.24)"/>'},thunderDragon:{bg1:"#5cd8ff",bg2:"#0e4975",kind:"evolution",glyph:'<path d="M4 16l5-6 3 3 7-8-2 7 3 2-7 6-2-4-7 0Z" fill="rgba(255,255,255,0.26)"/>'},thousandDaggers:{bg1:"#a8ccf5",bg2:"#244573",kind:"evolution",glyph:'<path d="M12 19L5 5M12 19L12 3M12 19l7-14M12 19l9-8M12 19L3 11"/>'},thunderPalm:{bg1:"#4db8ff",bg2:"#113f73",kind:"evolution",glyph:'<circle cx="12" cy="12" r="7.5" fill="rgba(255,255,255,0.16)"/><path d="M13 5l-4 7h4l-2 7 5-8h-4l1-6Z" fill="#fff"/>'},diamondBody:{bg1:"#ffda59",bg2:"#754b08",kind:"evolution",glyph:'<path d="M12 3l8 6-8 12L4 9l8-6Z" fill="rgba(255,255,255,0.28)"/><path d="M4 9h16M12 3v18"/>'},flyingSwordTenK:{bg1:"#54e8ff",bg2:"#114d6e",kind:"evolution",glyph:'<circle cx="12" cy="12" r="5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5L19 19"/>'},nineHeavenThunder:{bg1:"#ffe647",bg2:"#6e5008",kind:"evolution",glyph:'<path d="M9 3L5 12h4l-2 9M17 4l-4 8h4l-2 8"/>'},karmaFire:{bg1:"#ff4921",bg2:"#691206",kind:"evolution",glyph:'<path d="M12 3c4 4 7 7 7 11a7 7 0 0 1-14 0c0-4 3-7 7-11Z" fill="rgba(255,255,255,0.22)"/><path d="M12 9c2 2 3 4 3 6a3 3 0 0 1-6 0c0-2 1-4 3-6Z" fill="#fff"/>'},skyNet:{bg1:"#a6c0e8",bg2:"#233859",kind:"evolution",glyph:'<path d="M4 4l16 16M20 4L4 20M12 3v18M3 12h18"/><circle cx="12" cy="12" r="6" fill="none"/>'},glacierPalm:{bg1:"#70eeff",bg2:"#0f4c6e",kind:"evolution",glyph:'<path d="M12 3l3 6 6-1-4 5 3 6-6-2-2 4-2-4-6 2 3-6-4-5 6 1 3-6Z" fill="rgba(255,255,255,0.26)"/>'},miasmaCloud:{bg1:"#4fd936",bg2:"#174f0e",kind:"evolution",glyph:'<circle cx="9" cy="13" r="4.5" fill="rgba(255,255,255,0.24)"/><circle cx="15" cy="12" r="5" fill="rgba(255,255,255,0.24)"/><circle cx="12" cy="8.5" r="4" fill="rgba(255,255,255,0.28)"/><path d="M9 17v3M15 17v2"/>'},heavenDragonRoar:{bg1:"#ffe059",bg2:"#704908",kind:"evolution",glyph:'<circle cx="12" cy="12" r="8.5" stroke-dasharray="5 2"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2" fill="#fff"/>'},hundredStepFist:{bg1:"#ff8526",bg2:"#6e2806",kind:"evolution",glyph:'<path d="M3 7h15l-3-3M3 12h18l-3-3M3 17h15l-3 3"/>'},splitShadow:{bg1:"#c48cff",bg2:"#421975",kind:"evolution",glyph:'<path d="M12 3v18M4 12h16M6 6l12 12M18 6L6 18"/><circle cx="12" cy="12" r="3" fill="#fff"/>'},petalStorm:{bg1:"#ff6ba8",bg2:"#6b0f37",kind:"ultimate",glyph:'<path d="M4 18c5-2 11-8 16-14"/><circle cx="8" cy="7" r="2.2" fill="#fff" stroke="none"/><circle cx="17" cy="15" r="2.2" fill="#fff" stroke="none"/><circle cx="14" cy="7" r="1.6" fill="#ffd6e8" stroke="none"/><circle cx="7" cy="14" r="1.6" fill="#ffd6e8" stroke="none"/>'},goldenPalm:{bg1:"#ffcc33",bg2:"#6e3a06",kind:"ultimate",glyph:'<path d="M8 12V6M11 11V4.5M14 11V5.5M17 13V8M6 12c0 5 3 8 6.5 8s6-3 6-7.5" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="15" r="2" fill="#fff" stroke="none"/>'},dragonRoarPalm:{bg1:"#ff962e",bg2:"#5e2908",kind:"ultimate",glyph:'<path d="M4 16c3-6 7-8 12-8l4-3-1 6c-3 4-8 6-15 5Z" fill="rgba(255,255,255,0.28)"/><path d="M6 19h12"/>'},wujiVortex:{bg1:"#8abfff",bg2:"#162d5e",kind:"ultimate",glyph:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c4.5 2 4.5 6.5 0 8.5s-4.5 6.5 0 8.5"/><circle cx="12" cy="8" r="1.5" fill="#fff" stroke="none"/><circle cx="12" cy="16" r="1.5" fill="#fff" stroke="none"/>'},buddhaRadiance:{bg1:"#e0b5ff",bg2:"#4d1b78",kind:"ultimate",glyph:'<circle cx="12" cy="12" r="4" fill="#fff"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/>'},myriadSwords:{bg1:"#35ebda",bg2:"#094a48",kind:"ultimate",glyph:'<path d="M6 4v12M10 3v15M14 3v15M18 4v12M4 15l8 5 8-5"/>'},windThunderRing:{bg1:"#52f5c4",bg2:"#0c4f3e",kind:"ultimate",glyph:'<circle cx="12" cy="12" r="8"/><path d="M13 6l-4 6h4l-2 6"/>'},settingSunBeam:{bg1:"#ff6e30",bg2:"#6b1606",kind:"ultimate",glyph:'<circle cx="12" cy="8" r="4.5" fill="rgba(255,255,255,0.28)"/><path d="M4 16h16M7 19h10M12 12v8"/>'},bloodFrenzy:{bg1:"#ff2e2e",bg2:"#54060a",kind:"ultimate",glyph:'<path d="M12 3c2 4 6 5 6 10a6 6 0 0 1-12 0c0-3 2-6 3-8 0 2 1.5 3 2.5 2C11.5 5 11.5 4 12 3Z" fill="rgba(255,255,255,0.3)"/>'},eightDragonFlash:{bg1:"#6ee0ff",bg2:"#0d446e",kind:"ultimate",glyph:'<path d="M4 6l8 3-5 4 10 2-6 5 9-1M16 4l4 4"/>'}},Qn={bg1:"#6e8cff",bg2:"#1f2d59",kind:"weapon",glyph:'<path d="M12 4l2.4 5.6L20 12l-5.6 2.4L12 20l-2.4-5.6L4 12l5.6-2.4L12 4Z" fill="rgba(255,255,255,0.26)"/>'};function Zn(i,e=24){const t=Yn[i]??Qn,a=`sg_${i.replace(/[^a-zA-Z0-9]/g,"")}_${e}`,r=t.kind==="evolution"||t.kind==="ultimate",o=t.kind==="ultimate"?"#ff8578":t.kind==="evolution"?"#ffd978":"rgba(255,255,255,0.28)";return`<svg width="${e}" height="${e}" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    `,He(this.el),this.fillEl=this.el.querySelector('[data-ref="fill"]'),this.pctEl=this.el.querySelector('[data-ref="pct"]'),this.stageEl=this.el.querySelector('[data-ref="stage"]'),this.slowEl=this.el.querySelector('[data-ref="slow"]'),this.retryBtn=this.el.querySelector('[data-ref="retry"]'),this.retryBtn?.addEventListener("click",()=>{e.onRetry?e.onRetry():window.location.reload()}),this.el.classList.remove("visible","leaving"),this.el.style.display="flex",window.requestAnimationFrame(()=>{this.active&&this.el.classList.add("visible")}),this.slowTimer=window.setTimeout(()=>{this.active&&this.slowEl&&this.slowEl.classList.add("visible")},8e3),this.maxSafetyTimer=window.setTimeout(()=>{this.active&&this.markReady()},12e3);const g=()=>{if(!this.active)return;const f=(this.readyPending?100:Math.min(92,Math.max(this.targetPct,this.displayedPct+.45)))-this.displayedPct;this.displayedPct+=Math.abs(f)>.1?f*(this.readyPending?.28:.14):f;const b=Math.max(0,Math.min(100,Math.round(this.displayedPct)));if(this.fillEl&&(this.fillEl.style.width=`${this.displayedPct.toFixed(1)}%`),this.pctEl&&(this.pctEl.textContent=`${b}%`),this.stageEl&&(b>=100?this.stageEl.textContent="출진 준비 완료":b>=65?this.stageEl.textContent="강호와 적 무리를 배치하는 중…":this.stageEl.textContent="전장으로 향하는 중…"),this.readyPending&&this.displayedPct>=99.2&&Date.now()-this.shownAt>=320){this.fadeOutAndHide();return}this.rafId=window.requestAnimationFrame(g)};this.rafId=window.requestAnimationFrame(g)}markReady(){!this.active||this.readyPending||(this.readyPending=!0,this.targetPct=100)}showError(e){this.active&&(this.stageEl&&(this.stageEl.textContent=e||"전장을 불러오지 못했습니다."),this.slowEl&&this.slowEl.classList.remove("visible"),this.retryBtn&&this.retryBtn.classList.add("visible"))}hideImmediate(){this.clearTimers(),this.active=!1,this.readyPending=!1,this.el.classList.remove("visible","leaving"),this.el.style.display="none",this.el.innerHTML=""}fadeOutAndHide(){this.clearTimers(),this.active=!1,this.fillEl&&(this.fillEl.style.width="100%"),this.pctEl&&(this.pctEl.textContent="100%"),this.stageEl&&(this.stageEl.textContent="출진 준비 완료"),this.el.classList.remove("visible"),this.el.classList.add("leaving"),this.fadeTimer=window.setTimeout(()=>{this.el.style.display="none",this.el.classList.remove("leaving"),this.el.innerHTML=""},310)}clearTimers(){this.rafId!==null&&(window.cancelAnimationFrame(this.rafId),this.rafId=null),this.slowTimer!==null&&(window.clearTimeout(this.slowTimer),this.slowTimer=null),this.fadeTimer!==null&&(window.clearTimeout(this.fadeTimer),this.fadeTimer=null),this.maxSafetyTimer!==null&&(window.clearTimeout(this.maxSafetyTimer),this.maxSafetyTimer=null)}destroy(){this.hideImmediate(),this.el.remove()}}const no={plumSword:{bg1:"#e58aa5",bg2:"#6e2340",kind:"weapon",glyph:'<path d="M5 19L18 6M14 5l5 1-1 5M7 14l3 3"/><circle cx="8" cy="7" r="2.2" fill="#fff" stroke="none"/><circle cx="17.5" cy="15.5" r="1.6" fill="#ffd9e6" stroke="none"/>'},arhatStaff:{bg1:"#e09a42",bg2:"#6b3810",kind:"weapon",glyph:'<path d="M5 19L19 5"/><circle cx="12" cy="12" r="8" stroke-dasharray="10 4"/><circle cx="17.5" cy="6.5" r="2" fill="#fff"/>'},drunkStaff:{bg1:"#7ab356",bg2:"#2d4f1d",kind:"weapon",glyph:'<path d="M4 19L13 5"/><path d="M16 9a2.5 2.5 0 0 1 2 4.2 3.2 3.2 0 1 1-4.2 0A2.5 2.5 0 0 1 16 9Z" fill="rgba(255,255,255,0.22)"/>'},taijiSword:{bg1:"#5982ba",bg2:"#1b2f52",kind:"weapon",glyph:'<circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a3.75 3.75 0 0 1 0 7.5 3.75 3.75 0 0 0 0 7.5"/><circle cx="12" cy="8.2" r="1.2" fill="#fff" stroke="none"/><circle cx="12" cy="15.8" r="1.2" fill="#1b2f52" stroke="#fff"/>'},goldenNeedle:{bg1:"#c59be8",bg2:"#4d2775",kind:"weapon",glyph:'<path d="M4 18L11 11L9 7L20 5"/><path d="M6 20l4-4M14 14l6-6"/><circle cx="19" cy="6" r="1.5" fill="#ffe899" stroke="none"/>'},swordArray:{bg1:"#2fa89c",bg2:"#0f4742",kind:"weapon",glyph:'<ellipse cx="12" cy="18" rx="8" ry="2.8"/><path d="M9 4v13M15 5v12M7 8h4M13 9h4"/>'},azureWindBlade:{bg1:"#4fd1a5",bg2:"#125943",kind:"weapon",glyph:'<path d="M5 15c2-7 10-10 15-7-4 2-6 6-5 11-4-1-8-2-10-4Z" fill="rgba(255,255,255,0.22)"/><path d="M4 9c3-3 8-4 12-3"/>'},sunPiercer:{bg1:"#e8703c",bg2:"#6e230d",kind:"weapon",glyph:'<circle cx="12" cy="12" r="5" fill="rgba(255,255,255,0.18)"/><path d="M3 12h18M17 8l4 4-4 4"/>'},heartBreakerFist:{bg1:"#bd3333",bg2:"#4d0e12",kind:"weapon",glyph:'<path d="M7 13V8a1.5 1.5 0 0 1 3 0v2M10 10V7a1.5 1.5 0 0 1 3 0v3M13 10V8a1.5 1.5 0 0 1 3 0v5c0 4-2.5 6-5.5 6S6 17 6 13Z" fill="rgba(255,255,255,0.2)"/><path d="M17 5l3-1M18 10l3 1"/>'},lightningSlash:{bg1:"#4dbef0",bg2:"#104970",kind:"weapon",glyph:'<path d="M15 3L6 13h5l-2 8 9-10h-5l2-8Z" fill="rgba(255,255,255,0.24)"/>'},fallingPetals:{bg1:"#f082a8",bg2:"#7a1f45",kind:"sect",glyph:'<circle cx="12" cy="7" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="16.8" cy="10.5" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="15" cy="16.2" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="9" cy="16.2" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="7.2" cy="10.5" r="2.6" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="12" r="1.8" fill="#fff" stroke="none"/>'},goldenBell:{bg1:"#e6a53e",bg2:"#70410b",kind:"sect",glyph:'<path d="M7 16c0-5 2-9 5-9s5 4 5 9H7Z" fill="rgba(255,255,255,0.24)"/><path d="M5 16h14M10 19h4M12 5v2"/>'},begging:{bg1:"#72b851",bg2:"#274d18",kind:"sect",glyph:'<path d="M7 11c-2 2-2 8 5 8s7-6 5-8l-2-3H9l-2 3Z" fill="rgba(255,255,255,0.22)"/><path d="M9 6l3 2 3-2"/><circle cx="12" cy="14" r="2"/>'},yinYangField:{bg1:"#5b88c9",bg2:"#1a2e52",kind:"sect",glyph:'<ellipse cx="12" cy="14" rx="8.5" ry="5"/><path d="M12 9c2 1.8-2 8.2 0 10M8 5l2 3M16 5l-2 3"/>'},buddhaLight:{bg1:"#c799f0",bg2:"#4f247a",kind:"sect",glyph:'<path d="M12 5c2.5 3 2.5 7 0 10-2.5-3-2.5-7 0-10Z" fill="rgba(255,255,255,0.28)"/><path d="M12 15c3-2 7-2 8 1-3 2-6 2-8 1-2 1-5 1-8-1 1-3 5-3 8-1Z" fill="rgba(255,255,255,0.18)"/>'},arrayEye:{bg1:"#2db5a7",bg2:"#0c4743",kind:"sect",glyph:'<path d="M3 12c2.5-4.2 5.8-6 9-6s6.5 1.8 9 6c-2.5 4.2-5.8 6-9 6s-6.5-1.8-9-6Z"/><circle cx="12" cy="12" r="2.8" fill="#fff"/>'},whirlwind:{bg1:"#44cf9e",bg2:"#10543e",kind:"sect",glyph:'<path d="M4 7h15M6 11h12M8 15h8M10 19h4"/>'},weakpointSight:{bg1:"#e36934",bg2:"#6b200a",kind:"sect",glyph:'<circle cx="12" cy="12" r="7"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="2" fill="#fff" stroke="none"/>'},reverseBlood:{bg1:"#b82828",bg2:"#47090d",kind:"sect",glyph:'<path d="M12 19.5s-7-4.4-7-9.3A4.1 4.1 0 0 1 12 7.5a4.1 4.1 0 0 1 7 2.7c0 4.9-7 9.3-7 9.3Z" fill="rgba(255,255,255,0.22)"/><path d="M8 12h2l1.5-2.5L13 14l1.5-2H16"/>'},cloudDragonStep:{bg1:"#54c2f2",bg2:"#13476b",kind:"sect",glyph:'<path d="M5 17c3 0 4-3 7-3h7l-2 4H6"/><path d="M7 10l4-4 2 2 5-3"/>'},flyingDagger:{bg1:"#6fa6eb",bg2:"#1f3b6e",kind:"weapon",glyph:'<path d="M4 20l5-5M9 15l10-10-4 10-6 0Z" fill="rgba(255,255,255,0.28)"/>'},palmWind:{bg1:"#50b8f0",bg2:"#16446e",kind:"weapon",glyph:'<path d="M6 14v-5M9 13V7M12 13V7M15 14V9"/><path d="M6 14c0 3 2.5 5 5.5 5s5-2 5.5-5"/><path d="M18 8c1.6 2 1.6 6 0 8"/>'},guardAura:{bg1:"#49c79b",bg2:"#124d3b",kind:"weapon",glyph:'<circle cx="12" cy="12" r="8" stroke-dasharray="8 3"/><circle cx="12" cy="12" r="4.5" fill="rgba(255,255,255,0.22)"/>'},swordOrbit:{bg1:"#5ec9f2",bg2:"#16456b",kind:"weapon",glyph:'<circle cx="12" cy="12" r="7" stroke-dasharray="5 3"/><path d="M12 3v5M19 15l-4-2M5 15l4-2"/>'},thunderTalisman:{bg1:"#e6c235",bg2:"#63490b",kind:"weapon",glyph:'<rect x="7" y="4" width="10" height="16" rx="2" fill="rgba(255,255,255,0.16)"/><path d="M13 7l-3 5h3l-2 5"/>'},fireBomb:{bg1:"#f26538",bg2:"#6e1c0a",kind:"weapon",glyph:'<circle cx="11" cy="14" r="5.5" fill="rgba(255,255,255,0.24)"/><path d="M14.5 9.5c1-2.5 3-3.5 4.5-3.5"/><circle cx="19" cy="6" r="1.4" fill="#ffe680" stroke="none"/>'},chainDart:{bg1:"#8598b8",bg2:"#29354d",kind:"weapon",glyph:'<path d="M5 18c3-1 5-3 6-6s3-5 6-6"/><path d="M15 5l5 1-3 4-2-5Z" fill="#fff"/><circle cx="6" cy="18" r="2"/>'},frostPalm:{bg1:"#47ccf0",bg2:"#114a6b",kind:"weapon",glyph:'<path d="M12 4v16M4 12h16M6.5 6.5l11 11M17.5 6.5l-11 11"/><circle cx="12" cy="12" r="2.2" fill="#fff"/>'},poisonMist:{bg1:"#65c445",bg2:"#1f4f14",kind:"weapon",glyph:'<path d="M7 17h10a3.5 3.5 0 0 0 .5-6.9A4.8 4.8 0 0 0 8.2 9 3.6 3.6 0 0 0 7 17Z" fill="rgba(255,255,255,0.22)"/><circle cx="10.5" cy="13" r="1" fill="#fff" stroke="none"/><circle cx="13.5" cy="13" r="1" fill="#fff" stroke="none"/>'},lionRoar:{bg1:"#e8b941",bg2:"#6b450c",kind:"weapon",glyph:'<circle cx="9" cy="12" r="4" fill="rgba(255,255,255,0.24)"/><path d="M15 8.5c2 2 2 5 0 7M18 6c3 3.5 3 8.5 0 12"/>'},fistGale:{bg1:"#f09446",bg2:"#6e320c",kind:"weapon",glyph:'<rect x="4" y="8" width="9" height="8" rx="3" fill="rgba(255,255,255,0.24)"/><path d="M14 9h6M14 12h7M14 15h5"/>'},afterimage:{bg1:"#9b74e8",bg2:"#371d6e",kind:"weapon",glyph:'<circle cx="8" cy="8" r="2.2" opacity="0.55"/><path d="M5 18c0-3 2-5 4-5" opacity="0.55"/><circle cx="14" cy="8" r="2.4" fill="rgba(255,255,255,0.3)"/><path d="M10 19c0-3.5 2.5-5.5 5-5.5s4 2 4 5.5"/>'},innerPower:{bg1:"#d95773",bg2:"#5c172b",kind:"passive",glyph:'<circle cx="12" cy="12" r="4" fill="#fff"/><circle cx="12" cy="12" r="8" stroke-dasharray="4 3"/>'},lightStep:{bg1:"#42c4b4",bg2:"#104a46",kind:"passive",glyph:'<path d="M19 5C12 6 7 11 5 19c5-2 10-5 14-14Z" fill="rgba(255,255,255,0.26)"/><path d="M5 19l8-8"/>'},ironShirt:{bg1:"#7d98bd",bg2:"#24354f",kind:"passive",glyph:'<path d="M12 4l7 3v5c0 4.5-3 7.2-7 8.5C8 19.2 5 16.5 5 12V7l7-3Z" fill="rgba(255,255,255,0.22)"/><path d="M12 7v10"/>'},meditation:{bg1:"#3ec77e",bg2:"#0f4d2e",kind:"passive",glyph:'<circle cx="12" cy="7" r="2.2" fill="#fff"/><path d="M6 18c2-2 4-3 6-3s4 1 6 3M8 14c1-2 2.5-3 4-3s3 1 4 3"/>'},absorb:{bg1:"#8e63e8",bg2:"#33196b",kind:"passive",glyph:'<path d="M12 12m-7 0a7 7 0 1 0 14 0a5 5 0 1 0-10 0a3 3 0 1 0 6 0"/>'},swiftBlade:{bg1:"#4fa8f0",bg2:"#153d6e",kind:"passive",glyph:'<path d="M5 18L17 6M7 10L15 18M4 7h5M15 17h5"/>'},heavyBlade:{bg1:"#de8c3e",bg2:"#63340c",kind:"passive",glyph:'<path d="M12 4v16M5 12h14M8 7l4-3 4 3M8 17l4 3 4-3"/>'},chain:{bg1:"#e6ae3c",bg2:"#63430c",kind:"passive",glyph:'<path d="M4 12h16M13 6l6 6-6 6M9 7l5 5-5 5"/>'},longevity:{bg1:"#38bd80",bg2:"#0e4a31",kind:"passive",glyph:'<path d="M8 5h8M8 19h8M9 5c0 4 3 5 3 7s-3 3-3 7M15 5c0 4-3 5-3 7s3 3 3 7"/>'},fate:{bg1:"#b882f0",bg2:"#461e73",kind:"passive",glyph:'<path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z" fill="rgba(255,255,255,0.28)"/>'},plum24:{bg1:"#ff6fa5",bg2:"#7a1743",kind:"evolution",glyph:'<circle cx="12" cy="12" r="7.5" stroke-dasharray="4 2"/><path d="M5 19L19 5M5 5l14 14"/><circle cx="12" cy="12" r="2.8" fill="#fff"/>'},dharma18:{bg1:"#ffc642",bg2:"#7a3f06",kind:"evolution",glyph:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.5"/><path d="M6 18L18 6"/>'},drunk8:{bg1:"#ff8a33",bg2:"#6b2508",kind:"evolution",glyph:'<path d="M12 4c3 3 5 6 5 9a5 5 0 0 1-10 0c0-3 2-6 5-9Z" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="14" r="2.2" fill="#ffe880" stroke="none"/>'},taijiComet:{bg1:"#69a6ff",bg2:"#1a366b",kind:"evolution",glyph:'<circle cx="12" cy="12" r="5"/><path d="M12 7a2.5 2.5 0 0 1 0 5 2.5 2.5 0 0 0 0 5"/><path d="M12 2v3M21 12h-3M12 22v-3M3 12h3M18.5 5.5l-2 2M5.5 18.5l2-2"/>'},thousandNeedles:{bg1:"#d99eff",bg2:"#551e85",kind:"evolution",glyph:'<path d="M12 19L5 6M12 19L9 4M12 19l3-15M12 19l7-13M12 19l8-7M12 19L4 12"/>'},bigDipperArray:{bg1:"#3ae3d2",bg2:"#0b4f4d",kind:"evolution",glyph:'<path d="M4 10l4-2 4 2 3 4 4-1 1 4-4 1-1-4"/><circle cx="4" cy="10" r="1.2" fill="#fff" stroke="none"/><circle cx="8" cy="8" r="1.2" fill="#fff" stroke="none"/><circle cx="12" cy="10" r="1.2" fill="#fff" stroke="none"/><circle cx="15" cy="14" r="1.2" fill="#fff" stroke="none"/><circle cx="19" cy="13" r="1.2" fill="#fff" stroke="none"/><circle cx="20" cy="17" r="1.2" fill="#fff" stroke="none"/>'},greatTyphoon:{bg1:"#42f0be",bg2:"#0d5945",kind:"evolution",glyph:'<path d="M12 4c5 0 8 3 8 7s-4 7-9 7c-4 0-7-2.5-7-6 0-3 2.5-5 6-5 2.5 0 4.5 1.5 4.5 3.5"/>'},nineSunsPierce:{bg1:"#ff7e38",bg2:"#731e08",kind:"evolution",glyph:'<circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/>'},sevenInjuriesShatter:{bg1:"#ff3b3b",bg2:"#5e0a0e",kind:"evolution",glyph:'<path d="M12 3l2 5 5-2-2 5 5 2-5 2 2 5-5-2-2 5-2-5-5 2 2-5-5-2 5-2-2-5 5 2 2-5Z" fill="rgba(255,255,255,0.24)"/>'},thunderDragon:{bg1:"#5cd8ff",bg2:"#0e4975",kind:"evolution",glyph:'<path d="M4 16l5-6 3 3 7-8-2 7 3 2-7 6-2-4-7 0Z" fill="rgba(255,255,255,0.26)"/>'},thousandDaggers:{bg1:"#a8ccf5",bg2:"#244573",kind:"evolution",glyph:'<path d="M12 19L5 5M12 19L12 3M12 19l7-14M12 19l9-8M12 19L3 11"/>'},thunderPalm:{bg1:"#4db8ff",bg2:"#113f73",kind:"evolution",glyph:'<circle cx="12" cy="12" r="7.5" fill="rgba(255,255,255,0.16)"/><path d="M13 5l-4 7h4l-2 7 5-8h-4l1-6Z" fill="#fff"/>'},diamondBody:{bg1:"#ffda59",bg2:"#754b08",kind:"evolution",glyph:'<path d="M12 3l8 6-8 12L4 9l8-6Z" fill="rgba(255,255,255,0.28)"/><path d="M4 9h16M12 3v18"/>'},flyingSwordTenK:{bg1:"#54e8ff",bg2:"#114d6e",kind:"evolution",glyph:'<circle cx="12" cy="12" r="5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5L19 19"/>'},nineHeavenThunder:{bg1:"#ffe647",bg2:"#6e5008",kind:"evolution",glyph:'<path d="M9 3L5 12h4l-2 9M17 4l-4 8h4l-2 8"/>'},karmaFire:{bg1:"#ff4921",bg2:"#691206",kind:"evolution",glyph:'<path d="M12 3c4 4 7 7 7 11a7 7 0 0 1-14 0c0-4 3-7 7-11Z" fill="rgba(255,255,255,0.22)"/><path d="M12 9c2 2 3 4 3 6a3 3 0 0 1-6 0c0-2 1-4 3-6Z" fill="#fff"/>'},skyNet:{bg1:"#a6c0e8",bg2:"#233859",kind:"evolution",glyph:'<path d="M4 4l16 16M20 4L4 20M12 3v18M3 12h18"/><circle cx="12" cy="12" r="6" fill="none"/>'},glacierPalm:{bg1:"#70eeff",bg2:"#0f4c6e",kind:"evolution",glyph:'<path d="M12 3l3 6 6-1-4 5 3 6-6-2-2 4-2-4-6 2 3-6-4-5 6 1 3-6Z" fill="rgba(255,255,255,0.26)"/>'},miasmaCloud:{bg1:"#4fd936",bg2:"#174f0e",kind:"evolution",glyph:'<circle cx="9" cy="13" r="4.5" fill="rgba(255,255,255,0.24)"/><circle cx="15" cy="12" r="5" fill="rgba(255,255,255,0.24)"/><circle cx="12" cy="8.5" r="4" fill="rgba(255,255,255,0.28)"/><path d="M9 17v3M15 17v2"/>'},heavenDragonRoar:{bg1:"#ffe059",bg2:"#704908",kind:"evolution",glyph:'<circle cx="12" cy="12" r="8.5" stroke-dasharray="5 2"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2" fill="#fff"/>'},hundredStepFist:{bg1:"#ff8526",bg2:"#6e2806",kind:"evolution",glyph:'<path d="M3 7h15l-3-3M3 12h18l-3-3M3 17h15l-3 3"/>'},splitShadow:{bg1:"#c48cff",bg2:"#421975",kind:"evolution",glyph:'<path d="M12 3v18M4 12h16M6 6l12 12M18 6L6 18"/><circle cx="12" cy="12" r="3" fill="#fff"/>'},petalStorm:{bg1:"#ff6ba8",bg2:"#6b0f37",kind:"ultimate",glyph:'<path d="M4 18c5-2 11-8 16-14"/><circle cx="8" cy="7" r="2.2" fill="#fff" stroke="none"/><circle cx="17" cy="15" r="2.2" fill="#fff" stroke="none"/><circle cx="14" cy="7" r="1.6" fill="#ffd6e8" stroke="none"/><circle cx="7" cy="14" r="1.6" fill="#ffd6e8" stroke="none"/>'},goldenPalm:{bg1:"#ffcc33",bg2:"#6e3a06",kind:"ultimate",glyph:'<path d="M8 12V6M11 11V4.5M14 11V5.5M17 13V8M6 12c0 5 3 8 6.5 8s6-3 6-7.5" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="15" r="2" fill="#fff" stroke="none"/>'},dragonRoarPalm:{bg1:"#ff962e",bg2:"#5e2908",kind:"ultimate",glyph:'<path d="M4 16c3-6 7-8 12-8l4-3-1 6c-3 4-8 6-15 5Z" fill="rgba(255,255,255,0.28)"/><path d="M6 19h12"/>'},wujiVortex:{bg1:"#8abfff",bg2:"#162d5e",kind:"ultimate",glyph:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c4.5 2 4.5 6.5 0 8.5s-4.5 6.5 0 8.5"/><circle cx="12" cy="8" r="1.5" fill="#fff" stroke="none"/><circle cx="12" cy="16" r="1.5" fill="#fff" stroke="none"/>'},buddhaRadiance:{bg1:"#e0b5ff",bg2:"#4d1b78",kind:"ultimate",glyph:'<circle cx="12" cy="12" r="4" fill="#fff"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/>'},myriadSwords:{bg1:"#35ebda",bg2:"#094a48",kind:"ultimate",glyph:'<path d="M6 4v12M10 3v15M14 3v15M18 4v12M4 15l8 5 8-5"/>'},windThunderRing:{bg1:"#52f5c4",bg2:"#0c4f3e",kind:"ultimate",glyph:'<circle cx="12" cy="12" r="8"/><path d="M13 6l-4 6h4l-2 6"/>'},settingSunBeam:{bg1:"#ff6e30",bg2:"#6b1606",kind:"ultimate",glyph:'<circle cx="12" cy="8" r="4.5" fill="rgba(255,255,255,0.28)"/><path d="M4 16h16M7 19h10M12 12v8"/>'},bloodFrenzy:{bg1:"#ff2e2e",bg2:"#54060a",kind:"ultimate",glyph:'<path d="M12 3c2 4 6 5 6 10a6 6 0 0 1-12 0c0-3 2-6 3-8 0 2 1.5 3 2.5 2C11.5 5 11.5 4 12 3Z" fill="rgba(255,255,255,0.3)"/>'},eightDragonFlash:{bg1:"#6ee0ff",bg2:"#0d446e",kind:"ultimate",glyph:'<path d="M4 6l8 3-5 4 10 2-6 5 9-1M16 4l4 4"/>'}},so={bg1:"#6e8cff",bg2:"#1f2d59",kind:"weapon",glyph:'<path d="M12 4l2.4 5.6L20 12l-5.6 2.4L12 20l-2.4-5.6L4 12l5.6-2.4L12 4Z" fill="rgba(255,255,255,0.26)"/>'};function oo(i,e=24){const t=no[i]??so,a=`sg_${i.replace(/[^a-zA-Z0-9]/g,"")}_${e}`,r=t.kind==="evolution"||t.kind==="ultimate",o=t.kind==="ultimate"?"#ff8578":t.kind==="evolution"?"#ffd978":"rgba(255,255,255,0.28)";return`<svg width="${e}" height="${e}" viewBox="0 0 24 24" fill="none" aria-hidden="true">
     <defs>
       <radialGradient id="${a}" cx="32%" cy="24%" r="82%">
         <stop offset="0%" stop-color="${t.bg1}"/>
@@ -411,18 +411,18 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
     <g stroke="#ffffff" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
       ${t.glyph}
     </g>
-  </svg>`}function ue(i,e=24){const t=ti(i),a=t?`<img class="u1-skill-icon-img" data-skill-icon-src="${n(t)}" alt="" decoding="async" />`:"";return`
+  </svg>`}function ye(i,e=24){const t=$i(i),a=t?`<img class="u1-skill-icon-img" data-skill-icon-src="${n(t)}" alt="" decoding="async" />`:"";return`
     <span class="u1-skill-icon-slot" data-skill-icon-id="${n(i)}" style="width:${e}px;height:${e}px">
-      <span class="u1-skill-icon-svg">${Zn(i,e)}</span>
+      <span class="u1-skill-icon-svg">${oo(i,e)}</span>
       ${a}
     </span>
-  `}function Xn(i,e){let t=i.querySelector("img.u1-skill-icon-img");t||(t=document.createElement("img"),t.className="u1-skill-icon-img",t.alt="",t.decoding="async",i.appendChild(t)),t.dataset.boundSrc!==e&&(t.dataset.boundSrc=e,t.onload=()=>{t.classList.add("loaded"),i.classList.add("has-real-icon")},t.onerror=()=>{t.remove(),i.classList.remove("has-real-icon")},t.src=e)}function Xe(i){const e=()=>{if(!i.isConnected)return;i.querySelectorAll("[data-skill-icon-id]").forEach(a=>{const r=a.dataset.skillIconId;if(!r)return;const o=ti(r);o&&Xn(a,o)})};e(),pt(e)}const bs="gupa_codex_reveal_all_v1";let bt=null,Ea=null;function Kt(){return bt}async function zi(){return bt||(Ea||(Ea=fetch("./data/manual.json",{cache:"no-store"}).then(i=>i.ok?i.json():{}).then(i=>(bt=i&&typeof i=="object"?i:{},bt)).catch(()=>(bt={},{}))),Ea)}function Pi(){try{return window.localStorage.getItem(bs)==="1"}catch{return!1}}function Jn(i){try{window.localStorage.setItem(bs,i?"1":"0")}catch{}}function eo(i){if(!i?.base)return[];const e=i.base,t=Array.isArray(i.levels)?i.levels:[],a=u=>{const p=e[u];if(typeof p!="number"||!Number.isFinite(p))return{v1:null,vMax:null};let g=p;for(let h=1;h<t.length;h+=1){const f=t[h]?.[u];typeof f=="number"&&Number.isFinite(f)&&(g+=f)}return{v1:p,vMax:g}},r=[],o=a("damage");o.v1!==null&&o.vMax!==null&&r.push({label:"기본 피해",lv1:String(Math.round(o.v1*10)/10),lvMax:String(Math.round(o.vMax*10)/10)});const s=a("cooldown");s.v1!==null&&s.vMax!==null&&s.v1>0&&r.push({label:"재사용",lv1:`${s.v1.toFixed(2)}초`,lvMax:`${Math.max(.15,s.vMax).toFixed(2)}초`});const d=a("range").v1!==null?a("range"):a("radius");d.v1!==null&&d.vMax!==null&&r.push({label:"범위",lv1:`${d.v1.toFixed(1)}m`,lvMax:`${d.vMax.toFixed(1)}m`});const c=a("count");if(c.v1!==null&&c.vMax!==null&&r.push({label:"투사체",lv1:`${Math.round(c.v1)}발`,lvMax:`${Math.round(c.vMax)}발`}),Array.isArray(i.onHit)&&i.onHit.length>0){const u=String(i.onHit[0]?.status??""),p={bleed:"출혈 중첩",burn:"화상",slow:"감속",freeze:"빙결",poison:"중독",stun:"기절",vuln:"약화",knockback:"밀쳐내기"};u&&r.push({label:"특수 효과",lv1:p[u]??u,lvMax:p[u]??u})}return r}function xt(i,e,t,a=34){if(!!ti(i))return ue(i,a);const o=(e||"무").slice(0,1);return`
+  `}function ro(i,e){let t=i.querySelector("img.u1-skill-icon-img");t||(t=document.createElement("img"),t.className="u1-skill-icon-img",t.alt="",t.decoding="async",i.appendChild(t)),t.dataset.boundSrc!==e&&(t.dataset.boundSrc=e,t.onload=()=>{t.classList.add("loaded"),i.classList.add("has-real-icon")},t.onerror=()=>{t.remove(),i.classList.remove("has-real-icon")},t.src=e)}function dt(i){const e=()=>{if(!i.isConnected)return;i.querySelectorAll("[data-skill-icon-id]").forEach(a=>{const r=a.dataset.skillIconId;if(!r)return;const o=$i(r);o&&ro(a,o)})};e(),Ct(e)}const Tn="gupa_codex_reveal_all_v1";let Nt=null,Va=null;function ba(){return Nt}async function Gi(){return Nt||(Va||(Va=fetch("./data/manual.json",{cache:"no-store"}).then(i=>i.ok?i.json():{}).then(i=>(Nt=i&&typeof i=="object"?i:{},Nt)).catch(()=>(Nt={},{}))),Va)}function Vi(){try{return window.localStorage.getItem(Tn)==="1"}catch{return!1}}function lo(i){try{window.localStorage.setItem(Tn,i?"1":"0")}catch{}}function co(i){if(!i?.base)return[];const e=i.base,t=Array.isArray(i.levels)?i.levels:[],a=u=>{const p=e[u];if(typeof p!="number"||!Number.isFinite(p))return{v1:null,vMax:null};let g=p;for(let h=1;h<t.length;h+=1){const f=t[h]?.[u];typeof f=="number"&&Number.isFinite(f)&&(g+=f)}return{v1:p,vMax:g}},r=[],o=a("damage");o.v1!==null&&o.vMax!==null&&r.push({label:"기본 피해",lv1:String(Math.round(o.v1*10)/10),lvMax:String(Math.round(o.vMax*10)/10)});const s=a("cooldown");s.v1!==null&&s.vMax!==null&&s.v1>0&&r.push({label:"재사용",lv1:`${s.v1.toFixed(2)}초`,lvMax:`${Math.max(.15,s.vMax).toFixed(2)}초`});const c=a("range").v1!==null?a("range"):a("radius");c.v1!==null&&c.vMax!==null&&r.push({label:"범위",lv1:`${c.v1.toFixed(1)}m`,lvMax:`${c.vMax.toFixed(1)}m`});const d=a("count");if(d.v1!==null&&d.vMax!==null&&r.push({label:"투사체",lv1:`${Math.round(d.v1)}발`,lvMax:`${Math.round(d.vMax)}발`}),Array.isArray(i.onHit)&&i.onHit.length>0){const u=String(i.onHit[0]?.status??""),p={bleed:"출혈 중첩",burn:"화상",slow:"감속",freeze:"빙결",poison:"중독",stun:"기절",vuln:"약화",knockback:"밀쳐내기"};u&&r.push({label:"특수 효과",lv1:p[u]??u,lvMax:p[u]??u})}return r}function qt(i,e,t,a=34){if(!!$i(i))return ye(i,a);const o=(e||"무").slice(0,1);return`
     <span
       class="u1-manual-sect-crest-ico"
       style="width:${a}px;height:${a}px;--crest-color:${n(t)}"
       aria-hidden="true"
     >${n(o)}</span>
-  `}function xs(i,e){const t=[],a=o=>{o&&!t.includes(o)&&t.push(o)};i.sectSkill&&a(i.sectSkill);const r=`${i.id}_`;for(const[o,s]of Object.entries(e.skills)){const d=s;if(o===i.startSkill||o===i.ultimate)continue;(o.startsWith(r)||(d.owner===i.id||d.sect===i.id)&&(d.kind==="sect"||d.kind==="weapon"))&&d.kind!=="evolution"&&a(o)}return t}function to(i,e){const t=[];i.startSkill&&t.push(i.startSkill);for(const a of xs(i,e))if(t.includes(a)||t.push(a),t.length>=4)break;return t.length<4&&i.ultimate&&!t.includes(i.ultimate)&&t.push(i.ultimate),t.slice(0,4)}function ao(i){const{save:e,data:t,manual:a,subTab:r,selectedSectId:o,revealAll:s}=i,d=new Set(i.equippedSkillIds??[]),u=`
+  `}function An(i,e){const t=[],a=o=>{o&&!t.includes(o)&&t.push(o)};i.sectSkill&&a(i.sectSkill);const r=`${i.id}_`;for(const[o,s]of Object.entries(e.skills)){const c=s;if(o===i.startSkill||o===i.ultimate)continue;(o.startsWith(r)||(c.owner===i.id||c.sect===i.id)&&(c.kind==="sect"||c.kind==="weapon"))&&c.kind!=="evolution"&&a(o)}return t}function uo(i,e){const t=[];i.startSkill&&t.push(i.startSkill);for(const a of An(i,e))if(t.includes(a)||t.push(a),t.length>=4)break;return t.length<4&&i.ultimate&&!t.includes(i.ultimate)&&t.push(i.ultimate),t.slice(0,4)}function po(i){const{save:e,data:t,manual:a,subTab:r,selectedSectId:o,revealAll:s}=i,c=new Set(i.equippedSkillIds??[]),u=`
     <div class="u1-manual-top-bar">
       <div class="u1-manual-sub-tabs" role="tablist">${[["sects","문파 10종"],["shared","공용·심법·오의"],["enemies","적·보스"]].map(([p,g])=>`
         <button type="button" class="u1-codex-pill ${r===p?"active":""}" data-manual-sub="${p}">
@@ -434,12 +434,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <span>모두 보기</span>
       </label>
     </div>
-  `;return r==="sects"?u+io(e,t,a,o,s,d):r==="shared"?u+so(e,t,a,s,d):u+no(e,t,a,s)}function Wt(i,e,t,a,r,o,s,d=""){const c=r.skills[i],u=c?.name||Ze[i]||i,p=o.skillFlavors?.[i]||c?.desc||"",g=c?.desc||"",h=eo(c),f=s.has(i),x=c?.maxLevel??1,v=h.length>0?`
+  `;return r==="sects"?u+go(e,t,a,o,s,c):r==="shared"?u+ho(e,t,a,s,c):u+fo(e,t,a,s)}function xa(i,e,t,a,r,o,s,c=""){const d=r.skills[i],u=d?.name||ct[i]||i,p=o.skillFlavors?.[i]||d?.desc||"",g=d?.desc||"",h=co(d),f=s.has(i),b=d?.maxLevel??1,v=h.length>0?`
         <div class="u1-manual-stat-tbl">
           <div class="u1-manual-stat-hdr">
             <span>항목</span>
             <span>1성</span>
-            <span>${x>1?`${x}성`:"최고"}</span>
+            <span>${b>1?`${b}성`:"최고"}</span>
           </div>
           ${h.map(A=>`
                 <div class="u1-manual-stat-row">
@@ -449,19 +449,35 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                 </div>
               `).join("")}
         </div>
-      `:"",k=c?.branches,b=Array.isArray(k)&&k.length>0?`
+      `:"",k=d?.branches,x=Array.isArray(k)&&k.length>0?`
         <div class="u1-manual-branches-box">
           <div class="u1-manual-branches-title">변초 갈래</div>
-          ${k.map(A=>{const $=A.atLevel?`${A.atLevel}성`:"갈래",T=Array.isArray(A.options)?A.options:[];return`
+          ${k.map(A=>{const q=A.atLevel?`${A.atLevel}성`:"갈래",S=Array.isArray(A.options)?A.options:[];return`
                 <div class="u1-manual-branch-tier">
-                  <span class="u1-manual-branch-lv u1-tabular-num">${n($)}</span>
+                  <span class="u1-manual-branch-lv u1-tabular-num">${n(q)}</span>
                   <div class="u1-manual-branch-opts">
-                    ${T.map(q=>`
+                    ${S.map(y=>`
                           <div class="u1-manual-branch-opt">
-                            <strong>${n(q.name??q.id??"")}</strong>
-                            <span>${n(q.desc??"")}</span>
+                            <strong>${n(y.name??y.id??"")}</strong>
+                            <span>${n(y.desc??"")}</span>
                           </div>
                         `).join("")}
+                  </div>
+                </div>
+              `}).join("")}
+        </div>
+      `:"",T=d?.stages,$=Array.isArray(T)&&T.length>0?`
+        <div class="u1-manual-ult-stages">
+          <div class="u1-manual-ult-stages-title">절초 3초식 · 모은 만큼 연격</div>
+          ${T.slice(0,3).map((A,q)=>{const S=A.stage??q+1,y=A.role==="waveClear"||S===1?"role-sweep":A.role==="escape"||S===2?"role-escape":"role-finisher",P=A.role==="waveClear"||S===1?"쓸기":A.role==="escape"||S===2?"탈출":"결정타";return`
+                <div class="u1-manual-ult-stage-row">
+                  <div class="u1-manual-ult-stage-badges">
+                    <span class="u1-manual-ult-stage-num u1-tabular-num">${S}초식</span>
+                    <span class="u1-manual-ult-role ${y}">${P}</span>
+                  </div>
+                  <div class="u1-manual-ult-stage-body">
+                    <strong>${n(A.name??`${S}초식`)}</strong>
+                    <span>${n(A.desc??"")}</span>
                   </div>
                 </div>
               `}).join("")}
@@ -469,7 +485,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       `:"";return`
     <div class="u1-manual-skill-card ${f?"is-equipped":""}">
       <div class="u1-manual-skill-head">
-        <div class="u1-manual-skill-ico">${xt(c?.icon||i,t,a,36)}</div>
+        <div class="u1-manual-skill-ico">${qt(d?.icon||i,t,a,36)}</div>
         <div class="u1-manual-skill-title-col">
           <div class="u1-manual-skill-name-row">
             <span class="u1-manual-kind-badge">${n(e)}</span>
@@ -481,94 +497,95 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       </div>
       ${p?`<p class="u1-manual-flavor">${n(p)}</p>`:""}
       ${g&&g!==p?`<p class="u1-manual-desc">${n(g)}</p>`:""}
-      ${d}
-      ${b}
+      ${c}
+      ${$}
+      ${x}
       ${v}
     </div>
-  `}function io(i,e,t,a,r,o){const s=gt(e.characters),d=Nt(),c=s.find(h=>h.id===a)??s[0],u=d||r||qe(i,c.id,c),p=s.map(h=>{const f=d||r||qe(i,h.id,h);return`
+  `}function go(i,e,t,a,r,o){const s=Et(e.characters),c=ra(),d=s.find(h=>h.id===a)??s[0],u=c||r||Ke(i,d.id,d),p=s.map(h=>{const f=c||r||Ke(i,h.id,h);return`
         <button
           type="button"
-          class="u1-manual-sect-btn ${h.id===c.id?"active":""} ${f?"":"locked"}"
+          class="u1-manual-sect-btn ${h.id===d.id?"active":""} ${f?"":"locked"}"
           style="--sect-c:${n(h.color)}"
           data-manual-sect="${n(h.id)}"
         >
-          <span class="u1-manual-sect-av">${de(h.id,h.color,h.secondaryColor,"avatar",h.name,!f)}</span>
+          <span class="u1-manual-sect-av">${xe(h.id,h.color,h.secondaryColor,"avatar",h.name,!f)}</span>
           <span class="u1-manual-sect-lbl">${n(h.sect)}</span>
         </button>
-      `}).join("");let g="";if(u){const h=t.sects?.[c.id],f=Math.round(c.stats.maxHp??100),x=(c.stats.moveSpeed??3.2).toFixed(1),v=Math.round((c.stats.critChance??.1)*100),k=(c.stats.pickup??2).toFixed(1),b=Math.min(100,Math.round(f/160*100)),A=Math.min(100,Math.round((c.stats.moveSpeed??3.2)/4.2*100)),$=Math.min(100,Math.round(v/30*100)),q=`
+      `}).join("");let g="";if(u){const h=t.sects?.[d.id],f=Math.round(d.stats.maxHp??100),b=(d.stats.moveSpeed??3.2).toFixed(1),v=Math.round((d.stats.critChance??.1)*100),k=(d.stats.pickup??2).toFixed(1),x=Math.min(100,Math.round(f/160*100)),T=Math.min(100,Math.round((d.stats.moveSpeed??3.2)/4.2*100)),$=Math.min(100,Math.round(v/30*100)),q=`
       <div class="u1-manual-combo-grid" aria-label="연계 3타">
-        ${(h?.combo3??["1타","2타","3타"]).slice(0,3).map((j,U)=>`
+        ${(h?.combo3??["1타","2타","3타"]).slice(0,3).map((_,V)=>`
               <div class="u1-manual-combo-cell">
-                <span class="u1-manual-combo-step u1-tabular-num">${U+1}타</span>
-                <div class="u1-manual-combo-frame f${U+1}" style="--sect-c:${n(c.color)}" aria-hidden="true">
-                  <span class="u1-combo-slash s${U+1}"></span>
+                <span class="u1-manual-combo-step u1-tabular-num">${V+1}타</span>
+                <div class="u1-manual-combo-frame f${V+1}" style="--sect-c:${n(d.color)}" aria-hidden="true">
+                  <span class="u1-combo-slash s${V+1}"></span>
                 </div>
-                <strong class="u1-manual-combo-name">${n(j)}</strong>
+                <strong class="u1-manual-combo-name">${n(_)}</strong>
               </div>
             `).join("")}
       </div>
-    `,S=Wt(c.startSkill,"시작 무공",c.sect,c.color,e,t,o,q),C=xs(c,e).map((j,U)=>Wt(j,U===0?"문파 고유 절기":`문파 절기 ${U}`,c.sect,c.color,e,t,o)).join(""),z=e.skills[c.startSkill],N=z?.evolve?.needs,O=z?.evolve?.into;let I="";if(N&&O){const j=e.skills[N],U=e.skills[O],H=`
+    `,S=xa(d.startSkill,"시작 무공",d.sect,d.color,e,t,o,q),P=An(d,e).map((_,V)=>xa(_,V===0?"문파 고유 절기":`문파 절기 ${V}`,d.sect,d.color,e,t,o)).join(""),O=e.skills[d.startSkill],F=O?.evolve?.needs,L=O?.evolve?.into;let I="";if(F&&L){const _=e.skills[F],V=e.skills[L],H=`
         <div class="u1-manual-evo-formula">
-          <span class="u1-evo-chip">${xt(z?.icon||c.startSkill,c.sect,c.color,22)} ${n(z?.name??c.startSkill)}</span>
+          <span class="u1-evo-chip">${qt(O?.icon||d.startSkill,d.sect,d.color,22)} ${n(O?.name??d.startSkill)}</span>
           <em>+</em>
-          <span class="u1-evo-chip">${xt(j?.icon||N,c.sect,c.color,22)} ${n(j?.name??N)}</span>
+          <span class="u1-evo-chip">${qt(_?.icon||F,d.sect,d.color,22)} ${n(_?.name??F)}</span>
           <em>→</em>
-          <strong class="u1-evo-chip res">${xt(U?.icon||O,c.sect,c.color,24)} ${n(U?.name??O)}</strong>
+          <strong class="u1-evo-chip res">${qt(V?.icon||L,d.sect,d.color,24)} ${n(V?.name??L)}</strong>
         </div>
-      `;I=Wt(O,"오의 각성",c.sect,c.color,e,t,o,H)}const P=Wt(c.ultimate,"절초 · E 키",c.sect,c.color,e,t,o),D=h?.burst2Name||"파천경",G=h?.burst2Flavor||"멈춰 서서 기를 끝까지 모으면 문파 고유의 파천경이 터진다.",w=`
+      `;I=xa(L,"오의 각성",d.sect,d.color,e,t,o,H)}const D=xa(d.ultimate,"절초 · E 키",d.sect,d.color,e,t,o),N=h?.burst2Name||"파천경",j=h?.burst2Flavor||"멈춰 서서 기를 끝까지 모으면 문파 고유의 파천경이 터진다.",w=`
       <div class="u1-manual-skill-card pacheon">
         <div class="u1-manual-skill-head">
-          <div class="u1-manual-skill-ico">${xt("qiBurst",c.sect,c.color,36)}</div>
+          <div class="u1-manual-skill-ico">${qt("qiBurst",d.sect,d.color,36)}</div>
           <div class="u1-manual-skill-title-col">
             <div class="u1-manual-skill-name-row">
               <span class="u1-manual-kind-badge pacheon">파천경 · 운기</span>
-              <strong class="u1-manual-skill-name">${n(D)}</strong>
+              <strong class="u1-manual-skill-name">${n(N)}</strong>
             </div>
             <div class="u1-manual-power-line">멈춰서 기 모으기 → 발경 → 파천경</div>
           </div>
         </div>
-        <p class="u1-manual-flavor">${n(G)}</p>
+        <p class="u1-manual-flavor">${n(j)}</p>
       </div>
-    `,M=`
+    `,C=`
       <div class="u1-manual-skill-card companion">
         <div class="u1-manual-skill-name-row">
           <span class="u1-manual-kind-badge">동행 출진 지원</span>
-          <strong class="u1-manual-skill-name">${n(c.sect)} 동행 시</strong>
+          <strong class="u1-manual-skill-name">${n(d.sect)} 동행 시</strong>
         </div>
-        <p class="u1-manual-desc">${n(c.sect)}의 무공이 레벨업에 섞여 나오며(위력 100%), 3분마다 전장에 합류해 합격기를 펼칩니다.</p>
+        <p class="u1-manual-desc">${n(d.sect)}의 무공이 레벨업에 섞여 나오며(위력 100%), 3분마다 전장에 합류해 합격기를 펼칩니다.</p>
       </div>
     `;g=`
-      <div class="u1-manual-sect-hero" style="--sect-c:${n(c.color)}">
+      <div class="u1-manual-sect-hero" style="--sect-c:${n(d.color)}">
         <div class="u1-manual-hero-top">
-          <div class="u1-manual-hero-av">${de(c.id,c.color,c.secondaryColor,"avatar",c.name)}</div>
+          <div class="u1-manual-hero-av">${xe(d.id,d.color,d.secondaryColor,"avatar",d.name)}</div>
           <div style="min-width:0">
-            <div class="u1-manual-hero-title">${n(c.sect)} · ${n(c.title??"")} ${n(c.name)}</div>
-            <p class="u1-manual-hero-summary">${n(h?.summary||c.playstyle||"")}</p>
+            <div class="u1-manual-hero-title">${n(d.sect)} · ${n(d.title??"")} ${n(d.name)}</div>
+            <p class="u1-manual-hero-summary">${n(h?.summary||d.playstyle||"")}</p>
           </div>
         </div>
 
-        ${h?.traits?.length?`<ul class="u1-manual-traits">${h.traits.map(j=>`<li>${n(j)}</li>`).join("")}</ul>`:""}
+        ${h?.traits?.length?`<ul class="u1-manual-traits">${h.traits.map(_=>`<li>${n(_)}</li>`).join("")}</ul>`:""}
 
         <div class="u1-manual-char-stats">
-          <div class="u1-manual-cbar-row"><span>체력</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${b}%;background:${n(c.color)}"></div></div><strong class="u1-tabular-num">${f}</strong></div>
-          <div class="u1-manual-cbar-row"><span>이동</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${A}%;background:${n(c.color)}"></div></div><strong class="u1-tabular-num">${x}m/초</strong></div>
-          <div class="u1-manual-cbar-row"><span>치명타</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${$}%;background:${n(c.color)}"></div></div><strong class="u1-tabular-num">${v}%</strong></div>
-          <div class="u1-manual-cbar-row"><span>흡수</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${Math.min(100,Math.round(Number(k)/3*100))}%;background:${n(c.color)}"></div></div><strong class="u1-tabular-num">${k}m</strong></div>
+          <div class="u1-manual-cbar-row"><span>체력</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${x}%;background:${n(d.color)}"></div></div><strong class="u1-tabular-num">${f}</strong></div>
+          <div class="u1-manual-cbar-row"><span>이동</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${T}%;background:${n(d.color)}"></div></div><strong class="u1-tabular-num">${b}m/초</strong></div>
+          <div class="u1-manual-cbar-row"><span>치명타</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${$}%;background:${n(d.color)}"></div></div><strong class="u1-tabular-num">${v}%</strong></div>
+          <div class="u1-manual-cbar-row"><span>흡수</span><div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" style="width:${Math.min(100,Math.round(Number(k)/3*100))}%;background:${n(d.color)}"></div></div><strong class="u1-tabular-num">${k}m</strong></div>
         </div>
       </div>
 
       <div class="u1-manual-skill-stack">
         ${S}
-        ${C}
-        ${I}
         ${P}
+        ${I}
+        ${D}
         ${w}
-        ${M}
+        ${C}
       </div>
-    `}else{const h=t.unlockTexts?.[c.id]||(c.unlock.type==="clearStage"&&c.unlock.stage?`${c.unlock.stage} 돌파 시 해금`:"잠겨 있는 문파입니다.");g=`
+    `}else{const h=t.unlockTexts?.[d.id]||(d.unlock.type==="clearStage"&&d.unlock.stage?`${d.unlock.stage} 돌파 시 해금`:"잠겨 있는 문파입니다.");g=`
       <div class="u1-manual-locked-pane">
-        <div class="u1-manual-locked-portrait">${de(c.id,c.color,c.secondaryColor,"avatar",c.name,!0)}</div>
-        <div class="u1-manual-locked-title">${L("lock",15)} <span>${n(c.sect)} · ${n(c.name)}</span></div>
+        <div class="u1-manual-locked-portrait">${xe(d.id,d.color,d.secondaryColor,"avatar",d.name,!0)}</div>
+        <div class="u1-manual-locked-title">${E("lock",15)} <span>${n(d.sect)} · ${n(d.name)}</span></div>
         <p class="u1-manual-locked-hint">${n(h)}</p>
       </div>
     `}return`
@@ -576,132 +593,132 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <div class="u1-manual-sect-rail" role="tablist" aria-label="문파 10종">${p}</div>
       <div class="u1-manual-sect-pane">${g}</div>
     </div>
-  `}function so(i,e,t,a,r){const o=new Set(i.discoveredSkills??[]),s=new Set(i.discoveredEvolutions??[]),d=Object.entries(e.skills).filter(([,g])=>{const h=g;return h.kind==="weapon"&&!h.owner&&!h.sect}),c=Object.entries(e.skills).filter(([,g])=>g.kind==="passive"),u=Object.entries(e.skills).filter(([,g])=>g.kind==="weapon"&&g.evolve?.needs&&g.evolve?.into).map(([g,h])=>{const f=h.evolve.needs,x=h.evolve.into,v=e.skills[f],k=e.skills[x],b=a||s.has(x)||o.has(x);return`
-        <div class="u1-manual-evo-row ${b?"seen":"unseen"}">
-          <span class="u1-manual-evo-cell">${ue(h.icon||g,22)}<span>${n(h.name)}</span></span>
+  `}function ho(i,e,t,a,r){const o=new Set(i.discoveredSkills??[]),s=new Set(i.discoveredEvolutions??[]),c=Object.entries(e.skills).filter(([,g])=>{const h=g;return h.kind==="weapon"&&!h.owner&&!h.sect}),d=Object.entries(e.skills).filter(([,g])=>g.kind==="passive"),u=Object.entries(e.skills).filter(([,g])=>g.kind==="weapon"&&g.evolve?.needs&&g.evolve?.into).map(([g,h])=>{const f=h.evolve.needs,b=h.evolve.into,v=e.skills[f],k=e.skills[b],x=a||s.has(b)||o.has(b);return`
+        <div class="u1-manual-evo-row ${x?"seen":"unseen"}">
+          <span class="u1-manual-evo-cell">${ye(h.icon||g,22)}<span>${n(h.name)}</span></span>
           <em class="u1-manual-evo-op">+</em>
-          <span class="u1-manual-evo-cell">${ue(v?.icon||f,22)}<span>${n(v?.name??f)}</span></span>
+          <span class="u1-manual-evo-cell">${ye(v?.icon||f,22)}<span>${n(v?.name??f)}</span></span>
           <em class="u1-manual-evo-op">→</em>
-          <strong class="u1-manual-evo-cell res">${b?`${ue(k?.icon||x,24)}<span>${n(k?.name??x)}</span>`:"<span>???</span>"}</strong>
+          <strong class="u1-manual-evo-cell res">${x?`${ye(k?.icon||b,24)}<span>${n(k?.name??b)}</span>`:"<span>???</span>"}</strong>
         </div>
       `}).join(""),p=(g,h)=>`
     <div class="u1-section-label">${n(h)} (${g.length})</div>
     <div class="u1-manual-shared-grid">
-      ${g.map(([f,x])=>{const v=a||o.has(f)||r.has(f),k=r.has(f);return`
+      ${g.map(([f,b])=>{const v=a||o.has(f)||r.has(f),k=r.has(f);return`
             <div class="u1-manual-shared-card ${v?"":"unseen"} ${k?"is-equipped":""}">
               <div class="u1-manual-shared-head">
-                <div class="u1-equip-icon">${v?ue(x.icon||f,26):L("lock",14)}</div>
+                <div class="u1-equip-icon">${v?ye(b.icon||f,26):E("lock",14)}</div>
                 <div style="min-width:0">
-                  <div class="u1-equip-name">${n(v?x.name:"???")}</div>
-                  <div class="u1-equip-meta">${n(v?t.skillFlavors?.[f]||x.desc||"":t.unlockTexts?.[f]||"전투에서 획득 시 공개")}</div>
+                  <div class="u1-equip-name">${n(v?b.name:"???")}</div>
+                  <div class="u1-equip-meta">${n(v?t.skillFlavors?.[f]||b.desc||"":t.unlockTexts?.[f]||"전투에서 획득 시 공개")}</div>
                 </div>
               </div>
             </div>
           `}).join("")}
     </div>
   `;return`
-    ${p(d,"공용 무공")}
-    ${p(c,"심법")}
+    ${p(c,"공용 무공")}
+    ${p(d,"심법")}
     <div class="u1-section-label">오의 조합표</div>
     <div class="u1-manual-evo-table">${u}</div>
-  `}function no(i,e,t,a){const r=new Set(i.discoveredEnemies??[]);return`<div class="u1-manual-enemies-list">${fs(e.stages).map(d=>{const u=ca(d.id,e.stages,e.enemies).map(p=>{const g=e.enemies[p.enemyId],h=a||r.has(p.enemyId),f=Math.floor(p.atSec/60),x=String(p.atSec%60).padStart(2,"0"),v=t.uniquePatterns?.[p.enemyId],k=[];if(v&&k.push(v),Array.isArray(g?.patterns))for(const b of g.patterns){const A=typeof b?.type=="string"?b.type:"",$=A?t.patterns?.[A]:void 0;$&&!k.some(T=>T.name===$.name)&&k.push($)}return k.length===0&&t.patterns?.lineCharge&&k.push(t.patterns.lineCharge),`
+  `}function fo(i,e,t,a){const r=new Set(i.discoveredEnemies??[]);return`<div class="u1-manual-enemies-list">${En(e.stages).map(c=>{const u=za(c.id,e.stages,e.enemies).map(p=>{const g=e.enemies[p.enemyId],h=a||r.has(p.enemyId),f=Math.floor(p.atSec/60),b=String(p.atSec%60).padStart(2,"0"),v=t.uniquePatterns?.[p.enemyId],k=[];if(v&&k.push(v),Array.isArray(g?.patterns))for(const x of g.patterns){const T=typeof x?.type=="string"?x.type:"",$=T?t.patterns?.[T]:void 0;$&&!k.some(A=>A.name===$.name)&&k.push($)}return k.length===0&&t.patterns?.lineCharge&&k.push(t.patterns.lineCharge),`
             <div class="u1-manual-boss-card ${p.kind==="boss"?"is-boss":""} ${h?"":"unseen"}">
               <div class="u1-manual-boss-head">
-                <em class="u1-sched-time u1-tabular-num">${f}:${x}</em>
+                <em class="u1-sched-time u1-tabular-num">${f}:${b}</em>
                 <span class="u1-manual-boss-role">${p.kind==="boss"?"마두":"소두목"}</span>
                 <strong class="u1-manual-boss-name">${n(h?p.name:"???")}</strong>
-                ${h&&g?`<span class="u1-manual-boss-hp u1-tabular-num">체력 ${F(g.hp)}</span>`:""}
+                ${h&&g?`<span class="u1-manual-boss-hp u1-tabular-num">체력 ${U(g.hp)}</span>`:""}
               </div>
               ${h?`<div class="u1-manual-pat-list">
-                      ${k.slice(0,3).map(b=>`
+                      ${k.slice(0,3).map(x=>`
                             <div class="u1-manual-pat-row">
-                              <strong>${n(b.name)}</strong>
-                              <span>${n(b.dodge)}</span>
+                              <strong>${n(x.name)}</strong>
+                              <span>${n(x.dodge)}</span>
                             </div>
                           `).join("")}
                     </div>`:'<div class="u1-manual-pat-locked">전투에서 조우하면 패턴과 회피법이 기록됩니다.</div>'}
             </div>
           `}).join("");return`
         <div class="u1-manual-ch-block">
-          <div class="u1-manual-ch-head">${d.order}장 · ${n(d.name)}</div>
+          <div class="u1-manual-ch-head">${c.order}장 · ${n(c.name)}</div>
           ${u}
         </div>
-      `}).join("")}</div>`}function Ca(i,e){return typeof i!="number"||!Number.isFinite(i)?e:i>1&&i<4?Math.round((i-1)*100):i>0&&i<=1?Math.round(i*100):i>=4?Math.round(i):e}function vs(i){const e=i??{},t=e.companion&&typeof e.companion=="object"?e.companion:null,a=(e.soloBonus&&typeof e.soloBonus=="object"?e.soloBonus:null)??(e.solo&&typeof e.solo=="object"?e.solo:null)??(t?.soloBonus&&typeof t.soloBonus=="object"?t.soloBonus:null),r=a?.silverPct??a?.goldBonus??a?.silverBonus??a?.greedBonus??a?.goldMult??a?.silverMult,o=a?.xpPct??a?.xpBonus??a?.growthBonus??a?.xpMult??a?.growthMult,s=a?.ultPct??a?.ultChargeBonus??a?.ultBonus??a?.ultChargeMult??a?.ultGaugeMult??a?.ultMult,d=typeof t?.intervalSec=="number"&&t.intervalSec>0?t.intervalSec:180,c=typeof t?.skillScale=="number"&&t.skillScale>0?t.skillScale:.6;return{silverPct:Ca(r,25),xpPct:Ca(o,10),ultPct:Ca(s,15),intervalMin:Math.max(1,Math.round(d/60)),skillScalePct:Math.round(c*100)}}const oo={huashan:"처치 시 60% 위력 매화 꽃잎 폭발 연쇄",shaolin:"주기적으로 피격 1회 방어와 60% 충격파",gaibang:"은자와 회복 만두 획득량 +12%",wudang:"주기적 60% 태극 감속과 투사체 반사 장판",emei:"65처치마다 60% 체력 회복과 보호막",zhongnan:"진영·합격 중 60% 피해와 방어 강화",qingcheng:"주기적으로 적을 모으는 60% 회오리 장판",diancang:"연속 적중 시 60% 약점 피해 누적",kongtong:"잃은 체력 비례 60% 공격력·공격 속도 상승",kunlun:"경공 경로에 60% 빙결·뇌전 장판 생성"};function ys(i,e){const t=i.id??"",a=i.sectSkill,r=e.skills[a],o=r?.name||Ze[a]||a,s=typeof i.companionDesc=="string"&&i.companionDesc.trim()||oo[t]||r?.desc||"문파 절기를 60% 위력으로 함께 시전한다";return{skillName:o,desc:s}}function ro(i,e,t,a,r,o,s){const d=gt(t.characters),c=d.find(D=>D.id===a)??d[0],u=Nt(),p=vs(t.meta),g=d.filter(D=>D.id!==c.id),h=g.filter(D=>u||qe(e,D.id,D)),f=Math.max(0,g.length-h.length),x=r&&h.some(D=>D.id===r)?h.find(D=>D.id===r)??null:null,v=x?x.color:"#f5b95b",k=ut(v,.36),b=yt(v),A=de(c.id,c.color,c.secondaryColor,"avatar",c.name),$=x?de(x.id,x.color,x.secondaryColor,"avatar",x.name):`<div class="u1-comp-solo-emblem" aria-hidden="true">${L("ultimate",26)}</div>`,T=D=>{const G=to(D,t);return`
-      <div class="u1-comp-preview-row" aria-label="${n(D.sect)} 무공 미리보기">
-        ${G.map(w=>{const M=t.skills[w],j=M?.name||Ze[w]||w;return`
-              <div class="u1-comp-prev-chip" title="${n(j)}">
-                <div class="u1-comp-prev-ico">${xt(M?.icon||w,D.sect,D.color,30)}</div>
-                <span class="u1-comp-prev-name">${n(j)}</span>
+      `}).join("")}</div>`}function Ka(i,e){return typeof i!="number"||!Number.isFinite(i)?e:i>1&&i<4?Math.round((i-1)*100):i>0&&i<=1?Math.round(i*100):i>=4?Math.round(i):e}function Rn(i){const e=i??{},t=e.companion&&typeof e.companion=="object"?e.companion:null,a=(e.soloBonus&&typeof e.soloBonus=="object"?e.soloBonus:null)??(e.solo&&typeof e.solo=="object"?e.solo:null)??(t?.soloBonus&&typeof t.soloBonus=="object"?t.soloBonus:null),r=a?.silverPct??a?.goldBonus??a?.silverBonus??a?.greedBonus??a?.goldMult??a?.silverMult,o=a?.xpPct??a?.xpBonus??a?.growthBonus??a?.xpMult??a?.growthMult,s=a?.ultPct??a?.ultChargeBonus??a?.ultBonus??a?.ultChargeMult??a?.ultGaugeMult??a?.ultMult,c=typeof t?.intervalSec=="number"&&t.intervalSec>0?t.intervalSec:180,d=typeof t?.skillScale=="number"&&t.skillScale>0?t.skillScale:.6;return{silverPct:Ka(r,25),xpPct:Ka(o,10),ultPct:Ka(s,15),intervalMin:Math.max(1,Math.round(c/60)),skillScalePct:Math.round(d*100)}}const mo={huashan:"처치 시 60% 위력 매화 꽃잎 폭발 연쇄",shaolin:"주기적으로 피격 1회 방어와 60% 충격파",gaibang:"은자와 회복 만두 획득량 +12%",wudang:"주기적 60% 태극 감속과 투사체 반사 장판",emei:"65처치마다 60% 체력 회복과 보호막",zhongnan:"진영·합격 중 60% 피해와 방어 강화",qingcheng:"주기적으로 적을 모으는 60% 회오리 장판",diancang:"연속 적중 시 60% 약점 피해 누적",kongtong:"잃은 체력 비례 60% 공격력·공격 속도 상승",kunlun:"경공 경로에 60% 빙결·뇌전 장판 생성"};function In(i,e){const t=i.id??"",a=i.sectSkill,r=e.skills[a],o=r?.name||ct[a]||a,s=typeof i.companionDesc=="string"&&i.companionDesc.trim()||mo[t]||r?.desc||"문파 절기를 60% 위력으로 함께 시전한다";return{skillName:o,desc:s}}function bo(i,e,t,a,r,o,s){const c=Et(t.characters),d=c.find(N=>N.id===a)??c[0],u=ra(),p=Rn(t.meta),g=c.filter(N=>N.id!==d.id),h=g.filter(N=>u||Ke(e,N.id,N)),f=Math.max(0,g.length-h.length),b=r&&h.some(N=>N.id===r)?h.find(N=>N.id===r)??null:null,v=b?b.color:"#f5b95b",k=Mt(v,.36),x=Ht(v),T=xe(d.id,d.color,d.secondaryColor,"avatar",d.name),$=b?xe(b.id,b.color,b.secondaryColor,"avatar",b.name):`<div class="u1-comp-solo-emblem" aria-hidden="true">${E("ultimate",26)}</div>`,A=N=>{const j=uo(N,t);return`
+      <div class="u1-comp-preview-row" aria-label="${n(N.sect)} 무공 미리보기">
+        ${j.map(w=>{const C=t.skills[w],_=C?.name||ct[w]||w;return`
+              <div class="u1-comp-prev-chip" title="${n(_)}">
+                <div class="u1-comp-prev-ico">${qt(C?.icon||w,N.sect,N.color,30)}</div>
+                <span class="u1-comp-prev-name">${n(_)}</span>
               </div>
             `}).join("")}
       </div>
     `};let q=o("ui.companion.noneName"),S="본문의 무공만 나온다 — 전부 위력 150%",y=`
     <div class="u1-comp-rule-pill solo">본문의 무공만 나온다 — 전부 위력 150%</div>
-    ${T(c)}
-  `;const C="ui.companion.soloDesc",z=o(C);let N=z&&z!==C?z:"홀로 산문을 지키면 본문 무공만 이어져 모든 무공이 위력 150%로 발휘된다.";if(x){const D=t.skills[x.ultimate]?.name||Ze[x.ultimate]||"합격기";q=`${x.sect} ${x.name}`,S=`${x.title??""} · 절초 ${D}`,y=`
+    ${A(d)}
+  `;const P="ui.companion.soloDesc",O=o(P);let F=O&&O!==P?O:"홀로 산문을 지키면 본문 무공만 이어져 모든 무공이 위력 150%로 발휘된다.";if(b){const N=t.skills[b.ultimate]?.name||ct[b.ultimate]||"합격기";q=`${b.sect} ${b.name}`,S=`${b.title??""} · 절초 ${N}`,y=`
       <div class="u1-comp-rule-pill ally">이 문파의 무공이 섞여 나온다(위력 100%) · ${p.intervalMin}분마다 합격기</div>
-      ${T(x)}
-    `;const G="ui.companion.modeDesc",w=o(G);N=w&&w!==G?w:`${x.sect}의 무공이 섞여 나오며(위력 100%) ${p.intervalMin}분마다 합격기가 펼쳐진다.`}const O=x===null,I=[`
+      ${A(b)}
+    `;const j="ui.companion.modeDesc",w=o(j);F=w&&w!==j?w:`${b.sect}의 무공이 섞여 나오며(위력 100%) ${p.intervalMin}분마다 합격기가 펼쳐진다.`}const L=b===null,I=[`
       <button
         type="button"
-        class="u1-comp-tile u1-comp-tile-solo ${O?"active":""}"
+        class="u1-comp-tile u1-comp-tile-solo ${L?"active":""}"
         style="--tile-color:#f5b95b"
         data-companion-id=""
-        aria-pressed="${O}"
+        aria-pressed="${L}"
       >
-        <div class="u1-comp-tile-avatar solo">${L("ultimate",20)}</div>
+        <div class="u1-comp-tile-avatar solo">${E("ultimate",20)}</div>
         <div class="u1-comp-tile-sect">${n(o("ui.companion.noneName"))}</div>
         <div class="u1-comp-tile-solo-stats">본문 무공만 등장</div>
         <div class="u1-comp-tile-joint solo">전부 위력 150%</div>
       </button>
-    `,...h.map(D=>{const G=x?.id===D.id,w=ys(D,t);return`
+    `,...h.map(N=>{const j=b?.id===N.id,w=In(N,t);return`
         <button
           type="button"
-          class="u1-comp-tile ${G?"active":""}"
-          style="--tile-color:${n(D.color)}"
-          data-companion-id="${n(D.id)}"
-          aria-pressed="${G}"
+          class="u1-comp-tile ${j?"active":""}"
+          style="--tile-color:${n(N.color)}"
+          data-companion-id="${n(N.id)}"
+          aria-pressed="${j}"
         >
           <div class="u1-comp-tile-avatar">
-            ${de(D.id,D.color,D.secondaryColor,"avatar",D.name)}
+            ${xe(N.id,N.color,N.secondaryColor,"avatar",N.name)}
           </div>
-          <div class="u1-comp-tile-sect">${n(D.sect)} ${n(D.name)}</div>
+          <div class="u1-comp-tile-sect">${n(N.sect)} ${n(N.name)}</div>
           <div class="u1-comp-tile-skill">무공 혼합 · ${n(w.skillName)}</div>
           <div class="u1-comp-tile-joint">100% · ${p.intervalMin}분 합격기</div>
         </button>
-      `})].join(""),P=f>0?`<div class="u1-comp-lock-hint">${L("lock",12)} <span>미해금 ${f}문파 · ${n(o("ui.companion.unlockHint"))}</span></div>`:"";i.innerHTML=`
+      `})].join(""),D=f>0?`<div class="u1-comp-lock-hint">${E("lock",12)} <span>미해금 ${f}문파 · ${n(o("ui.companion.unlockHint"))}</span></div>`:"";i.innerHTML=`
     <div
       class="u1-screen u1-modern-bg u1-companion-screen"
-      style="--sect-color:${n(v)};--sect-glow:${k};--sect-contrast:${b}"
+      style="--sect-color:${n(v)};--sect-glow:${k};--sect-contrast:${x}"
     >
       <header class="u1-topbar">
         <button type="button" class="u1-icon-circle-btn" data-action="back" aria-label="${n(o("ui.common.back"))}">
-          ${L("back",20)}
+          ${E("back",20)}
         </button>
         <div class="u1-topbar-center">
           <div class="u1-topbar-title">${n(o("ui.companion.heading"))}</div>
           <div class="u1-topbar-sub">${n(o("ui.companion.sub"))}</div>
         </div>
-        <span class="u1-silver-chip" style="color:${n(c.color)}">${n(c.name)}</span>
+        <span class="u1-silver-chip" style="color:${n(d.color)}">${n(d.name)}</span>
       </header>
 
       <div class="u1-comp-body">
-        <section class="u1-comp-pair-card ${x?"has-ally":"solo"}">
+        <section class="u1-comp-pair-card ${b?"has-ally":"solo"}">
           <div class="u1-comp-pair-visual">
             <div class="u1-comp-pair-slot">
-              <div class="u1-comp-big-avatar" style="--ring-color:${n(c.color)}">${A}</div>
-              <span class="u1-comp-slot-label">${n(c.sect)} ${n(c.name)}</span>
+              <div class="u1-comp-big-avatar" style="--ring-color:${n(d.color)}">${T}</div>
+              <span class="u1-comp-slot-label">${n(d.sect)} ${n(d.name)}</span>
             </div>
 
             <div class="u1-comp-pair-link" aria-hidden="true">
               <span class="u1-comp-link-line"></span>
-              <span class="u1-comp-link-mark">${x?"동행":"독행"}</span>
+              <span class="u1-comp-link-mark">${b?"동행":"독행"}</span>
               <span class="u1-comp-link-line"></span>
             </div>
 
             <div class="u1-comp-pair-slot">
-              <div class="u1-comp-big-avatar ${x?"":"solo-crest"}" style="--ring-color:${n(v)}">${$}</div>
-              <span class="u1-comp-slot-label">${n(x?`${x.sect} ${x.name}`:o("ui.companion.noneName"))}</span>
+              <div class="u1-comp-big-avatar ${b?"":"solo-crest"}" style="--ring-color:${n(v)}">${$}</div>
+              <span class="u1-comp-slot-label">${n(b?`${b.sect} ${b.name}`:o("ui.companion.noneName"))}</span>
             </div>
           </div>
 
@@ -711,7 +728,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
               <div class="u1-comp-detail-sub">${n(S)}</div>
             </div>
             ${y}
-            <p class="u1-comp-detail-desc">${n(N)}</p>
+            <p class="u1-comp-detail-desc">${n(F)}</p>
           </div>
         </section>
 
@@ -723,7 +740,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           ${I}
         </div>
 
-        ${P}
+        ${D}
       </div>
 
       <footer class="u1-char-cta-bar u1-comp-cta-bar">
@@ -732,12 +749,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <span class="u1-char-stage-sub">${n(o(`ui.stageSelect.diff.${e.selectedDifficultyId}`))} · 변경</span>
         </button>
         <button type="button" class="u1-btn u1-btn-cta u1-grow" data-action="start">
-          ${L("play",18)}
+          ${E("play",18)}
           <span>${n(o("ui.companion.startRun"))}</span>
         </button>
       </footer>
     </div>
-  `,ze(i),Xe(i),i.querySelector('[data-action="back"]')?.addEventListener("click",s.onBack),i.querySelector('[data-action="stage-pick"]')?.addEventListener("click",s.onPickStage),i.querySelector('[data-action="start"]')?.addEventListener("click",()=>{s.onStartRun(x?.id??null)}),i.querySelectorAll("[data-companion-id]").forEach(D=>{D.addEventListener("click",()=>{const G=D.dataset.companionId??"";s.onSelectCompanion(G.length>0?G:null)})})}function lo(i,e){const t=i.closest("#app");if(!t)return{destroy(){}};t.querySelector(".u1-desktop-frame")?.remove();const a=document.createElement("div");a.className="u1-desktop-frame",a.setAttribute("aria-hidden","true"),a.innerHTML=`
+  `,He(i),dt(i),i.querySelector('[data-action="back"]')?.addEventListener("click",s.onBack),i.querySelector('[data-action="stage-pick"]')?.addEventListener("click",s.onPickStage),i.querySelector('[data-action="start"]')?.addEventListener("click",()=>{s.onStartRun(b?.id??null)}),i.querySelectorAll("[data-companion-id]").forEach(N=>{N.addEventListener("click",()=>{const j=N.dataset.companionId??"";s.onSelectCompanion(j.length>0?j:null)})})}function xo(i,e){const t=i.closest("#app");if(!t)return{destroy(){}};t.querySelector(".u1-desktop-frame")?.remove();const a=document.createElement("div");a.className="u1-desktop-frame",a.setAttribute("aria-hidden","true"),a.innerHTML=`
     <div class="u1-desktop-blur-bg" data-ref="blurBg"></div>
     <div class="u1-desktop-vignette"></div>
 
@@ -775,7 +792,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <div class="u1-desktop-tip-v">${n(e("ui.desktop.tipBody"))}</div>
       </div>
     </aside>
-  `,t.insertBefore(a,t.firstChild);const r=a.querySelector('[data-ref="blurBg"]'),o=pt(()=>{if(!r||!r.isConnected)return;const s=Be("title")??Be("ch01_1");s&&(r.style.backgroundImage=`url("${s}")`,r.classList.add("has-art"))});return{destroy(){o(),a.remove()}}}const co={"ui.game.titleMain":"구파일방","ui.game.titleSub":"혈월의 밤","ui.game.tagline":"어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.","ui.game.sealText":"혈월","ui.common.back":"뒤로","ui.common.close":"닫기","ui.common.confirm":"확인","ui.common.cancel":"취소","ui.common.max":"최고","ui.common.locked":"잠김","ui.common.silverUnit":"냥","ui.common.countUnit":"회","ui.common.secUnit":"초","ui.common.minUnit":"분","ui.common.levelPrefix":"레벨","ui.common.starSuffix":"성","ui.common.cleared":"수호 완료","ui.common.bestRecord":"최고 기록","ui.title.start":"시작","ui.title.training":"수련장","ui.title.settings":"설정","ui.title.records":"기록","ui.title.tabPlay":"출전","ui.title.unlockedSects":"해금 문파","ui.title.silverOwned":"보유 은자","ui.title.bestTime":"최고 생존","ui.title.canUpgrade":"강화 가능","ui.records.title":"강호 기록","ui.records.tabHistory":"전적","ui.records.tabCodex":"도감","ui.records.tabAchieve":"업적","ui.records.tabDaily":"일일","ui.records.totalRuns":"총 출전","ui.records.totalClears":"수호 성공","ui.records.totalKills":"누적 처치","ui.records.bestSurvival":"최고 생존","ui.records.recentRuns":"최근 전적","ui.records.empty":"아직 기록된 밤이 없다. 첫 산문을 지켜 보시오.","ui.records.emptyTitle":"아직 지켜 낸 밤이 없다","ui.records.emptySub":"첫 산문을 지켜 내면 전적과 최고 기록이 여기에 쌓인다.","ui.records.emptyCta":"첫 출전 하러 가기","ui.records.victory":"수호 성공","ui.records.defeat":"패배","ui.codex.weapons":"무공","ui.codex.passives":"심법","ui.codex.evolutions":"오의","ui.codex.enemies":"적·마두","ui.codex.foundLabel":"발견 {found} / {total}","ui.codex.unknownEnemy":"전투에서 만나면 기록된다","ui.codex.unknownSkill":"레벨업에서 익히면 기록된다","ui.codex.unknownEvo":"6성 무공과 짝 심법 각성 시 기록된다","ui.achieve.progress":"{done} / {total} 달성","ui.achieve.done":"달성","ui.achieve.claimed":"수령 완료","ui.achieve.claimBtn":"보상 받기","ui.daily.heading":"오늘의 일일 도전","ui.daily.seedLabel":"오늘 판 번호","ui.daily.ruleLabel":"오늘의 규칙","ui.daily.startBtn":"오늘의 도전 출전","ui.daily.clearedTag":"오늘 완료","ui.daily.bestToday":"오늘 최고 기록","ui.daily.notTried":"아직 도전 전","ui.daily.titleChip":"일일 도전","ui.pause.evoGuideTitle":"오의 가능 조합","ui.pause.evoReady":"짝 보유","ui.pause.evoAwakened":"각성 완료","ui.pause.evoMissing":"필요: {partner}","ui.result.oneMore":"한 판 더","ui.result.newRecordTime":"지난 밤보다 더 오래 버텼다","ui.result.newRecordKills":"강호에 새길 만한 밤이었다","ui.result.summaryTitle":"이번 판 요약","ui.result.bestSkill":"가장 센 무공","ui.result.maxCombo":"최대 연속 처치","ui.result.damageTaken":"받은 피해","ui.result.unlockProgressTitle":"해금·경지 진행","ui.result.masteryNext":"{cur} → {next}","ui.result.masteryMax":"{cur} (최고 경지)","ui.result.nextSectUnlock":"다음 문파 · {sect}","ui.hud.comboUnit":"연참","ui.hud.bossPhase1Tag":"1단계","ui.hud.bossPhase2Tag":"2단계 · 분노 각성","ui.hud.dailyRuleBadge":"오늘 규칙 · {title}","ui.hud.dashLocked":"금지","ui.hud.ultimateCooldown":"대기","ui.bossIntro.defaultQuote":"붉은 달 아래, 오늘 밤 이 산문은 무너진다.","ui.result.nextStepsTitle":"다음 밤의 이정표","ui.result.nextUnlockedLabel":"새로 열림","ui.result.nextTrainReady":"수련 가능","ui.result.nextTrainWait":"다음 수련","ui.result.nextGoalLabel":"다음 서원","ui.result.goTrainingShort":"수련장 ›","ui.tip.dash.short":"경공(Space)으로 짧은 무적 회피!","ui.tip.ultimate.short":"절초(E) 준비 완료! 눌러 필살기 발동","ui.tip.levelUp.short":"카드 1장을 골라 익히시오 · 6성 무공+짝 심법으로 오의 각성","ui.tip.chest.short":"비급 상자 획득! 조건이 맞으면 오의로 각성한다","ui.levelup.evoPartnerBadge":"오의 짝","ui.levelup.evoPartnerLine":"짝 · {weapon}","ui.levelup.evoPartnerLineSimple":"짝 · {weapon}","ui.levelup.passiveSlotWarn":"심법 {used}/6칸 · 오의 짝 미보유: {missing}","ui.levelup.lastPassiveSlot":"마지막 심법 칸!","ui.settings.pwaSection":"화면·앱","ui.settings.fullscreen":"전체 화면","ui.settings.exitFullscreen":"전체 화면 끝","ui.settings.installApp":"홈 화면에 설치","ui.settings.exportSave":"저장 내보내기","ui.settings.importSave":"저장 가져오기","ui.settings.exportDone":"저장 파일을 내려받고 복사했다","ui.settings.importHint":"내보낸 저장 파일을 고르거나 아래에 붙여 넣으시오","ui.settings.importFile":"저장 파일 고르기","ui.settings.importApply":"가져오기 적용","ui.settings.importSuccess":"저장 기록을 불러왔다","ui.settings.importError":"올바른 저장 파일이 아니다","ui.training.shortBy":"{diff}냥 부족","ui.settings.accessSection":"접근성","ui.settings.textScale":"글자 크기","ui.settings.textScale.normal":"보통","ui.settings.textScale.large":"크게","ui.settings.textScale.xlarge":"매우 크게","ui.settings.colorblindRim":"적 테두리 색 (색약 보조)","ui.settings.rim.red":"붉은색","ui.settings.rim.orange":"주황","ui.settings.rim.cyan":"청록","ui.settings.rim.yellow":"노랑","ui.tip.skip":"확인","ui.tip.never":"다시 보지 않기","ui.tip.dash.title":"경공 (Space)","ui.tip.dash.body":"짧게 질주하며 0.25초 무적이 된다. 적에게 둘러싸였을 때 눌러 빠져나가시오.","ui.tip.ultimate.title":"절초 준비 완료 (E)","ui.tip.ultimate.body":"내공이 가득 찼다. 절초 단추를 눌러 문파 비기를 펼치시오.","ui.tip.levelUp.title":"무공 선택","ui.tip.levelUp.body":"카드 하나를 눌러 익히시오(숫자 1~3). 6성 무공과 짝 심법이 모이면 오의로 각성하며, 기본 새로고침 1회가 주어진다.","ui.tip.chest.title":"비급 상자","ui.tip.chest.body":"정예를 쓰러뜨려 얻은 상자다. 오의 조건이 맞으면 여기서 오의로 각성한다.","ui.story.skip":"건너뛰기","ui.story.next":"다음","ui.story.tapToNext":"화면을 눌러 넘기기 ›","ui.story.begin":"산문으로 출전","ui.story.replay":"이야기","story.ch01.cut1":"어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.","story.ch01.cut2":"장로들이 봉인을 붙든 사이, 검은 칼날이 매화림을 덮쳤다.","story.ch01.cut3":"매화검을 쥔 서하만 남았다. 새벽이 올 때까지 버텨야 한다.","story.ch01.outro":"흑풍이 잦아든 매화림 위로 차가운 새벽빛이 조용히 스며들었다.","ui.charSelect.heading":"문파 고르기","ui.charSelect.subheading":"오늘 밤 산문을 지킬 제자를 고르시오","ui.charSelect.difficulty":"난이도","ui.charSelect.weapon":"무기","ui.charSelect.mastery":"경지","ui.charSelect.startSkill":"시작 무공","ui.charSelect.sectSkill":"문파 절기","ui.charSelect.ultimate":"절초","ui.charSelect.statAttack":"공격력","ui.charSelect.statSurvive":"생존력","ui.charSelect.statMobility":"기동력","ui.charSelect.nextStage":"장 고르기","ui.charSelect.quickPlay":"바로 출전","ui.charSelect.changeStage":"장·난이도","ui.charSelect.lockedBtn":"아직 해금되지 않음","ui.charSelect.unlockDefault":"기본 해금","ui.charSelect.unlockStage":"{stage} 수호 완료 시 해금","ui.charSelect.portraitPlaceholder":"초상 준비 중","ui.stageSelect.heading":"장 고르기","ui.stageSelect.subheading":"등불이 꺼져 가는 열 산문을 향해","ui.stageSelect.mapProgress":"산문 수호 {cleared} / {total}장","ui.mastery.title":"문파 경지","ui.mastery.sub":"삼류에서 현경까지 문파 비전을 깨우시오","ui.mastery.traitsTitle":"경지별 문파 특성","ui.mastery.traitOpen":"열림","ui.mastery.traitLocked":"잠김","ui.result.traitUnlockBanner":"경지 특성 열림 · {name} ({desc})","ui.desktop.menuKeysTitle":"메뉴 조작","ui.desktop.keyNav":"이동 · 선택","ui.desktop.keyConfirm":"확인 · 출전","ui.desktop.keyBack":"뒤로 · 닫기","ui.desktop.keyLevelUp":"레벨업 선택","ui.desktop.keyReroll":"재추첨","ui.desktop.combatKeysTitle":"전투 조작","ui.desktop.keyMove":"이동 (방향키 가능)","ui.desktop.keyDash":"경공 (짧은 무적)","ui.desktop.keyUltimate":"문파 절초","ui.desktop.keyPause":"일시정지","ui.desktop.tipTitle":"오의 각성 비결","ui.desktop.tipBody":"무공 6성과 짝 심법을 모은 뒤 비급 상자를 열면 오의로 각성한다.","ui.stageSelect.difficultyLabel":"난이도","ui.stageSelect.diff.normal":"보통","ui.stageSelect.diff.master":"고수","ui.stageSelect.diff.lethal":"생사","ui.stageSelect.diffDesc.normal":"표준 혈천교 무리 · 은자 기본","ui.stageSelect.diffDesc.master":"강한 적 · 빠른 몰림 · 은자 +50%","ui.stageSelect.diffDesc.lethal":"마두 2국면 각성 · 은자 +120%","ui.stageSelect.bossLabel":"마두","ui.stageSelect.guardianLabel":"산문 제자","ui.stageSelect.durationLabel":"하룻밤","ui.stageSelect.startRun":"밤을 지키러 가기","ui.stageSelect.stageLockedHint":"이전 장을 먼저 지켜 내야 열린다","ui.stageSelect.preparingHint":"준비 중","ui.hud.pause":"일시정지","ui.hud.kills":"처치","ui.hud.silver":"은자","ui.hud.dash":"경공","ui.hud.ultimate":"절초","ui.hud.ultimateReady":"발동","ui.hud.watch.haesi":"해시","ui.hud.watch.jasi":"자시","ui.hud.watch.chuksi":"축시","ui.hud.watch.insi":"인시","ui.hud.watch.myosi":"묘시","ui.hud.bossPhase2":"분노 각성","ui.hud.bossTag":"마두 출현","ui.hud.eventTag":"수호 사건","ui.hud.event.beacon":"봉화대 지키기","ui.hud.event.ally":"사형제 구하기","ui.hud.event.plaque":"현판 되찾기","ui.hud.event.ward":"결계석 세우기","ui.hud.eventSuccess":"수호 완료","ui.hud.eventFailed":"수호 실패","ui.hud.weaponsLabel":"무공","ui.hud.passivesLabel":"심법","ui.hud.evolutionAwaken":"오의 각성","ui.levelup.title":"무공 수련","ui.levelup.subtitle":"레벨 {level} 도달","ui.levelup.queueMore":"연속 +{count}","ui.levelup.badgeNew":"새 무공","ui.levelup.badgeNewPassive":"새 심법","ui.levelup.badgeUpgrade":"강화","ui.levelup.badgeEvolve":"오의 가능","ui.levelup.badgeAwaken":"오의 각성","ui.levelup.badgeSect":"문파 절기","ui.levelup.evolvePair":"짝 · {partner}","ui.levelup.reroll":"새로고침","ui.levelup.banish":"제외","ui.levelup.banishActiveHint":"제외할 카드를 누르시오","ui.levelup.banishCardBtn":"제외","ui.levelup.selectHint":"카드를 눌러 바로 선택","ui.pause.title":"잠시 숨을 고르다","ui.pause.resume":"이어하기","ui.pause.settings":"설정","ui.pause.abandon":"포기하기","ui.pause.abandonConfirm":"정말 포기할까요?","ui.pause.equippedWeapons":"지닌 무공","ui.pause.equippedPassives":"지닌 심법","ui.pause.emptySlot":"비어 있음","ui.pause.statMight":"내공","ui.pause.statCooldown":"재사용 대기","ui.pause.statArea":"범위","ui.pause.statMove":"이동","ui.pause.statCrit":"치명","ui.pause.statArmor":"방어","ui.result.victoryTitle":"동이 텄다","ui.result.victorySub":"긴 밤을 버텨 낸 검 끝 위로 첫 새벽빛이 내려앉았다.","ui.result.defeatTitle":"밤에 스러지다","ui.result.defeatSub":"거둔 은자는 수련장에 남아 다음 밤의 밑거름이 된다.","ui.result.survivalTime":"생존 시간","ui.result.kills":"처치 수","ui.result.silver":"획득 은자","ui.result.levelReached":"도달 레벨","ui.result.damageTableTitle":"무공별 피해","ui.result.damageColSkill":"무공","ui.result.damageColTotal":"총 피해","ui.result.damageColShare":"비중","ui.result.retry":"다시 도전","ui.result.goTraining":"수련장","ui.result.goTitle":"타이틀","ui.result.newUnlockBanner":"새 문파 해금: {names}","ui.result.rankUpBanner":"경지 돌파 · {rank}","ui.result.costumeUnlockBanner":"문파 복장 2번 해금","ui.training.heading":"수련장","ui.training.subheading":"어젯밤의 은자로 내일의 호흡을 다듬으시오","ui.training.refund":"초기화","ui.training.refundConfirm":"전액 돌려받을까요?","ui.training.refundDone":"수련 은자를 전액 돌려받았다","ui.training.invested":"투자 은자","ui.training.buy":"수련","ui.training.needSilver":"은자가 부족하다","ui.training.purchased":"{name} 수련 완료","ui.training.levelProgress":"{cur} / {max}단계","ui.settings.title":"환경 설정","ui.settings.soundSection":"소리","ui.settings.mute":"전체 음소거","ui.settings.sfx":"효과음","ui.settings.bgm":"배경음","ui.settings.music":"음악","ui.settings.visualSection":"화면과 손맛","ui.settings.quality":"화질","ui.settings.quality.auto":"자동","ui.settings.quality.low":"낮음","ui.settings.quality.medium":"보통","ui.settings.quality.high":"높음","ui.settings.shake":"화면 흔들림","ui.settings.shake.full":"강함","ui.settings.shake.reduced":"줄임","ui.settings.shake.off":"끔","ui.settings.reduceFlash":"번쩍임 줄이기","ui.settings.vibration":"진동","ui.settings.controlSection":"조작","ui.settings.leftHandMode":"왼손 모드","ui.settings.leftHandDesc":"경공·절초 단추를 왼쪽 아래로 옮긴다","ui.settings.dataSection":"저장 기록","ui.settings.resetSave":"저장 초기화","ui.settings.resetConfirm":"정말 모든 기록을 지울까요?","ui.settings.resetDone":"저장 기록을 초기화했다","ui.settings.recoveredToast":"손상된 저장을 감지해 새 기록으로 안전 복구했다","ui.settings.helpSection":"도움말과 정보","ui.settings.openHelp":"도움말","ui.settings.openCredits":"제작 표시","ui.pwa.installHintPrompt":"홈 화면에 추가하면 전체 화면으로 바로 즐길 수 있다","ui.pwa.installHintManual":"브라우저 메뉴에서 '홈 화면에 추가'하면 앱처럼 바로 열린다","ui.pwa.installNow":"설치","ui.pwa.installedToast":"홈 화면에 추가했다","ui.controls.heading":"조작 표","ui.controls.move":"이동","ui.controls.dash":"경공 회피","ui.controls.dashSub":"화면을 눌러 방향을 잡고 떼면 경공 — 급하면 빠르게 쓸어넘기기","ui.controls.ultimate":"절초","ui.controls.cards":"카드 선택","ui.controls.pause":"일시정지","ui.controls.qiChargeLabel":"기 게이지 (기 모으기)","ui.controls.qiChargeDesc":"잠시 멈추거나 적을 베면 기 게이지가 차올라 다음 공격이 강해진다","ui.controls.postDashLabel":"경공 뒤 일격","ui.controls.postDashDesc":"경공 회피 직후 첫 타격이 강해진다","ui.controls.openingBar":"이동 WASD·끌기 · 눌러서 경공 조준(급하면 쓸기/Space) · 절초 E · 일시정지 Esc/P","ui.swipeGuide.title":"화면을 눌러 방향을 잡고 떼면 경공","ui.swipeGuide.subKbd":"급하면 빠르게 쓸어넘기기 · Space","ui.swipeGuide.subTouch":"급하면 빠르게 쓸어넘기기","ui.settings.swipeDash":"쓸어넘겨 경공","ui.settings.swipeDashDesc":"화면이나 마우스를 빠르게 쓸어 경공 회피한다","ui.settings.swipeSens":"쓸어넘기기 민감도","ui.settings.swipeSens.low":"낮음","ui.settings.swipeSens.normal":"보통","ui.settings.swipeSens.high":"높음","ui.auth.heading":"강호에 이름을 남기시오","ui.auth.sub":"손님으로도 바로 밤을 지킬 수 있다","ui.auth.googleBtn":"구글로 이어하기","ui.auth.guestBtn":"손님으로 출전","ui.auth.googleSoon":"준비 중입니다","ui.auth.serverLabel":"TEST 서버","ui.auth.testNotice":"시험 운영 중 — 기록이 초기화될 수 있습니다","ui.settings.accountSection":"계정","ui.settings.accountGuest":"게스트","ui.settings.accountLinkSoon":"연결 준비 중 · 기기 저장 사용 중","ui.settings.accountLinkBtn":"Google 연결","ui.tip.dash.kbd":"마우스 쓸기·Space로 빠르게 회피(경공)","ui.tip.dash.touch":"화면을 빠르게 쓸어 회피(경공)","ui.tip.ultimate.kbd":"E 를 눌러 절초","ui.tip.ultimate.touch":"눌러서 절초 발동","ui.charSelect.nextCompanion":"동행 고르기","ui.companion.heading":"동행 고르기","ui.companion.sub":"독행 보상 강화 또는 동행 절기·합격기 선택","ui.companion.noneName":"독행","ui.companion.noneSub":"홀로 가는 길 — 아무 혜택도 없으나, 본문의 무공만이 끝없이 깊어진다.","ui.companion.noneDesc":"혼자 산문을 지키는 대신 은자·경험·절초 충전이 크게 늘어난다.","ui.companion.soloTileTag":"독행 혜택","ui.companion.sharedSkillLabel":"얻는 절기","ui.companion.jointStrikeBadge":"3분마다 합격기","ui.companion.listLabel":"독행 또는 해금된 동행 문파","ui.companion.unlockHint":"다른 장을 지켜 해금한 문파도 동행으로 부를 수 있다","ui.companion.startRun":"출진","ui.companion.alertTag":"동행 합격","ui.companion.alertJoined":"{name} 합류!","ui.result.modeSolo":"독행","ui.result.modeCompanion":"동행","ui.loading.preparing":"산문의 등불을 밝히는 중","ui.loading.ready":"출전 준비가 끝났다","ui.stageSelect.finaleBadge":"최종 결전 · 20분 특별전","ui.ending.epilogueTag":"제11장 결말 · 새벽의 종소리","ui.ending.toCredits":"제작 표시 보기","ui.ending.dawnSeal":"혈월의 밤 완결","ui.ending.viewResult":"전투 결과 보기","ui.credits.openSourceTitle":"오픈소스 도구 및 그래픽 파이프라인","ui.credits.fontsTitle":"글꼴 라이선스","ui.credits.engineTitle":"엔진 및 웹 기술","ui.credits.thanksLine":"구파일방의 밤을 끝까지 지켜 주셔서 감사합니다","ui.help.title":"무림 지침서","ui.help.sub":"조작 · 오의 조합표 · 수호 사건 · 제작 표시","ui.help.tabControls":"조작","ui.help.tabEvolutions":"오의 조합","ui.help.tabEvents":"수호 사건","ui.help.tabCredits":"제작 표시","ui.guide.move.pc":"WASD 또는 방향키로 움직이시오. 무공은 알아서 나간다.","ui.guide.move.mobile":"화면을 누르고 끌어 움직이시오. 무공은 알아서 나간다.","ui.guide.autoAttack":"가장 가까운 적을 향해 무공이 자동으로 펼쳐진다. 적을 피하며 경험 구슬을 주우시오.","ui.guide.dash":"빠르게 쓸어넘겨 회피(경공)합니다. PC는 마우스로 빠르게 끌기 또는 Space, 모바일은 화면을 빠르게 씁니다.","ui.guide.qiCharge":"멈춰 서면 운기 — 가득 차면 발경, 더 버티면 파천경이 터진다.","ui.guide.postDash":"경공 직후 짧은 순간에 나가는 일격은 피해 +50%가 합산됩니다.","ui.guide.ultimate":"내공이 가득 차면 E 또는 절초 단추로 문파 필살기를 터뜨리시오.","ui.guide.levelUp":"1~3 숫자키 또는 카드로 무공을 고르시오. 재추첨·제외 횟수는 수련장에서 늘릴 수 있다.","ui.guide.evolution":"무공 6성과 짝 심법을 모은 뒤 비급 상자를 열면 오의로 각성한다.","ui.guide.telegraph":"바닥에 붉은 예고선이 뜨면 곧 강한 공격이 떨어진다. 경공으로 빠져나가시오.","ui.guide.event.beacon":"봉화대가 부서지지 않도록 45초 동안 주변 적을 막아 내시오.","ui.guide.event.ally":"다친 사형 곁의 원 안에 30초 머물면 사형이 60초간 함께 싸운다.","ui.guide.event.plaque":"현판을 들고 달아나는 정예를 40초 안에 쓰러뜨리면 이번 판 은자가 30% 는다.","ui.guide.event.ward":"세 곳의 결계석을 차례로 5초씩 밟으면 12초 무적 결계가 선다.","ui.nickname.heading":"닉네임 정하기","ui.nickname.sub":"강호 순위와 전투 결과에 표시할 닉네임을 정해 주세요","ui.nickname.label":"닉네임","ui.nickname.placeholder":"2~8자 한글·영문·숫자","ui.nickname.randomBtn":"무작위","ui.nickname.ruleHint":"한글·영문·숫자 2~8자 (공백·특수문자 불가)","ui.nickname.confirmStart":"확인하고 시작","ui.nickname.laterHint":"설정 › 계정에서 언제든 닉네임을 바꿀 수 있습니다","ui.nickname.editLabel":"닉네임 변경","ui.nickname.saveBtn":"변경","ui.nickname.savedDone":'닉네임이 "{name}"(으)로 바뀌었습니다',"ui.nickname.invalidFallback":"올바른 닉네임을 입력해 주세요","ui.nickname.duplicateError":"이미 쓰이고 있는 닉네임입니다","ui.ranking.title":"강호 명부","ui.ranking.scopeLocal":"내 기록","ui.ranking.scopeGlobal":"전체 순위","ui.ranking.tabFastest":"장별 최단 돌파","ui.ranking.tabSurvival":"최고 생존 시간","ui.ranking.tabKills":"최다 처치","ui.ranking.tabSect":"문파별","ui.ranking.globalLockedTitle":"TEST 서버 — 계정 연결 뒤 열립니다","ui.ranking.globalLockedDesc":"지금은 이 기기의 내 기록만 집계됩니다. 계정 연결이 열리면 강호 전체 순위에 도전할 수 있습니다.","ui.ranking.viewMyRecords":"내 기록 보기","ui.ranking.emptyLocal":"아직 밤을 넘긴 기록이 없다. 첫 이름을 새겨 보시오.","ui.ranking.emptyClear":"아직 돌파한 장 기록이 없습니다. 밤을 끝까지 버텨 마두를 꺾어 보십시오.","ui.ranking.startRunBtn":"출정하러 가기","ui.ranking.myPinnedLabel":"내 최고 기록","ui.result.personalBestBanner":"스스로의 한계를 한 치 넘었다","ui.result.localRankLabel":"내 기록 순위","ui.controls.mute":"전체 음소거","ui.audio.bgmLabel":"배경음악","ui.audio.sfxLabel":"효과음","ui.audio.bgmOnToast":"배경음악 켬","ui.audio.bgmOffToast":"배경음악 끔","ui.audio.sfxOnToast":"효과음 켬","ui.audio.sfxOffToast":"효과음 끔","ui.audio.muteOnToast":"전체 소리 끔 (M)","ui.audio.muteOffToast":"전체 소리 켬 (M)","ui.audio.stateOn":"켬","ui.audio.stateOff":"끔","ui.hud.midBossTag":"소두목 출현","ui.bossIntro.midBossQuote":"앞길을 가로막는 자, 한 걸음도 나아가지 못한다.","ui.hud.nextMidBoss":"다음 소두목 {time}","ui.hud.nextBoss":"다음 보스 {time}","ui.settings.bloodEffect":"피 표현","ui.settings.bloodEffectDesc":"끄면 붉은 피 대신 담백한 먹물 표현으로 바뀝니다","ui.levelup.ownSectBadge":"본문 절기 +50%","ui.levelup.otherSectBadge":"타문 절기","ui.levelup.resonanceLine":"공명: {name}","ui.levelup.chestTitle":"비급 상자","ui.levelup.chestSub":"보물 하나를 골라 무공을 더하십시오","ui.levelup.refreshBtn":"새로고침 남은 횟수 {count}","ui.levelup.orbAvailable":"새로고침 가능","ui.levelup.orbUsed":"사용함","ui.levelup.orbLockedAria":"잠긴 새로고침 칸","ui.levelup.orbLockedHint":"수련장 혜안·업적으로 열 수 있습니다","ui.charSelect.ownSectBonusLine":"본문 절기({skill})는 위력 150% (+50% 추가) · 타문 절기는 위력 100%","ui.codex.sectSkills":"절기","ui.codex.unlockedTag":"해금됨","ui.codex.sectPowerLine":"본문 위력 150% · 타문 위력 100% (합연산)","ui.tip.qiGauge.short":"기 게이지가 가득 차면 다음 공격 위력이 크게 오릅니다","ui.coupon.section":"쿠폰","ui.coupon.placeholder":"쿠폰 번호 입력 (예: GUPA-2026)","ui.coupon.submitBtn":"사용하기","ui.coupon.ruleHint":"영문 대문자·숫자·하이픈 4~20자 (소문자는 자동 변환)","ui.coupon.rewardTitle":"쿠폰 보상을 받았습니다","ui.coupon.historyTitle":"사용한 쿠폰","ui.coupon.historyEmpty":"아직 사용한 쿠폰이 없습니다","ui.coupon.errFormat":"영문·숫자·하이픈 4~20자로 입력하시오","ui.coupon.errNotFound":"없는 쿠폰입니다","ui.coupon.errAlreadyUsed":"이미 사용한 쿠폰입니다","ui.coupon.errExpired":"기간이 지난 쿠폰입니다","ui.coupon.errRetry":"잠시 후 다시 시도하시오","ui.coupon.errLocked":"입력이 잠겼습니다 ({sec}초 뒤 다시 시도하시오)","ui.auth.signingIn":"구글 계정 연결 중…","ui.auth.errCancelled":"로그인이 취소되었다","ui.auth.errPopupBlocked":"팝업이 막혔다 — 다시 누르시오","ui.auth.errRetry":"잠시 후 다시 시도하시오","ui.auth.privacyLink":"개인정보 처리 안내","ui.auth.privacyTitle":"개인정보 처리 안내","ui.auth.privacySavedTitle":"저장하는 정보","ui.auth.privacySavedBody":"계정 식별값(고유 번호), 직접 정한 닉네임, 게임 진행 기록(수련·해금·전적)만 저장합니다.","ui.auth.privacyNotSavedTitle":"저장하지 않는 정보","ui.auth.privacyNotSavedBody":"구글 이메일 주소와 실명(이름), 전화번호는 저장하지 않습니다.","ui.auth.privacyDeleteTitle":"기록 삭제 요청 방법","ui.auth.privacyDeleteBody":"설정 창의 [저장 초기화]로 기기 기록을 바로 지울 수 있으며, 계정 식별값 삭제는 로그아웃 후 설정 안내 경로로 요청할 수 있습니다.","ui.settings.accountLinkTransfer":"지금까지의 기록과 수련을 구글 계정으로 옮겨 보존합니다","ui.settings.accountLinkGoogleBtn":"구글 계정에 연결","ui.settings.accountLinking":"연결 중…","ui.settings.accountLinkedBadge":"구글 계정 연결됨","ui.settings.accountLinkedDesc":"구글 계정으로 기록이 안전하게 연결되었습니다","ui.settings.signOutBtn":"로그아웃","ui.settings.signedOutToast":"로그아웃되었습니다","ui.levelup.recBadge":"추천","ui.levelup.recEnterHint":"Enter로 추천 선택","ui.levelup.rec.evolve":"오의까지 한 걸음","ui.levelup.rec.ownSect":"본문 무공 +50%","ui.levelup.rec.needWeapon":"공격 무공이 모자라다","ui.levelup.rec.lowHp":"체력이 위태롭다","ui.levelup.rec.bossSoon":"보스가 가깝다","ui.levelup.rec.upgrade":"주력 무공 강화","ui.levelup.rec.synergy":"조합 효율이 좋다","ui.settings.showRecommendations":"추천 표시","ui.settings.showRecommendationsDesc":"레벨업 카드에서 지금 상황에 알맞은 선택을 추천 표시한다","ui.settings.quickPickLevelUp":"한 번 눌러 바로 고르기","ui.settings.quickPickLevelUpDesc":"켜면 모바일에서 레벨업 카드를 한 번 눌러 바로 선택한다","ui.levelup.confirmBtn":"이 무공으로","ui.levelup.confirmPassiveBtn":"이 심법으로","ui.levelup.detailHeading":"선택한 카드 설명","ui.settings.dashAim":"경공 조준","ui.settings.dashAimDesc":"화면을 눌러 방향을 잡고 떼면 경공을 펼친다","ui.settings.dashAimTimeout":"시간 제한 뒤","ui.settings.dashAimTimeout.dash":"자동 경공","ui.settings.dashAimTimeout.cancel":"취소","ui.tip.bossPatternAim":"눌러서 피할 방향을 고르시오","meta.rank.rank1":"삼류","meta.rank.rank2":"이류","meta.rank.rank3":"일류","meta.rank.rank4":"절정","meta.rank.rank5":"초절정","meta.rank.rank6":"화경","meta.rank.rank7":"현경"},uo={"ui.game.tagline":"subtitle","ui.common.back":"menu.back","ui.common.confirm":"menu.confirm","ui.common.cancel":"menu.cancel","ui.common.locked":"menu.locked","ui.common.starSuffix":"levelUp.starUnit","ui.title.training":"menu.training","ui.title.settings":"menu.settings","ui.title.silverOwned":"training.silverOwned","ui.charSelect.heading":"menu.selectCharacter","ui.charSelect.difficulty":"charSelect.difficulty","ui.charSelect.startSkill":"charSelect.startSkill","ui.charSelect.sectSkill":"charSelect.sectSkill","ui.charSelect.ultimate":"charSelect.ultimate","ui.stageSelect.heading":"menu.selectStage","ui.stageSelect.diff.normal":"difficulty.normal","ui.stageSelect.diff.master":"difficulty.master","ui.stageSelect.diff.lethal":"difficulty.lethal","ui.stageSelect.diffDesc.normal":"difficulty.normalDesc","ui.stageSelect.diffDesc.master":"difficulty.masterDesc","ui.stageSelect.diffDesc.lethal":"difficulty.lethalDesc","ui.hud.kills":"kills","ui.hud.silver":"gold","ui.hud.dash":"dash","ui.hud.ultimate":"ultimate","ui.hud.watch.haesi":"nightStart","ui.hud.watch.jasi":"nightMid","ui.hud.watch.chuksi":"nightLate","ui.hud.watch.insi":"nightPreDawn","ui.hud.watch.myosi":"nightDawn","ui.hud.bossTag":"bossBanner","ui.hud.event.beacon":"beaconTitle","ui.hud.event.ally":"allyTitle","ui.hud.event.plaque":"plaqueTitle","ui.hud.event.ward":"wardTitle","ui.hud.evolutionAwaken":"evolveBanner","ui.levelup.badgeNew":"newBadge","ui.levelup.badgeAwaken":"evolveBanner","ui.levelup.reroll":"levelUp.reroll","ui.levelup.banish":"levelUp.banish","ui.result.survivalTime":"result.surviveTime","ui.result.kills":"result.kills","ui.result.silver":"result.silverEarned","ui.result.levelReached":"result.levelReached","ui.result.damageTableTitle":"result.damageBreakdown","ui.result.retry":"restart","ui.result.goTraining":"result.toTraining","ui.result.goTitle":"result.toMenu","ui.training.heading":"training.title","ui.training.buy":"training.upgrade","ui.training.needSilver":"training.notEnoughSilver","ui.settings.title":"settings.title","ui.settings.sfx":"settings.sfx","ui.settings.bgm":"settings.bgm","ui.settings.shake":"settings.screenShake","ui.settings.reduceFlash":"settings.reduceFlash","ui.settings.vibration":"settings.vibration"};function po(i){return(e,t)=>{const a=uo[e],r=zt(i&&i[e]||i&&a&&i[a]||co[e]||e);return t?r.replace(/\{(\w+)\}/g,(o,s)=>{const d=t[s];return d!==void 0?String(d):`{${s}}`}):r}}function go(i){return i===0?`
+  `,t.insertBefore(a,t.firstChild);const r=a.querySelector('[data-ref="blurBg"]'),o=Ct(()=>{if(!r||!r.isConnected)return;const s=qe("title")??qe("ch01_1");s&&(r.style.backgroundImage=`url("${s}")`,r.classList.add("has-art"))});return{destroy(){o(),a.remove()}}}const vo={"ui.game.titleMain":"구파일방","ui.game.titleSub":"혈월의 밤","ui.game.tagline":"어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.","ui.game.sealText":"혈월","ui.common.back":"뒤로","ui.common.close":"닫기","ui.common.confirm":"확인","ui.common.cancel":"취소","ui.common.max":"최고","ui.common.locked":"잠김","ui.common.silverUnit":"냥","ui.common.countUnit":"회","ui.common.secUnit":"초","ui.common.minUnit":"분","ui.common.levelPrefix":"레벨","ui.common.starSuffix":"성","ui.common.cleared":"수호 완료","ui.common.bestRecord":"최고 기록","ui.title.start":"시작","ui.title.training":"수련장","ui.title.settings":"설정","ui.title.records":"기록","ui.title.tabPlay":"출전","ui.title.unlockedSects":"해금 문파","ui.title.silverOwned":"보유 은자","ui.title.bestTime":"최고 생존","ui.title.canUpgrade":"강화 가능","ui.records.title":"강호 기록","ui.records.tabHistory":"전적","ui.records.tabCodex":"도감","ui.records.tabAchieve":"업적","ui.records.tabDaily":"일일","ui.records.totalRuns":"총 출전","ui.records.totalClears":"수호 성공","ui.records.totalKills":"누적 처치","ui.records.bestSurvival":"최고 생존","ui.records.recentRuns":"최근 전적","ui.records.empty":"아직 기록된 밤이 없다. 첫 산문을 지켜 보시오.","ui.records.emptyTitle":"아직 지켜 낸 밤이 없다","ui.records.emptySub":"첫 산문을 지켜 내면 전적과 최고 기록이 여기에 쌓인다.","ui.records.emptyCta":"첫 출전 하러 가기","ui.records.victory":"수호 성공","ui.records.defeat":"패배","ui.codex.weapons":"무공","ui.codex.passives":"심법","ui.codex.evolutions":"오의","ui.codex.enemies":"적·마두","ui.codex.foundLabel":"발견 {found} / {total}","ui.codex.unknownEnemy":"전투에서 만나면 기록된다","ui.codex.unknownSkill":"레벨업에서 익히면 기록된다","ui.codex.unknownEvo":"6성 무공과 짝 심법 각성 시 기록된다","ui.achieve.progress":"{done} / {total} 달성","ui.achieve.done":"달성","ui.achieve.claimed":"수령 완료","ui.achieve.claimBtn":"보상 받기","ui.daily.heading":"오늘의 일일 도전","ui.daily.seedLabel":"오늘 판 번호","ui.daily.ruleLabel":"오늘의 규칙","ui.daily.startBtn":"오늘의 도전 출전","ui.daily.clearedTag":"오늘 완료","ui.daily.bestToday":"오늘 최고 기록","ui.daily.notTried":"아직 도전 전","ui.daily.titleChip":"일일 도전","ui.pause.evoGuideTitle":"오의 가능 조합","ui.pause.evoReady":"짝 보유","ui.pause.evoAwakened":"각성 완료","ui.pause.evoMissing":"필요: {partner}","ui.result.oneMore":"한 판 더","ui.result.newRecordTime":"지난 밤보다 더 오래 버텼다","ui.result.newRecordKills":"강호에 새길 만한 밤이었다","ui.result.summaryTitle":"이번 판 요약","ui.result.bestSkill":"가장 센 무공","ui.result.maxCombo":"최대 연속 처치","ui.result.damageTaken":"받은 피해","ui.result.unlockProgressTitle":"해금·경지 진행","ui.result.masteryNext":"{cur} → {next}","ui.result.masteryMax":"{cur} (최고 경지)","ui.result.nextSectUnlock":"다음 문파 · {sect}","ui.hud.comboUnit":"연참","ui.hud.bossPhase1Tag":"1단계","ui.hud.bossPhase2Tag":"2단계 · 분노 각성","ui.hud.dailyRuleBadge":"오늘 규칙 · {title}","ui.hud.dashLocked":"금지","ui.hud.ultimateCooldown":"대기","ui.bossIntro.defaultQuote":"붉은 달 아래, 오늘 밤 이 산문은 무너진다.","ui.result.nextStepsTitle":"다음 밤의 이정표","ui.result.nextUnlockedLabel":"새로 열림","ui.result.nextTrainReady":"수련 가능","ui.result.nextTrainWait":"다음 수련","ui.result.nextGoalLabel":"다음 서원","ui.result.goTrainingShort":"수련장 ›","ui.tip.dash.short":"경공(Space)으로 짧은 무적 회피!","ui.tip.ultimate.short":"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타","ui.tip.levelUp.short":"카드 1장을 골라 익히시오 · 6성 무공+짝 심법으로 오의 각성","ui.tip.chest.short":"비급 상자 획득! 조건이 맞으면 오의로 각성한다","ui.levelup.evoPartnerBadge":"오의 짝","ui.levelup.evoPartnerLine":"짝 · {weapon}","ui.levelup.evoPartnerLineSimple":"짝 · {weapon}","ui.levelup.passiveSlotWarn":"심법 {used}/6칸 · 오의 짝 미보유: {missing}","ui.levelup.lastPassiveSlot":"마지막 심법 칸!","ui.settings.pwaSection":"화면·앱","ui.settings.fullscreen":"전체 화면","ui.settings.exitFullscreen":"전체 화면 끝","ui.settings.installApp":"홈 화면에 설치","ui.settings.exportSave":"저장 내보내기","ui.settings.importSave":"저장 가져오기","ui.settings.exportDone":"저장 파일을 내려받고 복사했다","ui.settings.importHint":"내보낸 저장 파일을 고르거나 아래에 붙여 넣으시오","ui.settings.importFile":"저장 파일 고르기","ui.settings.importApply":"가져오기 적용","ui.settings.importSuccess":"저장 기록을 불러왔다","ui.settings.importError":"올바른 저장 파일이 아니다","ui.training.shortBy":"{diff}냥 부족","ui.settings.accessSection":"접근성","ui.settings.textScale":"글자 크기","ui.settings.textScale.normal":"보통","ui.settings.textScale.large":"크게","ui.settings.textScale.xlarge":"매우 크게","ui.settings.colorblindRim":"적 테두리 색 (색약 보조)","ui.settings.rim.red":"붉은색","ui.settings.rim.orange":"주황","ui.settings.rim.cyan":"청록","ui.settings.rim.yellow":"노랑","ui.tip.skip":"확인","ui.tip.never":"다시 보지 않기","ui.tip.dash.title":"경공 (Space)","ui.tip.dash.body":"짧게 질주하며 0.25초 무적이 된다. 적에게 둘러싸였을 때 눌러 빠져나가시오.","ui.tip.ultimate.title":"절초 3초식 (E)","ui.tip.ultimate.body":"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타","ui.tip.levelUp.title":"무공 선택","ui.tip.levelUp.body":"카드 하나를 눌러 익히시오(숫자 1~3). 6성 무공과 짝 심법이 모이면 오의로 각성하며, 기본 새로고침 1회가 주어진다.","ui.tip.chest.title":"비급 상자","ui.tip.chest.body":"정예를 쓰러뜨려 얻은 상자다. 오의 조건이 맞으면 여기서 오의로 각성한다.","ui.story.skip":"건너뛰기","ui.story.next":"다음","ui.story.tapToNext":"화면을 눌러 넘기기 ›","ui.story.begin":"산문으로 출전","ui.story.replay":"이야기","story.ch01.cut1":"어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.","story.ch01.cut2":"장로들이 봉인을 붙든 사이, 검은 칼날이 매화림을 덮쳤다.","story.ch01.cut3":"매화검을 쥔 서하만 남았다. 새벽이 올 때까지 버텨야 한다.","story.ch01.outro":"흑풍이 잦아든 매화림 위로 차가운 새벽빛이 조용히 스며들었다.","ui.charSelect.heading":"문파 고르기","ui.charSelect.subheading":"오늘 밤 산문을 지킬 제자를 고르시오","ui.charSelect.difficulty":"난이도","ui.charSelect.weapon":"무기","ui.charSelect.mastery":"경지","ui.charSelect.startSkill":"시작 무공","ui.charSelect.sectSkill":"문파 절기","ui.charSelect.ultimate":"절초","ui.charSelect.statAttack":"공격력","ui.charSelect.statSurvive":"생존력","ui.charSelect.statMobility":"기동력","ui.charSelect.nextStage":"장 고르기","ui.charSelect.quickPlay":"바로 출전","ui.charSelect.changeStage":"장·난이도","ui.charSelect.lockedBtn":"아직 해금되지 않음","ui.charSelect.unlockDefault":"기본 해금","ui.charSelect.unlockStage":"{stage} 수호 완료 시 해금","ui.charSelect.portraitPlaceholder":"초상 준비 중","ui.stageSelect.heading":"장 고르기","ui.stageSelect.subheading":"등불이 꺼져 가는 열 산문을 향해","ui.stageSelect.mapProgress":"산문 수호 {cleared} / {total}장","ui.mastery.title":"문파 경지","ui.mastery.sub":"삼류에서 현경까지 문파 비전을 깨우시오","ui.mastery.traitsTitle":"경지별 문파 특성","ui.mastery.traitOpen":"열림","ui.mastery.traitLocked":"잠김","ui.result.traitUnlockBanner":"경지 특성 열림 · {name} ({desc})","ui.desktop.menuKeysTitle":"메뉴 조작","ui.desktop.keyNav":"이동 · 선택","ui.desktop.keyConfirm":"확인 · 출전","ui.desktop.keyBack":"뒤로 · 닫기","ui.desktop.keyLevelUp":"레벨업 선택","ui.desktop.keyReroll":"재추첨","ui.desktop.combatKeysTitle":"전투 조작","ui.desktop.keyMove":"이동 (방향키 가능)","ui.desktop.keyDash":"경공 (짧은 무적)","ui.desktop.keyUltimate":"문파 절초","ui.desktop.keyPause":"일시정지","ui.desktop.tipTitle":"오의 각성 비결","ui.desktop.tipBody":"무공 6성과 짝 심법을 모은 뒤 비급 상자를 열면 오의로 각성한다.","ui.stageSelect.difficultyLabel":"난이도","ui.stageSelect.diff.normal":"보통","ui.stageSelect.diff.master":"고수","ui.stageSelect.diff.lethal":"생사","ui.stageSelect.diffDesc.normal":"표준 혈천교 무리 · 은자 기본","ui.stageSelect.diffDesc.master":"강한 적 · 빠른 몰림 · 은자 +50%","ui.stageSelect.diffDesc.lethal":"마두 2국면 각성 · 은자 +120%","ui.stageSelect.bossLabel":"마두","ui.stageSelect.guardianLabel":"산문 제자","ui.stageSelect.durationLabel":"하룻밤","ui.stageSelect.startRun":"밤을 지키러 가기","ui.stageSelect.stageLockedHint":"이전 장을 먼저 지켜 내야 열린다","ui.stageSelect.preparingHint":"준비 중","ui.hud.pause":"일시정지","ui.hud.kills":"처치","ui.hud.silver":"은자","ui.hud.dash":"경공","ui.hud.ultimate":"절초","ui.hud.ultimateReady":"발동","ui.hud.watch.haesi":"해시","ui.hud.watch.jasi":"자시","ui.hud.watch.chuksi":"축시","ui.hud.watch.insi":"인시","ui.hud.watch.myosi":"묘시","ui.hud.bossPhase2":"분노 각성","ui.hud.bossTag":"마두 출현","ui.hud.eventTag":"수호 사건","ui.hud.event.beacon":"봉화대 지키기","ui.hud.event.ally":"사형제 구하기","ui.hud.event.plaque":"현판 되찾기","ui.hud.event.ward":"결계석 세우기","ui.hud.eventSuccess":"수호 완료","ui.hud.eventFailed":"수호 실패","ui.hud.weaponsLabel":"무공","ui.hud.passivesLabel":"심법","ui.hud.evolutionAwaken":"오의 각성","ui.levelup.title":"무공 수련","ui.levelup.subtitle":"레벨 {level} 도달","ui.levelup.queueMore":"연속 +{count}","ui.levelup.badgeNew":"새 무공","ui.levelup.badgeNewPassive":"새 심법","ui.levelup.badgeUpgrade":"강화","ui.levelup.badgeEvolve":"오의 가능","ui.levelup.badgeAwaken":"오의 각성","ui.levelup.badgeSect":"문파 절기","ui.levelup.evolvePair":"짝 · {partner}","ui.levelup.reroll":"새로고침","ui.levelup.banish":"제외","ui.levelup.banishActiveHint":"제외할 카드를 누르시오","ui.levelup.banishCardBtn":"제외","ui.levelup.selectHint":"카드를 눌러 바로 선택","ui.pause.title":"잠시 숨을 고르다","ui.pause.resume":"이어하기","ui.pause.settings":"설정","ui.pause.abandon":"포기하기","ui.pause.abandonConfirm":"정말 포기할까요?","ui.pause.equippedWeapons":"지닌 무공","ui.pause.equippedPassives":"지닌 심법","ui.pause.emptySlot":"비어 있음","ui.pause.statMight":"내공","ui.pause.statCooldown":"재사용 대기","ui.pause.statArea":"범위","ui.pause.statMove":"이동","ui.pause.statCrit":"치명","ui.pause.statArmor":"방어","ui.result.victoryTitle":"동이 텄다","ui.result.victorySub":"긴 밤을 버텨 낸 검 끝 위로 첫 새벽빛이 내려앉았다.","ui.result.defeatTitle":"밤에 스러지다","ui.result.defeatSub":"거둔 은자는 수련장에 남아 다음 밤의 밑거름이 된다.","ui.result.survivalTime":"생존 시간","ui.result.kills":"처치 수","ui.result.silver":"획득 은자","ui.result.levelReached":"도달 레벨","ui.result.damageTableTitle":"무공별 피해","ui.result.damageColSkill":"무공","ui.result.damageColTotal":"총 피해","ui.result.damageColShare":"비중","ui.result.retry":"다시 도전","ui.result.goTraining":"수련장","ui.result.goTitle":"타이틀","ui.result.newUnlockBanner":"새 문파 해금: {names}","ui.result.rankUpBanner":"경지 돌파 · {rank}","ui.result.costumeUnlockBanner":"문파 복장 2번 해금","ui.training.heading":"수련장","ui.training.subheading":"어젯밤의 은자로 내일의 호흡을 다듬으시오","ui.training.refund":"초기화","ui.training.refundConfirm":"전액 돌려받을까요?","ui.training.refundDone":"수련 은자를 전액 돌려받았다","ui.training.invested":"투자 은자","ui.training.buy":"수련","ui.training.needSilver":"은자가 부족하다","ui.training.purchased":"{name} 수련 완료","ui.training.levelProgress":"{cur} / {max}단계","ui.settings.title":"환경 설정","ui.settings.soundSection":"소리","ui.settings.mute":"전체 음소거","ui.settings.sfx":"효과음","ui.settings.bgm":"배경음","ui.settings.music":"음악","ui.settings.visualSection":"화면과 손맛","ui.settings.quality":"화질","ui.settings.quality.auto":"자동","ui.settings.quality.low":"낮음","ui.settings.quality.medium":"보통","ui.settings.quality.high":"높음","ui.settings.shake":"화면 흔들림","ui.settings.shake.full":"강함","ui.settings.shake.reduced":"줄임","ui.settings.shake.off":"끔","ui.settings.reduceFlash":"번쩍임 줄이기","ui.settings.vibration":"진동","ui.settings.controlSection":"조작","ui.settings.leftHandMode":"왼손 모드","ui.settings.leftHandDesc":"경공·절초 단추를 왼쪽 아래로 옮긴다","ui.settings.dataSection":"저장 기록","ui.settings.resetSave":"저장 초기화","ui.settings.resetConfirm":"정말 모든 기록을 지울까요?","ui.settings.resetDone":"저장 기록을 초기화했다","ui.settings.recoveredToast":"손상된 저장을 감지해 새 기록으로 안전 복구했다","ui.settings.helpSection":"도움말과 정보","ui.settings.openHelp":"도움말","ui.settings.openCredits":"제작 표시","ui.pwa.installHintPrompt":"홈 화면에 추가하면 전체 화면으로 바로 즐길 수 있다","ui.pwa.installHintManual":"브라우저 메뉴에서 '홈 화면에 추가'하면 앱처럼 바로 열린다","ui.pwa.installNow":"설치","ui.pwa.installedToast":"홈 화면에 추가했다","ui.controls.heading":"조작 표","ui.controls.move":"이동","ui.controls.dash":"경공 회피","ui.controls.dashSub":"화면을 눌러 방향을 잡고 떼면 경공 — 급하면 빠르게 쓸어넘기기","ui.controls.ultimate":"절초","ui.controls.cards":"카드 선택","ui.controls.pause":"일시정지","ui.controls.qiChargeLabel":"기 게이지 (기 모으기)","ui.controls.qiChargeDesc":"잠시 멈추거나 적을 베면 기 게이지가 차올라 다음 공격이 강해진다","ui.controls.postDashLabel":"경공 뒤 일격","ui.controls.postDashDesc":"경공 회피 직후 첫 타격이 강해진다","ui.controls.openingBar":"이동 WASD·끌기 · 눌러서 경공 조준(급하면 쓸기/Space) · 절초 E · 일시정지 Esc/P","ui.swipeGuide.title":"화면을 눌러 방향을 잡고 떼면 경공","ui.swipeGuide.subKbd":"급하면 빠르게 쓸어넘기기 · Space","ui.swipeGuide.subTouch":"급하면 빠르게 쓸어넘기기","ui.settings.swipeDash":"쓸어넘겨 경공","ui.settings.swipeDashDesc":"화면이나 마우스를 빠르게 쓸어 경공 회피한다","ui.settings.swipeSens":"쓸어넘기기 민감도","ui.settings.swipeSens.low":"낮음","ui.settings.swipeSens.normal":"보통","ui.settings.swipeSens.high":"높음","ui.auth.heading":"강호에 이름을 남기시오","ui.auth.sub":"손님으로도 바로 밤을 지킬 수 있다","ui.auth.googleBtn":"구글로 이어하기","ui.auth.guestBtn":"손님으로 출전","ui.auth.googleSoon":"준비 중입니다","ui.auth.serverLabel":"TEST 서버","ui.auth.testNotice":"시험 운영 중 — 기록이 초기화될 수 있습니다","ui.settings.accountSection":"계정","ui.settings.accountGuest":"게스트","ui.settings.accountLinkSoon":"연결 준비 중 · 기기 저장 사용 중","ui.settings.accountLinkBtn":"Google 연결","ui.tip.dash.kbd":"마우스 쓸기·Space로 빠르게 회피(경공)","ui.tip.dash.touch":"화면을 빠르게 쓸어 회피(경공)","ui.tip.ultimate.kbd":"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타 (E)","ui.tip.ultimate.touch":"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타","ui.charSelect.nextCompanion":"동행 고르기","ui.companion.heading":"동행 고르기","ui.companion.sub":"독행 보상 강화 또는 동행 절기·합격기 선택","ui.companion.noneName":"독행","ui.companion.noneSub":"홀로 가는 길 — 아무 혜택도 없으나, 본문의 무공만이 끝없이 깊어진다.","ui.companion.noneDesc":"혼자 산문을 지키는 대신 은자·경험·절초 충전이 크게 늘어난다.","ui.companion.soloTileTag":"독행 혜택","ui.companion.sharedSkillLabel":"얻는 절기","ui.companion.jointStrikeBadge":"3분마다 합격기","ui.companion.listLabel":"독행 또는 해금된 동행 문파","ui.companion.unlockHint":"다른 장을 지켜 해금한 문파도 동행으로 부를 수 있다","ui.companion.startRun":"출진","ui.companion.alertTag":"동행 합격","ui.companion.alertJoined":"{name} 합류!","ui.result.modeSolo":"독행","ui.result.modeCompanion":"동행","ui.loading.preparing":"산문의 등불을 밝히는 중","ui.loading.ready":"출전 준비가 끝났다","ui.stageSelect.finaleBadge":"최종 결전 · 20분 특별전","ui.ending.epilogueTag":"제11장 결말 · 새벽의 종소리","ui.ending.toCredits":"제작 표시 보기","ui.ending.dawnSeal":"혈월의 밤 완결","ui.ending.viewResult":"전투 결과 보기","ui.credits.openSourceTitle":"오픈소스 도구 및 그래픽 파이프라인","ui.credits.fontsTitle":"글꼴 라이선스","ui.credits.engineTitle":"엔진 및 웹 기술","ui.credits.thanksLine":"구파일방의 밤을 끝까지 지켜 주셔서 감사합니다","ui.help.title":"무림 지침서","ui.help.sub":"조작 · 오의 조합표 · 수호 사건 · 제작 표시","ui.help.tabControls":"조작","ui.help.tabEvolutions":"오의 조합","ui.help.tabEvents":"수호 사건","ui.help.tabCredits":"제작 표시","ui.guide.move.pc":"WASD 또는 방향키로 움직이시오. 무공은 알아서 나간다.","ui.guide.move.mobile":"화면을 누르고 끌어 움직이시오. 무공은 알아서 나간다.","ui.guide.autoAttack":"가장 가까운 적을 향해 무공이 자동으로 펼쳐진다. 적을 피하며 경험 구슬을 주우시오.","ui.guide.dash":"빠르게 쓸어넘겨 회피(경공)합니다. PC는 마우스로 빠르게 끌기 또는 Space, 모바일은 화면을 빠르게 씁니다.","ui.guide.qiCharge":"멈춰 서면 운기 — 가득 차면 발경, 더 버티면 파천경이 터진다.","ui.guide.postDash":"경공 직후 짧은 순간에 나가는 일격은 피해 +50%가 합산됩니다.","ui.guide.ultimate":"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타","ui.guide.levelUp":"1~3 숫자키 또는 카드로 무공을 고르시오. 재추첨·제외 횟수는 수련장에서 늘릴 수 있다.","ui.guide.evolution":"무공 6성과 짝 심법을 모은 뒤 비급 상자를 열면 오의로 각성한다.","ui.guide.telegraph":"바닥에 붉은 예고선이 뜨면 곧 강한 공격이 떨어진다. 경공으로 빠져나가시오.","ui.guide.event.beacon":"봉화대가 부서지지 않도록 45초 동안 주변 적을 막아 내시오.","ui.guide.event.ally":"다친 사형 곁의 원 안에 30초 머물면 사형이 60초간 함께 싸운다.","ui.guide.event.plaque":"현판을 들고 달아나는 정예를 40초 안에 쓰러뜨리면 이번 판 은자가 30% 는다.","ui.guide.event.ward":"세 곳의 결계석을 차례로 5초씩 밟으면 12초 무적 결계가 선다.","ui.nickname.heading":"닉네임 정하기","ui.nickname.sub":"강호 순위와 전투 결과에 표시할 닉네임을 정해 주세요","ui.nickname.label":"닉네임","ui.nickname.placeholder":"2~8자 한글·영문·숫자","ui.nickname.randomBtn":"무작위","ui.nickname.ruleHint":"한글·영문·숫자 2~8자 (공백·특수문자 불가)","ui.nickname.confirmStart":"확인하고 시작","ui.nickname.laterHint":"설정 › 계정에서 언제든 닉네임을 바꿀 수 있습니다","ui.nickname.editLabel":"닉네임 변경","ui.nickname.saveBtn":"변경","ui.nickname.savedDone":'닉네임이 "{name}"(으)로 바뀌었습니다',"ui.nickname.invalidFallback":"올바른 닉네임을 입력해 주세요","ui.nickname.duplicateError":"이미 쓰이고 있는 닉네임입니다","ui.ranking.title":"강호 명부","ui.ranking.scopeLocal":"내 기록","ui.ranking.scopeGlobal":"전체 순위","ui.ranking.tabFastest":"장별 최단 돌파","ui.ranking.tabSurvival":"최고 생존 시간","ui.ranking.tabKills":"최다 처치","ui.ranking.tabSect":"문파별","ui.ranking.globalLockedTitle":"TEST 서버 — 계정 연결 뒤 열립니다","ui.ranking.globalLockedDesc":"지금은 이 기기의 내 기록만 집계됩니다. 계정 연결이 열리면 강호 전체 순위에 도전할 수 있습니다.","ui.ranking.viewMyRecords":"내 기록 보기","ui.ranking.emptyLocal":"아직 밤을 넘긴 기록이 없다. 첫 이름을 새겨 보시오.","ui.ranking.emptyClear":"아직 돌파한 장 기록이 없습니다. 밤을 끝까지 버텨 마두를 꺾어 보십시오.","ui.ranking.startRunBtn":"출정하러 가기","ui.ranking.myPinnedLabel":"내 최고 기록","ui.result.personalBestBanner":"스스로의 한계를 한 치 넘었다","ui.result.localRankLabel":"내 기록 순위","ui.controls.mute":"전체 음소거","ui.audio.bgmLabel":"배경음악","ui.audio.sfxLabel":"효과음","ui.audio.bgmOnToast":"배경음악 켬","ui.audio.bgmOffToast":"배경음악 끔","ui.audio.sfxOnToast":"효과음 켬","ui.audio.sfxOffToast":"효과음 끔","ui.audio.muteOnToast":"전체 소리 끔 (M)","ui.audio.muteOffToast":"전체 소리 켬 (M)","ui.audio.stateOn":"켬","ui.audio.stateOff":"끔","ui.hud.midBossTag":"소두목 출현","ui.bossIntro.midBossQuote":"앞길을 가로막는 자, 한 걸음도 나아가지 못한다.","ui.hud.nextMidBoss":"다음 소두목 {time}","ui.hud.nextBoss":"다음 보스 {time}","ui.settings.bloodEffect":"피 표현","ui.settings.bloodEffectDesc":"끄면 붉은 피 대신 담백한 먹물 표현으로 바뀝니다","ui.levelup.ownSectBadge":"본문 절기 +50%","ui.levelup.otherSectBadge":"타문 절기","ui.levelup.resonanceLine":"공명: {name}","ui.levelup.chestTitle":"비급 상자","ui.levelup.chestSub":"보물 하나를 골라 무공을 더하십시오","ui.levelup.refreshBtn":"새로고침 남은 횟수 {count}","ui.levelup.orbAvailable":"새로고침 가능","ui.levelup.orbUsed":"사용함","ui.levelup.orbLockedAria":"잠긴 새로고침 칸","ui.levelup.orbLockedHint":"수련장 혜안·업적으로 열 수 있습니다","ui.charSelect.ownSectBonusLine":"본문 절기({skill})는 위력 150% (+50% 추가) · 타문 절기는 위력 100%","ui.codex.sectSkills":"절기","ui.codex.unlockedTag":"해금됨","ui.codex.sectPowerLine":"본문 위력 150% · 타문 위력 100% (합연산)","ui.tip.qiGauge.short":"기 게이지가 가득 차면 다음 공격 위력이 크게 오릅니다","ui.coupon.section":"쿠폰","ui.coupon.placeholder":"쿠폰 번호 입력 (예: GUPA-2026)","ui.coupon.submitBtn":"사용하기","ui.coupon.ruleHint":"영문 대문자·숫자·하이픈 4~20자 (소문자는 자동 변환)","ui.coupon.rewardTitle":"쿠폰 보상을 받았습니다","ui.coupon.historyTitle":"사용한 쿠폰","ui.coupon.historyEmpty":"아직 사용한 쿠폰이 없습니다","ui.coupon.errFormat":"영문·숫자·하이픈 4~20자로 입력하시오","ui.coupon.errNotFound":"없는 쿠폰입니다","ui.coupon.errAlreadyUsed":"이미 사용한 쿠폰입니다","ui.coupon.errExpired":"기간이 지난 쿠폰입니다","ui.coupon.errRetry":"잠시 후 다시 시도하시오","ui.coupon.errLocked":"입력이 잠겼습니다 ({sec}초 뒤 다시 시도하시오)","ui.auth.signingIn":"구글 계정 연결 중…","ui.auth.errCancelled":"로그인이 취소되었다","ui.auth.errPopupBlocked":"팝업이 막혔다 — 다시 누르시오","ui.auth.errRetry":"잠시 후 다시 시도하시오","ui.auth.privacyLink":"개인정보 처리 안내","ui.auth.privacyTitle":"개인정보 처리 안내","ui.auth.privacySavedTitle":"저장하는 정보","ui.auth.privacySavedBody":"계정 식별값(고유 번호), 직접 정한 닉네임, 게임 진행 기록(수련·해금·전적)만 저장합니다.","ui.auth.privacyNotSavedTitle":"저장하지 않는 정보","ui.auth.privacyNotSavedBody":"구글 이메일 주소와 실명(이름), 전화번호는 저장하지 않습니다.","ui.auth.privacyDeleteTitle":"기록 삭제 요청 방법","ui.auth.privacyDeleteBody":"설정 창의 [저장 초기화]로 기기 기록을 바로 지울 수 있으며, 계정 식별값 삭제는 로그아웃 후 설정 안내 경로로 요청할 수 있습니다.","ui.settings.accountLinkTransfer":"지금까지의 기록과 수련을 구글 계정으로 옮겨 보존합니다","ui.settings.accountLinkGoogleBtn":"구글 계정에 연결","ui.settings.accountLinking":"연결 중…","ui.settings.accountLinkedBadge":"구글 계정 연결됨","ui.settings.accountLinkedDesc":"구글 계정으로 기록이 안전하게 연결되었습니다","ui.settings.signOutBtn":"로그아웃","ui.settings.signedOutToast":"로그아웃되었습니다","ui.levelup.recBadge":"추천","ui.levelup.recEnterHint":"Enter로 추천 선택","ui.levelup.rec.evolve":"오의까지 한 걸음","ui.levelup.rec.ownSect":"본문 무공 +50%","ui.levelup.rec.needWeapon":"공격 무공이 모자라다","ui.levelup.rec.lowHp":"체력이 위태롭다","ui.levelup.rec.bossSoon":"보스가 가깝다","ui.levelup.rec.upgrade":"주력 무공 강화","ui.levelup.rec.synergy":"조합 효율이 좋다","ui.settings.showRecommendations":"추천 표시","ui.settings.showRecommendationsDesc":"레벨업 카드에서 지금 상황에 알맞은 선택을 추천 표시한다","ui.settings.quickPickLevelUp":"한 번 눌러 바로 고르기","ui.settings.quickPickLevelUpDesc":"켜면 모바일에서 레벨업 카드를 한 번 눌러 바로 선택한다","ui.levelup.confirmBtn":"이 무공으로","ui.levelup.confirmPassiveBtn":"이 심법으로","ui.levelup.detailHeading":"선택한 카드 설명","ui.settings.dashAim":"경공 조준","ui.settings.dashAimDesc":"화면을 눌러 방향을 잡고 떼면 경공을 펼친다","ui.settings.dashAimTimeout":"시간 제한 뒤","ui.settings.dashAimTimeout.dash":"자동 경공","ui.settings.dashAimTimeout.cancel":"취소","ui.tip.bossPatternAim":"눌러서 피할 방향을 고르시오","meta.rank.rank1":"삼류","meta.rank.rank2":"이류","meta.rank.rank3":"일류","meta.rank.rank4":"절정","meta.rank.rank5":"초절정","meta.rank.rank6":"화경","meta.rank.rank7":"현경"},yo={"ui.game.tagline":"subtitle","ui.common.back":"menu.back","ui.common.confirm":"menu.confirm","ui.common.cancel":"menu.cancel","ui.common.locked":"menu.locked","ui.common.starSuffix":"levelUp.starUnit","ui.title.training":"menu.training","ui.title.settings":"menu.settings","ui.title.silverOwned":"training.silverOwned","ui.charSelect.heading":"menu.selectCharacter","ui.charSelect.difficulty":"charSelect.difficulty","ui.charSelect.startSkill":"charSelect.startSkill","ui.charSelect.sectSkill":"charSelect.sectSkill","ui.charSelect.ultimate":"charSelect.ultimate","ui.stageSelect.heading":"menu.selectStage","ui.stageSelect.diff.normal":"difficulty.normal","ui.stageSelect.diff.master":"difficulty.master","ui.stageSelect.diff.lethal":"difficulty.lethal","ui.stageSelect.diffDesc.normal":"difficulty.normalDesc","ui.stageSelect.diffDesc.master":"difficulty.masterDesc","ui.stageSelect.diffDesc.lethal":"difficulty.lethalDesc","ui.hud.kills":"kills","ui.hud.silver":"gold","ui.hud.dash":"dash","ui.hud.ultimate":"ultimate","ui.hud.watch.haesi":"nightStart","ui.hud.watch.jasi":"nightMid","ui.hud.watch.chuksi":"nightLate","ui.hud.watch.insi":"nightPreDawn","ui.hud.watch.myosi":"nightDawn","ui.hud.bossTag":"bossBanner","ui.hud.event.beacon":"beaconTitle","ui.hud.event.ally":"allyTitle","ui.hud.event.plaque":"plaqueTitle","ui.hud.event.ward":"wardTitle","ui.hud.evolutionAwaken":"evolveBanner","ui.levelup.badgeNew":"newBadge","ui.levelup.badgeAwaken":"evolveBanner","ui.levelup.reroll":"levelUp.reroll","ui.levelup.banish":"levelUp.banish","ui.result.survivalTime":"result.surviveTime","ui.result.kills":"result.kills","ui.result.silver":"result.silverEarned","ui.result.levelReached":"result.levelReached","ui.result.damageTableTitle":"result.damageBreakdown","ui.result.retry":"restart","ui.result.goTraining":"result.toTraining","ui.result.goTitle":"result.toMenu","ui.training.heading":"training.title","ui.training.buy":"training.upgrade","ui.training.needSilver":"training.notEnoughSilver","ui.settings.title":"settings.title","ui.settings.sfx":"settings.sfx","ui.settings.bgm":"settings.bgm","ui.settings.shake":"settings.screenShake","ui.settings.reduceFlash":"settings.reduceFlash","ui.settings.vibration":"settings.vibration"};function wo(i){return(e,t)=>{const a=yo[e],r=na(i&&i[e]||i&&a&&i[a]||vo[e]||e);return t?r.replace(/\{(\w+)\}/g,(o,s)=>{const c=t[s];return c!==void 0?String(c):`{${s}}`}):r}}function ko(i){return i===0?`
       <svg class="u1-story-art-svg" viewBox="0 0 390 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <defs>
           <linearGradient id="endSky1" x1="0" y1="0" x2="0" y2="1">
@@ -844,7 +861,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       </g>
       <path d="M-10 475 L102 382 L195 432 L292 368 L405 426 L405 640 L-10 640 Z" fill="#131624"/>
     </svg>
-  `}function La(i,e){const t=[`ending.cut${e}`,`story.ending.cut${e}`,`ui.ending.cut${e}`];e===1&&t.push("story.ch11.outro");for(const a of t){const r=i(a);if(r&&r!==a)return r}return e===1?"혈천교주가 쓰러지자 하늘을 덮던 붉은 달이 산산이 흩어지고, 구파일방 열 산문 위로 찬란한 아침 해가 떠올랐다.":e===2?"폐관에 들었던 장문인과 장로들이 문을 열고 나와, 밤새 산문을 지켜 낸 젊은 제자들 앞에 깊이 고개를 숙였다.":"백 년의 봉인은 다시 굳건히 섰다. 강호의 아침 바람 속에 매화 향기가 고요히 퍼져 나간다."}function ws(i){return`
+  `}function Wa(i,e){const t=[`ending.cut${e}`,`story.ending.cut${e}`,`ui.ending.cut${e}`];e===1&&t.push("story.ch11.outro");for(const a of t){const r=i(a);if(r&&r!==a)return r}return e===1?"혈천교주가 쓰러지자 하늘을 덮던 붉은 달이 산산이 흩어지고, 구파일방 열 산문 위로 찬란한 아침 해가 떠올랐다.":e===2?"폐관에 들었던 장문인과 장로들이 문을 열고 나와, 밤새 산문을 지켜 낸 젊은 제자들 앞에 깊이 고개를 숙였다.":"백 년의 봉인은 다시 굳건히 섰다. 강호의 아침 바람 속에 매화 향기가 고요히 퍼져 나간다."}function Bn(i){return`
     <div class="u1-credits-block">
       <div class="u1-credits-group-title">${n(i("ui.credits.openSourceTitle"))}</div>
       <div class="u1-credits-item"><strong>pixelfx</strong><span>도트 검기·불꽃·번개 전투 이펙트 시트 생성 (MIT)</span></div>
@@ -864,11 +881,11 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <div class="u1-credits-group-title">${n(i("ui.credits.engineTitle"))}</div>
       <div class="u1-credits-item"><strong>Three.js · Vite · TypeScript</strong><span>WebGL2 HD-2D 렌더러 및 빌드 (MIT / Apache-2.0)</span></div>
     </div>
-  `}function ho(i,e,t,a=!1){const r=[La(e,1),La(e,2),La(e,3)];let o=0,s=a;function d(){if(!s){const c=o===r.length-1,u=r.map((g,h)=>`<div class="u1-story-prog-seg"><div class="u1-story-prog-fill ${h<o?"done":h===o?"active":""}"></div></div>`).join("");i.innerHTML=`
+  `}function So(i,e,t,a=!1){const r=[Wa(e,1),Wa(e,2),Wa(e,3)];let o=0,s=a;function c(){if(!s){const d=o===r.length-1,u=r.map((g,h)=>`<div class="u1-story-prog-seg"><div class="u1-story-prog-fill ${h<o?"done":h===o?"active":""}"></div></div>`).join("");i.innerHTML=`
         <div class="u1-screen u1-story-screen u1-ending-screen">
           <div class="u1-story-stage" data-action="advance">
             <div class="u1-story-kenburns">
-              ${go(o)}
+              ${ko(o)}
             </div>
             <div class="u1-story-vignette"></div>
           </div>
@@ -886,15 +903,15 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <footer class="u1-story-band" data-action="advance">
             <div class="u1-story-band-meta">
               <span class="u1-story-step-num">${o+1} / ${r.length}</span>
-              <span class="u1-story-tap-hint">${n(e(c?"ui.ending.toCredits":"ui.story.tapToNext"))}</span>
+              <span class="u1-story-tap-hint">${n(e(d?"ui.ending.toCredits":"ui.story.tapToNext"))}</span>
             </div>
             <p class="u1-story-text">${n(r[o])}</p>
-            ${c?`<button type="button" class="u1-btn u1-btn-cta" style="width:100%;margin-top:10px" data-action="next">
+            ${d?`<button type="button" class="u1-btn u1-btn-cta" style="width:100%;margin-top:10px" data-action="next">
                      <span>${n(e("ui.ending.toCredits"))}</span>
                    </button>`:""}
           </footer>
         </div>
-      `;const p=()=>{o<r.length-1?(o+=1,d()):(s=!0,d())};i.querySelector('[data-action="skip"]')?.addEventListener("click",g=>{g.stopPropagation(),s=!0,d()}),i.querySelector('[data-action="next"]')?.addEventListener("click",g=>{g.stopPropagation(),p()}),i.querySelectorAll('[data-action="advance"]').forEach(g=>{g.addEventListener("click",p)});return}i.innerHTML=`
+      `;const p=()=>{o<r.length-1?(o+=1,c()):(s=!0,c())};i.querySelector('[data-action="skip"]')?.addEventListener("click",g=>{g.stopPropagation(),s=!0,c()}),i.querySelector('[data-action="next"]')?.addEventListener("click",g=>{g.stopPropagation(),p()}),i.querySelectorAll('[data-action="advance"]').forEach(g=>{g.addEventListener("click",p)});return}i.innerHTML=`
       <div class="u1-screen u1-modern-bg u1-credits-screen">
         <header class="u1-credits-hero">
           <div class="u1-credits-seal">${n(e("ui.ending.dawnSeal"))}</div>
@@ -904,7 +921,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         </header>
 
         <div class="u1-scroll-body">
-          ${ws(e)}
+          ${Bn(e)}
         </div>
 
         <footer class="u1-sticky-bottom u1-credits-foot">
@@ -916,14 +933,14 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
         </footer>
       </div>
-    `,i.querySelector('[data-action="result"]')?.addEventListener("click",()=>{t.onGoResult?.()}),i.querySelector('[data-action="title"]')?.addEventListener("click",t.onGoTitle)}d()}const fo=[{id:"power",labelKey:"ui.help.toc.power",fallback:"위력 보는 법"},{id:"controls",labelKey:"ui.help.toc.controls",fallback:"조작"},{id:"bosses",labelKey:"ui.help.toc.bosses",fallback:"보스·빈틈"},{id:"training",labelKey:"ui.help.toc.training",fallback:"수련장"},{id:"companion",labelKey:"ui.help.toc.companion",fallback:"독행·동행"},{id:"refresh",labelKey:"ui.help.toc.refresh",fallback:"새로고침"},{id:"version",labelKey:"ui.help.toc.version",fallback:"판본 갱신"},{id:"evolutions",labelKey:"ui.help.tabEvolutions",fallback:"오의 조합"},{id:"events",labelKey:"ui.help.tabEvents",fallback:"수호 사건"},{id:"credits",labelKey:"ui.help.tabCredits",fallback:"제작 표시"}];class mo{el;t;onClose;openState=!1;mode="guide";activeTab="power";manualSubTab="sects";manualSectId="huashan";manualEquippedIds=[];manualData=Kt()??{};revealAll=Pi();lastSave=null;lastData=null;constructor(e,t){this.t=e,this.onClose=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop u1-help-backdrop",this.el.style.zIndex="46",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.onClose()})}isOpenModal(){return this.openState}open(e,t,a="power"){this.openState=!0,this.mode="guide",this.lastSave=e,this.lastData=t,this.activeTab=a,this.el.style.display="flex",this.render()}openManual(e,t,a){this.openState=!0,this.mode="manual",this.lastSave=e,this.lastData=t,this.manualSubTab=a?.subTab??"sects",this.manualSectId=a?.sectId??e.selectedCharacterId??"huashan",this.manualEquippedIds=a?.equippedSkillIds??[],this.revealAll=Pi(),this.el.style.display="flex",this.render(),Kt()?this.manualData=Kt()??{}:zi().then(r=>{this.manualData=r,this.openState&&this.mode==="manual"&&this.render()})}close(){this.openState&&(this.openState=!1,this.el.style.display="none",this.el.innerHTML="")}txt(e,t){const a=this.t(e);return a&&a!==e?a:t}renderPowerTab(){return`
+    `,i.querySelector('[data-action="result"]')?.addEventListener("click",()=>{t.onGoResult?.()}),i.querySelector('[data-action="title"]')?.addEventListener("click",t.onGoTitle)}c()}const $o=[{id:"power",labelKey:"ui.help.toc.power",fallback:"위력 보는 법"},{id:"controls",labelKey:"ui.help.toc.controls",fallback:"조작"},{id:"bosses",labelKey:"ui.help.toc.bosses",fallback:"보스·빈틈"},{id:"training",labelKey:"ui.help.toc.training",fallback:"수련장"},{id:"companion",labelKey:"ui.help.toc.companion",fallback:"독행·동행"},{id:"refresh",labelKey:"ui.help.toc.refresh",fallback:"새로고침"},{id:"version",labelKey:"ui.help.toc.version",fallback:"판본 갱신"},{id:"evolutions",labelKey:"ui.help.tabEvolutions",fallback:"오의 조합"},{id:"events",labelKey:"ui.help.tabEvents",fallback:"수호 사건"},{id:"credits",labelKey:"ui.help.tabCredits",fallback:"제작 표시"}];class Mo{el;t;onClose;openState=!1;mode="guide";activeTab="power";manualSubTab="sects";manualSectId="huashan";manualEquippedIds=[];manualData=ba()??{};revealAll=Vi();lastSave=null;lastData=null;constructor(e,t){this.t=e,this.onClose=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop u1-help-backdrop",this.el.style.zIndex="46",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.onClose()})}isOpenModal(){return this.openState}open(e,t,a="power"){this.openState=!0,this.mode="guide",this.lastSave=e,this.lastData=t,this.activeTab=a,this.el.style.display="flex",this.render()}openManual(e,t,a){this.openState=!0,this.mode="manual",this.lastSave=e,this.lastData=t,this.manualSubTab=a?.subTab??"sects",this.manualSectId=a?.sectId??e.selectedCharacterId??"huashan",this.manualEquippedIds=a?.equippedSkillIds??[],this.revealAll=Vi(),this.el.style.display="flex",this.render(),ba()?this.manualData=ba()??{}:Gi().then(r=>{this.manualData=r,this.openState&&this.mode==="manual"&&this.render()})}close(){this.openState&&(this.openState=!1,this.el.style.display="none",this.el.innerHTML="")}txt(e,t){const a=this.t(e);return a&&a!==e?a:t}renderPowerTab(){return`
       <div class="u1-help-list u1-help-power-list">
         <div class="u1-help-card">
           <div class="u1-help-step-head">
             <span class="u1-help-step-num u1-tabular-num">1</span>
             <strong class="u1-help-card-title">${n(this.txt("ui.help.power.s1Title","위력이란 — 기본 100%"))}</strong>
           </div>
-          <p class="u1-help-card-body">${ra(this.txt("ui.help.power.s1Body","위력은 무공의 기본 피해에 적용되는 비율입니다. 아무 보너스가 없을 때 모든 무공은 기본 100%로 시전됩니다."),22)}</p>
+          <p class="u1-help-card-body">${Ia(this.txt("ui.help.power.s1Body","위력은 무공의 기본 피해에 적용되는 비율입니다. 아무 보너스가 없을 때 모든 무공은 기본 100%로 시전됩니다."),22)}</p>
         </div>
 
         <div class="u1-help-card own-highlight">
@@ -935,14 +952,14 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-help-compare-grid" aria-label="본문 150%와 타문 100% 예시">
             <div class="u1-help-ex-card own">
               <div class="u1-help-ex-tag own">화산 본문</div>
-              <div class="u1-help-ex-ico">${ue("plumSword",32)}</div>
+              <div class="u1-help-ex-ico">${ye("plumSword",32)}</div>
               <div class="u1-help-ex-name">화산이 든 매화검</div>
               <strong class="u1-help-ex-pct u1-tabular-num">위력 150%</strong>
               <span class="u1-help-ex-sub u1-tabular-num">기본 100% + 본문 50%</span>
             </div>
             <div class="u1-help-ex-card other">
               <div class="u1-help-ex-tag">타문 무공</div>
-              <div class="u1-help-ex-ico">${ue("arhatStaff",32)}</div>
+              <div class="u1-help-ex-ico">${ye("arhatStaff",32)}</div>
               <div class="u1-help-ex-name">화산이 든 나한봉</div>
               <strong class="u1-help-ex-pct u1-tabular-num">위력 100%</strong>
               <span class="u1-help-ex-sub u1-tabular-num">기본 100%</span>
@@ -995,11 +1012,11 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <div class="u1-help-diagram-strip">
         <div class="u1-help-mini-pill"><strong>이동</strong><span>드래그·WASD</span></div>
         <div class="u1-help-mini-pill"><strong>경공</strong><span>빠르게 쓸기</span></div>
-        <div class="u1-help-mini-pill"><strong>절초</strong><span>E 키·터치</span></div>
+        <div class="u1-help-mini-pill"><strong>절초</strong><span>3칸 연격 · E</span></div>
         <div class="u1-help-mini-pill"><strong>운기</strong><span>멈춰서 모으기</span></div>
       </div>
       <div class="u1-help-list">
-        ${[{key:"WASD · 드래그",title:"이동과 자동 공격",body:`${e("ui.guide.move.pc")} ${e("ui.guide.autoAttack")}`},{key:"길게 누르기 · 쓸기 · Space",title:"경공 조준 · 회피",body:"화면을 눌러 방향을 잡고 떼면 경공 — 급하면 빠르게 쓸어넘기기"},{key:"E · 절초",title:"문파 필살 절초",body:e("ui.guide.ultimate")},{key:"멈춰 서기",title:"운기 · 발경 · 파천경",body:"멈추면 발밑에 기가 모여 운기 상태가 됩니다. 가득 차면 발경으로 분출하고, 계속 서면 문파 고유 파천경이 터집니다. 경공을 쓰면 즉시 분출합니다."},{key:"1 · 2 · 3 / R / M",title:"빠른 단축키",body:"레벨업 1·2·3 선택, R 카드 새로고침, Esc/P 일시정지, M 전체 음소거."}].map(a=>`
+        ${[{key:"WASD · 드래그",title:"이동과 자동 공격",body:`${e("ui.guide.move.pc")} ${e("ui.guide.autoAttack")}`},{key:"길게 누르기 · 쓸기 · Space",title:"경공 조준 · 회피",body:"화면을 눌러 방향을 잡고 떼면 경공 — 급하면 빠르게 쓸어넘기기"},{key:"E · 절초 (3칸)",title:"문파 3초식 절초",body:"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타. 바닥의 절초 구슬을 주우면 0.5칸씩 바로 차오른다."},{key:"멈춰 서기",title:"운기 · 발경 · 파천경",body:"멈추면 발밑에 기가 모여 운기 상태가 됩니다. 가득 차면 발경으로 분출하고, 계속 서면 문파 고유 파천경이 터집니다. 경공을 쓰면 즉시 분출합니다."},{key:"1 · 2 · 3 / R / M",title:"빠른 단축키",body:"레벨업 1·2·3 선택, R 카드 새로고침, Esc/P 일시정지, M 전체 음소거."}].map(a=>`
               <div class="u1-help-card">
                 <div class="u1-help-card-head">
                   <span class="u1-help-kbd">${n(a.key)}</span>
@@ -1029,7 +1046,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
     `}renderTrainingTab(){return`
       <div class="u1-help-list">
         <div class="u1-help-card">
-          <strong class="u1-help-card-title">은자로 영구 강화 16종</strong>
+          <strong class="u1-help-card-title">은자로 영구 강화 18종</strong>
           <div class="u1-help-diagram-strip cols-3">
             <div class="u1-help-mini-pill"><strong>내공·체력</strong><span>위력·생존 상승</span></div>
             <div class="u1-help-mini-pill"><strong>혜안</strong><span>새로고침 +1칸</span></div>
@@ -1063,8 +1080,8 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <strong class="u1-help-card-title">레벨업·비급 상자 카드 새로고침 (R)</strong>
           <div class="u1-help-orb-preview" aria-label="새로고침 3구슬 도식">
             <span class="u1-reroll-orb filled"></span>
-            <span class="u1-reroll-orb locked">${L("lock",11)}</span>
-            <span class="u1-reroll-orb locked">${L("lock",11)}</span>
+            <span class="u1-reroll-orb locked">${E("lock",11)}</span>
+            <span class="u1-reroll-orb locked">${E("lock",11)}</span>
             <span class="u1-help-orb-caption">기본 1회 → 최대 3회 (전부 무료 해금)</span>
           </div>
           <p class="u1-help-card-body">원하는 무공이 나오지 않으면 하단 새로고침 단추나 R 키로 카드 3장을 다시 뽑을 수 있습니다. 잠긴 구슬 2칸은 수련장 '혜안' 수련과 업적 달성으로 무료로 열 수 있습니다.</p>
@@ -1081,21 +1098,21 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <p class="u1-help-card-body">판본을 새로 받아도 수련·해금·전적 같은 기기 저장 기록은 안전하게 보존됩니다. 오프라인 실행 시 기록에는 '판본 미확인' 표시가 붙습니다.</p>
         </div>
       </div>
-    `}renderEvolutionsTab(){if(!this.lastData||!this.lastSave)return"";const e=this.lastData.skills,t=new Set(this.lastSave.discoveredEvolutions??[]),a=[];for(const[r,o]of Object.entries(e)){if(o.kind!=="weapon"||!o.evolve?.needs||!o.evolve?.into)continue;const s=e[o.evolve.needs],d=e[o.evolve.into];a.push({wName:o.name,wIcon:o.icon||r,pName:s?.name??o.evolve.needs,pIcon:s?.icon||o.evolve.needs,eName:d?.name??o.evolve.into,eIcon:d?.icon||o.evolve.into,awakened:t.has(o.evolve.into)})}return`
+    `}renderEvolutionsTab(){if(!this.lastData||!this.lastSave)return"";const e=this.lastData.skills,t=new Set(this.lastSave.discoveredEvolutions??[]),a=[];for(const[r,o]of Object.entries(e)){if(o.kind!=="weapon"||!o.evolve?.needs||!o.evolve?.into)continue;const s=e[o.evolve.needs],c=e[o.evolve.into];a.push({wName:o.name,wIcon:o.icon||r,pName:s?.name??o.evolve.needs,pIcon:s?.icon||o.evolve.needs,eName:c?.name??o.evolve.into,eIcon:c?.icon||o.evolve.into,awakened:t.has(o.evolve.into)})}return`
       <div class="u1-help-intro">${n(this.t("ui.guide.evolution"))}</div>
       <div class="u1-evo-chart-list">
         ${a.map(r=>`
               <div class="u1-evo-chart-row ${r.awakened?"awakened":""}">
                 <div class="u1-evo-pair-side">
-                  ${ue(r.wIcon,24)}
+                  ${ye(r.wIcon,24)}
                   <span>${n(r.wName)}</span>
                   <em class="u1-evo-op">+</em>
-                  ${ue(r.pIcon,24)}
+                  ${ye(r.pIcon,24)}
                   <span>${n(r.pName)}</span>
                 </div>
                 <div class="u1-evo-result-side">
                   <em class="u1-evo-arrow">→</em>
-                  ${ue(r.eIcon,26)}
+                  ${ye(r.eIcon,26)}
                   <strong>${n(r.eName)}</strong>
                 </div>
               </div>
@@ -1106,7 +1123,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         ${[{ico:"beacon",titleKey:"ui.hud.event.beacon",descKey:"ui.guide.event.beacon",reward:"은자 · 비급 상자"},{ico:"ally",titleKey:"ui.hud.event.ally",descKey:"ui.guide.event.ally",reward:"사형 60초 합동"},{ico:"plaque",titleKey:"ui.hud.event.plaque",descKey:"ui.guide.event.plaque",reward:"은자 +30%"},{ico:"ward",titleKey:"ui.hud.event.ward",descKey:"ui.guide.event.ward",reward:"12초 무적 결계"}].map(a=>`
               <div class="u1-help-card">
                 <div class="u1-help-card-head">
-                  <span class="u1-help-ev-ico">${L(a.ico,16)}</span>
+                  <span class="u1-help-ev-ico">${E(a.ico,16)}</span>
                   <strong class="u1-help-card-title">${n(e(a.titleKey))}</strong>
                   <span class="u1-path-pill cleared" style="margin-left:auto">${n(a.reward)}</span>
                 </div>
@@ -1114,7 +1131,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
               </div>
             `).join("")}
       </div>
-    `}render(){const e=this.t;let t="";switch(this.activeTab){case"power":t=this.renderPowerTab();break;case"controls":t=this.renderControlsTab();break;case"bosses":t=this.renderBossesTab();break;case"training":t=this.renderTrainingTab();break;case"companion":t=this.renderCompanionTab();break;case"refresh":t=this.renderRefreshTab();break;case"version":t=this.renderVersionTab();break;case"evolutions":t=this.renderEvolutionsTab();break;case"events":t=this.renderEventsTab();break;case"credits":t=ws(e);break}const a=fo.map(s=>`
+    `}render(){const e=this.t;let t="";switch(this.activeTab){case"power":t=this.renderPowerTab();break;case"controls":t=this.renderControlsTab();break;case"bosses":t=this.renderBossesTab();break;case"training":t=this.renderTrainingTab();break;case"companion":t=this.renderCompanionTab();break;case"refresh":t=this.renderRefreshTab();break;case"version":t=this.renderVersionTab();break;case"evolutions":t=this.renderEvolutionsTab();break;case"events":t=this.renderEventsTab();break;case"credits":t=Bn(e);break}const a=$o.map(s=>`
         <button
           type="button"
           class="u1-codex-pill u1-help-toc-btn ${this.activeTab===s.id?"active":""}"
@@ -1122,7 +1139,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           role="tab"
           aria-selected="${this.activeTab===s.id}"
         >${n(this.txt(s.labelKey,s.fallback))}</button>
-      `).join(""),r=this.mode==="manual";r&&this.lastSave&&this.lastData&&(t=ao({save:this.lastSave,data:this.lastData,manual:this.manualData,subTab:this.manualSubTab,selectedSectId:this.manualSectId,revealAll:this.revealAll,equippedSkillIds:this.manualEquippedIds}));const o=`
+      `).join(""),r=this.mode==="manual";r&&this.lastSave&&this.lastData&&(t=po({save:this.lastSave,data:this.lastData,manual:this.manualData,subTab:this.manualSubTab,selectedSectId:this.manualSectId,revealAll:this.revealAll,equippedSkillIds:this.manualEquippedIds}));const o=`
       <div class="u1-seg-pill u1-help-mode-seg" role="tablist" aria-label="도감과 도움말 전환">
         <button type="button" class="u1-seg-pill-btn ${r?"active":""}" data-help-mode="manual">무공 도감</button>
         <button type="button" class="u1-seg-pill-btn ${r?"":"active"}" data-help-mode="guide">도움말</button>
@@ -1136,7 +1153,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <div class="u1-sheet-sub">${n(r?"열 문파의 무공·절기·오의·적 패턴 매뉴얼":this.txt("ui.help.tocSub","항목을 눌러 그림과 함께 살펴보시오"))}</div>
           </div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(e("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
 
@@ -1151,7 +1168,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
         </div>
       </div>
-    `,ze(this.el),Xe(this.el),this.el.querySelectorAll('[data-action="close"]').forEach(s=>{s.addEventListener("click",()=>this.onClose())}),this.el.querySelectorAll("[data-help-mode]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.helpMode;!d||d===this.mode||(this.mode=d,d==="manual"&&!Kt()&&zi().then(c=>{this.manualData=c,this.openState&&this.mode==="manual"&&this.render()}),this.render())})}),this.el.querySelectorAll("[data-manual-sub]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.manualSub;d&&d!==this.manualSubTab&&(this.manualSubTab=d,this.render())})}),this.el.querySelectorAll("[data-manual-sect]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.manualSect;d&&d!==this.manualSectId&&(this.manualSectId=d,this.render())})}),this.el.querySelector('[data-action="toggle-reveal-all"]')?.addEventListener("change",s=>{const d=s.target.checked;this.revealAll=d,Jn(d),this.render()}),this.el.querySelectorAll("[data-help-tab]").forEach(s=>{s.addEventListener("click",()=>{const d=s.dataset.helpTab;d&&d!==this.activeTab&&(this.activeTab=d,this.render())})})}}const ja=20.5,Di=2*Math.PI*ja,Fa=35,Lt=2*Math.PI*Fa,Ua=9.5,Ni=2*Math.PI*Ua,Yt=4,qi=3,bo=10,nt=64,xo={noDash:"경공 금지",no_dash:"경공 금지",threeWeapons:"무공 3칸 제한",three_weapons:"무공 3칸 제한",glassCannon:"배수의 진",glass_cannon:"배수의 진",eliteSwarm:"정예 강습",elite_hunt:"정예 강습",ironNight:"혈월 폭주",blood_moon_surge:"혈월 폭주",no_ult:"절초 봉인"};function Oi(){try{const i=new URLSearchParams(window.location.search).get("rule");return i?i.trim():null}catch{return null}}function vo(i){const e=Rs.find(t=>t.id===i);return e?e.title:xo[i]??i}class yo{el;t;callbacks;nightEdgeEl;lowHpEdgeEl;xpFillEl;lvTagEl;moonIconEl;clockDigitsEl;nextBossCountdownEl;milestoneEls;dailyRuleBadgeEl;killsValEl;silverValEl;comboWrapEl;comboNumEl;weaponRowEl;passiveRowEl;feetHpEl;feetHpFillEl;feetShieldEl;perfEl;bossBannerEl;bossNameEl;bossPhaseEl;bossHpNumEl;bossFillEl;eventBannerEl;eventIcoEl;eventRingEl;eventTitleEl;eventTimeEl;eventFillEl;eventDirWrapEl;eventDirArrowEl;eventDirDistEl;edgeIndicators=[];dashBtnEl;dashRingEl;dashCdEl;dashChargeEl;ultBtnEl;ultRingEl;ultSubEl;openingCtrlBarEl;swipeGuideEl;companionAlertEl;openingCtrlTimer=null;swipeGuideTimer=null;companionAlertTimer=null;lastWeaponSig="";lastPassiveSig="";lastIsDawn=!1;lastEventType="";lastBossIdShown="";bossVisible=!1;eventVisible=!1;perfVisible=!1;lastKills=0;lastSilver=0;lastKillAtSec=-99;killRingTimes=new Float64Array(nt);killRingDeltas=new Int32Array(nt);killRingHead=0;killRingCount=0;maxCombo=0;lastHp=null;damageTaken=0;activeDailyRuleId=null;activeDailyRuleTitle="";gameData=null;cachedStageId="";cachedSchedule=[];setGameData(e){this.gameData=e,this.cachedStageId="",this.cachedSchedule=[]}constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-hud",this.buildDom()}setDailyRule(e){this.activeDailyRuleId=e?.id??null,this.activeDailyRuleTitle=e?.title??"",this.activeDailyRuleTitle?(this.dailyRuleBadgeEl.textContent=this.t("ui.hud.dailyRuleBadge",{title:this.activeDailyRuleTitle}),this.dailyRuleBadgeEl.style.display="inline-flex"):(this.dailyRuleBadgeEl.style.display="none",this.dailyRuleBadgeEl.textContent="")}hasTopBanner(){return this.bossVisible||this.eventVisible}hasPerfChip(){return this.perfVisible}getRunTelemetry(){return{maxCombo:this.maxCombo,damageTaken:Math.round(this.damageTaken)}}resetRunTracking(){this.lastBossIdShown="",this.lastWeaponSig="",this.lastPassiveSig="",this.bossVisible=!1,this.eventVisible=!1,this.perfVisible=!1,this.lastKills=0,this.lastSilver=0,ne("hud-silver"),this.lastKillAtSec=-99,this.killRingHead=0,this.killRingCount=0,this.maxCombo=0,this.lastHp=null,this.damageTaken=0,this.bossBannerEl.style.display="none",this.eventBannerEl.style.display="none",this.comboWrapEl.style.display="none",this.feetHpEl?.classList.remove("low-hp-pulse"),this.ultBtnEl.classList.remove("first-ready-pulse"),this.hideOpeningControlBar(),this.hideSwipeDashGuide(),this.hideCompanionAlert();for(const e of this.edgeIndicators)e.root.style.display="none"}setFirstUltHighlight(e){this.ultBtnEl.classList.toggle("first-ready-pulse",e)}showOpeningControlBar(e=3e3){this.openingCtrlTimer!==null&&(window.clearTimeout(this.openingCtrlTimer),this.openingCtrlTimer=null),this.openingCtrlBarEl.textContent=this.t("ui.controls.openingBar"),this.openingCtrlBarEl.classList.remove("fading"),this.openingCtrlBarEl.style.display="inline-flex",this.openingCtrlTimer=window.setTimeout(()=>{this.openingCtrlBarEl.classList.add("fading"),this.openingCtrlTimer=window.setTimeout(()=>{this.openingCtrlBarEl.style.display="none",this.openingCtrlBarEl.classList.remove("fading"),this.openingCtrlTimer=null},260)},Math.max(400,e-260))}hideOpeningControlBar(){this.openingCtrlTimer!==null&&(window.clearTimeout(this.openingCtrlTimer),this.openingCtrlTimer=null),this.openingCtrlBarEl&&(this.openingCtrlBarEl.style.display="none",this.openingCtrlBarEl.classList.remove("fading"))}showSwipeDashGuide(e,t=3e3){this.swipeGuideTimer!==null&&(window.clearTimeout(this.swipeGuideTimer),this.swipeGuideTimer=null);const a=this.t("ui.swipeGuide.title"),r=e?this.t("ui.swipeGuide.subKbd"):this.t("ui.swipeGuide.subTouch");this.swipeGuideEl.innerHTML=`
+    `,He(this.el),dt(this.el),this.el.querySelectorAll('[data-action="close"]').forEach(s=>{s.addEventListener("click",()=>this.onClose())}),this.el.querySelectorAll("[data-help-mode]").forEach(s=>{s.addEventListener("click",()=>{const c=s.dataset.helpMode;!c||c===this.mode||(this.mode=c,c==="manual"&&!ba()&&Gi().then(d=>{this.manualData=d,this.openState&&this.mode==="manual"&&this.render()}),this.render())})}),this.el.querySelectorAll("[data-manual-sub]").forEach(s=>{s.addEventListener("click",()=>{const c=s.dataset.manualSub;c&&c!==this.manualSubTab&&(this.manualSubTab=c,this.render())})}),this.el.querySelectorAll("[data-manual-sect]").forEach(s=>{s.addEventListener("click",()=>{const c=s.dataset.manualSect;c&&c!==this.manualSectId&&(this.manualSectId=c,this.render())})}),this.el.querySelector('[data-action="toggle-reveal-all"]')?.addEventListener("change",s=>{const c=s.target.checked;this.revealAll=c,lo(c),this.render()}),this.el.querySelectorAll("[data-help-tab]").forEach(s=>{s.addEventListener("click",()=>{const c=s.dataset.helpTab;c&&c!==this.activeTab&&(this.activeTab=c,this.render())})})}}const di=20.5,Ki=2*Math.PI*di,ui=35,Pt=2*Math.PI*ui,pi=9.5,Wi=2*Math.PI*pi,va=4,Yi=3,Co=10,vt=64,Eo={noDash:"경공 금지",no_dash:"경공 금지",threeWeapons:"무공 3칸 제한",three_weapons:"무공 3칸 제한",glassCannon:"배수의 진",glass_cannon:"배수의 진",eliteSwarm:"정예 강습",elite_hunt:"정예 강습",ironNight:"혈월 폭주",blood_moon_surge:"혈월 폭주",no_ult:"절초 봉인"};function Qi(){try{const i=new URLSearchParams(window.location.search).get("rule");return i?i.trim():null}catch{return null}}function Lo(i){const e=_n.find(t=>t.id===i);return e?e.title:Eo[i]??i}class To{el;t;callbacks;nightEdgeEl;lowHpEdgeEl;xpFillEl;lvTagEl;moonIconEl;clockDigitsEl;nextBossCountdownEl;milestoneEls;dailyRuleBadgeEl;killsValEl;silverValEl;comboWrapEl;comboNumEl;weaponRowEl;passiveRowEl;feetHpEl;feetHpFillEl;feetShieldEl;perfEl;bossBannerEl;bossNameEl;bossPhaseEl;bossHpNumEl;bossFillEl;eventBannerEl;eventIcoEl;eventRingEl;eventTitleEl;eventTimeEl;eventFillEl;eventDirWrapEl;eventDirArrowEl;eventDirDistEl;edgeIndicators=[];dashBtnEl;dashRingEl;dashCdEl;dashChargeEl;ultBtnEl;ultRingSvgEl;ultSegFills=[];ultSegMaxBars=0;ultSegArcLen=0;ultBarPipEl;ultSubEl;openingCtrlBarEl;swipeGuideEl;companionAlertEl;openingCtrlTimer=null;swipeGuideTimer=null;companionAlertTimer=null;lastWeaponSig="";lastPassiveSig="";lastIsDawn=!1;lastEventType="";lastBossIdShown="";bossVisible=!1;eventVisible=!1;perfVisible=!1;lastKills=0;lastSilver=0;lastKillAtSec=-99;killRingTimes=new Float64Array(vt);killRingDeltas=new Int32Array(vt);killRingHead=0;killRingCount=0;maxCombo=0;lastHp=null;damageTaken=0;activeDailyRuleId=null;activeDailyRuleTitle="";gameData=null;cachedStageId="";cachedSchedule=[];setGameData(e){this.gameData=e,this.cachedStageId="",this.cachedSchedule=[]}constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-hud",this.buildDom()}setDailyRule(e){this.activeDailyRuleId=e?.id??null,this.activeDailyRuleTitle=e?.title??"",this.activeDailyRuleTitle?(this.dailyRuleBadgeEl.textContent=this.t("ui.hud.dailyRuleBadge",{title:this.activeDailyRuleTitle}),this.dailyRuleBadgeEl.style.display="inline-flex"):(this.dailyRuleBadgeEl.style.display="none",this.dailyRuleBadgeEl.textContent="")}hasTopBanner(){return this.bossVisible||this.eventVisible}hasPerfChip(){return this.perfVisible}getRunTelemetry(){return{maxCombo:this.maxCombo,damageTaken:Math.round(this.damageTaken)}}resetRunTracking(){this.lastBossIdShown="",this.lastWeaponSig="",this.lastPassiveSig="",this.bossVisible=!1,this.eventVisible=!1,this.perfVisible=!1,this.lastKills=0,this.lastSilver=0,re("hud-silver"),this.lastKillAtSec=-99,this.killRingHead=0,this.killRingCount=0,this.maxCombo=0,this.lastHp=null,this.damageTaken=0,this.bossBannerEl.style.display="none",this.eventBannerEl.style.display="none",this.comboWrapEl.style.display="none",this.feetHpEl?.classList.remove("low-hp-pulse"),this.ultBtnEl.classList.remove("first-ready-pulse"),this.hideOpeningControlBar(),this.hideSwipeDashGuide(),this.hideCompanionAlert();for(const e of this.edgeIndicators)e.root.style.display="none"}setFirstUltHighlight(e){this.ultBtnEl.classList.toggle("first-ready-pulse",e)}showOpeningControlBar(e=3e3){this.openingCtrlTimer!==null&&(window.clearTimeout(this.openingCtrlTimer),this.openingCtrlTimer=null),this.openingCtrlBarEl.textContent=this.t("ui.controls.openingBar"),this.openingCtrlBarEl.classList.remove("fading"),this.openingCtrlBarEl.style.display="inline-flex",this.openingCtrlTimer=window.setTimeout(()=>{this.openingCtrlBarEl.classList.add("fading"),this.openingCtrlTimer=window.setTimeout(()=>{this.openingCtrlBarEl.style.display="none",this.openingCtrlBarEl.classList.remove("fading"),this.openingCtrlTimer=null},260)},Math.max(400,e-260))}hideOpeningControlBar(){this.openingCtrlTimer!==null&&(window.clearTimeout(this.openingCtrlTimer),this.openingCtrlTimer=null),this.openingCtrlBarEl&&(this.openingCtrlBarEl.style.display="none",this.openingCtrlBarEl.classList.remove("fading"))}showSwipeDashGuide(e,t=3e3){this.swipeGuideTimer!==null&&(window.clearTimeout(this.swipeGuideTimer),this.swipeGuideTimer=null);const a=this.t("ui.swipeGuide.title"),r=e?this.t("ui.swipeGuide.subKbd"):this.t("ui.swipeGuide.subTouch");this.swipeGuideEl.innerHTML=`
       <div class="u1-swipe-guide-anim" aria-hidden="true">
         <svg viewBox="0 0 96 42" class="u1-swipe-svg">
           <defs>
@@ -1173,17 +1190,17 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <div class="u1-swipe-guide-title">${n(a)}</div>
         <div class="u1-swipe-guide-sub">${n(r)}</div>
       </div>
-    `,this.swipeGuideEl.classList.remove("fading"),this.swipeGuideEl.style.display="flex",this.swipeGuideTimer=window.setTimeout(()=>{this.swipeGuideEl.classList.add("fading"),this.swipeGuideTimer=window.setTimeout(()=>{this.swipeGuideEl.style.display="none",this.swipeGuideEl.classList.remove("fading"),this.swipeGuideEl.innerHTML="",this.swipeGuideTimer=null},260)},Math.max(500,t-260))}hideSwipeDashGuide(){this.swipeGuideTimer!==null&&(window.clearTimeout(this.swipeGuideTimer),this.swipeGuideTimer=null),this.swipeGuideEl&&(this.swipeGuideEl.style.display="none",this.swipeGuideEl.classList.remove("fading"),this.swipeGuideEl.innerHTML="")}showCompanionAlert(e,t,a,r,o,s,d=3400){this.companionAlertTimer!==null&&(window.clearTimeout(this.companionAlertTimer),this.companionAlertTimer=null);const c=de(e,r,o,"avatar",a);this.companionAlertEl.style.setProperty("--ally-color",r),this.companionAlertEl.innerHTML=`
-      <div class="u1-comp-alert-avatar">${c}</div>
+    `,this.swipeGuideEl.classList.remove("fading"),this.swipeGuideEl.style.display="flex",this.swipeGuideTimer=window.setTimeout(()=>{this.swipeGuideEl.classList.add("fading"),this.swipeGuideTimer=window.setTimeout(()=>{this.swipeGuideEl.style.display="none",this.swipeGuideEl.classList.remove("fading"),this.swipeGuideEl.innerHTML="",this.swipeGuideTimer=null},260)},Math.max(500,t-260))}hideSwipeDashGuide(){this.swipeGuideTimer!==null&&(window.clearTimeout(this.swipeGuideTimer),this.swipeGuideTimer=null),this.swipeGuideEl&&(this.swipeGuideEl.style.display="none",this.swipeGuideEl.classList.remove("fading"),this.swipeGuideEl.innerHTML="")}showCompanionAlert(e,t,a,r,o,s,c=3400){this.companionAlertTimer!==null&&(window.clearTimeout(this.companionAlertTimer),this.companionAlertTimer=null);const d=xe(e,r,o,"avatar",a);this.companionAlertEl.style.setProperty("--ally-color",r),this.companionAlertEl.innerHTML=`
+      <div class="u1-comp-alert-avatar">${d}</div>
       <div class="u1-comp-alert-copy">
         <div class="u1-comp-alert-tag">${n(this.t("ui.companion.alertTag"))}</div>
         <div class="u1-comp-alert-name">${n(t)} ${n(a)}</div>
         <div class="u1-comp-alert-skill">${n(s)}</div>
       </div>
-    `,ze(this.companionAlertEl),this.companionAlertEl.classList.remove("leaving"),this.companionAlertEl.style.display="flex",this.companionAlertTimer=window.setTimeout(()=>{this.companionAlertEl.classList.add("leaving"),this.companionAlertTimer=window.setTimeout(()=>{this.companionAlertEl.style.display="none",this.companionAlertEl.classList.remove("leaving"),this.companionAlertEl.innerHTML="",this.companionAlertTimer=null},240)},Math.max(800,d-240))}hideCompanionAlert(){this.companionAlertTimer!==null&&(window.clearTimeout(this.companionAlertTimer),this.companionAlertTimer=null),this.companionAlertEl&&(this.companionAlertEl.style.display="none",this.companionAlertEl.classList.remove("leaving"),this.companionAlertEl.innerHTML="")}buildDom(){const e=this.t,t=Array.from({length:Yt},(r,o)=>`
+    `,He(this.companionAlertEl),this.companionAlertEl.classList.remove("leaving"),this.companionAlertEl.style.display="flex",this.companionAlertTimer=window.setTimeout(()=>{this.companionAlertEl.classList.add("leaving"),this.companionAlertTimer=window.setTimeout(()=>{this.companionAlertEl.style.display="none",this.companionAlertEl.classList.remove("leaving"),this.companionAlertEl.innerHTML="",this.companionAlertTimer=null},240)},Math.max(800,c-240))}hideCompanionAlert(){this.companionAlertTimer!==null&&(window.clearTimeout(this.companionAlertTimer),this.companionAlertTimer=null),this.companionAlertEl&&(this.companionAlertEl.style.display="none",this.companionAlertEl.classList.remove("leaving"),this.companionAlertEl.innerHTML="")}buildDom(){const e=this.t,t=Array.from({length:va},(r,o)=>`
       <div class="u1-edge-ind" data-edge-idx="${o}" style="display:none" aria-hidden="true">
-        <span class="u1-edge-ind-arrow" data-edge-arrow>${L("arrow",12)}</span>
-        <span class="u1-edge-ind-ico" data-edge-ico>${L("skull",13)}</span>
+        <span class="u1-edge-ind-arrow" data-edge-arrow>${E("arrow",12)}</span>
+        <span class="u1-edge-ind-ico" data-edge-ico>${E("skull",13)}</span>
         <span class="u1-edge-ind-dist" data-edge-dist></span>
       </div>
     `).join("");this.el.innerHTML=`
@@ -1202,13 +1219,13 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <div class="u1-hud-header-grid">
           <div class="u1-hud-left-col">
             <button type="button" class="u1-hud-pause-btn" data-action="pause" aria-label="${n(e("ui.hud.pause"))}">
-              ${L("pause",18)}
+              ${E("pause",18)}
             </button>
           </div>
 
           <div class="u1-hud-clock-float" aria-label="밤 시계">
             <div class="u1-hud-clock-main">
-              <span class="u1-clock-moon-icon" data-ref="moonIcon">${L("moon",18)}</span>
+              <span class="u1-clock-moon-icon" data-ref="moonIcon">${E("moon",18)}</span>
               <span class="u1-hud-clock-digits" data-ref="clockDigits">00:00</span>
             </div>
             <div class="u1-clock-next-boss u1-tabular-num" data-ref="nextBossCountdown" style="display:none"></div>
@@ -1222,11 +1239,11 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
           <div class="u1-hud-right-col">
             <div class="u1-float-stat" title="${n(e("ui.hud.kills"))}">
-              ${L("skull",14)}
+              ${E("skull",14)}
               <span data-ref="kills">0</span>
             </div>
             <div class="u1-float-stat silver" title="${n(e("ui.hud.silver"))}">
-              ${L("silver",14)}
+              ${E("silver",14)}
               <span data-ref="silver">0</span>
             </div>
             <div class="u1-combo-pill" data-ref="comboWrap" style="display:none" aria-live="polite">
@@ -1257,11 +1274,11 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <div class="u1-event-float" data-ref="eventBanner" style="display:none">
           <div class="u1-event-ring-wrap">
             <svg class="u1-event-ring-svg" viewBox="0 0 24 24" aria-hidden="true">
-              <circle class="u1-event-ring-bg" cx="12" cy="12" r="${Ua}"/>
-              <circle class="u1-event-ring-fg" data-ref="eventRing" cx="12" cy="12" r="${Ua}"
-                stroke-dasharray="${Ni.toFixed(1)}" stroke-dashoffset="0"/>
+              <circle class="u1-event-ring-bg" cx="12" cy="12" r="${pi}"/>
+              <circle class="u1-event-ring-fg" data-ref="eventRing" cx="12" cy="12" r="${pi}"
+                stroke-dasharray="${Wi.toFixed(1)}" stroke-dashoffset="0"/>
             </svg>
-            <div class="u1-event-ico" data-ref="eventIco">${L("beacon",11)}</div>
+            <div class="u1-event-ico" data-ref="eventIco">${E("beacon",11)}</div>
           </div>
           <div class="u1-event-body">
             <div class="u1-event-top">
@@ -1273,7 +1290,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             </div>
           </div>
           <div class="u1-event-dir" data-ref="eventDirWrap" style="display:none" aria-hidden="true">
-            <span data-ref="eventDirArrow" style="display:inline-flex">${L("arrow",12)}</span>
+            <span data-ref="eventDirArrow" style="display:inline-flex">${E("arrow",12)}</span>
             <span data-ref="eventDirDist"></span>
           </div>
         </div>
@@ -1310,12 +1327,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <div class="u1-action-cluster">
           <button type="button" class="u1-glass-orb-btn u1-dash-btn u1-dash-compact" data-action="dash" aria-label="${n(e("ui.hud.dash"))}">
             <svg class="u1-ring-svg" viewBox="0 0 48 48" aria-hidden="true">
-              <circle class="u1-ring-track" cx="24" cy="24" r="${ja}"/>
-              <circle class="u1-ring-progress" data-ref="dashRing" cx="24" cy="24" r="${ja}"
-                stroke-dasharray="${Di.toFixed(1)}" stroke-dashoffset="0"/>
+              <circle class="u1-ring-track" cx="24" cy="24" r="${di}"/>
+              <circle class="u1-ring-progress" data-ref="dashRing" cx="24" cy="24" r="${di}"
+                stroke-dasharray="${Ki.toFixed(1)}" stroke-dashoffset="0"/>
             </svg>
             <div class="u1-orb-inner">
-              ${L("dash",16)}
+              ${E("dash",16)}
               <span class="u1-orb-label u1-dash-compact-label">${n(e("ui.hud.dash"))}</span>
             </div>
             <div class="u1-orb-cd-mask" data-ref="dashCd" style="display:none"></div>
@@ -1324,79 +1341,106 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
 
           <button type="button" class="u1-glass-orb-btn u1-ult-btn" data-action="ultimate" aria-label="${n(e("ui.hud.ultimate"))}">
-            <svg class="u1-ring-svg" viewBox="0 0 78 78" aria-hidden="true">
-              <circle class="u1-ring-track" cx="39" cy="39" r="${Fa}"/>
-              <circle class="u1-ring-progress" data-ref="ultRing" cx="39" cy="39" r="${Fa}"
-                stroke-dasharray="${Lt.toFixed(1)}" stroke-dashoffset="${Lt.toFixed(1)}"/>
-            </svg>
+            <svg class="u1-ring-svg u1-ult-seg-svg" data-ref="ultRingSvg" viewBox="0 0 78 78" aria-hidden="true"></svg>
             <div class="u1-orb-inner">
-              ${L("ultimate",24)}
+              ${E("ultimate",22)}
               <span class="u1-orb-label">${n(e("ui.hud.ultimate"))}</span>
-              <span class="u1-orb-sub" data-ref="ultSub">0%</span>
+              <span class="u1-orb-sub u1-tabular-num" data-ref="ultSub">0/3칸</span>
             </div>
+            <span class="u1-ult-bar-pip u1-tabular-num" data-ref="ultBarPip" style="display:none">1</span>
             <kbd class="u1-key-cap u1-orb-keycap ult" aria-hidden="true">E</kbd>
           </button>
         </div>
       </div>
-    `,this.nightEdgeEl=this.el.querySelector('[data-ref="nightEdge"]'),this.lowHpEdgeEl=this.el.querySelector('[data-ref="lowHpEdge"]'),this.xpFillEl=this.el.querySelector('[data-ref="xpFill"]'),this.lvTagEl=this.el.querySelector('[data-ref="lvTag"]'),this.moonIconEl=this.el.querySelector('[data-ref="moonIcon"]'),this.clockDigitsEl=this.el.querySelector('[data-ref="clockDigits"]'),this.nextBossCountdownEl=this.el.querySelector('[data-ref="nextBossCountdown"]'),this.milestoneEls=this.el.querySelectorAll(".u1-clock-milestone"),this.dailyRuleBadgeEl=this.el.querySelector('[data-ref="dailyRuleBadge"]'),this.killsValEl=this.el.querySelector('[data-ref="kills"]'),this.silverValEl=this.el.querySelector('[data-ref="silver"]'),this.comboWrapEl=this.el.querySelector('[data-ref="comboWrap"]'),this.comboNumEl=this.el.querySelector('[data-ref="comboNum"]'),this.weaponRowEl=this.el.querySelector('[data-ref="weapons"]'),this.passiveRowEl=this.el.querySelector('[data-ref="passives"]'),this.feetHpEl=this.el.querySelector(".u1-feet-hp"),this.feetHpFillEl=this.el.querySelector('[data-ref="feetHpFill"]'),this.feetShieldEl=this.el.querySelector('[data-ref="feetShield"]'),this.perfEl=this.el.querySelector('[data-ref="perf"]'),this.bossBannerEl=this.el.querySelector('[data-ref="bossBanner"]'),this.bossNameEl=this.el.querySelector('[data-ref="bossName"]'),this.bossPhaseEl=this.el.querySelector('[data-ref="bossPhase"]'),this.bossHpNumEl=this.el.querySelector('[data-ref="bossHpNum"]'),this.bossFillEl=this.el.querySelector('[data-ref="bossFill"]'),this.eventBannerEl=this.el.querySelector('[data-ref="eventBanner"]'),this.eventIcoEl=this.el.querySelector('[data-ref="eventIco"]'),this.eventRingEl=this.el.querySelector('[data-ref="eventRing"]'),this.eventTitleEl=this.el.querySelector('[data-ref="eventTitle"]'),this.eventTimeEl=this.el.querySelector('[data-ref="eventTime"]'),this.eventFillEl=this.el.querySelector('[data-ref="eventFill"]'),this.eventDirWrapEl=this.el.querySelector('[data-ref="eventDirWrap"]'),this.eventDirArrowEl=this.el.querySelector('[data-ref="eventDirArrow"]'),this.eventDirDistEl=this.el.querySelector('[data-ref="eventDirDist"]'),this.edgeIndicators=Array.from(this.el.querySelectorAll("[data-edge-idx]")).map(r=>({root:r,arrow:r.querySelector("[data-edge-arrow]"),ico:r.querySelector("[data-edge-ico]"),dist:r.querySelector("[data-edge-dist]"),lastKind:"elite"})),this.dashBtnEl=this.el.querySelector('[data-action="dash"]'),this.dashRingEl=this.el.querySelector('[data-ref="dashRing"]'),this.dashCdEl=this.el.querySelector('[data-ref="dashCd"]'),this.dashChargeEl=this.el.querySelector('[data-ref="dashCharge"]'),this.ultBtnEl=this.el.querySelector('[data-action="ultimate"]'),this.ultRingEl=this.el.querySelector('[data-ref="ultRing"]'),this.ultSubEl=this.el.querySelector('[data-ref="ultSub"]'),this.openingCtrlBarEl=this.el.querySelector('[data-ref="openingCtrlBar"]'),this.swipeGuideEl=this.el.querySelector('[data-ref="swipeGuide"]'),this.companionAlertEl=this.el.querySelector('[data-ref="companionAlert"]'),this.el.querySelector('[data-action="pause"]').addEventListener("click",()=>this.callbacks.onPause()),this.bindDashAimButton(),this.ultBtnEl.addEventListener("click",()=>this.callbacks.onUltimate())}bindDashAimButton(){const e=this.dashBtnEl;let t=null,a=!1,r=null,o=0,s=0,d=0,c=0,u=!1;const p=(f,x,v)=>{window.dispatchEvent(new CustomEvent("gupa:dash-aim",{detail:{phase:f,dirX:x,dirY:v,source:"dash-button"}}));const k=window.__game;f==="start"?k?.dashAimStart?.(x,v):f==="move"?k?.dashAimMove?.(x,v):k?.dashAimEnd?.(x,v,f==="cancel")},g=()=>{t!==null&&(window.clearTimeout(t),t=null),e.classList.remove("aiming")};e.addEventListener("pointerdown",f=>{if(e.disabled)return;r=f.pointerId,o=f.clientX,s=f.clientY,d=0,c=0,a=!1,u=!1;try{e.setPointerCapture(f.pointerId)}catch{}document.documentElement.dataset.dashAim!=="0"&&(t=window.setTimeout(()=>{t=null,a=!0,e.classList.add("aiming"),p("start",d,c)},140))}),e.addEventListener("pointermove",f=>{if(r!==f.pointerId)return;const x=f.clientX-o,v=f.clientY-s,k=Math.hypot(x,v);k>6&&(d=x/k,c=v/k),a&&p("move",d,c)});const h=(f,x)=>{r===f.pointerId&&(r=null,g(),u=!0,a?(a=!1,p(x?"cancel":"end",d,c)):x||this.callbacks.onDash())};e.addEventListener("pointerup",f=>h(f,!1)),e.addEventListener("pointercancel",f=>h(f,!0)),e.addEventListener("click",()=>{if(u){u=!1;return}this.callbacks.onDash()})}setLeftHandMode(e){this.el.classList.toggle("left-hand",e)}update(e){const t=Math.max(1,e.stageDurationSec||600),a=Math.max(0,Math.min(1,e.elapsedSec/t));e.stageId&&e.stageId!==this.cachedStageId&&(this.cachedStageId=e.stageId,this.cachedSchedule=ca(e.stageId,this.gameData?.stages,this.gameData?.enemies),this.milestoneEls.forEach((f,x)=>{const v=this.cachedSchedule[x];v&&(f.dataset.ms=Math.min(.99,v.atSec/t).toFixed(2),f.title=`${le(v.atSec)} ${v.name}`)}));const r=Math.max(0,Math.min(100,e.xp/Math.max(1,e.xpToNext)*100));if(this.xpFillEl.style.width=`${r.toFixed(1)}%`,this.lvTagEl.textContent=`${this.t("ui.common.levelPrefix")} ${Math.max(1,Math.floor(e.level))}`,this.clockDigitsEl.textContent=le(e.elapsedSec),this.nextBossCountdownEl){const x=!!(e.boss&&e.boss.hp>0)?null:this.cachedSchedule.find(v=>v.atSec>e.elapsedSec+.5);if(x){const v=Math.max(0,Math.ceil(x.atSec-e.elapsedSec)),k=x.kind==="midboss"?this.t("ui.hud.nextMidBoss",{time:le(v)}):this.t("ui.hud.nextBoss",{time:le(v)});this.nextBossCountdownEl.textContent!==k&&(this.nextBossCountdownEl.textContent=k),this.nextBossCountdownEl.classList.toggle("soon",v<=15),this.nextBossCountdownEl.style.display="inline-flex"}else this.nextBossCountdownEl.style.display="none"}const o=a>=.92;o!==this.lastIsDawn&&(this.lastIsDawn=o,this.moonIconEl.innerHTML=L(o?"sun":"moon",18)),a<.45?(this.moonIconEl.style.color="#ef5a52",this.nightEdgeEl.style.boxShadow="inset 0 0 42px rgba(176, 36, 44, 0.20)"):a<.85?(this.moonIconEl.style.color="#f29563",this.nightEdgeEl.style.boxShadow="inset 0 0 42px rgba(188, 86, 54, 0.14)"):(this.moonIconEl.style.color="#ffd479",this.nightEdgeEl.style.boxShadow="inset 0 0 54px rgba(250, 198, 108, 0.26)"),this.milestoneEls.forEach(f=>{const x=Number(f.dataset.ms??1);f.classList.toggle("passed",a>=x)}),this.killsValEl.textContent=F(e.kills);const s=Math.max(0,Math.round(e.silver));if(s!==this.lastSilver){const f=this.lastSilver;this.lastSilver=s,s-f>=15?(ne("hud-silver"),be({el:this.silverValEl,from:f,to:s,durationMs:380,format:x=>F(Math.round(x)),scope:"hud-silver",popOnFinish:!0,sound:"none"})):(ne("hud-silver"),this.silverValEl.textContent=F(s))}const d=e.dailyRuleId||this.activeDailyRuleId||Oi();e.dailyRuleTitle&&e.dailyRuleTitle!==this.activeDailyRuleTitle?this.setDailyRule({id:d??"custom",title:e.dailyRuleTitle}):d&&!this.activeDailyRuleTitle&&this.setDailyRule({id:d,title:vo(d)}),this.updateComboAndTelemetry(e);const c=Math.max(1,e.maxHp),p=Math.max(0,Math.min(c,e.hp))/c*100,g=Math.min(100,Math.max(0,e.shield)/c*100);if(this.feetHpFillEl.style.width=`${p.toFixed(1)}%`,this.feetHpFillEl.classList.toggle("healthy",p>45),g>0){const f=Math.max(0,Math.min(p,100-g));this.feetShieldEl.style.display="block",this.feetShieldEl.style.left=`${f.toFixed(1)}%`,this.feetShieldEl.style.width=`${g.toFixed(1)}%`}else this.feetShieldEl.style.display="none";const h=p>0&&p<30;this.lowHpEdgeEl.classList.toggle("active",h),this.feetHpEl.classList.toggle("low-hp-pulse",h),this.updateWeaponRow(e.weapons),this.updatePassiveRow(e.passives),this.updateBossInPlace(e.boss),this.updateEventInPlace(e.defenseEvent),this.updateOffscreenIndicatorsInPlace(e),this.updateActionButtons(e),e.perf?(this.perfVisible=!0,this.perfEl.style.display="block",this.perfEl.textContent=`FPS ${Math.round(e.perf.fps)} · 적 ${e.perf.enemies} · 투사체 ${e.perf.projectiles} · 구슬 ${e.perf.orbs}`):(this.perfVisible=!1,this.perfEl.style.display="none")}updateComboAndTelemetry(e){this.lastHp!==null&&e.hp<this.lastHp&&(this.damageTaken+=this.lastHp-e.hp),this.lastHp=e.hp;let t=0;if(typeof e.killStreak=="number")t=Math.max(0,Math.floor(e.killStreak));else{const r=e.elapsedSec;if(e.kills<this.lastKills)this.lastKills=e.kills,this.killRingHead=0,this.killRingCount=0,this.lastKillAtSec=-99;else if(e.kills>this.lastKills){const o=e.kills-this.lastKills,s=r-this.lastKillAtSec;if(this.lastKills=e.kills,this.lastKillAtSec=r,!(s>5&&o>80)){const d=(this.killRingHead+this.killRingCount)%nt;this.killRingCount<nt?(this.killRingTimes[d]=r,this.killRingDeltas[d]=o,this.killRingCount+=1):(this.killRingTimes[this.killRingHead]=r,this.killRingDeltas[this.killRingHead]=o,this.killRingHead=(this.killRingHead+1)%nt)}}for(;this.killRingCount>0&&r-this.killRingTimes[this.killRingHead]>qi;)this.killRingHead=(this.killRingHead+1)%nt,this.killRingCount-=1;if(r-this.lastKillAtSec<=qi)for(let o=0;o<this.killRingCount;o+=1)t+=this.killRingDeltas[(this.killRingHead+o)%nt]}t>this.maxCombo&&(this.maxCombo=t),t>=bo&&(t<e.kills||e.elapsedSec<=4)?(this.comboWrapEl.style.display="inline-flex",this.comboNumEl.textContent=F(t),this.comboWrapEl.classList.toggle("hot",t>=20&&t<45),this.comboWrapEl.classList.toggle("blazing",t>=45)):this.comboWrapEl.style.display="none"}updateWeaponRow(e){const t=e.map(a=>`${a.id}:${a.level}:${a.evolved?1:0}`).join("|");t!==this.lastWeaponSig&&(this.lastWeaponSig=t,this.weaponRowEl.innerHTML=e.slice(0,6).map(a=>{const r=a.evolved?'<span class="u1-mini-dot evolved"></span>':Array.from({length:Math.min(6,a.level)},()=>'<span class="u1-mini-dot"></span>').join("");return`
+    `,this.nightEdgeEl=this.el.querySelector('[data-ref="nightEdge"]'),this.lowHpEdgeEl=this.el.querySelector('[data-ref="lowHpEdge"]'),this.xpFillEl=this.el.querySelector('[data-ref="xpFill"]'),this.lvTagEl=this.el.querySelector('[data-ref="lvTag"]'),this.moonIconEl=this.el.querySelector('[data-ref="moonIcon"]'),this.clockDigitsEl=this.el.querySelector('[data-ref="clockDigits"]'),this.nextBossCountdownEl=this.el.querySelector('[data-ref="nextBossCountdown"]'),this.milestoneEls=this.el.querySelectorAll(".u1-clock-milestone"),this.dailyRuleBadgeEl=this.el.querySelector('[data-ref="dailyRuleBadge"]'),this.killsValEl=this.el.querySelector('[data-ref="kills"]'),this.silverValEl=this.el.querySelector('[data-ref="silver"]'),this.comboWrapEl=this.el.querySelector('[data-ref="comboWrap"]'),this.comboNumEl=this.el.querySelector('[data-ref="comboNum"]'),this.weaponRowEl=this.el.querySelector('[data-ref="weapons"]'),this.passiveRowEl=this.el.querySelector('[data-ref="passives"]'),this.feetHpEl=this.el.querySelector(".u1-feet-hp"),this.feetHpFillEl=this.el.querySelector('[data-ref="feetHpFill"]'),this.feetShieldEl=this.el.querySelector('[data-ref="feetShield"]'),this.perfEl=this.el.querySelector('[data-ref="perf"]'),this.bossBannerEl=this.el.querySelector('[data-ref="bossBanner"]'),this.bossNameEl=this.el.querySelector('[data-ref="bossName"]'),this.bossPhaseEl=this.el.querySelector('[data-ref="bossPhase"]'),this.bossHpNumEl=this.el.querySelector('[data-ref="bossHpNum"]'),this.bossFillEl=this.el.querySelector('[data-ref="bossFill"]'),this.eventBannerEl=this.el.querySelector('[data-ref="eventBanner"]'),this.eventIcoEl=this.el.querySelector('[data-ref="eventIco"]'),this.eventRingEl=this.el.querySelector('[data-ref="eventRing"]'),this.eventTitleEl=this.el.querySelector('[data-ref="eventTitle"]'),this.eventTimeEl=this.el.querySelector('[data-ref="eventTime"]'),this.eventFillEl=this.el.querySelector('[data-ref="eventFill"]'),this.eventDirWrapEl=this.el.querySelector('[data-ref="eventDirWrap"]'),this.eventDirArrowEl=this.el.querySelector('[data-ref="eventDirArrow"]'),this.eventDirDistEl=this.el.querySelector('[data-ref="eventDirDist"]'),this.edgeIndicators=Array.from(this.el.querySelectorAll("[data-edge-idx]")).map(r=>({root:r,arrow:r.querySelector("[data-edge-arrow]"),ico:r.querySelector("[data-edge-ico]"),dist:r.querySelector("[data-edge-dist]"),lastKind:"elite"})),this.dashBtnEl=this.el.querySelector('[data-action="dash"]'),this.dashRingEl=this.el.querySelector('[data-ref="dashRing"]'),this.dashCdEl=this.el.querySelector('[data-ref="dashCd"]'),this.dashChargeEl=this.el.querySelector('[data-ref="dashCharge"]'),this.ultBtnEl=this.el.querySelector('[data-action="ultimate"]'),this.ultRingSvgEl=this.el.querySelector('[data-ref="ultRingSvg"]'),this.ultBarPipEl=this.el.querySelector('[data-ref="ultBarPip"]'),this.ultSubEl=this.el.querySelector('[data-ref="ultSub"]'),this.ensureUltSegments(3),this.openingCtrlBarEl=this.el.querySelector('[data-ref="openingCtrlBar"]'),this.swipeGuideEl=this.el.querySelector('[data-ref="swipeGuide"]'),this.companionAlertEl=this.el.querySelector('[data-ref="companionAlert"]'),this.el.querySelector('[data-action="pause"]').addEventListener("click",()=>this.callbacks.onPause()),this.bindDashAimButton(),this.ultBtnEl.addEventListener("click",()=>this.callbacks.onUltimate())}ensureUltSegments(e){const t=Math.max(1,Math.min(4,Math.round(e)));if(this.ultSegMaxBars===t&&this.ultSegFills.length===t)return;this.ultSegMaxBars=t;const a=9,r=Math.max(8,Pt/t-a);this.ultSegArcLen=r;const o=360/t,s=a/2/Pt*360,c=[],d=[];for(let u=0;u<t;u+=1){const g=`transform="rotate(${(-90+u*o+s).toFixed(1)} 39 39)"`;c.push(`<circle class="u1-ult-seg-track" cx="39" cy="39" r="${ui}" stroke-dasharray="${r.toFixed(1)} ${Pt.toFixed(1)}" ${g}/>`),d.push(`<circle class="u1-ult-seg-fill" data-ult-seg="${u}" cx="39" cy="39" r="${ui}" stroke-dasharray="0 ${Pt.toFixed(1)}" style="opacity:0" ${g}/>`)}this.ultRingSvgEl.innerHTML=`${c.join("")}${d.join("")}`,this.ultSegFills=Array.from(this.ultRingSvgEl.querySelectorAll("[data-ult-seg]"))}bindDashAimButton(){const e=this.dashBtnEl;let t=null,a=!1,r=null,o=0,s=0,c=0,d=0,u=!1;const p=(f,b,v)=>{window.dispatchEvent(new CustomEvent("gupa:dash-aim",{detail:{phase:f,dirX:b,dirY:v,source:"dash-button"}}));const k=window.__game;f==="start"?k?.dashAimStart?.(b,v):f==="move"?k?.dashAimMove?.(b,v):k?.dashAimEnd?.(b,v,f==="cancel")},g=()=>{t!==null&&(window.clearTimeout(t),t=null),e.classList.remove("aiming")};e.addEventListener("pointerdown",f=>{if(e.disabled)return;r=f.pointerId,o=f.clientX,s=f.clientY,c=0,d=0,a=!1,u=!1;try{e.setPointerCapture(f.pointerId)}catch{}document.documentElement.dataset.dashAim!=="0"&&(t=window.setTimeout(()=>{t=null,a=!0,e.classList.add("aiming"),p("start",c,d)},140))}),e.addEventListener("pointermove",f=>{if(r!==f.pointerId)return;const b=f.clientX-o,v=f.clientY-s,k=Math.hypot(b,v);k>6&&(c=b/k,d=v/k),a&&p("move",c,d)});const h=(f,b)=>{r===f.pointerId&&(r=null,g(),u=!0,a?(a=!1,p(b?"cancel":"end",c,d)):b||this.callbacks.onDash())};e.addEventListener("pointerup",f=>h(f,!1)),e.addEventListener("pointercancel",f=>h(f,!0)),e.addEventListener("click",()=>{if(u){u=!1;return}this.callbacks.onDash()})}setLeftHandMode(e){this.el.classList.toggle("left-hand",e)}update(e){const t=Math.max(1,e.stageDurationSec||600),a=Math.max(0,Math.min(1,e.elapsedSec/t));e.stageId&&e.stageId!==this.cachedStageId&&(this.cachedStageId=e.stageId,this.cachedSchedule=za(e.stageId,this.gameData?.stages,this.gameData?.enemies),this.milestoneEls.forEach((f,b)=>{const v=this.cachedSchedule[b];v&&(f.dataset.ms=Math.min(.99,v.atSec/t).toFixed(2),f.title=`${me(v.atSec)} ${v.name}`)}));const r=Math.max(0,Math.min(100,e.xp/Math.max(1,e.xpToNext)*100));if(this.xpFillEl.style.width=`${r.toFixed(1)}%`,this.lvTagEl.textContent=`${this.t("ui.common.levelPrefix")} ${Math.max(1,Math.floor(e.level))}`,this.clockDigitsEl.textContent=me(e.elapsedSec),this.nextBossCountdownEl){const b=!!(e.boss&&e.boss.hp>0)?null:this.cachedSchedule.find(v=>v.atSec>e.elapsedSec+.5);if(b){const v=Math.max(0,Math.ceil(b.atSec-e.elapsedSec)),k=b.kind==="midboss"?this.t("ui.hud.nextMidBoss",{time:me(v)}):this.t("ui.hud.nextBoss",{time:me(v)});this.nextBossCountdownEl.textContent!==k&&(this.nextBossCountdownEl.textContent=k),this.nextBossCountdownEl.classList.toggle("soon",v<=15),this.nextBossCountdownEl.style.display="inline-flex"}else this.nextBossCountdownEl.style.display="none"}const o=a>=.92;o!==this.lastIsDawn&&(this.lastIsDawn=o,this.moonIconEl.innerHTML=E(o?"sun":"moon",18)),a<.45?(this.moonIconEl.style.color="#ef5a52",this.nightEdgeEl.style.boxShadow="inset 0 0 42px rgba(176, 36, 44, 0.20)"):a<.85?(this.moonIconEl.style.color="#f29563",this.nightEdgeEl.style.boxShadow="inset 0 0 42px rgba(188, 86, 54, 0.14)"):(this.moonIconEl.style.color="#ffd479",this.nightEdgeEl.style.boxShadow="inset 0 0 54px rgba(250, 198, 108, 0.26)"),this.milestoneEls.forEach(f=>{const b=Number(f.dataset.ms??1);f.classList.toggle("passed",a>=b)}),this.killsValEl.textContent=U(e.kills);const s=Math.max(0,Math.round(e.silver));if(s!==this.lastSilver){const f=this.lastSilver;this.lastSilver=s,s-f>=15?(re("hud-silver"),Se({el:this.silverValEl,from:f,to:s,durationMs:380,format:b=>U(Math.round(b)),scope:"hud-silver",popOnFinish:!0,sound:"none"})):(re("hud-silver"),this.silverValEl.textContent=U(s))}const c=e.dailyRuleId||this.activeDailyRuleId||Qi();e.dailyRuleTitle&&e.dailyRuleTitle!==this.activeDailyRuleTitle?this.setDailyRule({id:c??"custom",title:e.dailyRuleTitle}):c&&!this.activeDailyRuleTitle&&this.setDailyRule({id:c,title:Lo(c)}),this.updateComboAndTelemetry(e);const d=Math.max(1,e.maxHp),p=Math.max(0,Math.min(d,e.hp))/d*100,g=Math.min(100,Math.max(0,e.shield)/d*100);if(this.feetHpFillEl.style.width=`${p.toFixed(1)}%`,this.feetHpFillEl.classList.toggle("healthy",p>45),g>0){const f=Math.max(0,Math.min(p,100-g));this.feetShieldEl.style.display="block",this.feetShieldEl.style.left=`${f.toFixed(1)}%`,this.feetShieldEl.style.width=`${g.toFixed(1)}%`}else this.feetShieldEl.style.display="none";const h=p>0&&p<30;this.lowHpEdgeEl.classList.toggle("active",h),this.feetHpEl.classList.toggle("low-hp-pulse",h),this.updateWeaponRow(e.weapons),this.updatePassiveRow(e.passives),this.updateBossInPlace(e.boss),this.updateEventInPlace(e.defenseEvent),this.updateOffscreenIndicatorsInPlace(e),this.updateActionButtons(e),e.perf?(this.perfVisible=!0,this.perfEl.style.display="block",this.perfEl.textContent=`FPS ${Math.round(e.perf.fps)} · 적 ${e.perf.enemies} · 투사체 ${e.perf.projectiles} · 구슬 ${e.perf.orbs}`):(this.perfVisible=!1,this.perfEl.style.display="none")}updateComboAndTelemetry(e){this.lastHp!==null&&e.hp<this.lastHp&&(this.damageTaken+=this.lastHp-e.hp),this.lastHp=e.hp;let t=0;if(typeof e.killStreak=="number")t=Math.max(0,Math.floor(e.killStreak));else{const r=e.elapsedSec;if(e.kills<this.lastKills)this.lastKills=e.kills,this.killRingHead=0,this.killRingCount=0,this.lastKillAtSec=-99;else if(e.kills>this.lastKills){const o=e.kills-this.lastKills,s=r-this.lastKillAtSec;if(this.lastKills=e.kills,this.lastKillAtSec=r,!(s>5&&o>80)){const c=(this.killRingHead+this.killRingCount)%vt;this.killRingCount<vt?(this.killRingTimes[c]=r,this.killRingDeltas[c]=o,this.killRingCount+=1):(this.killRingTimes[this.killRingHead]=r,this.killRingDeltas[this.killRingHead]=o,this.killRingHead=(this.killRingHead+1)%vt)}}for(;this.killRingCount>0&&r-this.killRingTimes[this.killRingHead]>Yi;)this.killRingHead=(this.killRingHead+1)%vt,this.killRingCount-=1;if(r-this.lastKillAtSec<=Yi)for(let o=0;o<this.killRingCount;o+=1)t+=this.killRingDeltas[(this.killRingHead+o)%vt]}t>this.maxCombo&&(this.maxCombo=t),t>=Co&&(t<e.kills||e.elapsedSec<=4)?(this.comboWrapEl.style.display="inline-flex",this.comboNumEl.textContent=U(t),this.comboWrapEl.classList.toggle("hot",t>=20&&t<45),this.comboWrapEl.classList.toggle("blazing",t>=45)):this.comboWrapEl.style.display="none"}updateWeaponRow(e){const t=e.map(a=>`${a.id}:${a.level}:${a.evolved?1:0}`).join("|");t!==this.lastWeaponSig&&(this.lastWeaponSig=t,this.weaponRowEl.innerHTML=e.slice(0,6).map(a=>{const r=a.evolved?'<span class="u1-mini-dot evolved"></span>':Array.from({length:Math.min(6,a.level)},()=>'<span class="u1-mini-dot"></span>').join("");return`
           <div class="u1-mini-orb" title="${n(a.name||a.id||"")}">
-            <div class="u1-mini-circle ${a.evolved?"evolved":""}">${ue(a.icon||a.id,24)}</div>
+            <div class="u1-mini-circle ${a.evolved?"evolved":""}">${ye(a.icon||a.id,24)}</div>
             <div class="u1-mini-dots">${r}</div>
           </div>
-        `}).join(""),Xe(this.weaponRowEl))}updatePassiveRow(e){const t=e.map(a=>`${a.id}:${a.level}`).join("|");t!==this.lastPassiveSig&&(this.lastPassiveSig=t,this.passiveRowEl.innerHTML=e.slice(0,6).map(a=>{const r=Array.from({length:Math.min(5,a.level)},()=>'<span class="u1-mini-dot"></span>').join("");return`
+        `}).join(""),dt(this.weaponRowEl))}updatePassiveRow(e){const t=e.map(a=>`${a.id}:${a.level}`).join("|");t!==this.lastPassiveSig&&(this.lastPassiveSig=t,this.passiveRowEl.innerHTML=e.slice(0,6).map(a=>{const r=Array.from({length:Math.min(5,a.level)},()=>'<span class="u1-mini-dot"></span>').join("");return`
           <div class="u1-mini-orb" title="${n(a.name||a.id||"")}">
-            <div class="u1-mini-circle passive">${ue(a.icon||a.id,24)}</div>
+            <div class="u1-mini-circle passive">${ye(a.icon||a.id,24)}</div>
             <div class="u1-mini-dots">${r}</div>
           </div>
-        `}).join(""),Xe(this.passiveRowEl))}updateBossInPlace(e){if(!e){this.bossVisible&&(this.bossVisible=!1,this.bossBannerEl.style.display="none");return}this.bossVisible||(this.bossVisible=!0,this.bossBannerEl.style.display="block"),e.id!==this.lastBossIdShown&&(this.lastBossIdShown=e.id,this.callbacks.onBossAppear?.(e));const t=Math.max(0,Math.min(100,e.hp/Math.max(1,e.maxHp)*100)),a=e.phase===3,r=e.phase===2||!a&&t<=50;this.bossNameEl.textContent=e.name,this.bossPhaseEl.textContent=a?"3단계":r?this.t("ui.hud.bossPhase2Tag"):this.t("ui.hud.bossPhase1Tag"),this.bossPhaseEl.classList.toggle("phase2",r||a),this.bossFillEl.classList.toggle("phase2",r||a),this.bossHpNumEl.textContent=`${F(e.hp)} / ${F(e.maxHp)}`,this.bossFillEl.style.width=`${t.toFixed(1)}%`}updateEventInPlace(e){if(!e){this.eventVisible&&(this.eventVisible=!1,this.eventBannerEl.style.display="none");return}this.eventVisible||(this.eventVisible=!0,this.eventBannerEl.style.display="flex");const t=e.type==="beacon"||e.type==="ally"||e.type==="plaque"||e.type==="ward"?e.type:"beacon";t!==this.lastEventType&&(this.lastEventType=t,this.eventIcoEl.innerHTML=L(t,11));const a=e.title||this.t(`ui.hud.event.${e.type}`),r=Math.max(0,Math.min(100,e.progress*100)),o=Math.max(0,Math.min(1,e.remainingSec/Math.max(1,e.durationSec||30)));this.eventRingEl.style.strokeDashoffset=(Ni*(1-o)).toFixed(1);let s=`${Math.max(0,Math.ceil(e.remainingSec))}${this.t("ui.common.secUnit")}`;e.status==="success"&&(s=this.t("ui.hud.eventSuccess")),e.status==="failed"&&(s=this.t("ui.hud.eventFailed")),this.eventTitleEl.textContent=a,this.eventTimeEl.textContent=s,this.eventFillEl.style.width=`${r.toFixed(1)}%`,this.eventDirWrapEl.style.display="none",this.eventDirArrowEl.style.transform="",this.eventDirDistEl.textContent=""}updateOffscreenIndicatorsInPlace(e){const t=[];if(Array.isArray(e.offscreenIndicators)){for(const r of e.offscreenIndicators)if(t.push(r),t.length>=Yt)break}const a=e.defenseEvent;a&&a.status!=="success"&&a.status!=="failed"&&typeof a.dirX=="number"&&typeof a.dirY=="number"&&(a.distanceMeters===void 0||a.distanceMeters>=2)&&t.length<Yt&&!t.some(r=>r.kind==="event")&&t.push({id:`event_${a.type}`,kind:"event",eventType:a.type,dirX:a.dirX,dirY:a.dirY,distanceMeters:a.distanceMeters});for(let r=0;r<Yt;r+=1){const o=this.edgeIndicators[r],s=t[r];if(!s){o.root.style.display="none";continue}const d=Math.hypot(s.dirX,s.dirY)||1,c=s.dirX/d,u=s.dirY/d,p=Math.max(7,Math.min(93,50+c*44)),g=Math.max(19,Math.min(81,50+u*34)),h=Math.atan2(u,c)*180/Math.PI+90;o.root.style.display="flex",o.root.style.left=`${p.toFixed(1)}%`,o.root.style.top=`${g.toFixed(1)}%`,o.root.className=`u1-edge-ind kind-${s.kind}`,o.arrow.style.transform=`rotate(${h.toFixed(0)}deg)`,o.dist.textContent=typeof s.distanceMeters=="number"?`${Math.round(s.distanceMeters)}m`:"";const f=s.kind==="chest"?"chest":s.kind==="event"?s.eventType==="ally"||s.eventType==="plaque"||s.eventType==="ward"?s.eventType:"beacon":"skull";o.lastKind!==`${s.kind}:${f}`&&(o.lastKind=`${s.kind}:${f}`,o.ico.innerHTML=L(f,12))}}updateActionButtons(e){const t=this.activeDailyRuleId||e.dailyRuleId||Oi(),a=t==="noDash"||t==="no_dash"||e.dash.maxCharges<=0,r=!a&&e.dash.charges>0,o=Math.max(0,e.dash.cooldownRemaining),s=Math.max(.1,e.dash.cooldownMax||4),d=a?0:r?1:Math.max(0,Math.min(1,1-o/s));this.dashRingEl.style.strokeDashoffset=(Di*(1-d)).toFixed(1),this.dashBtnEl.disabled=a||!r&&o>0,this.dashBtnEl.classList.toggle("daily-locked",a),a?(this.dashCdEl.style.display="flex",this.dashCdEl.textContent=this.t("ui.hud.dashLocked")):!r&&o>0?(this.dashCdEl.style.display="flex",this.dashCdEl.textContent=o.toFixed(1)):this.dashCdEl.style.display="none",!a&&e.dash.maxCharges>1?(this.dashChargeEl.style.display="flex",this.dashChargeEl.textContent=String(e.dash.charges)):this.dashChargeEl.style.display="none";const c=Math.max(0,Math.min(100,e.ultimate.gauge)),u=!!e.ultimate.ready,p=Math.max(0,e.ultimate.cooldownRemaining??0),g=Math.max(1,e.ultimate.cooldownMax??25),h=!u&&(p>0||c>=99);if(p>0&&!u){const f=Math.max(0,Math.min(1,1-p/g));this.ultRingEl.style.strokeDashoffset=(Lt*(1-f)).toFixed(1),this.ultSubEl.textContent=`${Math.ceil(p)}${this.t("ui.common.secUnit")}`}else h?(this.ultRingEl.style.strokeDashoffset=(Lt*.04).toFixed(1),this.ultSubEl.textContent=this.t("ui.hud.ultimateCooldown")):(this.ultRingEl.style.strokeDashoffset=(Lt*(1-c/100)).toFixed(1),this.ultSubEl.textContent=u?this.t("ui.hud.ultimateReady"):`${Math.floor(c)}%`);this.ultBtnEl.disabled=!u,this.ultBtnEl.classList.toggle("ready",u),this.ultBtnEl.classList.toggle("on-cooldown",h)}}function wo(i,e,t,a){if(a)return a;const r=e[i];if(r?.owner)return r.owner;if(r?.sect)return r.sect;const o=t&&Object.keys(t).length>0?t:se;for(const[s,d]of Object.entries(o))if(d.startSkill===i||d.sectSkill===i||d.ultimate===i||e[d.startSkill]?.evolve?.into===i)return s;for(const[s,d]of Object.entries(se))if(d.startSkill===i||d.sectSkill===i||d.ultimate===i)return s;return""}function ni(i,e,t,a,r,o){const s=wo(i,t,a,r),d=!!s,c=typeof o=="boolean"?o:!!(s&&e&&s===e),u=t[i];let p=50;typeof u?.ownSectBonus=="number"&&Number.isFinite(u.ownSectBonus)?p=u.ownSectBonus<=4?Math.round(u.ownSectBonus*100):Math.round(u.ownSectBonus):typeof u?.ownSectMult=="number"&&Number.isFinite(u.ownSectMult)&&u.ownSectMult>1&&(p=Math.round((u.ownSectMult-1)*100));const g=s&&a?.[s]||s&&se[s]||null;return{isOwnSect:c,isSectOwned:d,ownerId:s,ownerSectName:g?.sect??s,ownerColor:g?.color??"#f5c66c",basePowerPct:c?100+p:100,ownBonusPct:c?p:0}}function Ta(i,e,t){const a=ni(e,i,t.skills,t.characters);return{totalPct:a.basePowerPct,bonusPct:a.ownBonusPct}}const Hi="gupa_lu_confirm_picks_v1",ko=400,So=400;class $o{el;t;callbacks;currentOffer=null;characterId="huashan";sectColor="#e58aa5";equippedWeapons=[];equippedPassives=[];skillsData={};banishMode=!1;choosing=!1;rerolling=!1;flipEntrancePending=!1;lastSignature="";maxObservedRerolls=1;showRecommendations=!0;confirmTwoTap=!1;hpRatio=1;bossSoon=!1;focusedChoiceId=null;bubbleChoiceId=null;openedAtMs=0;longPressTimer=null;longPressTriggered=!1;recMap=new Map;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-lu-backdrop u1-lu-floating",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label","무공 선택"),document.addEventListener("click",a=>{if(!this.currentOffer||this.choosing||this.rerolling)return;const r=a.target;r&&(r.closest("[data-choice-id]")||r.closest('[data-ref="confirmBox"]')||r.closest('[data-ref="detailBubble"]')||r.closest("button")||(this.focusedChoiceId&&this.clearSelection(),this.bubbleChoiceId&&this.hideDetailBubble()))})}readPickCount(){try{const e=window.localStorage.getItem(Hi),t=e?Number.parseInt(e,10):0;return Number.isFinite(t)&&t>0?t:0}catch{return 0}}recordPick(){try{window.localStorage.setItem(Hi,String(this.readPickCount()+1))}catch{}}shouldShowFirst3Hint(){return this.readPickCount()<3&&!this.banishMode}isOpen(){return this.currentOffer!==null}getChoiceCount(){return this.currentOffer?.choices.length??0}canReroll(){return!!(this.currentOffer&&this.currentOffer.rerollsLeft>0)}isInputGuarded(){return performance.now()-this.openedAtMs<ko}clearLongPressTimer(){this.longPressTimer!==null&&(window.clearTimeout(this.longPressTimer),this.longPressTimer=null)}moveFocus(e){if(!this.currentOffer||this.choosing||this.rerolling)return;const t=this.currentOffer.choices;if(t.length===0)return;const a=t.findIndex(s=>s.id===this.focusedChoiceId),r=a<0?e>0?0:t.length-1:(a+e+t.length)%t.length,o=t[r].id;this.setFocusedChoice(o),this.showDetailBubble(o)}clearSelection(){const e=!!(this.focusedChoiceId||this.bubbleChoiceId);return this.focusedChoiceId=null,this.el.querySelectorAll("[data-choice-id]").forEach(t=>{t.classList.remove("is-focused"),t.setAttribute("aria-selected","false")}),this.syncConfirmBox(!1),this.hideDetailBubble(),e}confirmFocused(){if(!this.currentOffer||this.choosing||this.rerolling||!this.focusedChoiceId||this.isInputGuarded())return!1;const e=this.focusedChoiceId;return this.banishMode?this.commitBanish(e):(this.commitChoice(e),!0)}chooseByIndex(e){if(!this.currentOffer||this.choosing||this.rerolling)return!1;const t=this.currentOffer.choices[e];return t?!this.confirmTwoTap&&!this.banishMode?this.isInputGuarded()?!1:(this.setFocusedChoice(t.id),this.commitChoice(t.id),!0):this.focusedChoiceId!==t.id?(this.setFocusedChoice(t.id),this.showDetailBubble(t.id),!0):this.isInputGuarded()?!1:this.banishMode?this.commitBanish(t.id):(this.commitChoice(t.id),!0):!1}chooseRecommended(){return this.confirmFocused()}commitBanish(e){const t=this.callbacks.onBanish(e);return t&&(this.banishMode=!1,this.focusedChoiceId=null,this.bubbleChoiceId=null,this.lastSignature=""),t}commitChoice(e){if(this.choosing||this.rerolling)return;this.clearLongPressTimer(),this.hideDetailBubble(),this.recordPick();const t=this.el.querySelectorAll("[data-choice-id]");this.choosing=!0,t.forEach(a=>{a.dataset.choiceId===e?a.classList.add("absorbing"):a.classList.add("dimmed")}),window.setTimeout(()=>{this.choosing=!1,this.callbacks.onChoose(e)},180)}setFocusedChoice(e){if(!this.currentOffer)return;const t=e&&this.currentOffer.choices.some(r=>r.id===e)?e:null,a=this.focusedChoiceId!==t;this.focusedChoiceId=t,this.el.querySelectorAll("[data-choice-id]").forEach(r=>{const o=!!(t&&r.dataset.choiceId===t);r.classList.toggle("is-focused",o),r.setAttribute("aria-selected",o?"true":"false")}),(this.confirmTwoTap||this.banishMode)&&this.syncConfirmBox(a&&!!t)}triggerRerollWithFlip(){if(!this.currentOffer||this.choosing||this.rerolling||this.currentOffer.rerollsLeft<=0)return!1;if(this.hideDetailBubble(),wt().reduceMotion)return this.lastSignature="",this.callbacks.onReroll();this.rerolling=!0;const t=this.el.querySelectorAll(".u1-lu-vcard");return t.forEach(a=>{a.classList.remove("flip-in"),a.classList.add("flip-out")}),window.setTimeout(()=>{this.rerolling=!1,this.flipEntrancePending=!0,this.lastSignature="",this.callbacks.onReroll()||(this.flipEntrancePending=!1,t.forEach(r=>r.classList.remove("flip-out")))},175),!0}update(e,t,a,r,o,s,d){if(t&&(this.characterId=t),a&&(this.sectColor=a),r&&(this.equippedWeapons=r),o&&(this.equippedPassives=o),s&&(this.skillsData=s),d&&(typeof d.showRecommendations=="boolean"&&(this.showRecommendations=d.showRecommendations),typeof d.confirmTwoTap=="boolean"&&(this.confirmTwoTap=d.confirmTwoTap),typeof d.hpRatio=="number"&&Number.isFinite(d.hpRatio)&&(this.hpRatio=d.hpRatio),typeof d.bossSoon=="boolean"&&(this.bossSoon=d.bossSoon)),!e){document.documentElement.classList.remove("u1-lu-open"),this.currentOffer!==null&&(ne("levelup"),this.clearLongPressTimer(),this.currentOffer=null,this.banishMode=!1,this.choosing=!1,this.rerolling=!1,this.flipEntrancePending=!1,this.lastSignature="",this.focusedChoiceId=null,this.bubbleChoiceId=null,this.recMap.clear(),this.el.style.display="none",this.el.innerHTML="");return}const c=`${this.equippedWeapons.map(g=>`${g.id}${g.evolved?"E":""}`).join(",")}|${this.equippedPassives.map(g=>g.id).join(",")}`,u=`${e.offerId}:${e.newLevel}:${e.queuedCount}:${e.rerollsLeft}:${e.rerollsMax??""}:${e.banishesLeft}:${this.showRecommendations?1:0}:${this.confirmTwoTap?1:0}:${e.choices.map(g=>`${g.id}:${g.nextLevel}:${g.resonanceName??""}:${g.recommendScore??""}`).join(",")}:${this.banishMode?1:0}:${c}`;if(u===this.lastSignature)return;this.currentOffer?.offerId!==e.offerId?(this.openedAtMs=performance.now(),this.clearLongPressTimer(),this.longPressTriggered=!1,this.banishMode=!1,this.choosing=!1,this.rerolling=!1,this.focusedChoiceId=null,this.bubbleChoiceId=null,this.maxObservedRerolls=Math.max(1,e.rerollsMax??Math.max(1,e.rerollsLeft))):e.rerollsMax&&e.rerollsMax>this.maxObservedRerolls?this.maxObservedRerolls=e.rerollsMax:e.rerollsLeft>this.maxObservedRerolls&&(this.maxObservedRerolls=e.rerollsLeft),this.currentOffer=e,this.lastSignature=u,document.documentElement.classList.add("u1-lu-open"),this.el.style.display="flex",this.renderOffer(e),this.flipEntrancePending=!1}resolveSectSkillMeta(e){const t=ni(e.skillId,this.characterId,this.skillsData,void 0,e.sectOwnerId,e.isOwnSectSkill),a=e.kind==="sect"||this.skillsData[e.skillId]?.kind==="sect";if(!t.isSectOwned&&!a||!t.ownerId)return null;const r=typeof e.basePowerPct=="number"?Math.round(e.basePowerPct):t.basePowerPct;return{ownerId:t.ownerId,sectName:t.ownerSectName,sectColor:t.ownerColor||this.sectColor,isOwnSect:t.isOwnSect,basePowerPct:r}}resolveResonanceLabel(e){if(e.resonanceName&&e.resonanceName.trim())return e.resonanceName.trim();const t=this.skillsData[e.skillId];if(!t)return null;const a=new Set([...this.equippedWeapons.map(o=>o.id),...this.equippedPassives.map(o=>o.id)]),r=Array.isArray(t.resonances)?t.resonances:t.resonance&&typeof t.resonance=="object"?[t.resonance]:[];for(const o of r){const s=typeof o.with=="string"?o.with:typeof o.requires=="string"?o.requires:"",d=typeof o.name=="string"?o.name:"";if(d&&(!s||a.has(s)||s===this.characterId))return d}return null}buildPartnerLookup(){const e=new Map;for(const t of this.equippedWeapons){if(t.evolved)continue;const a=this.skillsData[t.id],r=a?.evolve?.needs;if(!r)continue;const o=a.evolve?.into?this.skillsData[a.evolve.into]:void 0;e.has(r)||e.set(r,{weaponId:t.id,weaponName:t.name||a.name||t.id,evoName:o?.name})}return{byPassiveId:e}}resolvePassivePartnerMatch(e,t){if(e.kind!=="passive")return null;const a=t.get(e.skillId);return a||(e.evolvesWeaponName?{weaponId:e.evolvesWeaponId??"",weaponName:e.evolvesWeaponName,evoName:e.evolveResultName}:null)}computeRecommendations(e,t){if(this.recMap.clear(),e.choices.length===0||!this.showRecommendations)return;const a=this.t,r=[];for(const s of e.choices){const d=this.resolveSectSkillMeta(s),c=this.resolvePassivePartnerMatch(s,t);if(typeof s.recommendScore=="number"&&Number.isFinite(s.recommendScore)){r.push({id:s.id,score:s.recommendScore,reason:s.recommendReason?.trim()||a("ui.levelup.rec.synergy"),explicitRec:s.recommended});continue}let u=50,p=a("ui.levelup.rec.upgrade");const g=/체력|회복|방어|보호|생명|불광|금종|흡수/.test(`${s.name} ${s.deltaText}`),h=/정예|마두|급소|치명|관통/.test(`${s.name} ${s.deltaText}`);s.isEvolutionAwaken?(u=100,p=a("ui.levelup.rec.evolve")):c!==null||s.canEvolve?(u=94,p=a("ui.levelup.rec.evolve")):this.hpRatio<.55&&g?(u=91,p=a("ui.levelup.rec.lowHp")):d?.isOwnSect?(u=88,p=a("ui.levelup.rec.ownSect")):this.bossSoon&&h?(u=85,p=a("ui.levelup.rec.bossSoon")):this.equippedWeapons.length<3&&s.isNew&&(s.kind==="weapon"||s.kind==="sect")?(u=82,p=a("ui.levelup.rec.needWeapon")):s.kind==="weapon"||s.kind==="sect"?u=73+Math.min(6,s.nextLevel):u=61+Math.min(5,s.nextLevel),s.recommended&&(u=Math.max(u,95)),r.push({id:s.id,score:u,reason:p,explicitRec:s.recommended})}r.sort((s,d)=>d.score-s.score);const o=r[0];o&&o.score>0&&this.recMap.set(o.id,{score:o.score,reason:o.reason})}resolveSkillShortLine(e){const t=`skill.${e.skillId}.short`,a=this.t(t);if(a&&a!==t&&!a.startsWith("skill."))return a.trim();const r=this.skillsData[e.skillId];if(typeof r?.short=="string"&&r.short.trim())return r.short.trim();const o=typeof r?.desc=="string"?r.desc:"",s=`${e.name} ${o} ${e.deltaText}`;return e.isEvolutionAwaken?"오의 각성":/회복|흡혈|치유|체력/.test(s)?"체력·생존":/기절|빙결|둔화|밀쳐/.test(s)?"제압·둔화":/출혈|매화흔/.test(s)?"출혈·폭발":/관통|직선|검기/.test(s)?"관통 검기":/회전|주위|호위|검진/.test(s)?"호위 회전":/번개|낙뢰|폭풍|광역/.test(s)?"광역 타격":/공격 속도|공속|재사용/.test(s)?"공속 강화":/이동 속도|신법|경공/.test(s)?"이속 강화":/치명/.test(s)?"치명 강화":/범위|반경/.test(s)?"범위 확대":e.kind==="passive"?"내공 보강":"광역 베기"}resolveKeyChangeLine(e,t){const a=Math.max(0,e.nextLevel-1),r=t.choices.length===2||e.id.includes("branch")||e.id.includes("_lv3_")||e.id.includes("_lv6_")||e.name.includes("갈래");if(e.isEvolutionAwaken)return{cls:"sum-lv-evolve",text:"오의 각성"};if(r){const c=Sa(e.deltaText).statRows[0],u=c?`${c.label} ${c.value.replace(/\s*→\s*/g,"→")}`:"변초 갈래";return{cls:"sum-lv-branch",text:u.length<=13?u:"변초 갈래"}}if(e.isNew||a<=0)return{cls:"sum-lv-new",text:e.kind==="passive"?"새 심법":"새 무공"};const s=Sa(e.deltaText).statRows[0];if(s){const d=s.value.replace(/\s*→\s*/g,"→"),u=`${s.label.replace("재사용 대기","대기").replace("공격 속도","공속").replace("이동 속도","이속").replace("치명타 확률","치명").replace("마두 추가 피해","마두").replace("마두 피해","마두").replace("공격 피해","피해").replace("받는 피해","취약")} ${d}`;if(u.length<=10)return{cls:"sum-lv-upgrade",text:u}}return{cls:"sum-lv-upgrade",text:`Lv${a}→${e.nextLevel}`}}renderInlinePowerLine(e,t,a){if(!(!!t||!!(e.powerBreakdown&&e.powerBreakdown.length>0)||typeof e.powerTotalPct=="number"||e.kind==="weapon"||e.kind==="evolution"))return"";const o=[];if(e.powerBreakdown&&e.powerBreakdown.length>0)for(const c of e.powerBreakdown)Number.isFinite(c.pct)&&c.pct!==0&&o.push({label:c.label,pct:Math.round(c.pct)});else{const c=t?t.basePowerPct:Math.round(e.basePowerPct??100);o.push({label:t?.isOwnSect?"본문":"기본",pct:c}),typeof e.trainingBonusPct=="number"&&e.trainingBonusPct>0&&o.push({label:"수련",pct:Math.round(e.trainingBonusPct)}),typeof e.resonanceBonusPct=="number"&&e.resonanceBonusPct>0?o.push({label:"공명",pct:Math.round(e.resonanceBonusPct)}):a&&o.push({label:"공명",pct:10})}const s=typeof e.powerTotalPct=="number"?Math.round(e.powerTotalPct):o.reduce((c,u)=>c+u.pct,0),d=o.length>1?` = ${o.map((c,u)=>u===0?`${n(c.label)} ${c.pct}%`:`+ ${n(c.label)} ${c.pct}%`).join(" ")}`:t?.isOwnSect?" (본문 +50%)":"";return`<div class="u1-lu-bubble-pwr ${t?.isOwnSect?"own":""} u1-tabular-num"><strong>위력 ${s}%</strong><span>${d}</span></div>`}renderOffer(e){const t=this.t,a=this.buildPartnerLookup(),{byPassiveId:r}=a;this.computeRecommendations(e,r),this.focusedChoiceId&&!e.choices.some(g=>g.id===this.focusedChoiceId)&&(this.focusedChoiceId=null);const o=e.choices.length===2?"count-2":e.choices.length>=4?"count-4":"count-3",s=e.choices.map((g,h)=>this.renderMinimalCard(g,h,e)).join(""),d=this.banishMode?`<div class="u1-lu-mini-context banish">${n(t("ui.levelup.banishActiveHint"))}</div>`:e.isChest?`<div class="u1-lu-mini-context chest">${L("chest",13)}<span>${n(t("ui.levelup.chestTitle"))}</span></div>`:e.choices.length===2?'<div class="u1-lu-mini-context branch"><span>변초 갈래 선택</span></div>':e.queuedCount>0?`<div class="u1-lu-mini-context queue"><span>${n(t("ui.levelup.queueMore",{count:e.queuedCount}))}</span></div>`:"",c=Math.max(1,Math.min(3,e.rerollCap??Math.max(this.maxObservedRerolls,e.rerollsLeft))),u=Array.from({length:c},(g,h)=>`<span class="u1-lu-orb-dot ${h<e.rerollsLeft?"filled":""}"></span>`).join(""),p=this.shouldShowFirst3Hint()?'<div class="u1-lu-hold-hint" data-ref="holdHint">길게 눌러 자세히</div>':"";this.el.innerHTML=`
-      <div class="u1-lu-float-cluster" data-ref="floatCluster">
-        <div class="u1-lu-detail-bubble is-hidden" data-ref="detailBubble" role="tooltip"></div>
-        ${d}
-        <div class="u1-lu-cards-row u1-lu-min-row ${o}" role="listbox" aria-label="무공 고르기">
+        `}).join(""),dt(this.passiveRowEl))}updateBossInPlace(e){if(!e){this.bossVisible&&(this.bossVisible=!1,this.bossBannerEl.style.display="none");return}this.bossVisible||(this.bossVisible=!0,this.bossBannerEl.style.display="block"),e.id!==this.lastBossIdShown&&(this.lastBossIdShown=e.id,this.callbacks.onBossAppear?.(e));const t=Math.max(0,Math.min(100,e.hp/Math.max(1,e.maxHp)*100)),a=e.phase===3,r=e.phase===2||!a&&t<=50;this.bossNameEl.textContent=e.name,this.bossPhaseEl.textContent=a?"3단계":r?this.t("ui.hud.bossPhase2Tag"):this.t("ui.hud.bossPhase1Tag"),this.bossPhaseEl.classList.toggle("phase2",r||a),this.bossFillEl.classList.toggle("phase2",r||a),this.bossHpNumEl.textContent=`${U(e.hp)} / ${U(e.maxHp)}`,this.bossFillEl.style.width=`${t.toFixed(1)}%`}updateEventInPlace(e){if(!e){this.eventVisible&&(this.eventVisible=!1,this.eventBannerEl.style.display="none");return}this.eventVisible||(this.eventVisible=!0,this.eventBannerEl.style.display="flex");const t=e.type==="beacon"||e.type==="ally"||e.type==="plaque"||e.type==="ward"?e.type:"beacon";t!==this.lastEventType&&(this.lastEventType=t,this.eventIcoEl.innerHTML=E(t,11));const a=e.title||this.t(`ui.hud.event.${e.type}`),r=Math.max(0,Math.min(100,e.progress*100)),o=Math.max(0,Math.min(1,e.remainingSec/Math.max(1,e.durationSec||30)));this.eventRingEl.style.strokeDashoffset=(Wi*(1-o)).toFixed(1);let s=`${Math.max(0,Math.ceil(e.remainingSec))}${this.t("ui.common.secUnit")}`;e.status==="success"&&(s=this.t("ui.hud.eventSuccess")),e.status==="failed"&&(s=this.t("ui.hud.eventFailed")),this.eventTitleEl.textContent=a,this.eventTimeEl.textContent=s,this.eventFillEl.style.width=`${r.toFixed(1)}%`,this.eventDirWrapEl.style.display="none",this.eventDirArrowEl.style.transform="",this.eventDirDistEl.textContent=""}updateOffscreenIndicatorsInPlace(e){const t=[];if(Array.isArray(e.offscreenIndicators)){for(const r of e.offscreenIndicators)if(t.push(r),t.length>=va)break}const a=e.defenseEvent;a&&a.status!=="success"&&a.status!=="failed"&&typeof a.dirX=="number"&&typeof a.dirY=="number"&&(a.distanceMeters===void 0||a.distanceMeters>=2)&&t.length<va&&!t.some(r=>r.kind==="event")&&t.push({id:`event_${a.type}`,kind:"event",eventType:a.type,dirX:a.dirX,dirY:a.dirY,distanceMeters:a.distanceMeters});for(let r=0;r<va;r+=1){const o=this.edgeIndicators[r],s=t[r];if(!s){o.root.style.display="none";continue}const c=Math.hypot(s.dirX,s.dirY)||1,d=s.dirX/c,u=s.dirY/c,p=Math.max(7,Math.min(93,50+d*44)),g=Math.max(19,Math.min(81,50+u*34)),h=Math.atan2(u,d)*180/Math.PI+90;o.root.style.display="flex",o.root.style.left=`${p.toFixed(1)}%`,o.root.style.top=`${g.toFixed(1)}%`,o.root.className=`u1-edge-ind kind-${s.kind}`,o.arrow.style.transform=`rotate(${h.toFixed(0)}deg)`,o.dist.textContent=typeof s.distanceMeters=="number"?`${Math.round(s.distanceMeters)}m`:"";const f=s.kind==="chest"?"chest":s.kind==="event"?s.eventType==="ally"||s.eventType==="plaque"||s.eventType==="ward"?s.eventType:"beacon":"skull";o.lastKind!==`${s.kind}:${f}`&&(o.lastKind=`${s.kind}:${f}`,o.ico.innerHTML=E(f,12))}}updateActionButtons(e){const t=this.activeDailyRuleId||e.dailyRuleId||Qi(),a=t==="noDash"||t==="no_dash"||e.dash.maxCharges<=0,r=!a&&e.dash.charges>0,o=Math.max(0,e.dash.cooldownRemaining),s=Math.max(.1,e.dash.cooldownMax||4),c=a?0:r?1:Math.max(0,Math.min(1,1-o/s));this.dashRingEl.style.strokeDashoffset=(Ki*(1-c)).toFixed(1),this.dashBtnEl.disabled=a||!r&&o>0,this.dashBtnEl.classList.toggle("daily-locked",a),a?(this.dashCdEl.style.display="flex",this.dashCdEl.textContent=this.t("ui.hud.dashLocked")):!r&&o>0?(this.dashCdEl.style.display="flex",this.dashCdEl.textContent=o.toFixed(1)):this.dashCdEl.style.display="none",!a&&e.dash.maxCharges>1?(this.dashChargeEl.style.display="flex",this.dashChargeEl.textContent=String(e.dash.charges)):this.dashChargeEl.style.display="none";const d=Math.max(0,Math.min(100,e.ultimate.gauge)),u=Math.max(1,Math.min(4,Math.round(e.ultimate.maxBars??3)));this.ensureUltSegments(u);const p=100/u,g=typeof e.ultimate.bars=="number"&&Number.isFinite(e.ultimate.bars)?Math.max(0,Math.min(u,Math.floor(e.ultimate.bars))):Math.min(u,Math.floor((d+.05)/p)),h=typeof e.ultimate.barProgress=="number"&&Number.isFinite(e.ultimate.barProgress)?Math.max(0,Math.min(1,e.ultimate.barProgress)):g>=u?1:Math.max(0,Math.min(1,(d-g*p)/p)),f=!!e.ultimate.ready,b=Math.max(0,e.ultimate.cooldownRemaining??0),v=!f&&(b>0||g>=1);for(let k=0;k<this.ultSegFills.length;k+=1){const x=this.ultSegFills[k],T=k<g?1:k===g?h:0,$=k<g;T<=.01?(x.style.opacity="0",x.setAttribute("stroke-dasharray",`0 ${Pt.toFixed(1)}`)):(x.style.opacity="1",x.setAttribute("stroke-dasharray",`${(this.ultSegArcLen*T).toFixed(1)} ${Pt.toFixed(1)}`)),x.classList.toggle("filled",$)}b>0&&!f?this.ultSubEl.textContent=`${Math.ceil(b)}${this.t("ui.common.secUnit")}`:g>=1?this.ultSubEl.textContent=`${g}/${u}칸`:this.ultSubEl.textContent=`${Math.floor(h*100)}%`,g>=1?(this.ultBarPipEl.style.display="flex",this.ultBarPipEl.textContent=String(g)):this.ultBarPipEl.style.display="none",this.ultBtnEl.disabled=!f,this.ultBtnEl.classList.toggle("ready",f),this.ultBtnEl.classList.toggle("full-bars",f&&g>=u),this.ultBtnEl.classList.toggle("on-cooldown",v),this.ultBtnEl.setAttribute("aria-label",`${this.t("ui.hud.ultimate")} ${g}/${u}칸${f?" 발동 가능":""}`)}}function Ao(i,e,t,a){if(a)return a;const r=e[i];if(r?.owner)return r.owner;if(r?.sect)return r.sect;const o=t&&Object.keys(t).length>0?t:ne;for(const[s,c]of Object.entries(o))if(c.startSkill===i||c.sectSkill===i||c.ultimate===i||e[c.startSkill]?.evolve?.into===i)return s;for(const[s,c]of Object.entries(ne))if(c.startSkill===i||c.sectSkill===i||c.ultimate===i)return s;return""}function Ei(i,e,t,a,r,o){const s=Ao(i,t,a,r),c=!!s,d=typeof o=="boolean"?o:!!(s&&e&&s===e),u=t[i];let p=50;typeof u?.ownSectBonus=="number"&&Number.isFinite(u.ownSectBonus)?p=u.ownSectBonus<=4?Math.round(u.ownSectBonus*100):Math.round(u.ownSectBonus):typeof u?.ownSectMult=="number"&&Number.isFinite(u.ownSectMult)&&u.ownSectMult>1&&(p=Math.round((u.ownSectMult-1)*100));const g=s&&a?.[s]||s&&ne[s]||null;return{isOwnSect:d,isSectOwned:c,ownerId:s,ownerSectName:g?.sect??s,ownerColor:g?.color??"#f5c66c",basePowerPct:d?100+p:100,ownBonusPct:d?p:0}}function Ya(i,e,t){const a=Ei(e,i,t.skills,t.characters);return{totalPct:a.basePowerPct,bonusPct:a.ownBonusPct}}const Zi="gupa_lu_confirm_picks_v1",Ro=400;class Io{el;t;callbacks;currentOffer=null;characterId="huashan";sectColor="#e58aa5";equippedWeapons=[];equippedPassives=[];skillsData={};banishMode=!1;choosing=!1;rerolling=!1;flipEntrancePending=!1;lastSignature="";maxObservedRerolls=1;showRecommendations=!0;confirmTwoTap=!1;hpRatio=1;bossSoon=!1;focusedChoiceId=null;flippedChoiceId=null;openedAtMs=0;pointerOrigin=null;recMap=new Map;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-lu-backdrop u1-lu-floating",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label","무공 선택"),document.addEventListener("click",a=>{if(!this.currentOffer||this.choosing||this.rerolling)return;const r=a.target;r&&(r.closest(".u1-lu-card-col")||r.closest('[data-ref="confirmBox"]')||r.closest("button")||(this.flippedChoiceId&&this.setFlippedChoice(null),this.focusedChoiceId&&this.clearSelection()))})}readPickCount(){try{const e=window.localStorage.getItem(Zi),t=e?Number.parseInt(e,10):0;return Number.isFinite(t)&&t>0?t:0}catch{return 0}}recordPick(){try{window.localStorage.setItem(Zi,String(this.readPickCount()+1))}catch{}}shouldPulseMoreStrip(){return this.readPickCount()<3&&!this.banishMode}isOpen(){return this.currentOffer!==null}getChoiceCount(){return this.currentOffer?.choices.length??0}canReroll(){return!!(this.currentOffer&&this.currentOffer.rerollsLeft>0)}isInputGuarded(){return performance.now()-this.openedAtMs<Ro}toggleFlipByIndex(e){if(!this.currentOffer||this.choosing||this.rerolling)return!1;const t=this.currentOffer.choices[e];return t?(this.setFlippedChoice(this.flippedChoiceId===t.id?null:t.id),!0):!1}moveFocus(e){if(!this.currentOffer||this.choosing||this.rerolling)return;const t=this.currentOffer.choices;if(t.length===0)return;const a=t.findIndex(o=>o.id===this.focusedChoiceId),r=a<0?e>0?0:t.length-1:(a+e+t.length)%t.length;this.setFocusedChoice(t[r].id)}clearSelection(){const e=!!(this.focusedChoiceId||this.flippedChoiceId);return this.flippedChoiceId&&this.setFlippedChoice(null),this.focusedChoiceId=null,this.el.querySelectorAll("[data-choice-id]").forEach(t=>{t.classList.remove("is-focused"),t.setAttribute("aria-selected","false")}),this.syncConfirmBox(!1),e}confirmFocused(){if(!this.currentOffer||this.choosing||this.rerolling)return!1;const e=this.focusedChoiceId??this.flippedChoiceId;return!e||this.isInputGuarded()?!1:this.banishMode?this.commitBanish(e):(this.commitChoice(e),!0)}chooseByIndex(e){if(!this.currentOffer||this.choosing||this.rerolling)return!1;const t=this.currentOffer.choices[e];return t?!this.confirmTwoTap&&!this.banishMode?this.isInputGuarded()?!1:(this.setFocusedChoice(t.id),this.commitChoice(t.id),!0):this.focusedChoiceId!==t.id?(this.setFocusedChoice(t.id),!0):this.isInputGuarded()?!1:this.banishMode?this.commitBanish(t.id):(this.commitChoice(t.id),!0):!1}chooseRecommended(){return this.confirmFocused()}setFlippedChoice(e){if(!this.currentOffer)return;const t=e&&this.currentOffer.choices.some(r=>r.id===e)?e:null;this.flippedChoiceId=t;const a=this.el.querySelector(".u1-lu-min-row");a&&a.classList.toggle("has-flipped",!!t),this.el.querySelectorAll(".u1-lu-card-col").forEach(r=>{const o=r.dataset.colId,s=!!(t&&o===t),c=!!(t&&o!==t);r.classList.toggle("is-flipped",s),r.classList.toggle("is-receded",c);const d=r.querySelector("[data-flip-id]");if(d){d.setAttribute("aria-expanded",s?"true":"false");const p=d.querySelector('[data-ref="flipLabel"]');p&&(p.textContent=s?"앞면으로":"스킬 설명")}const u=r.querySelector(".u1-lu-back-scroll");s&&u&&(u.scrollTop=0)})}commitBanish(e){const t=this.callbacks.onBanish(e);return t&&(this.banishMode=!1,this.focusedChoiceId=null,this.flippedChoiceId=null,this.lastSignature=""),t}commitChoice(e){if(this.choosing||this.rerolling)return;this.recordPick();const t=this.el.querySelectorAll(".u1-lu-card-col");this.choosing=!0,t.forEach(a=>{a.dataset.colId===e?a.classList.add("absorbing"):a.classList.add("dimmed")}),window.setTimeout(()=>{this.choosing=!1,this.callbacks.onChoose(e)},180)}setFocusedChoice(e){if(!this.currentOffer)return;const t=e&&this.currentOffer.choices.some(r=>r.id===e)?e:null,a=this.focusedChoiceId!==t;this.focusedChoiceId=t,this.el.querySelectorAll("[data-choice-id]").forEach(r=>{const o=!!(t&&r.dataset.choiceId===t);r.classList.toggle("is-focused",o),r.setAttribute("aria-selected",o?"true":"false")}),(this.confirmTwoTap||this.banishMode)&&this.syncConfirmBox(a&&!!t)}triggerRerollWithFlip(){if(!this.currentOffer||this.choosing||this.rerolling||this.currentOffer.rerollsLeft<=0)return!1;if(this.setFlippedChoice(null),_t().reduceMotion)return this.lastSignature="",this.callbacks.onReroll();this.rerolling=!0;const t=this.el.querySelectorAll(".u1-lu-vcard");return t.forEach(a=>{a.classList.remove("flip-in"),a.classList.add("flip-out")}),window.setTimeout(()=>{this.rerolling=!1,this.flipEntrancePending=!0,this.lastSignature="",this.callbacks.onReroll()||(this.flipEntrancePending=!1,t.forEach(r=>r.classList.remove("flip-out")))},175),!0}update(e,t,a,r,o,s,c){if(t&&(this.characterId=t),a&&(this.sectColor=a),r&&(this.equippedWeapons=r),o&&(this.equippedPassives=o),s&&(this.skillsData=s),c&&(typeof c.showRecommendations=="boolean"&&(this.showRecommendations=c.showRecommendations),typeof c.confirmTwoTap=="boolean"&&(this.confirmTwoTap=c.confirmTwoTap),typeof c.hpRatio=="number"&&Number.isFinite(c.hpRatio)&&(this.hpRatio=c.hpRatio),typeof c.bossSoon=="boolean"&&(this.bossSoon=c.bossSoon)),!e){document.documentElement.classList.remove("u1-lu-open"),this.currentOffer!==null&&(re("levelup"),this.currentOffer=null,this.banishMode=!1,this.choosing=!1,this.rerolling=!1,this.flipEntrancePending=!1,this.lastSignature="",this.focusedChoiceId=null,this.flippedChoiceId=null,this.recMap.clear(),this.el.style.display="none",this.el.innerHTML="");return}const d=`${this.equippedWeapons.map(g=>`${g.id}${g.evolved?"E":""}`).join(",")}|${this.equippedPassives.map(g=>g.id).join(",")}`,u=`${e.offerId}:${e.newLevel}:${e.queuedCount}:${e.rerollsLeft}:${e.rerollsMax??""}:${e.banishesLeft}:${this.showRecommendations?1:0}:${this.confirmTwoTap?1:0}:${e.choices.map(g=>`${g.id}:${g.nextLevel}:${g.resonanceName??""}:${g.recommendScore??""}`).join(",")}:${this.banishMode?1:0}:${d}`;if(u===this.lastSignature)return;this.currentOffer?.offerId!==e.offerId?(this.openedAtMs=performance.now(),this.banishMode=!1,this.choosing=!1,this.rerolling=!1,this.focusedChoiceId=null,this.flippedChoiceId=null,this.maxObservedRerolls=Math.max(1,e.rerollsMax??Math.max(1,e.rerollsLeft))):e.rerollsMax&&e.rerollsMax>this.maxObservedRerolls?this.maxObservedRerolls=e.rerollsMax:e.rerollsLeft>this.maxObservedRerolls&&(this.maxObservedRerolls=e.rerollsLeft),this.currentOffer=e,this.lastSignature=u,document.documentElement.classList.add("u1-lu-open"),this.el.style.display="flex",this.renderOffer(e),this.flipEntrancePending=!1}resolveSectSkillMeta(e){const t=Ei(e.skillId,this.characterId,this.skillsData,void 0,e.sectOwnerId,e.isOwnSectSkill),a=e.kind==="sect"||this.skillsData[e.skillId]?.kind==="sect";if(!t.isSectOwned&&!a||!t.ownerId)return null;const r=typeof e.basePowerPct=="number"?Math.round(e.basePowerPct):t.basePowerPct;return{ownerId:t.ownerId,sectName:t.ownerSectName,sectColor:t.ownerColor||this.sectColor,isOwnSect:t.isOwnSect,basePowerPct:r}}resolveResonanceLabel(e){if(e.resonanceName&&e.resonanceName.trim())return e.resonanceName.trim();const t=this.skillsData[e.skillId];if(!t)return null;const a=new Set([...this.equippedWeapons.map(o=>o.id),...this.equippedPassives.map(o=>o.id)]),r=Array.isArray(t.resonances)?t.resonances:t.resonance&&typeof t.resonance=="object"?[t.resonance]:[];for(const o of r){const s=typeof o.with=="string"?o.with:typeof o.requires=="string"?o.requires:"",c=typeof o.name=="string"?o.name:"";if(c&&(!s||a.has(s)||s===this.characterId))return c}return null}buildPartnerLookup(){const e=new Map;for(const t of this.equippedWeapons){if(t.evolved)continue;const a=this.skillsData[t.id],r=a?.evolve?.needs;if(!r)continue;const o=a.evolve?.into?this.skillsData[a.evolve.into]:void 0;e.has(r)||e.set(r,{weaponId:t.id,weaponName:t.name||a.name||t.id,evoName:o?.name})}return{byPassiveId:e}}resolvePassivePartnerMatch(e,t){if(e.kind!=="passive")return null;const a=t.get(e.skillId);return a||(e.evolvesWeaponName?{weaponId:e.evolvesWeaponId??"",weaponName:e.evolvesWeaponName,evoName:e.evolveResultName}:null)}computeRecommendations(e,t){if(this.recMap.clear(),e.choices.length===0||!this.showRecommendations)return;const a=this.t,r=[];for(const s of e.choices){const c=this.resolveSectSkillMeta(s),d=this.resolvePassivePartnerMatch(s,t);if(typeof s.recommendScore=="number"&&Number.isFinite(s.recommendScore)){r.push({id:s.id,score:s.recommendScore,reason:s.recommendReason?.trim()||a("ui.levelup.rec.synergy"),explicitRec:s.recommended});continue}let u=50,p=a("ui.levelup.rec.upgrade");const g=/체력|회복|방어|보호|생명|불광|금종|흡수/.test(`${s.name} ${s.deltaText}`),h=/정예|마두|급소|치명|관통/.test(`${s.name} ${s.deltaText}`);s.isEvolutionAwaken?(u=100,p=a("ui.levelup.rec.evolve")):d!==null||s.canEvolve?(u=94,p=a("ui.levelup.rec.evolve")):this.hpRatio<.55&&g?(u=91,p=a("ui.levelup.rec.lowHp")):c?.isOwnSect?(u=88,p=a("ui.levelup.rec.ownSect")):this.bossSoon&&h?(u=85,p=a("ui.levelup.rec.bossSoon")):this.equippedWeapons.length<3&&s.isNew&&(s.kind==="weapon"||s.kind==="sect")?(u=82,p=a("ui.levelup.rec.needWeapon")):s.kind==="weapon"||s.kind==="sect"?u=73+Math.min(6,s.nextLevel):u=61+Math.min(5,s.nextLevel),s.recommended&&(u=Math.max(u,95)),r.push({id:s.id,score:u,reason:p,explicitRec:s.recommended})}r.sort((s,c)=>c.score-s.score);const o=r[0];o&&o.score>0&&this.recMap.set(o.id,{score:o.score,reason:o.reason})}resolveUltStageUpgradeInfo(e){const t=`${e.id} ${e.skillId}`;if(!(e.kind==="ultUpgrade"||!!e.isUltStageUpgrade||typeof e.ultStage=="number"||/ult_up_/i.test(t)||/초식/.test(e.name)||/제[123]초/.test(e.deltaText)))return{isUltUpgrade:!1,stageNum:null};if(e.ultStage===1||e.ultStage===2||e.ultStage===3)return{isUltUpgrade:!0,stageNum:e.ultStage};const r=t.match(/_s([123])\b/i)??e.deltaText.match(/제([123])초/)??e.name.match(/([123])초식/),o=r?Number(r[1]):0;return{isUltUpgrade:!0,stageNum:o===1||o===2||o===3?o:null}}resolveSkillLine1(e){const t=this.resolveUltStageUpgradeInfo(e);if(t.isUltUpgrade)return t.stageNum===1?"1초식 쓸기":t.stageNum===2?"2초식 탈출":t.stageNum===3?"3초식 결정타":"절초 강화";const a=`skill.${e.skillId}.short`,r=this.t(a);if(r&&r!==a&&!r.startsWith("skill."))return r.trim();const o=this.skillsData[e.skillId];if(typeof o?.short=="string"&&o.short.trim())return o.short.trim();const s=typeof o?.desc=="string"?o.desc:"",c=`${e.name} ${s} ${e.deltaText}`;return e.isEvolutionAwaken?"오의 각성":/회복|흡혈|치유|체력/.test(c)?"체력·생존":/기절|빙결|둔화|밀쳐/.test(c)?"제압·둔화":/출혈|매화흔/.test(c)?"출혈·폭발":/관통|직선|검기/.test(c)?"관통 검기":/회전|주위|호위|검진/.test(c)?"호위 회전":/번개|낙뢰|폭풍|광역/.test(c)?"광역 타격":/공격 속도|공속|재사용/.test(c)?"공속 강화":/이동 속도|신법|경공/.test(c)?"이속 강화":/치명/.test(c)?"치명 강화":/범위|반경/.test(c)?"범위 확대":e.kind==="passive"?"내공 보강":"광역 베기"}resolveSkillLine2(e,t){const a=`skill.${e.skillId}.line2`,r=this.t(a);if(r&&r!==a&&!r.startsWith("skill."))return r.trim();const o=this.skillsData[e.skillId];if(typeof o?.line2=="string"&&o.line2.trim())return o.line2.trim();const c=`${typeof o?.desc=="string"?o.desc:""} ${e.deltaText}`,d=c.match(/기절\s*([\d.]+초)/);if(d)return`기절 ${d[1]}`;const u=c.match(/(?:반경|범위|충격파)\s*\(?([\d.]+m)\)?/);if(u)return`범위 ${u[1]}`;const p=c.match(/둔화\s*(\d+%)/);if(p)return`둔화 ${p[1]}`;const g=c.match(/무적\s*(\+?[\d.]+초)/);if(g)return`무적 ${g[1]}`;if(c.match(/(?:출혈|매화흔)/))return"출혈 중첩";const f=c.match(/치명[^\d]*(\+?\d+%)/);if(f)return`치명 ${f[1]}`;const b=c.match(/(?:회복|흡혈)[^\d]*(\+?\d+%)/);if(b)return`회복 ${b[1]}`;const v=c.match(/관통\s*(\+?\d+)/);if(v)return`관통 ${v[1]}`;const k=c.match(/(?:재사용|대기)[^\d-]*(-?\d+%)/);if(k)return`대기 ${k[1]}`;const x=ha(e.deltaText),T=x.statRows[1]??x.statRows[0];if(T){const A=`${T.label.replace("재사용 대기","대기").replace("충격파 반경","반경").replace("검진 반경","반경").replace("치명타 확률","치명").replace("공격 속도","공속").replace("이동 속도","이속").replace("이동 둔화","둔화").replace("체력 회복","회복").replace("무적 지속","무적")} ${T.value.replace(/\s*→\s*/g,"→")}`;if(A.length<=10)return A}return/화상|연소|불/.test(c)?"화상 지속":/독|중독/.test(c)?"독 지속":/빙결|냉기|서리/.test(c)?"냉기 둔화":/밀쳐|넉백/.test(c)?"적 밀쳐냄":/끌어|모으/.test(c)?"적 끌어모음":/보호|방어|피해 감소/.test(c)?"피해 감소":/경험|은자|자석/.test(c)?"수집·성장":/절초/.test(c)?"절초 충전":t!=="광역 타격"?"연속 타격":"강력 일격"}resolveKeyChangeLine(e,t){const a=this.resolveUltStageUpgradeInfo(e);if(a.isUltUpgrade)return{cls:"sum-lv-ult",text:a.stageNum?`${a.stageNum}초식 강화`:"초식 강화"};const r=Math.max(0,e.nextLevel-1),o=t.choices.length===2||e.id.includes("branch")||e.id.includes("_lv3_")||e.id.includes("_lv6_")||e.name.includes("갈래");if(e.isEvolutionAwaken)return{cls:"sum-lv-evolve",text:"오의 각성"};if(o){const u=ha(e.deltaText).statRows[0],p=u?u.label.replace("공격 속도","공속").replace("치명타 확률","치명"):"",g=u?`갈래: ${p}`:"변초 갈래";return{cls:"sum-lv-branch",text:g.length<=10?g:"변초 갈래"}}if(e.isNew||r<=0)return{cls:"sum-lv-new",text:e.kind==="passive"?"새 심법":"새 무공"};const c=ha(e.deltaText).statRows[0];if(c){const d=c.value.replace(/\s*→\s*/g,"→"),p=`${c.label.replace("재사용 대기","대기").replace("공격 속도","공속").replace("이동 속도","이속").replace("치명타 확률","치명").replace("마두 추가 피해","마두").replace("마두 피해","마두").replace("공격 피해","피해").replace("받는 피해","취약")} ${d}`;if(p.length<=10)return{cls:"sum-lv-upgrade",text:p}}return{cls:"sum-lv-upgrade",text:`Lv${r}→${e.nextLevel}`}}resolveSummaryPowerText(e,t,a){if(e.kind==="passive"&&!t&&typeof e.powerTotalPct!="number")return{text:"심법",isOwn:!1};let r=0;return typeof e.powerTotalPct=="number"?r=Math.round(e.powerTotalPct):e.powerBreakdown&&e.powerBreakdown.length>0?r=Math.round(e.powerBreakdown.reduce((o,s)=>o+s.pct,0)):(r=t?t.basePowerPct:Math.round(e.basePowerPct??100),typeof e.trainingBonusPct=="number"&&(r+=Math.round(e.trainingBonusPct)),typeof e.resonanceBonusPct=="number"?r+=Math.round(e.resonanceBonusPct):a&&(r+=10)),{text:`${r}%`,isOwn:!!t?.isOwnSect}}renderInlinePowerLine(e,t,a){if(!(!!t||!!(e.powerBreakdown&&e.powerBreakdown.length>0)||typeof e.powerTotalPct=="number"||e.kind==="weapon"||e.kind==="evolution"))return"";const o=[];if(e.powerBreakdown&&e.powerBreakdown.length>0)for(const d of e.powerBreakdown)Number.isFinite(d.pct)&&d.pct!==0&&o.push({label:d.label,pct:Math.round(d.pct)});else{const d=t?t.basePowerPct:Math.round(e.basePowerPct??100);o.push({label:t?.isOwnSect?"본문":"기본",pct:d}),typeof e.trainingBonusPct=="number"&&e.trainingBonusPct>0&&o.push({label:"수련",pct:Math.round(e.trainingBonusPct)}),typeof e.resonanceBonusPct=="number"&&e.resonanceBonusPct>0?o.push({label:"공명",pct:Math.round(e.resonanceBonusPct)}):a&&o.push({label:"공명",pct:10})}const s=typeof e.powerTotalPct=="number"?Math.round(e.powerTotalPct):o.reduce((d,u)=>d+u.pct,0),c=o.length>1?` = ${o.map((d,u)=>u===0?`${n(d.label)} ${d.pct}%`:`+ ${n(d.label)} ${d.pct}%`).join(" ")}`:t?.isOwnSect?" = 본문 150%":"";return`<div class="u1-lu-back-pwr ${t?.isOwnSect?"own":""} u1-tabular-num"><strong>위력 ${s}%</strong><span>${c}</span></div>`}renderOffer(e){const t=this.t,a=this.buildPartnerLookup(),{byPassiveId:r}=a;this.computeRecommendations(e,r),this.focusedChoiceId&&!e.choices.some(p=>p.id===this.focusedChoiceId)&&(this.focusedChoiceId=null),this.flippedChoiceId&&!e.choices.some(p=>p.id===this.flippedChoiceId)&&(this.flippedChoiceId=null);const o=e.choices.length===2?"count-2":e.choices.length>=4?"count-4":"count-3",s=e.choices.map((p,g)=>this.renderFlipCardColumn(p,g,e,r)).join(""),c=this.banishMode?`<div class="u1-lu-mini-context banish">${n(t("ui.levelup.banishActiveHint"))}</div>`:e.isChest?`<div class="u1-lu-mini-context chest">${E("chest",13)}<span>${n(t("ui.levelup.chestTitle"))}</span></div>`:e.choices.length===2?'<div class="u1-lu-mini-context branch"><span>변초 갈래 선택</span></div>':e.queuedCount>0?`<div class="u1-lu-mini-context queue"><span>${n(t("ui.levelup.queueMore",{count:e.queuedCount}))}</span></div>`:"",d=Math.max(1,Math.min(3,e.rerollCap??Math.max(this.maxObservedRerolls,e.rerollsLeft))),u=Array.from({length:d},(p,g)=>`<span class="u1-lu-orb-dot ${g<e.rerollsLeft?"filled":""}"></span>`).join("");this.el.innerHTML=`
+      <div class="u1-lu-float-cluster u1-lu-flip-cluster" data-ref="floatCluster">
+        ${c}
+        <div class="u1-lu-cards-row u1-lu-min-row u1-lu-flip-row ${o} ${this.flippedChoiceId?"has-flipped":""}" role="listbox" aria-label="무공 고르기">
           ${s}
         </div>
-        ${p}
         <div class="u1-lu-confirm-box is-hidden" data-ref="confirmBox" aria-live="polite"></div>
         <div class="u1-lu-round-tools" aria-label="새로고침과 제외">
           <button type="button" class="u1-lu-round-btn ${e.rerollsLeft<=0?"depleted":""}" data-action="reroll" ${e.rerollsLeft<=0?"disabled":""} aria-label="새로고침 남은 횟수 ${e.rerollsLeft}" title="새로고침 (R)">
-            ${L("reroll",16)}
+            ${E("reroll",16)}
             <span class="u1-lu-round-badge u1-tabular-num">${e.rerollsLeft}</span>
             <span class="u1-lu-round-orbs" aria-hidden="true">${u}</span>
           </button>
           <button type="button" class="u1-lu-round-btn ${this.banishMode?"active-banish":""} ${e.banishesLeft<=0?"depleted":""}" data-action="toggle-banish" ${e.banishesLeft<=0?"disabled":""} aria-label="제외 남은 횟수 ${e.banishesLeft}" title="제외">
-            ${L("banish",16)}
+            ${E("banish",16)}
             <span class="u1-lu-round-badge u1-tabular-num">${e.banishesLeft}</span>
           </button>
         </div>
       </div>
-    `,Xe(this.el),this.syncConfirmBox(!1),this.bindEvents()}renderMinimalCard(e,t,a){const r=this.resolveSectSkillMeta(e),o=this.banishMode?void 0:this.recMap.get(e.id),s=e.id===this.focusedChoiceId,d=!!r?.isOwnSect;let c="grade-upgrade";e.isEvolutionAwaken?c="grade-evolve":d?c="grade-own-sect":e.isNew&&(c="grade-new");const u=["u1-lu-vcard","u1-lu-min-card",c];d&&u.push("is-own-sect"),o&&u.push("is-recommended"),s&&u.push("is-focused"),this.flipEntrancePending&&u.push("flip-in"),this.banishMode&&e.canBanish!==!1&&u.push("banish-mode");const g=(a.choices.length-1)/2,h=Math.round((g-t)*90);let x=`animation-delay:${this.flipEntrancePending?t*25:t*40}ms;--absorb-x:${h}px`;r&&(x+=`;--card-sect-color:${n(r.sectColor)};--card-sect-glow:${ut(r.sectColor,.32)}`);const v=this.resolveSkillShortLine(e),k=this.resolveKeyChangeLine(e,a),b=[];return o&&b.push('<span class="u1-lu-min-tag rec">추천</span>'),d&&b.push('<span class="u1-lu-min-tag own">본문</span>'),`
-      <button
-        type="button"
-        class="${u.join(" ")}"
-        style="${x}"
-        data-choice-id="${n(e.id)}"
-        data-idx="${t}"
-        role="option"
-        aria-selected="${s?"true":"false"}"
-      >
-        <kbd class="u1-key-cap u1-lu-keycap-corner" aria-hidden="true">${t+1}</kbd>
-        ${b.length>0?`<div class="u1-lu-min-tags">${b.join("")}</div>`:""}
-        <div class="u1-lu-orb-top">${ue(e.icon,46)}</div>
-        <div class="u1-lu-name">${n(e.name)}</div>
-        <div class="u1-lu-sum-short">${n(v)}</div>
-        <div class="u1-lu-sum-lv ${k.cls} u1-tabular-num u1-nowrap">${n(k.text)}</div>
-      </button>
-    `}showDetailBubble(e){const t=this.currentOffer,a=this.el.querySelector('[data-ref="detailBubble"]'),r=this.el.querySelector('[data-ref="floatCluster"]'),o=this.el.querySelector(`[data-choice-id="${e}"]`);if(!t||!a||!r||!o)return;const s=t.choices.find(T=>T.id===e);if(!s)return;this.bubbleChoiceId=e;const d=this.resolveSectSkillMeta(s),c=this.resolveResonanceLabel(s),u=Math.max(0,s.nextLevel-1),p=s.isEvolutionAwaken?"오의 각성":s.isNew||u<=0?`신규 · Lv ${s.nextLevel}`:`Lv ${u} → ${s.nextLevel}`,g=this.skillsData[s.skillId]?.desc??"",h=Sa(s.deltaText),f=h.descText||g||"",x=this.renderInlinePowerLine(s,d,c),v=h.statRows.length>0?`<div class="u1-lu-bubble-stats">${h.statRows.slice(0,3).map(T=>`<span class="u1-lu-bubble-stat"><span>${n(T.label)}</span><strong class="u1-tabular-num">${n(T.value)}</strong></span>`).join("")}</div>`:"",k=d?`<span class="u1-lu-bubble-sect ${d.isOwnSect?"own":""}">${n(d.sectName)}${d.isOwnSect?" · 본문 +50%":""}</span>`:"";a.innerHTML=`
-      <div class="u1-lu-bubble-head">
-        <strong>${n(s.name)}</strong>
-        <span class="u1-lu-lv-pill u1-tabular-num u1-nowrap">${n(p)}</span>
-        ${k}
+    `,dt(this.el),this.syncConfirmBox(!1),this.bindEvents()}renderFlipCardColumn(e,t,a,r){const o=this.resolveSectSkillMeta(e),s=this.resolveUltStageUpgradeInfo(e),c=this.resolveResonanceLabel(e),d=this.resolvePassivePartnerMatch(e,r),u=this.banishMode?void 0:this.recMap.get(e.id),p=e.id===this.focusedChoiceId,g=e.id===this.flippedChoiceId,h=!!(this.flippedChoiceId&&!g),f=!!o?.isOwnSect,b=a.choices.length;let v="grade-upgrade";s.isUltUpgrade||e.isEvolutionAwaken?v="grade-evolve":f?v="grade-own-sect":e.isNew&&(v="grade-new");const k=["u1-lu-vcard","u1-lu-min-card","u1-lu-taller-card",v];f&&k.push("is-own-sect"),s.isUltUpgrade&&k.push("is-ult-upgrade"),u&&k.push("is-recommended"),p&&k.push("is-focused"),this.flipEntrancePending&&k.push("flip-in"),this.banishMode&&e.canBanish!==!1&&k.push("banish-mode");const T=["u1-lu-card-col",t===0?"align-left":t===b-1?"align-right":"align-center"];g&&T.push("is-flipped"),h&&T.push("is-receded");const $=(b-1)/2,A=Math.round(($-t)*90);let S=`animation-delay:${this.flipEntrancePending?t*25:t*40}ms;--absorb-x:${A}px`;o&&(S+=`;--card-sect-color:${n(o.sectColor)};--card-sect-glow:${Mt(o.sectColor,.32)}`);const y=this.resolveSkillLine1(e),P=this.resolveSkillLine2(e,y),O=this.resolveKeyChangeLine(e,a),F=this.resolveSummaryPowerText(e,o,c),L=[];u&&L.push('<span class="u1-lu-min-tag rec">추천</span>'),s.isUltUpgrade?L.push('<span class="u1-lu-min-tag ult-upg">초식 강화</span>'):f&&L.push('<span class="u1-lu-min-tag own">본문</span>');const I=Math.max(0,e.nextLevel-1),D=s.isUltUpgrade?s.stageNum?`제${s.stageNum}초식 강화`:"초식 강화":e.isEvolutionAwaken?"오의 각성":e.isNew||I<=0?`신규 · Lv ${e.nextLevel}`:`Lv ${I} → ${e.nextLevel}`,N=this.skillsData[e.skillId]?.desc??"",j=ha(e.deltaText),w=j.descText||N||"",C=j.statRows.length>0?`<div class="u1-lu-back-stats">${j.statRows.slice(0,4).map(te=>`<div class="u1-lu-back-stat-row"><span>${n(te.label)}</span><strong class="u1-tabular-num">${n(te.value)}</strong></div>`).join("")}</div>`:"",_=this.renderInlinePowerLine(e,o,c);let V="";c?V=`<div class="u1-lu-back-extra res">공명 · ${n(c)}</div>`:d?V=`<div class="u1-lu-back-extra evo">오의 짝 · ${n(d.weaponName)}${d.evoName?` → ${n(d.evoName)}`:""}</div>`:e.canEvolve&&e.evolvePartnerName&&(V=`<div class="u1-lu-back-extra evo">오의 가능 · ${n(e.evolvePartnerName.split("→")[0]?.trim()||e.evolvePartnerName)}</div>`);const H=this.shouldPulseMoreStrip()?"pulse-hint":"";return`
+      <div class="${T.join(" ")}" data-col-id="${n(e.id)}" data-idx="${t}">
+        <div class="u1-lu-flip-stage">
+          <div class="u1-lu-flip-inner">
+            <button
+              type="button"
+              class="${k.join(" ")} u1-lu-face u1-lu-face-front"
+              style="${S}"
+              data-choice-id="${n(e.id)}"
+              data-idx="${t}"
+              role="option"
+              aria-selected="${p?"true":"false"}"
+            >
+              <kbd class="u1-key-cap u1-lu-keycap-corner" aria-hidden="true">${t+1}</kbd>
+              ${L.length>0?`<div class="u1-lu-min-tags">${L.join("")}</div>`:""}
+              <div class="u1-lu-orb-top">${ye(e.icon,46)}</div>
+              <div class="u1-lu-name">${n(e.name)}</div>
+              <div class="u1-lu-info-3lines">
+                <div class="u1-lu-line1 u1-lu-sum-short">${n(y)}</div>
+                <div class="u1-lu-line2">${n(P)}</div>
+                <div class="u1-lu-line3 u1-lu-sum-lv ${O.cls} u1-tabular-num u1-nowrap">${n(O.text)}</div>
+              </div>
+              <div class="u1-lu-sum-pwr u1-tabular-num u1-nowrap ${F.isOwn?"own":""}">${n(F.text)}</div>
+            </button>
+
+            <div
+              class="${k.join(" ")} u1-lu-face u1-lu-face-back"
+              data-back-choice-id="${n(e.id)}"
+              role="button"
+              tabindex="-1"
+              aria-label="${n(e.name)} 상세 효과 · 눌러서 익히기"
+            >
+              <div class="u1-lu-back-scroll">
+                <div class="u1-lu-back-head">
+                  <strong class="u1-lu-back-name">${n(e.name)}</strong>
+                  <span class="u1-lu-lv-pill u1-tabular-num u1-nowrap">${n(D)}</span>
+                </div>
+                ${w?`<div class="u1-lu-back-desc">${Ia(w,18)}</div>`:""}
+                ${C}
+                ${_}
+                ${V}
+              </div>
+              <div class="u1-lu-back-cta-hint">눌러서 익히기</div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="u1-lu-more-strip ${H}"
+          data-flip-id="${n(e.id)}"
+          aria-expanded="${g?"true":"false"}"
+          aria-label="${n(e.name)} 스킬 설명 보기"
+        >
+          ${E("info",13)}
+          <span data-ref="flipLabel">${g?"앞면으로":"스킬 설명"}</span>
+        </button>
       </div>
-      ${f?`<div class="u1-lu-bubble-desc">${ra(f,22)}</div>`:""}
-      ${x}
-      ${v}
-    `,a.classList.remove("is-hidden");const b=r.getBoundingClientRect(),A=o.getBoundingClientRect(),$=b.width>0?Math.max(16,Math.min(84,(A.left+A.width/2-b.left)/b.width*100)):50;a.style.setProperty("--u1-bubble-arrow-x",`${$.toFixed(1)}%`)}hideDetailBubble(){this.bubbleChoiceId=null;const e=this.el.querySelector('[data-ref="detailBubble"]');e&&(e.classList.add("is-hidden"),e.innerHTML="")}syncConfirmBox(e){const t=this.currentOffer,a=this.el.querySelector('[data-ref="confirmBox"]');if(!t||!a)return;const o=(this.confirmTwoTap||this.banishMode)&&!!this.focusedChoiceId?t.choices.find(g=>g.id===this.focusedChoiceId)??null:null;if(!o){a.classList.add("is-hidden"),a.innerHTML="";return}const s=rn(o.name),d=o.name.length<=10?"u1-lu-confirm-name u1-nowrap":"u1-lu-confirm-name",c=this.banishMode?`<span class="${d}">「${n(o.name)}」</span>${s} 제외하시겠습니까?`:`<span class="${d}">「${n(o.name)}」</span>${s} 익히시겠습니까?`,u=this.banishMode?"제외한다":"익힌다",p=this.banishMode?"u1-btn-danger":"u1-btn-cta";a.classList.remove("is-hidden"),a.innerHTML=`
-      <div class="u1-lu-confirm-q">${c}</div>
+    `}syncConfirmBox(e){const t=this.currentOffer,a=this.el.querySelector('[data-ref="confirmBox"]');if(!t||!a)return;const o=(this.confirmTwoTap||this.banishMode)&&!!this.focusedChoiceId?t.choices.find(g=>g.id===this.focusedChoiceId)??null:null;if(!o){a.classList.add("is-hidden"),a.innerHTML="";return}const s=ms(o.name),c=o.name.length<=10?"u1-lu-confirm-name u1-nowrap":"u1-lu-confirm-name",d=this.banishMode?`<span class="${c}">「${n(o.name)}」</span>${s} 제외하시겠습니까?`:`<span class="${c}">「${n(o.name)}」</span>${s} 익히시겠습니까?`,u=this.banishMode?"제외한다":"익힌다",p=this.banishMode?"u1-btn-danger":"u1-btn-cta";a.classList.remove("is-hidden"),a.innerHTML=`
+      <div class="u1-lu-confirm-q">${d}</div>
       <div class="u1-lu-confirm-actions">
         <button type="button" class="u1-btn ${p} u1-lu-confirm-yes ${e?"pop-in":""}" data-action="confirm-choice" data-ref="confirmChoiceBtn">
           <span data-ref="confirmChoiceLabel">${n(u)}</span>
@@ -1405,14 +1449,14 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <span>다시 고르기</span>
         </button>
       </div>
-    `,a.querySelector('[data-action="confirm-choice"]')?.addEventListener("click",()=>{this.confirmFocused()}),a.querySelector('[data-action="cancel-choice"]')?.addEventListener("click",()=>{this.clearSelection()})}bindEvents(){this.el.querySelectorAll("[data-choice-id]").forEach(t=>{const a=t.dataset.choiceId;if(!a)return;t.addEventListener("pointerenter",o=>{(o.pointerType==="mouse"||o.pointerType==="")&&(t.classList.add("is-hovered"),this.showDetailBubble(a))}),t.addEventListener("pointerleave",o=>{(o.pointerType==="mouse"||o.pointerType==="")&&(t.classList.remove("is-hovered"),this.bubbleChoiceId===a&&this.hideDetailBubble())}),t.addEventListener("pointerdown",o=>{o.pointerType!=="mouse"&&(this.clearLongPressTimer(),this.longPressTriggered=!1,this.longPressTimer=window.setTimeout(()=>{this.longPressTimer=null,this.longPressTriggered=!0,this.showDetailBubble(a)},So))});const r=o=>{o.pointerType!=="mouse"&&(this.clearLongPressTimer(),this.longPressTriggered&&this.hideDetailBubble())};t.addEventListener("pointerup",r),t.addEventListener("pointercancel",r),t.addEventListener("contextmenu",o=>o.preventDefault()),t.addEventListener("click",o=>{if(this.longPressTriggered){this.longPressTriggered=!1,o.preventDefault(),o.stopPropagation();return}if(!(this.choosing||this.rerolling||this.isInputGuarded())){if(!this.confirmTwoTap&&!this.banishMode){this.setFocusedChoice(a),this.commitChoice(a);return}if(this.focusedChoiceId!==a){this.setFocusedChoice(a),this.showDetailBubble(a);return}if(this.banishMode){this.commitBanish(a);return}this.commitChoice(a)}})}),this.el.querySelectorAll('[data-action="reroll"]').forEach(t=>{t.addEventListener("click",()=>{this.isInputGuarded()||this.triggerRerollWithFlip()})}),this.el.querySelectorAll('[data-action="toggle-banish"]').forEach(t=>{t.addEventListener("click",()=>{this.choosing||this.rerolling||this.isInputGuarded()||!this.currentOffer||this.currentOffer.banishesLeft<=0||(this.banishMode=!this.banishMode,this.focusedChoiceId=null,this.hideDetailBubble(),this.lastSignature="",this.renderOffer(this.currentOffer))})})}}const Mo=`
+    `,a.querySelector('[data-action="confirm-choice"]')?.addEventListener("click",()=>{this.confirmFocused()}),a.querySelector('[data-action="cancel-choice"]')?.addEventListener("click",()=>{this.clearSelection()})}handleCardPick(e){if(!(this.choosing||this.rerolling||this.isInputGuarded())){if(!this.confirmTwoTap&&!this.banishMode){this.setFocusedChoice(e),this.commitChoice(e);return}if(this.focusedChoiceId!==e){this.setFocusedChoice(e);return}if(this.banishMode){this.commitBanish(e);return}this.commitChoice(e)}}bindEvents(){this.el.querySelectorAll("[data-choice-id]").forEach(e=>{const t=e.dataset.choiceId;t&&(e.addEventListener("pointerdown",()=>{this.pointerOrigin="body"}),e.addEventListener("pointerenter",a=>{(a.pointerType==="mouse"||a.pointerType==="")&&e.classList.add("is-hovered")}),e.addEventListener("pointerleave",a=>{(a.pointerType==="mouse"||a.pointerType==="")&&e.classList.remove("is-hovered")}),e.addEventListener("click",a=>{if(this.pointerOrigin==="strip"){this.pointerOrigin=null,a.preventDefault(),a.stopPropagation();return}this.pointerOrigin=null,this.handleCardPick(t)}))}),this.el.querySelectorAll("[data-back-choice-id]").forEach(e=>{const t=e.dataset.backChoiceId;if(!t)return;let a=0,r=!1;e.addEventListener("pointerdown",o=>{this.pointerOrigin="body",a=o.clientY,r=!1}),e.addEventListener("pointermove",o=>{Math.abs(o.clientY-a)>8&&(r=!0)}),e.addEventListener("click",o=>{if(r||this.pointerOrigin==="strip"){this.pointerOrigin=null,o.preventDefault(),o.stopPropagation();return}this.pointerOrigin=null,this.handleCardPick(t)})}),this.el.querySelectorAll("[data-flip-id]").forEach(e=>{const t=e.dataset.flipId;t&&(e.addEventListener("pointerdown",a=>{a.stopPropagation(),this.pointerOrigin="strip"}),e.addEventListener("click",a=>{a.preventDefault(),a.stopPropagation(),this.pointerOrigin=null,this.setFlippedChoice(this.flippedChoiceId===t?null:t)}))}),this.el.querySelectorAll('[data-action="reroll"]').forEach(e=>{e.addEventListener("click",()=>{this.isInputGuarded()||this.triggerRerollWithFlip()})}),this.el.querySelectorAll('[data-action="toggle-banish"]').forEach(e=>{e.addEventListener("click",()=>{this.choosing||this.rerolling||this.isInputGuarded()||!this.currentOffer||this.currentOffer.banishesLeft<=0||(this.banishMode=!this.banishMode,this.focusedChoiceId=null,this.flippedChoiceId=null,this.lastSignature="",this.renderOffer(this.currentOffer))})})}}const Bo=`
   <svg class="u1-google-g-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
     <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
     <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
     <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"/>
     <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
   </svg>
-`;function Eo(){try{const i=new URLSearchParams(window.location.search);return i.get("login")==="1"||i.get("login")==="true"||i.get("login")==="nickname"}catch{return!1}}function Co(){try{return new URLSearchParams(window.location.search).get("login")==="nickname"}catch{return!1}}function _i(){try{const i=new URLSearchParams(window.location.search);if(i.get("login")==="1"||i.get("login")==="true"||i.get("login")==="nickname")return!1;const e=["char","stage","bot","t","god","rule","perf","stacktest","screen","splash","ranking"];for(const t of e)if(i.has(t))return!0;return!1}catch{return!1}}class Lo{el;auth;t;callbacks;openState=!1;step="choose";pendingGoogleNick=!1;googleBusy=!1;inlineMsg="";nicknameDraft="";nicknameError="";isComposing=!1;vvHandler=null;constructor(e,t,a){this.auth=e,this.t=t,this.callbacks=a,this.el=document.createElement("div"),this.el.className="u1-login-backdrop",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label",t("ui.auth.heading"))}isOpenModal(){return this.openState}open(e="choose"){this.openState=!0,this.step=e,this.inlineMsg="",this.nicknameError="";const t=this.auth.getSession().displayName;this.nicknameDraft=t&&t.trim()?t.trim():Qe(),this.el.style.display="flex",this.attachVisualViewport(),this.render()}close(){this.openState&&(this.openState=!1,this.step="choose",this.inlineMsg="",this.nicknameError="",this.detachVisualViewport(),this.el.classList.remove("kb-open"),this.el.style.removeProperty("--u1-kb-pad"),this.el.style.display="none",this.el.innerHTML="")}attachVisualViewport(){this.detachVisualViewport();const e=window.visualViewport;if(!e)return;const t=()=>{if(!this.openState)return;const a=Math.max(0,window.innerHeight-e.height-e.offsetTop);a>80?(this.el.classList.add("kb-open"),this.el.style.setProperty("--u1-kb-pad",`${Math.round(a+16)}px`)):(this.el.classList.remove("kb-open"),this.el.style.removeProperty("--u1-kb-pad"))};this.vvHandler=t,e.addEventListener("resize",t),e.addEventListener("scroll",t)}detachVisualViewport(){const e=window.visualViewport;e&&this.vvHandler&&(e.removeEventListener("resize",this.vvHandler),e.removeEventListener("scroll",this.vvHandler)),this.vvHandler=null}render(){this.step==="privacy"?this.renderPrivacyStep():this.step==="nickname"?this.renderNicknameStep():this.renderChooseStep()}renderPrivacyStep(){const e=this.t;this.el.innerHTML=`
+`;function zo(){try{const i=new URLSearchParams(window.location.search);return i.get("login")==="1"||i.get("login")==="true"||i.get("login")==="nickname"}catch{return!1}}function Po(){try{return new URLSearchParams(window.location.search).get("login")==="nickname"}catch{return!1}}function Xi(){try{const i=new URLSearchParams(window.location.search);if(i.get("login")==="1"||i.get("login")==="true"||i.get("login")==="nickname")return!1;const e=["char","stage","bot","t","god","rule","perf","stacktest","screen","splash","ranking"];for(const t of e)if(i.has(t))return!0;return!1}catch{return!1}}class Do{el;auth;t;callbacks;openState=!1;step="choose";pendingGoogleNick=!1;googleBusy=!1;inlineMsg="";nicknameDraft="";nicknameError="";isComposing=!1;vvHandler=null;constructor(e,t,a){this.auth=e,this.t=t,this.callbacks=a,this.el=document.createElement("div"),this.el.className="u1-login-backdrop",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label",t("ui.auth.heading"))}isOpenModal(){return this.openState}open(e="choose"){this.openState=!0,this.step=e,this.inlineMsg="",this.nicknameError="";const t=this.auth.getSession().displayName;this.nicknameDraft=t&&t.trim()?t.trim():lt(),this.el.style.display="flex",this.attachVisualViewport(),this.render()}close(){this.openState&&(this.openState=!1,this.step="choose",this.inlineMsg="",this.nicknameError="",this.detachVisualViewport(),this.el.classList.remove("kb-open"),this.el.style.removeProperty("--u1-kb-pad"),this.el.style.display="none",this.el.innerHTML="")}attachVisualViewport(){this.detachVisualViewport();const e=window.visualViewport;if(!e)return;const t=()=>{if(!this.openState)return;const a=Math.max(0,window.innerHeight-e.height-e.offsetTop);a>80?(this.el.classList.add("kb-open"),this.el.style.setProperty("--u1-kb-pad",`${Math.round(a+16)}px`)):(this.el.classList.remove("kb-open"),this.el.style.removeProperty("--u1-kb-pad"))};this.vvHandler=t,e.addEventListener("resize",t),e.addEventListener("scroll",t)}detachVisualViewport(){const e=window.visualViewport;e&&this.vvHandler&&(e.removeEventListener("resize",this.vvHandler),e.removeEventListener("scroll",this.vvHandler)),this.vvHandler=null}render(){this.step==="privacy"?this.renderPrivacyStep():this.step==="nickname"?this.renderNicknameStep():this.renderChooseStep()}renderPrivacyStep(){const e=this.t;this.el.innerHTML=`
       <div class="u1-login-card u1-privacy-card">
         <div class="u1-login-head">
           <div class="u1-login-seal">${n(e("ui.game.sealText"))}</div>
@@ -1448,7 +1492,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
         <div class="u1-login-actions">
           <button type="button" class="u1-google-signin-btn ${this.googleBusy?"is-busy":""}" data-action="google" ${this.googleBusy?"disabled":""}>
-            ${Mo}
+            ${Bo}
             <span class="u1-google-signin-label">${n(this.googleBusy?e("ui.auth.signingIn"):e("ui.auth.googleBtn"))}</span>
           </button>
 
@@ -1468,7 +1512,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           ${n(e("ui.auth.privacyLink"))}
         </button>
       </div>
-    `,this.el.querySelector('[data-action="google"]')?.addEventListener("click",()=>{if(this.googleBusy)return;this.googleBusy=!0,this.inlineMsg="",this.render();let r=!1,o=null;const s=()=>{window.removeEventListener("focus",c),o!==null&&(window.clearTimeout(o),o=null),window.clearTimeout(u)},d=p=>{r||(r=!0,s(),this.googleBusy=!1,this.openState&&(this.inlineMsg=p,this.render(),this.callbacks.onNotice(p)))},c=()=>{r||!this.googleBusy||(o!==null&&window.clearTimeout(o),o=window.setTimeout(()=>{d(e("ui.auth.errCancelled"))},2200))},u=window.setTimeout(()=>{d(e("ui.auth.errCancelled"))},15e3);window.addEventListener("focus",c),Promise.resolve().then(()=>this.auth.signInGoogle()).then(p=>{if(r||(r=!0,s(),this.googleBusy=!1,!this.openState))return;if(p.ok){!!(p.hasNickname??p.session.hasNickname)&&!!p.session.displayName&&!/^무명객\d{4}$/.test(p.session.displayName)?(this.close(),this.callbacks.onEnteredAsGuest(p.session.displayName)):(this.pendingGoogleNick=!0,this.step="nickname",this.nicknameError="",this.nicknameDraft=p.session.displayName||Qe(),this.render());return}const g=p.code==="CANCELLED"?e("ui.auth.errCancelled"):p.code==="POPUP_BLOCKED"?e("ui.auth.errPopupBlocked"):p.message||e("ui.auth.errRetry");this.inlineMsg=g,this.render(),this.callbacks.onNotice(g)}).catch(p=>{const g=typeof p?.code=="string"?String(p.code):"",h=g.includes("popup-blocked")?e("ui.auth.errPopupBlocked"):g.includes("popup-closed")||g.includes("cancelled")?e("ui.auth.errCancelled"):e("ui.auth.errRetry");d(h)})}),this.el.querySelector('[data-action="guest"]')?.addEventListener("click",()=>{this.googleBusy||(this.pendingGoogleNick=!1,this.step="nickname",this.nicknameError="",this.nicknameDraft.trim()||(this.nicknameDraft=Qe()),this.render())}),this.el.querySelector('[data-action="open-privacy"]')?.addEventListener("click",()=>{this.step="privacy",this.render()})}renderNicknameStep(){const e=this.t,a=this.auth.getConfig().serverLabel||e("ui.auth.serverLabel"),r=Bt(this.nicknameDraft);this.el.innerHTML=`
+    `,this.el.querySelector('[data-action="google"]')?.addEventListener("click",()=>{if(this.googleBusy)return;this.googleBusy=!0,this.inlineMsg="",this.render();let r=!1,o=null;const s=()=>{window.removeEventListener("focus",d),o!==null&&(window.clearTimeout(o),o=null),window.clearTimeout(u)},c=p=>{r||(r=!0,s(),this.googleBusy=!1,this.openState&&(this.inlineMsg=p,this.render(),this.callbacks.onNotice(p)))},d=()=>{r||!this.googleBusy||(o!==null&&window.clearTimeout(o),o=window.setTimeout(()=>{c(e("ui.auth.errCancelled"))},2200))},u=window.setTimeout(()=>{c(e("ui.auth.errCancelled"))},15e3);window.addEventListener("focus",d),Promise.resolve().then(()=>this.auth.signInGoogle()).then(p=>{if(r||(r=!0,s(),this.googleBusy=!1,!this.openState))return;if(p.ok){!!(p.hasNickname??p.session.hasNickname)&&!!p.session.displayName&&!/^무명객\d{4}$/.test(p.session.displayName)?(this.close(),this.callbacks.onEnteredAsGuest(p.session.displayName)):(this.pendingGoogleNick=!0,this.step="nickname",this.nicknameError="",this.nicknameDraft=p.session.displayName||lt(),this.render());return}const g=p.code==="CANCELLED"?e("ui.auth.errCancelled"):p.code==="POPUP_BLOCKED"?e("ui.auth.errPopupBlocked"):p.message||e("ui.auth.errRetry");this.inlineMsg=g,this.render(),this.callbacks.onNotice(g)}).catch(p=>{const g=typeof p?.code=="string"?String(p.code):"",h=g.includes("popup-blocked")?e("ui.auth.errPopupBlocked"):g.includes("popup-closed")||g.includes("cancelled")?e("ui.auth.errCancelled"):e("ui.auth.errRetry");c(h)})}),this.el.querySelector('[data-action="guest"]')?.addEventListener("click",()=>{this.googleBusy||(this.pendingGoogleNick=!1,this.step="nickname",this.nicknameError="",this.nicknameDraft.trim()||(this.nicknameDraft=lt()),this.render())}),this.el.querySelector('[data-action="open-privacy"]')?.addEventListener("click",()=>{this.step="privacy",this.render()})}renderNicknameStep(){const e=this.t,a=this.auth.getConfig().serverLabel||e("ui.auth.serverLabel"),r=ia(this.nicknameDraft);this.el.innerHTML=`
       <div class="u1-login-card u1-nick-card">
         <div class="u1-login-head">
           <div class="u1-login-seal">${n(e("ui.game.sealText"))}</div>
@@ -1498,7 +1542,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
           <div class="u1-nick-meta-row">
             <span class="u1-nick-hint">${n(e("ui.nickname.ruleHint"))}</span>
-            <span class="u1-nick-count ${r>Ne?"over":""}" data-ref="nickCount">${r} / ${Ne}자</span>
+            <span class="u1-nick-count ${r>Ve?"over":""}" data-ref="nickCount">${r} / ${Ve}자</span>
           </div>
 
           <div class="u1-nick-error" data-ref="nickError" role="alert" aria-live="polite" style="display:${this.nicknameError?"block":"none"}">
@@ -1520,36 +1564,36 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <p class="u1-login-server-note">${n(e("ui.nickname.laterHint"))}</p>
         </div>
       </div>
-    `;const o=this.el.querySelector('[data-ref="nickInput"]'),s=this.el.querySelector('[data-ref="nickCount"]'),d=this.el.querySelector('[data-ref="nickError"]'),c=this.el.querySelector('[data-ref="nickForm"]'),u=this.el.querySelector('[data-action="confirm-nick"]'),p=(g,h)=>{this.nicknameDraft=g;const f=Bt(g);s&&(s.textContent=`${f} / ${Ne}자`,s.classList.toggle("over",f>Ne)),d&&this.nicknameError&&Fe(g).valid&&(this.nicknameError="",d.textContent="",d.style.display="none")};o&&(o.addEventListener("compositionstart",()=>{this.isComposing=!0}),o.addEventListener("compositionend",()=>{this.isComposing=!1,p(o.value)}),o.addEventListener("input",()=>{p(o.value)}),o.addEventListener("focus",()=>{window.setTimeout(()=>{u?.scrollIntoView({behavior:"smooth",block:"nearest"})},180)})),this.el.querySelector('[data-action="random-nick"]')?.addEventListener("click",()=>{const g=Ji(this.nicknameDraft);this.nicknameDraft=g,this.nicknameError="",o&&(o.value=g,p(g)),d&&(d.textContent="",d.style.display="none")}),this.el.querySelector('[data-action="back-choose"]')?.addEventListener("click",()=>{this.step="choose",this.nicknameError="",this.render()}),c?.addEventListener("submit",g=>{if(g.preventDefault(),this.isComposing)return;const h=o?o.value:this.nicknameDraft,f=Fe(h);if(!f.valid||!f.cleaned){this.nicknameError=f.error||e("ui.nickname.invalidFallback"),d&&(d.textContent=this.nicknameError,d.style.display="block"),o?.focus();return}const x=f.cleaned;this.auth.checkNicknameAvailability(x).then(v=>{if(!v.available){this.nicknameError=v.reason||e("ui.nickname.duplicateError"),d&&(d.textContent=this.nicknameError,d.style.display="block");return}this.pendingGoogleNick?this.auth.setNickname(x).then(k=>{k.ok&&(this.pendingGoogleNick=!1,this.close(),this.callbacks.onEnteredAsGuest(k.nickname||x))}):this.auth.signInGuest(x).then(k=>{k.ok&&(this.close(),this.callbacks.onEnteredAsGuest(k.session.displayName))})})})}}class To{el;t;onClose;openState=!1;activeCharId="huashan";lastSave=null;lastData=null;constructor(e,t){this.t=e,this.onClose=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="43",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.onClose()})}isOpenModal(){return this.openState}open(e,t,a){this.openState=!0,this.lastSave=e,this.lastData=t,this.activeCharId=a||e.selectedCharacterId||"huashan",this.el.style.display="flex",this.render()}close(){this.openState&&(this.openState=!1,this.el.style.display="none",this.el.innerHTML="")}render(){if(!this.lastSave||!this.lastData)return;const e=this.lastSave,t=this.lastData,a=this.t,r=Za(t.meta),o=gt(t.characters),s=o.find(S=>S.id===this.activeCharId)??o[0],d=qe(e,s.id,s),c=e.characterMastery[s.id]??{kills:0,survivalSec:0,runs:0,clears:0,score:0},u=dt(c.score,t.meta),p=Math.max(0,r.findIndex(S=>S.id===u.id)),g=p<r.length-1?r[p+1]:null,h=a(u.nameKey)||u.fallbackName,f=g?Math.max(0,Math.min(100,Math.round((c.score-u.reqScore)/Math.max(1,g.reqScore-u.reqScore)*100))):100,x=s.color,v=ut(x,.36),k=yt(x),b=S=>t.skills[S]?.name||Ze[S]||S,A=o.map(S=>{const y=e.characterMastery[S.id],C=dt(y?.score??0,t.meta),z=a(C.nameKey)||C.fallbackName,N=S.id===s.id,O=qe(e,S.id,S);return`
+    `;const o=this.el.querySelector('[data-ref="nickInput"]'),s=this.el.querySelector('[data-ref="nickCount"]'),c=this.el.querySelector('[data-ref="nickError"]'),d=this.el.querySelector('[data-ref="nickForm"]'),u=this.el.querySelector('[data-action="confirm-nick"]'),p=(g,h)=>{this.nicknameDraft=g;const f=ia(g);s&&(s.textContent=`${f} / ${Ve}자`,s.classList.toggle("over",f>Ve)),c&&this.nicknameError&&Xe(g).valid&&(this.nicknameError="",c.textContent="",c.style.display="none")};o&&(o.addEventListener("compositionstart",()=>{this.isComposing=!0}),o.addEventListener("compositionend",()=>{this.isComposing=!1,p(o.value)}),o.addEventListener("input",()=>{p(o.value)}),o.addEventListener("focus",()=>{window.setTimeout(()=>{u?.scrollIntoView({behavior:"smooth",block:"nearest"})},180)})),this.el.querySelector('[data-action="random-nick"]')?.addEventListener("click",()=>{const g=pn(this.nicknameDraft);this.nicknameDraft=g,this.nicknameError="",o&&(o.value=g,p(g)),c&&(c.textContent="",c.style.display="none")}),this.el.querySelector('[data-action="back-choose"]')?.addEventListener("click",()=>{this.step="choose",this.nicknameError="",this.render()}),d?.addEventListener("submit",g=>{if(g.preventDefault(),this.isComposing)return;const h=o?o.value:this.nicknameDraft,f=Xe(h);if(!f.valid||!f.cleaned){this.nicknameError=f.error||e("ui.nickname.invalidFallback"),c&&(c.textContent=this.nicknameError,c.style.display="block"),o?.focus();return}const b=f.cleaned;this.auth.checkNicknameAvailability(b).then(v=>{if(!v.available){this.nicknameError=v.reason||e("ui.nickname.duplicateError"),c&&(c.textContent=this.nicknameError,c.style.display="block");return}this.pendingGoogleNick?this.auth.setNickname(b).then(k=>{k.ok&&(this.pendingGoogleNick=!1,this.close(),this.callbacks.onEnteredAsGuest(k.nickname||b))}):this.auth.signInGuest(b).then(k=>{k.ok&&(this.close(),this.callbacks.onEnteredAsGuest(k.session.displayName))})})})}}class No{el;t;onClose;openState=!1;activeCharId="huashan";lastSave=null;lastData=null;constructor(e,t){this.t=e,this.onClose=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="43",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.onClose()})}isOpenModal(){return this.openState}open(e,t,a){this.openState=!0,this.lastSave=e,this.lastData=t,this.activeCharId=a||e.selectedCharacterId||"huashan",this.el.style.display="flex",this.render()}close(){this.openState&&(this.openState=!1,this.el.style.display="none",this.el.innerHTML="")}render(){if(!this.lastSave||!this.lastData)return;const e=this.lastSave,t=this.lastData,a=this.t,r=yi(t.meta),o=Et(t.characters),s=o.find(S=>S.id===this.activeCharId)??o[0],c=Ke(e,s.id,s),d=e.characterMastery[s.id]??{kills:0,survivalSec:0,runs:0,clears:0,score:0},u=$t(d.score,t.meta),p=Math.max(0,r.findIndex(S=>S.id===u.id)),g=p<r.length-1?r[p+1]:null,h=a(u.nameKey)||u.fallbackName,f=g?Math.max(0,Math.min(100,Math.round((d.score-u.reqScore)/Math.max(1,g.reqScore-u.reqScore)*100))):100,b=s.color,v=Mt(b,.36),k=Ht(b),x=S=>t.skills[S]?.name||ct[S]||S,T=o.map(S=>{const y=e.characterMastery[S.id],P=$t(y?.score??0,t.meta),O=a(P.nameKey)||P.fallbackName,F=S.id===s.id,L=Ke(e,S.id,S);return`
           <button
             type="button"
-            class="u1-mastery-sect-chip ${N?"active":""} ${O?"":"locked"}"
+            class="u1-mastery-sect-chip ${F?"active":""} ${L?"":"locked"}"
             data-mastery-char="${n(S.id)}"
             style="--chip-color:${n(S.color)}"
           >
-            <div class="u1-mastery-chip-avatar">${de(S.id,S.color,S.secondaryColor,"avatar",S.name,!O)}</div>
+            <div class="u1-mastery-chip-avatar">${xe(S.id,S.color,S.secondaryColor,"avatar",S.name,!L)}</div>
             <div class="u1-mastery-chip-sect">${n(S.sect.replace(/파$|사$/,""))}</div>
-            <div class="u1-mastery-chip-rank">${n(z)}</div>
+            <div class="u1-mastery-chip-rank">${n(O)}</div>
           </button>
-        `}).join(""),$=r.map((S,y)=>{const C=a(S.nameKey)||S.fallbackName;return`
+        `}).join(""),$=r.map((S,y)=>{const P=a(S.nameKey)||S.fallbackName;return`
           <div class="u1-rank-step ${y<=p?"reached":""} ${y===p?"current":""}">
             <span class="u1-rank-dot"></span>
-            <span class="u1-rank-lbl">${n(C)}</span>
+            <span class="u1-rank-lbl">${n(P)}</span>
           </div>
-        `}).join(""),T=r.map((S,y)=>{const C=a(S.nameKey)||S.fallbackName,z=s.masteryTraits?.[S.id],N=y===0,O=y===p,I=y<=p,P=Math.max(0,S.reqScore-c.score),D=zt(z?.name||(N?`${s.sect} 입문`:`${C} 비전 특성`)),G=zt(z?.desc||(N?`시작 무공 ${b(s.startSkill)} · 절기 ${b(s.sectSkill)} · 절초 ${b(s.ultimate)}`:"문파 숙련이 쌓이면 고유 효과가 열린다.")),w=S.reqScore<=0?"기본 경지":`필요 숙련 ${F(S.reqScore)}점`,M=O?'<span class="u1-path-pill u1-trait-now-pill">현재 위치</span>':I?`<span class="u1-path-pill cleared">${n(a("ui.mastery.traitOpen"))}</span>`:`<span class="u1-path-pill">${n(`${F(P)}점 남음`)}</span>`;return`
-          <div class="u1-trait-card ${I?"unlocked":"locked"} ${O?"current":""}" data-rank-id="${n(S.id)}">
+        `}).join(""),A=r.map((S,y)=>{const P=a(S.nameKey)||S.fallbackName,O=s.masteryTraits?.[S.id],F=y===0,L=y===p,I=y<=p,D=Math.max(0,S.reqScore-d.score),N=na(O?.name||(F?`${s.sect} 입문`:`${P} 비전 특성`)),j=na(O?.desc||(F?`시작 무공 ${x(s.startSkill)} · 절기 ${x(s.sectSkill)} · 절초 ${x(s.ultimate)}`:"문파 숙련이 쌓이면 고유 효과가 열린다.")),w=S.reqScore<=0?"기본 경지":`필요 숙련 ${U(S.reqScore)}점`,C=L?'<span class="u1-path-pill u1-trait-now-pill">현재 위치</span>':I?`<span class="u1-path-pill cleared">${n(a("ui.mastery.traitOpen"))}</span>`:`<span class="u1-path-pill">${n(`${U(D)}점 남음`)}</span>`;return`
+          <div class="u1-trait-card ${I?"unlocked":"locked"} ${L?"current":""}" data-rank-id="${n(S.id)}">
             <div class="u1-trait-head">
-              <span class="u1-trait-rank-pill ${I?"unlocked":""} ${O?"current":""}">${y+1}단 · ${n(C)}</span>
-              <span class="u1-trait-name">${n(D)}</span>
-              ${M}
+              <span class="u1-trait-rank-pill ${I?"unlocked":""} ${L?"current":""}">${y+1}단 · ${n(P)}</span>
+              <span class="u1-trait-name">${n(N)}</span>
+              ${C}
             </div>
-            <div class="u1-trait-desc">${n(G)}</div>
+            <div class="u1-trait-desc">${n(j)}</div>
             <div class="u1-trait-req">${n(w)}</div>
           </div>
-        `}).join(""),q=g?`${F(c.score)} / ${F(g.reqScore)}점 · ${a(g.nameKey)||g.fallbackName}까지`:`${F(c.score)}점 · 최고 경지 달성`;this.el.innerHTML=`
+        `}).join(""),q=g?`${U(d.score)} / ${U(g.reqScore)}점 · ${a(g.nameKey)||g.fallbackName}까지`:`${U(d.score)}점 · 최고 경지 달성`;this.el.innerHTML=`
       <div
         class="u1-sheet-panel u1-hub-sheet"
-        style="--sect-color:${n(x)};--sect-glow:${v};--sect-contrast:${k}"
+        style="--sect-color:${n(b)};--sect-glow:${v};--sect-contrast:${k}"
       >
         <div class="u1-sheet-handle"></div>
         <div class="u1-sheet-head">
@@ -1558,17 +1602,17 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <div class="u1-sheet-sub">${n(a("ui.mastery.sub"))}</div>
           </div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(a("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
 
-        <div class="u1-mastery-strip">${A}</div>
+        <div class="u1-mastery-strip">${T}</div>
 
         <div class="u1-sheet-body">
           <section class="u1-mastery-hero-card">
             <div style="display:flex;align-items:center;gap:12px">
               <div style="width:54px;height:54px;flex-shrink:0">
-                ${de(s.id,s.color,s.secondaryColor,"avatar",s.name,!d)}
+                ${xe(s.id,s.color,s.secondaryColor,"avatar",s.name,!c)}
               </div>
               <div style="min-width:0;flex:1">
                 <div style="display:flex;align-items:center;gap:7px">
@@ -1576,7 +1620,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                   <span class="u1-path-pill cleared">${n(h)}</span>
                 </div>
                 <div style="font-size:11.5px;color:var(--text-secondary);margin-top:3px">
-                  출전 ${F(c.runs)}회 · 수호 ${F(c.clears)}회 · 처치 ${F(c.kills)} · 누적 ${le(c.survivalSec)}
+                  출전 ${U(d.runs)}회 · 수호 ${U(d.clears)}회 · 처치 ${U(d.kills)} · 누적 ${me(d.survivalSec)}
                 </div>
               </div>
             </div>
@@ -1595,7 +1639,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </section>
 
           <div class="u1-section-label">${n(a("ui.mastery.traitsTitle"))} (${r.length}단)</div>
-          <div class="u1-trait-list">${T}</div>
+          <div class="u1-trait-list">${A}</div>
         </div>
 
         <div class="u1-sheet-foot">
@@ -1604,12 +1648,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
         </div>
       </div>
-    `,ze(this.el),this.el.querySelectorAll('[data-action="close"]').forEach(S=>{S.addEventListener("click",()=>this.onClose())}),this.el.querySelectorAll("[data-mastery-char]").forEach(S=>{S.addEventListener("click",()=>{const y=S.dataset.masteryChar;y&&y!==this.activeCharId&&(this.activeCharId=y,this.render())})})}}const Ao=4e3;class Ro{el;t;callbacks;activeTip=null;leftHandMode=!1;keyboardMode=!0;autoHideTimer=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-coach-layer",this.el.style.display="none"}setLeftHandMode(e){this.leftHandMode=e,this.activeTip&&this.render(this.activeTip)}setKeyboardMode(e){this.keyboardMode!==e&&(this.keyboardMode=e,this.activeTip&&this.render(this.activeTip))}getActiveTip(){return this.activeTip}maybeShow(e,t){return t.dismissedAll||t.seenTips.includes(e)||this.activeTip===e?!1:(this.clearTimer(),this.activeTip=e,this.el.style.display="block",this.render(e),this.autoHideTimer=window.setTimeout(()=>{const a=this.activeTip;this.hide(),a&&this.callbacks.onDismissTip(a)},Ao),!0)}dismissIfActive(e,t=!1){this.activeTip===e&&(this.hide(),t&&this.callbacks.onDismissTip(e))}hide(){this.clearTimer(),this.activeTip&&(this.activeTip=null,this.el.style.display="none",this.el.innerHTML="")}clearTimer(){this.autoHideTimer!==null&&(window.clearTimeout(this.autoHideTimer),this.autoHideTimer=null)}render(e){const t=this.t,a=this.leftHandMode?"beside-left":"beside-right";let r=this.keyboardMode?t("ui.tip.dash.kbd"):t("ui.tip.dash.touch"),o=`${a} tip-dash`;e==="ultimate"?(r=this.keyboardMode?t("ui.tip.ultimate.kbd"):t("ui.tip.ultimate.touch"),o=`${a} tip-ultimate`):e==="chest"?(r=t("ui.tip.chest.short"),o="pos-bottom-edge tip-chest"):e==="levelUp"?(r=t("ui.tip.levelUp.short"),o="pos-levelup-mini tip-levelUp"):e==="qiGauge"?(r=t("ui.tip.qiGauge.short"),o="pos-bottom-edge tip-qi"):e==="bossPatternAim"&&(r=t("ui.tip.bossPatternAim"),o="tip-boss-aim"),this.el.innerHTML=`
+    `,He(this.el),this.el.querySelectorAll('[data-action="close"]').forEach(S=>{S.addEventListener("click",()=>this.onClose())}),this.el.querySelectorAll("[data-mastery-char]").forEach(S=>{S.addEventListener("click",()=>{const y=S.dataset.masteryChar;y&&y!==this.activeCharId&&(this.activeCharId=y,this.render())})})}}const qo=4e3;class Oo{el;t;callbacks;activeTip=null;leftHandMode=!1;keyboardMode=!0;autoHideTimer=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-coach-layer",this.el.style.display="none"}setLeftHandMode(e){this.leftHandMode=e,this.activeTip&&this.render(this.activeTip)}setKeyboardMode(e){this.keyboardMode!==e&&(this.keyboardMode=e,this.activeTip&&this.render(this.activeTip))}getActiveTip(){return this.activeTip}maybeShow(e,t){return t.dismissedAll||t.seenTips.includes(e)||this.activeTip===e?!1:(this.clearTimer(),this.activeTip=e,this.el.style.display="block",this.render(e),this.autoHideTimer=window.setTimeout(()=>{const a=this.activeTip;this.hide(),a&&this.callbacks.onDismissTip(a)},qo),!0)}dismissIfActive(e,t=!1){this.activeTip===e&&(this.hide(),t&&this.callbacks.onDismissTip(e))}hide(){this.clearTimer(),this.activeTip&&(this.activeTip=null,this.el.style.display="none",this.el.innerHTML="")}clearTimer(){this.autoHideTimer!==null&&(window.clearTimeout(this.autoHideTimer),this.autoHideTimer=null)}render(e){const t=this.t,a=this.leftHandMode?"beside-left":"beside-right";let r=this.keyboardMode?t("ui.tip.dash.kbd"):t("ui.tip.dash.touch"),o=`${a} tip-dash`;e==="ultimate"?(r=this.keyboardMode?t("ui.tip.ultimate.kbd"):t("ui.tip.ultimate.touch"),o=`${a} tip-ultimate`):e==="chest"?(r=t("ui.tip.chest.short"),o="pos-bottom-edge tip-chest"):e==="levelUp"?(r=t("ui.tip.levelUp.short"),o="pos-levelup-mini tip-levelUp"):e==="qiGauge"?(r=t("ui.tip.qiGauge.short"),o="pos-bottom-edge tip-qi"):e==="bossPatternAim"&&(r=t("ui.tip.bossPatternAim"),o="tip-boss-aim"),this.el.innerHTML=`
       <div class="u1-coach-mini ${o}" role="status" aria-live="polite" data-tip-id="${e}">
         <span class="u1-coach-mini-text">${n(r)}</span>
         <button type="button" class="u1-coach-mini-close" data-action="ok" aria-label="${n(t("ui.common.close"))}">✕</button>
       </div>
-    `,this.el.querySelector('[data-action="ok"]')?.addEventListener("click",()=>{const s=this.activeTip;this.hide(),s&&this.callbacks.onDismissTip(s)})}}function ks(i){const t=[{label:i("ui.controls.move"),keys:"WASD · 방향키 / 끌기",wide:!0},{label:i("ui.controls.dash"),keys:"길게 누르기 · 쓸기 · Space",wide:!0,sub:"화면을 눌러 방향을 잡고 떼면 경공 — 급하면 빠르게 쓸어넘기기"},{label:i("ui.controls.ultimate"),keys:"E"},{label:i("ui.controls.cards"),keys:"1 · 2 · 3"},{label:i("ui.controls.pause"),keys:"Esc / P"},{label:i("ui.controls.mute"),keys:"M"}].map(r=>`
+    `,this.el.querySelector('[data-action="ok"]')?.addEventListener("click",()=>{const s=this.activeTip;this.hide(),s&&this.callbacks.onDismissTip(s)})}}function zn(i){const t=[{label:i("ui.controls.move"),keys:"WASD · 방향키 / 끌기",wide:!0},{label:i("ui.controls.dash"),keys:"길게 누르기 · 쓸기 · Space",wide:!0,sub:"화면을 눌러 방향을 잡고 떼면 경공 — 급하면 빠르게 쓸어넘기기"},{label:i("ui.controls.ultimate"),keys:"E",wide:!0,sub:"절초는 모은 만큼 이어 쓴다 — 1초식 쓸기 · 2초식 탈출 · 3초식 결정타"},{label:i("ui.controls.cards"),keys:"1 · 2 · 3"},{label:i("ui.controls.pause"),keys:"Esc / P"},{label:i("ui.controls.mute"),keys:"M"}].map(r=>`
         <div class="u1-ctrl-item ${r.wide?"wide":""}">
           <div class="u1-ctrl-main-row">
             <span class="u1-ctrl-label">${n(r.label)}</span>
@@ -1634,12 +1678,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       ${t}
     </div>
     ${a}
-  `}class Io{el;t;callbacks;open=!1;confirmAbandon=!1;lastSnap=null;lastSkills=null;lastSettings=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true")}show(e,t,a){this.lastSnap=e,this.lastSkills=t,a&&(this.lastSettings=a),!this.open&&(this.open=!0,this.confirmAbandon=!1,this.el.style.display="flex",this.render(e,t))}refreshAudio(e){if(this.lastSettings=e,!this.open||!this.lastSnap||!this.lastSkills)return;const t=!e.muted&&e.bgmEnabled!==!1,a=!e.muted&&e.sfxEnabled!==!1,r=this.el.querySelector('[data-action="pause-toggle-bgm"]'),o=this.el.querySelector('[data-action="pause-toggle-sfx"]');r&&(r.classList.toggle("off",!t),r.setAttribute("aria-pressed",String(t)),r.innerHTML=L(t?"musicOn":"musicOff",16)),o&&(o.classList.toggle("off",!a),o.setAttribute("aria-pressed",String(a)),o.innerHTML=L(a?"sfxOn":"sfxOff",16))}hide(){this.open&&(this.open=!1,this.confirmAbandon=!1,this.el.style.display="none",this.el.innerHTML="")}renderEvoGuide(e,t){const a=this.t,r=new Set(e.passives.map(s=>s.id)),o=[];for(const s of e.weapons){if(s.evolved){o.push(`
+  `}class Ho{el;t;callbacks;open=!1;confirmAbandon=!1;lastSnap=null;lastSkills=null;lastSettings=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true")}show(e,t,a){this.lastSnap=e,this.lastSkills=t,a&&(this.lastSettings=a),!this.open&&(this.open=!0,this.confirmAbandon=!1,this.el.style.display="flex",this.render(e,t))}refreshAudio(e){if(this.lastSettings=e,!this.open||!this.lastSnap||!this.lastSkills)return;const t=!e.muted&&e.bgmEnabled!==!1,a=!e.muted&&e.sfxEnabled!==!1,r=this.el.querySelector('[data-action="pause-toggle-bgm"]'),o=this.el.querySelector('[data-action="pause-toggle-sfx"]');r&&(r.classList.toggle("off",!t),r.setAttribute("aria-pressed",String(t)),r.innerHTML=E(t?"musicOn":"musicOff",16)),o&&(o.classList.toggle("off",!a),o.setAttribute("aria-pressed",String(a)),o.innerHTML=E(a?"sfxOn":"sfxOff",16))}hide(){this.open&&(this.open=!1,this.confirmAbandon=!1,this.el.style.display="none",this.el.innerHTML="")}renderEvoGuide(e,t){const a=this.t,r=new Set(e.passives.map(s=>s.id)),o=[];for(const s of e.weapons){if(s.evolved){o.push(`
           <div class="u1-evo-row awakened">
             <span class="u1-evo-pair">${n(s.name)}</span>
             <span class="u1-path-pill cleared">${n(a("ui.pause.evoAwakened"))}</span>
           </div>
-        `);continue}const d=t[s.id];if(!d?.evolve)continue;const c=d.evolve.needs,u=d.evolve.into,p=t[c]?.name??c,g=t[u]?.name??u,h=r.has(c);o.push(`
+        `);continue}const c=t[s.id];if(!c?.evolve)continue;const d=c.evolve.needs,u=c.evolve.into,p=t[d]?.name??d,g=t[u]?.name??u,h=r.has(d);o.push(`
         <div class="u1-evo-row ${h?"ready":""}">
           <span class="u1-evo-pair">${n(s.name)} + ${n(p)} → <strong>${n(g)}</strong></span>
           <span class="u1-path-pill ${h?"cleared":""}">${n(h?a("ui.pause.evoReady"):a("ui.pause.evoMissing",{partner:p}))}</span>
@@ -1647,57 +1691,57 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       `)}return o.length===0?"":`
       <div class="u1-section-label">${n(a("ui.pause.evoGuideTitle"))}</div>
       <div class="u1-evo-list">${o.join("")}</div>
-    `}render(e,t){const a=this.t,r=Math.max(0,Math.round(((e.stats?.might??1)-1)*100));let o="";for(let x=0;x<xi;x+=1){const v=e.weapons[x];if(!v)o+=`<div class="u1-equip-chip empty"><div class="u1-equip-meta">${n(a("ui.pause.emptySlot"))}</div></div>`;else{const k=v.evolved?`${a("ui.levelup.badgeAwaken")}${v.totalDamage?` · ${ot(v.totalDamage)}`:""}`:`${v.level}${a("ui.common.starSuffix")}${v.totalDamage?` · ${ot(v.totalDamage)}`:""}`,b=ni(v.id,e.characterId,t,void 0,v.sectOwnerId,v.isOwnSectSkill);let A=[];if(v.powerBreakdown&&v.powerBreakdown.length>0)A=v.powerBreakdown.map(q=>({label:q.label,pct:Math.round(q.pct)}));else{const q=b.isOwnSect,S=b.basePowerPct;A.push({label:q?"본문":"기본",pct:S}),r>0&&A.push({label:"수련·내공",pct:r})}const $=typeof v.powerTotalPct=="number"?Math.round(v.powerTotalPct):A.reduce((q,S)=>q+S.pct,0),T=A.length>1?A.map((q,S)=>S===0?`${q.label} ${q.pct}%`:`+ ${q.label} ${q.pct}%`).join(" "):b.isOwnSect?`기본 100% + 본문 ${b.ownBonusPct}%`:"";o+=`
-          <div class="u1-equip-chip weapon-chip ${b.isOwnSect?"own-sect":""}">
-            <div class="u1-equip-icon">${ue(v.icon,28)}</div>
+    `}render(e,t){const a=this.t,r=Math.max(0,Math.round(((e.stats?.might??1)-1)*100));let o="";for(let b=0;b<Ai;b+=1){const v=e.weapons[b];if(!v)o+=`<div class="u1-equip-chip empty"><div class="u1-equip-meta">${n(a("ui.pause.emptySlot"))}</div></div>`;else{const k=v.evolved?`${a("ui.levelup.badgeAwaken")}${v.totalDamage?` · ${yt(v.totalDamage)}`:""}`:`${v.level}${a("ui.common.starSuffix")}${v.totalDamage?` · ${yt(v.totalDamage)}`:""}`,x=Ei(v.id,e.characterId,t,void 0,v.sectOwnerId,v.isOwnSectSkill);let T=[];if(v.powerBreakdown&&v.powerBreakdown.length>0)T=v.powerBreakdown.map(q=>({label:q.label,pct:Math.round(q.pct)}));else{const q=x.isOwnSect,S=x.basePowerPct;T.push({label:q?"본문":"기본",pct:S}),r>0&&T.push({label:"수련·내공",pct:r})}const $=typeof v.powerTotalPct=="number"?Math.round(v.powerTotalPct):T.reduce((q,S)=>q+S.pct,0),A=T.length>1?T.map((q,S)=>S===0?`${q.label} ${q.pct}%`:`+ ${q.label} ${q.pct}%`).join(" "):x.isOwnSect?`기본 100% + 본문 ${x.ownBonusPct}%`:"";o+=`
+          <div class="u1-equip-chip weapon-chip ${x.isOwnSect?"own-sect":""}">
+            <div class="u1-equip-icon">${ye(v.icon,28)}</div>
             <div class="u1-equip-body">
               <div class="u1-equip-name">${n(v.name)}</div>
               <div class="u1-equip-meta u1-tabular-num">${n(k)}</div>
               <div class="u1-equip-pwr-row">
                 <div class="u1-equip-pwr-head">
-                  <span class="u1-equip-pwr-total ${b.isOwnSect?"own":""} u1-tabular-num">위력 ${$}%</span>
+                  <span class="u1-equip-pwr-total ${x.isOwnSect?"own":""} u1-tabular-num">위력 ${$}%</span>
                   <button type="button" class="u1-pwr-qbtn mini" data-action="open-power-help" aria-label="위력 보는 법">?</button>
                 </div>
-                ${T?`<span class="u1-equip-pwr-detail u1-tabular-num">${n(T)}</span>`:""}
+                ${A?`<span class="u1-equip-pwr-detail u1-tabular-num">${n(A)}</span>`:""}
               </div>
             </div>
           </div>
-        `}}let s="";for(let x=0;x<vi;x+=1){const v=e.passives[x];v?s+=`
+        `}}let s="";for(let b=0;b<Ri;b+=1){const v=e.passives[b];v?s+=`
           <div class="u1-equip-chip">
-            <div class="u1-equip-icon passive">${ue(v.icon,28)}</div>
+            <div class="u1-equip-icon passive">${ye(v.icon,28)}</div>
             <div style="min-width:0">
               <div class="u1-equip-name">${n(v.name)}</div>
               <div class="u1-equip-meta">${v.level}${n(a("ui.common.starSuffix"))}${v.summary?` · ${n(v.summary)}`:""}</div>
             </div>
           </div>
-        `:s+=`<div class="u1-equip-chip empty"><div class="u1-equip-meta">${n(a("ui.pause.emptySlot"))}</div></div>`}const d=e.stats,c=`
+        `:s+=`<div class="u1-equip-chip empty"><div class="u1-equip-meta">${n(a("ui.pause.emptySlot"))}</div></div>`}const c=e.stats,d=`
       <div class="u1-stat-pills">
         <div class="u1-stat-pill">
           <div class="u1-stat-pill-k">${n(a("ui.pause.statMight"))}</div>
-          <div class="u1-stat-pill-v">${Math.round((d?.might??1)*100)}%</div>
+          <div class="u1-stat-pill-v">${Math.round((c?.might??1)*100)}%</div>
         </div>
         <div class="u1-stat-pill">
           <div class="u1-stat-pill-k">${n(a("ui.pause.statCooldown"))}</div>
-          <div class="u1-stat-pill-v">${Math.round((d?.cooldown??1)*100)}%</div>
+          <div class="u1-stat-pill-v">${Math.round((c?.cooldown??1)*100)}%</div>
         </div>
         <div class="u1-stat-pill">
           <div class="u1-stat-pill-k">${n(a("ui.pause.statArea"))}</div>
-          <div class="u1-stat-pill-v">${Math.round((d?.area??1)*100)}%</div>
+          <div class="u1-stat-pill-v">${Math.round((c?.area??1)*100)}%</div>
         </div>
         <div class="u1-stat-pill">
           <div class="u1-stat-pill-k">${n(a("ui.pause.statMove"))}</div>
-          <div class="u1-stat-pill-v">${(d?.moveSpeed??3.2).toFixed(1)}</div>
+          <div class="u1-stat-pill-v">${(c?.moveSpeed??3.2).toFixed(1)}</div>
         </div>
         <div class="u1-stat-pill">
           <div class="u1-stat-pill-k">${n(a("ui.pause.statCrit"))}</div>
-          <div class="u1-stat-pill-v">${Math.round((d?.critChance??.05)*100)}%</div>
+          <div class="u1-stat-pill-v">${Math.round((c?.critChance??.05)*100)}%</div>
         </div>
         <div class="u1-stat-pill">
           <div class="u1-stat-pill-k">${n(a("ui.pause.statArmor"))}</div>
-          <div class="u1-stat-pill-v">${Math.round(d?.armor??0)}</div>
+          <div class="u1-stat-pill-v">${Math.round(c?.armor??0)}</div>
         </div>
       </div>
-    `,u=se[e.characterId]??se.huashan,p=de(e.characterId,e.sectColor||u.color,u.secondaryColor,"avatar",u.name),g=this.renderEvoGuide(e,t),h=!this.lastSettings?.muted&&this.lastSettings?.bgmEnabled!==!1,f=!this.lastSettings?.muted&&this.lastSettings?.sfxEnabled!==!1;this.el.innerHTML=`
+    `,u=ne[e.characterId]??ne.huashan,p=xe(e.characterId,e.sectColor||u.color,u.secondaryColor,"avatar",u.name),g=this.renderEvoGuide(e,t),h=!this.lastSettings?.muted&&this.lastSettings?.bgmEnabled!==!1,f=!this.lastSettings?.muted&&this.lastSettings?.sfxEnabled!==!1;this.el.innerHTML=`
       <div class="u1-sheet-panel">
         <div class="u1-sheet-handle"></div>
         <div class="u1-sheet-head u1-pause-sheet-head">
@@ -1705,7 +1749,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <div class="u1-sheet-avatar-wrap">${p}</div>
             <div style="min-width:0">
               <div class="u1-sheet-title">${n(a("ui.pause.title"))}</div>
-              <div class="u1-sheet-sub">${le(e.elapsedSec)} · ${n(a("ui.common.levelPrefix"))} ${e.level} · ${n(a("ui.hud.kills"))} ${F(e.kills)}</div>
+              <div class="u1-sheet-sub">${me(e.elapsedSec)} · ${n(a("ui.common.levelPrefix"))} ${e.level} · ${n(a("ui.hud.kills"))} ${U(e.kills)}</div>
             </div>
           </div>
           <div class="u1-pause-head-right">
@@ -1717,7 +1761,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                 aria-pressed="${h}"
                 aria-label="${n(`${a("ui.audio.bgmLabel")} ${a(h?"ui.audio.stateOn":"ui.audio.stateOff")}`)}"
                 title="${n(a("ui.audio.bgmLabel"))}"
-              >${L(h?"musicOn":"musicOff",16)}</button>
+              >${E(h?"musicOn":"musicOff",16)}</button>
               <button
                 type="button"
                 class="u1-quick-audio-btn ${f?"":"off"}"
@@ -1725,29 +1769,29 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                 aria-pressed="${f}"
                 aria-label="${n(`${a("ui.audio.sfxLabel")} ${a(f?"ui.audio.stateOn":"ui.audio.stateOff")}`)}"
                 title="${n(a("ui.audio.sfxLabel"))}"
-              >${L(f?"sfxOn":"sfxOff",16)}</button>
+              >${E(f?"sfxOn":"sfxOff",16)}</button>
             </div>
-            <span class="u1-silver-chip">${L("silver",14)} ${F(e.silver)}</span>
+            <span class="u1-silver-chip">${E("silver",14)} ${U(e.silver)}</span>
           </div>
         </div>
 
         <div class="u1-sheet-body">
-          <div class="u1-section-label">${n(a("ui.pause.equippedWeapons"))} (${e.weapons.length}/${xi})</div>
+          <div class="u1-section-label">${n(a("ui.pause.equippedWeapons"))} (${e.weapons.length}/${Ai})</div>
           <div class="u1-equip-grid">${o}</div>
 
-          <div class="u1-section-label">${n(a("ui.pause.equippedPassives"))} (${e.passives.length}/${vi})</div>
+          <div class="u1-section-label">${n(a("ui.pause.equippedPassives"))} (${e.passives.length}/${Ri})</div>
           <div class="u1-equip-grid">${s}</div>
 
           ${g}
 
-          ${c}
+          ${d}
 
-          ${ks(a)}
+          ${zn(a)}
         </div>
 
         <div class="u1-sheet-foot">
           <button type="button" class="u1-btn u1-btn-cta" data-action="resume">
-            ${L("play",18)}
+            ${E("play",18)}
             <span>${n(a("ui.pause.resume"))}</span>
           </button>
           <div class="u1-sheet-foot-row u1-pause-foot-4">
@@ -1758,7 +1802,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
               <span>${n(a("ui.settings.openHelp"))}</span>
             </button>
             <button type="button" class="u1-btn u1-btn-glass" data-action="settings">
-              ${L("settings",15)}
+              ${E("settings",15)}
               <span>${n(a("ui.pause.settings"))}</span>
             </button>
             <button type="button" class="u1-btn ${this.confirmAbandon?"u1-btn-danger":"u1-btn-glass"}" data-action="abandon">
@@ -1767,8 +1811,8 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </div>
         </div>
       </div>
-    `,ze(this.el),Xe(this.el),this.el.querySelector('[data-action="pause-toggle-bgm"]')?.addEventListener("click",()=>this.callbacks.onToggleBgm?.()),this.el.querySelector('[data-action="pause-toggle-sfx"]')?.addEventListener("click",()=>this.callbacks.onToggleSfx?.()),this.el.querySelector('[data-action="resume"]')?.addEventListener("click",()=>this.callbacks.onResume()),this.el.querySelector('[data-action="settings"]')?.addEventListener("click",()=>this.callbacks.onOpenSettings()),this.el.querySelector('[data-action="open-help"]')?.addEventListener("click",()=>this.callbacks.onOpenHelp?.("power")),this.el.querySelector('[data-action="open-manual"]')?.addEventListener("click",()=>{const x=[...e.weapons.map(v=>v.id),...e.passives.map(v=>v.id)];this.callbacks.onOpenManual?.(e.characterId,x)}),this.el.querySelectorAll('[data-action="open-power-help"]').forEach(x=>{x.addEventListener("click",v=>{v.stopPropagation(),this.callbacks.onOpenHelp?.("power")})}),this.el.querySelector('[data-action="abandon"]')?.addEventListener("click",()=>{this.confirmAbandon?this.callbacks.onAbandon():(this.confirmAbandon=!0,this.render(e,t))})}}const Ss="gupa_pwa_hint_dismissed_v1",Bo="구파일방: 혈월의 밤 — 무협 생존 액션",ji="구파일방: 혈월의 밤",Aa="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",Fi="./assets/pwa/og-image.png";let lt=null,Ui=!1;const Ga=new Set;function Qt(i,e){typeof document>"u"||document.head.querySelector(i)||document.head.appendChild(e())}function me(i,e,t){if(typeof document>"u")return;let a=document.head.querySelector(`meta[${i}="${e}"]`);a||(a=document.createElement("meta"),a.setAttribute(i,e),document.head.appendChild(a)),a.content=t}function zo(){if(typeof document>"u"||Ui)return;Ui=!0,document.title=Bo;const i=document.head.querySelector('link[rel="icon"]');if(i)i.type="image/png",i.sizes.value="32x32",i.href="./assets/pwa/favicon-32.png";else{const e=document.createElement("link");e.rel="icon",e.type="image/png",e.setAttribute("sizes","32x32"),e.href="./assets/pwa/favicon-32.png",document.head.appendChild(e)}Qt('link[rel="icon"][sizes="64x64"]',()=>{const e=document.createElement("link");return e.rel="icon",e.type="image/png",e.setAttribute("sizes","64x64"),e.href="./assets/pwa/favicon-64.png",e}),me("name","description",Aa),me("property","og:type","website"),me("property","og:locale","ko_KR"),me("property","og:title",ji),me("property","og:description",Aa),me("property","og:image",Fi),me("property","og:image:width","1200"),me("property","og:image:height","630"),me("name","twitter:card","summary_large_image"),me("name","twitter:title",ji),me("name","twitter:description",Aa),me("name","twitter:image",Fi),Qt('link[rel="manifest"]',()=>{const e=document.createElement("link");return e.rel="manifest",e.href="./manifest.webmanifest",e}),me("name","theme-color","#0a0e1b"),me("name","apple-mobile-web-app-capable","yes"),me("name","apple-mobile-web-app-status-bar-style","black-translucent"),me("name","mobile-web-app-capable","yes"),me("name","apple-mobile-web-app-title","구파일방"),Qt('link[rel="apple-touch-icon"]',()=>{const e=document.createElement("link");return e.rel="apple-touch-icon",e.href="./assets/pwa/apple-touch-icon.png",e}),Qt('link[rel="apple-touch-startup-image"]',()=>{const e=document.createElement("link");return e.rel="apple-touch-startup-image",e.href="./assets/pwa/splash-portrait.png",e}),window.addEventListener("beforeinstallprompt",e=>{e.preventDefault(),lt=e,Ga.forEach(t=>t())}),window.addEventListener("appinstalled",()=>{lt=null,Va(),Ga.forEach(e=>e())})}function $s(){if(typeof window>"u")return!1;try{return window.matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches?!0:!!navigator.standalone}catch{return!1}}function Po(){try{return sessionStorage.getItem(Ss)==="1"}catch{return!1}}function Va(){try{sessionStorage.setItem(Ss,"1")}catch{}}function Ka(){return lt!==null}async function Ms(){if(!lt)return"unavailable";try{await lt.prompt();const i=await lt.userChoice;return lt=null,Ga.forEach(e=>e()),i.outcome}catch{return"unavailable"}}function Do(){return typeof document<"u"&&!!document.fullscreenElement}async function No(){if(typeof document>"u")return!1;try{if(document.fullscreenElement)return await document.exitFullscreen(),!1;const i=document.documentElement;if(i.requestFullscreen){await i.requestFullscreen();try{const e=screen.orientation;e&&typeof e.lock=="function"&&await e.lock("portrait")}catch{}return!0}}catch{}return!1}const qo=[{id:"fastestClear",labelKey:"ui.ranking.tabFastest"},{id:"bestTime",labelKey:"ui.ranking.tabSurvival"},{id:"mostKills",labelKey:"ui.ranking.tabKills"},{id:"bySect",labelKey:"ui.ranking.tabSect"}];function Oo(i){try{const e=new Date(i),t=String(e.getMonth()+1).padStart(2,"0"),a=String(e.getDate()).padStart(2,"0");return`${t}.${a}`}catch{return"--.--"}}function Ho(){try{const i=new URLSearchParams(window.location.search);return i.get("ranking")==="1"||i.get("ranking")==="true"||i.get("ranking")==="global"}catch{return!1}}function _o(){try{return new URLSearchParams(window.location.search).get("ranking")==="global"?"global":"local"}catch{return"local"}}function Gi(){try{const i=window,e=i.__game?.leaderboardProvider??i.__game?.globalLeaderboard??i.__GUPA_LEADERBOARD_PROVIDER__;if(!e||typeof e!="object"||typeof e.isEnabled=="function"&&!e.isEnabled())return null;if(typeof e.queryGlobal=="function"||typeof e.fetchTop=="function")return e}catch{}return null}class jo{el;t;callbacks;openState=!1;scope="local";category="bestTime";stageFilter="all";sectFilter="all";save=null;data=null;nickname="";authConfig=null;highlightRunId=null;prevBestRank=null;isTabCrossFade=!1;globalLoading=!1;globalError="";globalEntries=[];globalMyEntry=null;globalQueryKey="";globalReqSeq=0;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop u1-rank-backdrop",this.el.style.zIndex="43",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label",e("ui.ranking.title")),this.el.addEventListener("click",a=>{a.target===this.el&&this.callbacks.onClose()})}isOpenModal(){return this.openState}open(e,t,a,r,o){ne("ranking"),this.openState=!0,this.save=e,this.data=t,this.nickname=a,this.authConfig=r??null,o?.scope&&(this.scope=o.scope),o?.category&&(this.category=o.category),this.highlightRunId=o?.highlightRunId??null,this.prevBestRank=o?.prevBestRank??null,this.isTabCrossFade=!1,this.el.style.display="flex",this.render()}refresh(e,t){this.save=e,this.nickname=t,this.openState&&(this.isTabCrossFade=!1,this.render())}close(){this.openState&&(ne("ranking"),this.openState=!1,this.highlightRunId=null,this.prevBestRank=null,this.isTabCrossFade=!1,this.el.style.display="none",this.el.innerHTML="")}renderMetricPrimary(e){return this.category==="mostKills"?`${F(e.kills)}명`:le(e.elapsedSec)}renderMetricSub(e){const t=Ae.find(r=>r.id===e.stageId),a=t?`${t.order}장`:e.stageId;return this.category==="mostKills"?`${a} · ${le(e.elapsedSec)}`:this.category==="fastestClear"?`${a} 돌파 · ${F(e.kills)}처치`:`${a}${e.victory?" 돌파":""} · ${F(e.kills)}처치`}renderRowHtml(e,t,a={}){const r=this.data,o=r?.characters[e.characterId]??se[e.characterId]??se.huashan,s=e.companionId?r?.characters[e.companionId]??se[e.companionId]??null:null,d=e.rank===1?"rank-1":e.rank===2?"rank-2":e.rank===3?"rank-3":"rank-n",c=!a.reduceMotion&&e.rank<=3&&!a.isPinned?"has-medal-sheen":"",u=[!a.isPinned&&!a.reduceMotion?"u1-rank-row-enter":"",a.isNewRise&&!a.reduceMotion?"u1-rank-row-rise":"",a.isPushedDown&&!a.reduceMotion?"u1-rank-row-pushed":"",c].filter(Boolean).join(" "),p=[`--u1-rank-idx:${Math.min(t,12)}`];a.isNewRise&&a.riseFromPx&&p.push(`--u1-rise-from:${Math.round(a.riseFromPx)}px`);const g=a.isPinned?"":`data-rank-num="${e.rank}"`,h=`<div class="u1-rank-badge u1-tabular-num ${d}" ${g}>${e.rank}</div>`,f=de(e.characterId,o.color,o.secondaryColor,"avatar",o.name),x=s?`<span class="u1-rank-tag ally">동행·${n(s.sect)}</span>`:'<span class="u1-rank-tag solo">독행</span>',v=`<span class="u1-rank-tag train u1-tabular-num">수련${e.trainingLevels}</span>`,k=Oo(e.timestamp),b=e.versionUnverified?`<span class="u1-rank-ver-tag unverified">${n(e.versionNote||"판본 미확인")}</span>`:e.isLegacyBuild?`<span class="u1-rank-ver-tag legacy">${n(e.versionNote||"이전 판")}</span>`:"",A=e.isLegacyBuild&&!a.isPinned?"is-legacy":"";let $="";if(a.isNewRise){const y=a.rankDelta??0,C=y>0?`▲${y}`:"신규";$=`<span class="u1-rank-delta-chip" role="status">${n(C)}</span>`}const T=this.category==="mostKills"?"kills":"time",q=this.category==="mostKills"?e.kills:e.elapsedSec,S=a.isPinned?"":`data-rank-score="${Math.round(q)}" data-score-type="${T}"`;return`
-      <div class="u1-rank-row ${d} ${e.isMe?"is-me":""} ${A} ${a.isPinned?"pinned":""} ${u}" style="${p.join(";")}">
+    `,He(this.el),dt(this.el),this.el.querySelector('[data-action="pause-toggle-bgm"]')?.addEventListener("click",()=>this.callbacks.onToggleBgm?.()),this.el.querySelector('[data-action="pause-toggle-sfx"]')?.addEventListener("click",()=>this.callbacks.onToggleSfx?.()),this.el.querySelector('[data-action="resume"]')?.addEventListener("click",()=>this.callbacks.onResume()),this.el.querySelector('[data-action="settings"]')?.addEventListener("click",()=>this.callbacks.onOpenSettings()),this.el.querySelector('[data-action="open-help"]')?.addEventListener("click",()=>this.callbacks.onOpenHelp?.("power")),this.el.querySelector('[data-action="open-manual"]')?.addEventListener("click",()=>{const b=[...e.weapons.map(v=>v.id),...e.passives.map(v=>v.id)];this.callbacks.onOpenManual?.(e.characterId,b)}),this.el.querySelectorAll('[data-action="open-power-help"]').forEach(b=>{b.addEventListener("click",v=>{v.stopPropagation(),this.callbacks.onOpenHelp?.("power")})}),this.el.querySelector('[data-action="abandon"]')?.addEventListener("click",()=>{this.confirmAbandon?this.callbacks.onAbandon():(this.confirmAbandon=!0,this.render(e,t))})}}const Pn="gupa_pwa_hint_dismissed_v1",_o="구파일방: 혈월의 밤 — 무협 생존 액션",Ji="구파일방: 혈월의 밤",Qa="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",en="./assets/pwa/og-image.png";let kt=null,tn=!1;const gi=new Set;function ya(i,e){typeof document>"u"||document.head.querySelector(i)||document.head.appendChild(e())}function ke(i,e,t){if(typeof document>"u")return;let a=document.head.querySelector(`meta[${i}="${e}"]`);a||(a=document.createElement("meta"),a.setAttribute(i,e),document.head.appendChild(a)),a.content=t}function Fo(){if(typeof document>"u"||tn)return;tn=!0,document.title=_o;const i=document.head.querySelector('link[rel="icon"]');if(i)i.type="image/png",i.sizes.value="32x32",i.href="./assets/pwa/favicon-32.png";else{const e=document.createElement("link");e.rel="icon",e.type="image/png",e.setAttribute("sizes","32x32"),e.href="./assets/pwa/favicon-32.png",document.head.appendChild(e)}ya('link[rel="icon"][sizes="64x64"]',()=>{const e=document.createElement("link");return e.rel="icon",e.type="image/png",e.setAttribute("sizes","64x64"),e.href="./assets/pwa/favicon-64.png",e}),ke("name","description",Qa),ke("property","og:type","website"),ke("property","og:locale","ko_KR"),ke("property","og:title",Ji),ke("property","og:description",Qa),ke("property","og:image",en),ke("property","og:image:width","1200"),ke("property","og:image:height","630"),ke("name","twitter:card","summary_large_image"),ke("name","twitter:title",Ji),ke("name","twitter:description",Qa),ke("name","twitter:image",en),ya('link[rel="manifest"]',()=>{const e=document.createElement("link");return e.rel="manifest",e.href="./manifest.webmanifest",e}),ke("name","theme-color","#0a0e1b"),ke("name","apple-mobile-web-app-capable","yes"),ke("name","apple-mobile-web-app-status-bar-style","black-translucent"),ke("name","mobile-web-app-capable","yes"),ke("name","apple-mobile-web-app-title","구파일방"),ya('link[rel="apple-touch-icon"]',()=>{const e=document.createElement("link");return e.rel="apple-touch-icon",e.href="./assets/pwa/apple-touch-icon.png",e}),ya('link[rel="apple-touch-startup-image"]',()=>{const e=document.createElement("link");return e.rel="apple-touch-startup-image",e.href="./assets/pwa/splash-portrait.png",e}),window.addEventListener("beforeinstallprompt",e=>{e.preventDefault(),kt=e,gi.forEach(t=>t())}),window.addEventListener("appinstalled",()=>{kt=null,hi(),gi.forEach(e=>e())})}function Dn(){if(typeof window>"u")return!1;try{return window.matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches?!0:!!navigator.standalone}catch{return!1}}function jo(){try{return sessionStorage.getItem(Pn)==="1"}catch{return!1}}function hi(){try{sessionStorage.setItem(Pn,"1")}catch{}}function fi(){return kt!==null}async function Nn(){if(!kt)return"unavailable";try{await kt.prompt();const i=await kt.userChoice;return kt=null,gi.forEach(e=>e()),i.outcome}catch{return"unavailable"}}function Uo(){return typeof document<"u"&&!!document.fullscreenElement}async function Go(){if(typeof document>"u")return!1;try{if(document.fullscreenElement)return await document.exitFullscreen(),!1;const i=document.documentElement;if(i.requestFullscreen){await i.requestFullscreen();try{const e=screen.orientation;e&&typeof e.lock=="function"&&await e.lock("portrait")}catch{}return!0}}catch{}return!1}const Vo=[{id:"fastestClear",labelKey:"ui.ranking.tabFastest"},{id:"bestTime",labelKey:"ui.ranking.tabSurvival"},{id:"mostKills",labelKey:"ui.ranking.tabKills"},{id:"bySect",labelKey:"ui.ranking.tabSect"}];function Ko(i){try{const e=new Date(i),t=String(e.getMonth()+1).padStart(2,"0"),a=String(e.getDate()).padStart(2,"0");return`${t}.${a}`}catch{return"--.--"}}function Wo(){try{const i=new URLSearchParams(window.location.search);return i.get("ranking")==="1"||i.get("ranking")==="true"||i.get("ranking")==="global"}catch{return!1}}function Yo(){try{return new URLSearchParams(window.location.search).get("ranking")==="global"?"global":"local"}catch{return"local"}}function an(){try{const i=window,e=i.__game?.leaderboardProvider??i.__game?.globalLeaderboard??i.__GUPA_LEADERBOARD_PROVIDER__;if(!e||typeof e!="object"||typeof e.isEnabled=="function"&&!e.isEnabled())return null;if(typeof e.queryGlobal=="function"||typeof e.fetchTop=="function")return e}catch{}return null}class Qo{el;t;callbacks;openState=!1;scope="local";category="bestTime";stageFilter="all";sectFilter="all";save=null;data=null;nickname="";authConfig=null;highlightRunId=null;prevBestRank=null;isTabCrossFade=!1;globalLoading=!1;globalError="";globalEntries=[];globalMyEntry=null;globalQueryKey="";globalReqSeq=0;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop u1-rank-backdrop",this.el.style.zIndex="43",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.setAttribute("aria-label",e("ui.ranking.title")),this.el.addEventListener("click",a=>{a.target===this.el&&this.callbacks.onClose()})}isOpenModal(){return this.openState}open(e,t,a,r,o){re("ranking"),this.openState=!0,this.save=e,this.data=t,this.nickname=a,this.authConfig=r??null,o?.scope&&(this.scope=o.scope),o?.category&&(this.category=o.category),this.highlightRunId=o?.highlightRunId??null,this.prevBestRank=o?.prevBestRank??null,this.isTabCrossFade=!1,this.el.style.display="flex",this.render()}refresh(e,t){this.save=e,this.nickname=t,this.openState&&(this.isTabCrossFade=!1,this.render())}close(){this.openState&&(re("ranking"),this.openState=!1,this.highlightRunId=null,this.prevBestRank=null,this.isTabCrossFade=!1,this.el.style.display="none",this.el.innerHTML="")}renderMetricPrimary(e){return this.category==="mostKills"?`${U(e.kills)}명`:me(e.elapsedSec)}renderMetricSub(e){const t=Ce.find(r=>r.id===e.stageId),a=t?`${t.order}장`:e.stageId;return this.category==="mostKills"?`${a} · ${me(e.elapsedSec)}`:this.category==="fastestClear"?`${a} 돌파 · ${U(e.kills)}처치`:`${a}${e.victory?" 돌파":""} · ${U(e.kills)}처치`}renderRowHtml(e,t,a={}){const r=this.data,o=r?.characters[e.characterId]??ne[e.characterId]??ne.huashan,s=e.companionId?r?.characters[e.companionId]??ne[e.companionId]??null:null,c=e.rank===1?"rank-1":e.rank===2?"rank-2":e.rank===3?"rank-3":"rank-n",d=!a.reduceMotion&&e.rank<=3&&!a.isPinned?"has-medal-sheen":"",u=[!a.isPinned&&!a.reduceMotion?"u1-rank-row-enter":"",a.isNewRise&&!a.reduceMotion?"u1-rank-row-rise":"",a.isPushedDown&&!a.reduceMotion?"u1-rank-row-pushed":"",d].filter(Boolean).join(" "),p=[`--u1-rank-idx:${Math.min(t,12)}`];a.isNewRise&&a.riseFromPx&&p.push(`--u1-rise-from:${Math.round(a.riseFromPx)}px`);const g=a.isPinned?"":`data-rank-num="${e.rank}"`,h=`<div class="u1-rank-badge u1-tabular-num ${c}" ${g}>${e.rank}</div>`,f=xe(e.characterId,o.color,o.secondaryColor,"avatar",o.name),b=s?`<span class="u1-rank-tag ally">동행·${n(s.sect)}</span>`:'<span class="u1-rank-tag solo">독행</span>',v=`<span class="u1-rank-tag train u1-tabular-num">수련${e.trainingLevels}</span>`,k=Ko(e.timestamp),x=e.versionUnverified?`<span class="u1-rank-ver-tag unverified">${n(e.versionNote||"판본 미확인")}</span>`:e.isLegacyBuild?`<span class="u1-rank-ver-tag legacy">${n(e.versionNote||"이전 판")}</span>`:"",T=e.isLegacyBuild&&!a.isPinned?"is-legacy":"";let $="";if(a.isNewRise){const y=a.rankDelta??0,P=y>0?`▲${y}`:"신규";$=`<span class="u1-rank-delta-chip" role="status">${n(P)}</span>`}const A=this.category==="mostKills"?"kills":"time",q=this.category==="mostKills"?e.kills:e.elapsedSec,S=a.isPinned?"":`data-rank-score="${Math.round(q)}" data-score-type="${A}"`;return`
+      <div class="u1-rank-row ${c} ${e.isMe?"is-me":""} ${T} ${a.isPinned?"pinned":""} ${u}" style="${p.join(";")}">
         ${h}
         <div class="u1-rank-avatar" style="--sect-color:${n(o.color)}">${f}</div>
         <div class="u1-rank-main">
@@ -1776,7 +1820,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <div class="u1-rank-name-line">
               <strong class="u1-rank-nick">${n(e.nickname)}</strong>
               ${$}
-              ${b}
+              ${x}
               ${a.isPinned?'<span class="u1-rank-my-chip">내 최고</span>':""}
             </div>
             <span class="u1-rank-sect">${n(o.sect)}</span>
@@ -1784,7 +1828,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-rank-bottom-line">
             <div class="u1-rank-meta-line">
               ${v}
-              ${x}
+              ${b}
             </div>
             <div class="u1-rank-score-sub u1-tabular-num">${n(this.renderMetricSub(e))}</div>
           </div>
@@ -1794,7 +1838,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-rank-date u1-tabular-num">${n(k)}</div>
         </div>
       </div>
-    `}render(){if(!this.save||!this.data)return;ne("ranking");const e=this.t,t=wt(),a=this.authConfig?.serverLabel||e("ui.auth.serverLabel"),r=qo.map(h=>`
+    `}render(){if(!this.save||!this.data)return;re("ranking");const e=this.t,t=_t(),a=this.authConfig?.serverLabel||e("ui.auth.serverLabel"),r=Vo.map(h=>`
         <button
           type="button"
           class="u1-rank-cat-btn ${this.category===h.id?"active":""}"
@@ -1802,21 +1846,21 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         >
           <span>${n(e(h.labelKey))}</span>
         </button>
-      `).join("");let o="";if(this.scope==="local"||Gi())if(this.category==="bySect"){const h=gt(this.data.characters);o=`<div class="u1-rank-filter-bar" role="tablist" aria-label="문파 걸러보기">${[`<button type="button" class="u1-rank-filter-pill ${this.sectFilter==="all"?"active":""}" data-sect-filter="all">전체 문파</button>`,...h.map(x=>`
+      `).join("");let o="";if(this.scope==="local"||an())if(this.category==="bySect"){const h=Et(this.data.characters);o=`<div class="u1-rank-filter-bar" role="tablist" aria-label="문파 걸러보기">${[`<button type="button" class="u1-rank-filter-pill ${this.sectFilter==="all"?"active":""}" data-sect-filter="all">전체 문파</button>`,...h.map(b=>`
               <button
                 type="button"
-                class="u1-rank-filter-pill ${this.sectFilter===x.id?"active":""}"
-                data-sect-filter="${n(x.id)}"
-              >${n(x.sect)}</button>
-            `)].join("")}</div>`}else o=`<div class="u1-rank-filter-bar" role="tablist" aria-label="장 걸러보기">${[`<button type="button" class="u1-rank-filter-pill ${this.stageFilter==="all"?"active":""}" data-stage-filter="all">전체 장</button>`,...Ae.map(f=>`
+                class="u1-rank-filter-pill ${this.sectFilter===b.id?"active":""}"
+                data-sect-filter="${n(b.id)}"
+              >${n(b.sect)}</button>
+            `)].join("")}</div>`}else o=`<div class="u1-rank-filter-bar" role="tablist" aria-label="장 걸러보기">${[`<button type="button" class="u1-rank-filter-pill ${this.stageFilter==="all"?"active":""}" data-stage-filter="all">전체 장</button>`,...Ce.map(f=>`
               <button
                 type="button"
                 class="u1-rank-filter-pill ${this.stageFilter===f.id?"active":""}"
                 data-stage-filter="${n(f.id)}"
               >${f.order}장</button>
-            `)].join("")}</div>`;const s=Gi();let d="",c="",u=[];if(this.scope==="global")if(!s)d=`
+            `)].join("")}</div>`;const s=an();let c="",d="",u=[];if(this.scope==="global")if(!s)c=`
           <div class="u1-rank-locked-card" role="status">
-            <div class="u1-rank-locked-icon">${L("lock",28)}</div>
+            <div class="u1-rank-locked-icon">${E("lock",28)}</div>
             <span class="u1-test-server-badge">${n(a)}</span>
             <h3 class="u1-rank-locked-title">${n(e("ui.ranking.globalLockedTitle"))}</h3>
             <p class="u1-rank-locked-desc">${n(e("ui.ranking.globalLockedDesc"))}</p>
@@ -1824,14 +1868,14 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
               <span>${n(e("ui.ranking.viewMyRecords"))}</span>
             </button>
           </div>
-        `;else{const h=`${this.category}:${this.stageFilter}:${this.sectFilter}`;this.globalQueryKey!==h&&!this.globalLoading&&this.triggerGlobalFetch(s,h);const f='<div class="u1-rank-guest-hint">현재 판본 상위 50 · 게스트도 열람 가능하며 구글 연결 시 기록이 등록됩니다</div>';if(this.globalLoading){const x=Array.from({length:5},()=>`
+        `;else{const h=`${this.category}:${this.stageFilter}:${this.sectFilter}`;this.globalQueryKey!==h&&!this.globalLoading&&this.triggerGlobalFetch(s,h);const f='<div class="u1-rank-guest-hint">현재 판본 상위 50 · 게스트도 열람 가능하며 구글 연결 시 기록이 등록됩니다</div>';if(this.globalLoading){const b=Array.from({length:5},()=>`
             <div class="u1-rank-skel-row" aria-hidden="true">
               <span class="u1-skel-dot"></span>
               <span class="u1-skel-avatar"></span>
               <div class="u1-skel-lines"><span class="u1-skel-line w70"></span><span class="u1-skel-line w45"></span></div>
               <span class="u1-skel-score"></span>
             </div>
-          `).join("");d=`${f}<div class="u1-rank-list" aria-busy="true">${x}</div>`}else if(this.globalError)d=`
+          `).join("");c=`${f}<div class="u1-rank-list" aria-busy="true">${b}</div>`}else if(this.globalError)c=`
             ${f}
             <div class="u1-rank-locked-card" role="alert">
               <h3 class="u1-rank-locked-title">${n(this.globalError)}</h3>
@@ -1840,36 +1884,36 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                 <button type="button" class="u1-btn u1-btn-glass u1-compact-btn" data-action="switch-local"><span>${n(e("ui.ranking.viewMyRecords"))}</span></button>
               </div>
             </div>
-          `;else if(this.globalEntries.length===0)d=`
+          `;else if(this.globalEntries.length===0)c=`
             ${f}
             <div class="u1-rank-empty">
-              <div class="u1-rank-empty-icon">${L("trophy",26)}</div>
+              <div class="u1-rank-empty-icon">${E("trophy",26)}</div>
               <p class="u1-rank-empty-text">현재 판본의 첫 강호 기록을 남겨 보시오.</p>
             </div>
-          `;else{u=this.globalEntries.slice(0,50),d=`
+          `;else{u=this.globalEntries.slice(0,50),c=`
             ${f}
             <div class="u1-rank-list" role="list">
               ${u.map((v,k)=>this.renderRowHtml(v,k,{isPinned:!1,reduceMotion:t.reduceMotion})).join("")}
             </div>
-          `;const x=this.globalMyEntry??u.find(v=>v.isMe)??null;x&&(c=`
+          `;const b=this.globalMyEntry??u.find(v=>v.isMe)??null;b&&(d=`
               <div class="u1-rank-my-pinned" aria-label="내 순위 고정">
                 <div class="u1-rank-pinned-label">내 전체 순위</div>
-                ${this.renderRowHtml(x,0,{isPinned:!0,reduceMotion:t.reduceMotion})}
+                ${this.renderRowHtml(b,0,{isPinned:!0,reduceMotion:t.reduceMotion})}
               </div>
-            `)}}else if(u=Tt(this.save,this.nickname,{category:this.category,stageId:this.stageFilter,characterId:this.sectFilter}),u.length===0){const h=this.category==="fastestClear"?e("ui.ranking.emptyClear"):e("ui.ranking.emptyLocal");d=`
+            `)}}else if(u=Jt(this.save,this.nickname,{category:this.category,stageId:this.stageFilter,characterId:this.sectFilter}),u.length===0){const h=this.category==="fastestClear"?e("ui.ranking.emptyClear"):e("ui.ranking.emptyLocal");c=`
           <div class="u1-rank-empty">
-            <div class="u1-rank-empty-icon">${L("trophy",26)}</div>
+            <div class="u1-rank-empty-icon">${E("trophy",26)}</div>
             <p class="u1-rank-empty-text">${n(h)}</p>
             ${this.callbacks.onStartPlay?`<button type="button" class="u1-btn u1-btn-cta u1-compact-btn" data-action="start-play">${n(e("ui.ranking.startRunBtn"))}</button>`:""}
           </div>
-        `}else{const h=this.highlightRunId?u.findIndex(b=>b.id===this.highlightRunId):-1,f=h>=0?Math.max(0,u.length-1-h):0,x=h>=0?this.prevBestRank&&this.prevBestRank>u[h].rank?this.prevBestRank-u[h].rank:f:0,v=Math.min(260,Math.max(64,f*66));d=`
+        `}else{const h=this.highlightRunId?u.findIndex(x=>x.id===this.highlightRunId):-1,f=h>=0?Math.max(0,u.length-1-h):0,b=h>=0?this.prevBestRank&&this.prevBestRank>u[h].rank?this.prevBestRank-u[h].rank:f:0,v=Math.min(260,Math.max(64,f*66));c=`
           <div class="u1-rank-list" role="list">
-            ${u.map((b,A)=>this.renderRowHtml(b,A,{isPinned:!1,isNewRise:A===h,isPushedDown:h>=0&&A>h,riseFromPx:v,rankDelta:x,reduceMotion:t.reduceMotion})).join("")}
+            ${u.map((x,T)=>this.renderRowHtml(x,T,{isPinned:!1,isNewRise:T===h,isPushedDown:h>=0&&T>h,riseFromPx:v,rankDelta:b,reduceMotion:t.reduceMotion})).join("")}
           </div>
-        `;const k=u[0];c=`
+        `;const k=u[0];d=`
           <div class="u1-rank-my-pinned" aria-label="내 최고 기록 고정">
             <div class="u1-rank-pinned-label">${n(e("ui.ranking.myPinnedLabel"))}</div>
-            ${this.renderRowHtml(k,0,{isPinned:!0,isNewRise:h===0,rankDelta:h===0?x:0,reduceMotion:t.reduceMotion})}
+            ${this.renderRowHtml(k,0,{isPinned:!0,isNewRise:h===0,rankDelta:h===0?b:0,reduceMotion:t.reduceMotion})}
           </div>
         `}const p=this.isTabCrossFade&&!t.reduceMotion?"u1-rank-crossfade":"";this.el.innerHTML=`
       <div class="u1-sheet-panel u1-rank-panel ${t.reduceMotion?"u1-motion-reduced":""}" data-ref="rankPanel">
@@ -1880,7 +1924,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <span class="u1-rank-head-nick">${n(this.nickname)}</span>
           </div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(e("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
 
@@ -1890,7 +1934,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
               <span>${n(e("ui.ranking.scopeLocal"))}</span>
             </button>
             <button type="button" class="u1-rank-scope-btn ${this.scope==="global"?"active":""}" data-scope="global">
-              ${s?"":L("lock",13)}
+              ${s?"":E("lock",13)}
               <span>${n(e("ui.ranking.scopeGlobal"))}</span>
             </button>
           </div>
@@ -1903,12 +1947,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         </div>
 
         <div class="u1-sheet-body u1-rank-body ${p}">
-          ${d}
+          ${c}
         </div>
 
-        ${c}
+        ${d}
       </div>
-    `,ze(this.el);const g=this.el.querySelector('[data-ref="rankPanel"]');if(this.scope==="local"&&u.length>0){const h=u.length;this.el.querySelectorAll("[data-rank-num]").forEach((v,k)=>{const b=Number(v.dataset.rankNum||"1"),A=Math.max(b+3,Math.min(h+2,b+6));be({el:v,from:A,to:b,durationMs:500,delayMs:Math.min(k,10)*40,format:$=>String(Math.max(1,Math.round($))),scope:"ranking",popOnFinish:b<=3,sound:k===0?"confirmOnly":"none"})}),this.el.querySelectorAll("[data-rank-score]").forEach((v,k)=>{const b=Number(v.dataset.rankScore||"0"),A=v.dataset.scoreType||"time";b>0&&be({el:v,from:0,to:b,durationMs:500,delayMs:Math.min(k,10)*40,format:$=>A==="kills"?`${F(Math.round($))}명`:le($),scope:"ranking",popOnFinish:k===0,sound:k===0?"tickAndConfirm":"none"})})}g&&(qt("ranking",()=>{g.classList.add("u1-motion-skipped")}),g.addEventListener("pointerdown",h=>{if(!us("ranking"))return;const f=h.target;ea("ranking"),(!f||!f.closest("button"))&&h.stopPropagation()},{capture:!0})),this.el.querySelector('[data-action="close"]')?.addEventListener("click",()=>this.callbacks.onClose()),this.el.querySelector('[data-action="switch-local"]')?.addEventListener("click",()=>{this.scope="local",this.isTabCrossFade=!0,this.render()}),this.el.querySelector('[data-action="retry-global"]')?.addEventListener("click",()=>{this.globalQueryKey="",this.globalError="",this.render()}),this.el.querySelector('[data-action="start-play"]')?.addEventListener("click",()=>{this.callbacks.onClose(),this.callbacks.onStartPlay?.()}),this.el.querySelectorAll("[data-scope]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.scope;f&&f!==this.scope&&(this.scope=f,this.isTabCrossFade=!0,this.render())})}),this.el.querySelectorAll("[data-cat]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.cat;f&&f!==this.category&&(this.category=f,this.isTabCrossFade=!0,this.render())})}),this.el.querySelectorAll("[data-stage-filter]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.stageFilter||"all";f!==this.stageFilter&&(this.stageFilter=f,this.isTabCrossFade=!0,this.render())})}),this.el.querySelectorAll("[data-sect-filter]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.sectFilter||"all";f!==this.sectFilter&&(this.sectFilter=f,this.isTabCrossFade=!0,this.render())})})}triggerGlobalFetch(e,t){this.globalLoading=!0,this.globalError="",this.globalQueryKey=t;const a=++this.globalReqSeq,r=e.queryGlobal??e.fetchTop;if(!r){this.globalLoading=!1,this.globalError="잠시 후 다시 시도하시오";return}Promise.resolve(r.call(e,{category:this.category,stageId:this.stageFilter,characterId:this.sectFilter,limit:50})).then(o=>{a!==this.globalReqSeq||!this.openState||(this.globalLoading=!1,Array.isArray(o)?(this.globalEntries=o,this.globalMyEntry=o.find(s=>s.isMe)??null):o&&Array.isArray(o.entries)?(this.globalEntries=o.entries,this.globalMyEntry=o.myEntry??o.entries.find(s=>s.isMe)??null):(this.globalEntries=[],this.globalMyEntry=null),this.isTabCrossFade=!1,this.render())}).catch(()=>{a!==this.globalReqSeq||!this.openState||(this.globalLoading=!1,this.globalError="잠시 후 다시 시도하시오",this.render())})}}class Fo{el;t;callbacks;isOpen=!1;activeTab="history";codexCat="weapons";achieveCat="all";lastSave=null;lastData=null;achievements=sn();ribbonTitle="";ribbonTimer=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="41",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.callbacks.onClose()})}open(e,t,a="history"){this.isOpen=!0,this.activeTab=a,this.lastSave=e,this.lastData=t,this.el.style.display="flex",this.render(),this.achievements.length===0&&Si().then(r=>{this.achievements=r,this.isOpen&&this.activeTab==="achievements"&&this.render()})}isOpenModal(){return this.isOpen}close(){this.isOpen&&(this.ribbonTimer!==null&&(window.clearTimeout(this.ribbonTimer),this.ribbonTimer=null),this.ribbonTitle="",this.isOpen=!1,this.el.style.display="none",this.el.innerHTML="")}showBrushRibbon(e){this.ribbonTimer!==null&&(window.clearTimeout(this.ribbonTimer),this.ribbonTimer=null),this.ribbonTitle=e,this.isOpen&&(this.render(),this.ribbonTimer=window.setTimeout(()=>{this.ribbonTimer=null,this.ribbonTitle="";const t=this.el.querySelector(".u1-ach-brush-ribbon");t&&t.remove()},2400))}render(){if(!this.lastSave||!this.lastData)return;const e=this.lastSave,t=this.lastData,a=this.t,r=[["history",a("ui.records.tabHistory")],["codex",a("ui.records.tabCodex")],["achievements",a("ui.records.tabAchieve")],["daily",a("ui.records.tabDaily")]].map(([d,c])=>`<button type="button" class="u1-seg-pill-btn ${this.activeTab===d?"active":""}" data-hub-tab="${d}">${n(c)}</button>`).join("");let o="";this.activeTab==="history"?o=this.renderHistoryBody(e,t):this.activeTab==="codex"?o=this.renderCodexBody(e,t):this.activeTab==="achievements"?o=this.renderAchievementsBody(e,t):o=this.renderDailyBody(e,t);const s=this.ribbonTitle?`
+    `,He(this.el);const g=this.el.querySelector('[data-ref="rankPanel"]');if(this.scope==="local"&&u.length>0){const h=u.length;this.el.querySelectorAll("[data-rank-num]").forEach((v,k)=>{const x=Number(v.dataset.rankNum||"1"),T=Math.max(x+3,Math.min(h+2,x+6));Se({el:v,from:T,to:x,durationMs:500,delayMs:Math.min(k,10)*40,format:$=>String(Math.max(1,Math.round($))),scope:"ranking",popOnFinish:x<=3,sound:k===0?"confirmOnly":"none"})}),this.el.querySelectorAll("[data-rank-score]").forEach((v,k)=>{const x=Number(v.dataset.rankScore||"0"),T=v.dataset.scoreType||"time";x>0&&Se({el:v,from:0,to:x,durationMs:500,delayMs:Math.min(k,10)*40,format:$=>T==="kills"?`${U(Math.round($))}명`:me($),scope:"ranking",popOnFinish:k===0,sound:k===0?"tickAndConfirm":"none"})})}g&&(la("ranking",()=>{g.classList.add("u1-motion-skipped")}),g.addEventListener("pointerdown",h=>{if(!ri("ranking"))return;const f=h.target;$a("ranking"),(!f||!f.closest("button"))&&h.stopPropagation()},{capture:!0})),this.el.querySelector('[data-action="close"]')?.addEventListener("click",()=>this.callbacks.onClose()),this.el.querySelector('[data-action="switch-local"]')?.addEventListener("click",()=>{this.scope="local",this.isTabCrossFade=!0,this.render()}),this.el.querySelector('[data-action="retry-global"]')?.addEventListener("click",()=>{this.globalQueryKey="",this.globalError="",this.render()}),this.el.querySelector('[data-action="start-play"]')?.addEventListener("click",()=>{this.callbacks.onClose(),this.callbacks.onStartPlay?.()}),this.el.querySelectorAll("[data-scope]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.scope;f&&f!==this.scope&&(this.scope=f,this.isTabCrossFade=!0,this.render())})}),this.el.querySelectorAll("[data-cat]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.cat;f&&f!==this.category&&(this.category=f,this.isTabCrossFade=!0,this.render())})}),this.el.querySelectorAll("[data-stage-filter]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.stageFilter||"all";f!==this.stageFilter&&(this.stageFilter=f,this.isTabCrossFade=!0,this.render())})}),this.el.querySelectorAll("[data-sect-filter]").forEach(h=>{h.addEventListener("click",()=>{const f=h.dataset.sectFilter||"all";f!==this.sectFilter&&(this.sectFilter=f,this.isTabCrossFade=!0,this.render())})})}triggerGlobalFetch(e,t){this.globalLoading=!0,this.globalError="",this.globalQueryKey=t;const a=++this.globalReqSeq,r=e.queryGlobal??e.fetchTop;if(!r){this.globalLoading=!1,this.globalError="잠시 후 다시 시도하시오";return}Promise.resolve(r.call(e,{category:this.category,stageId:this.stageFilter,characterId:this.sectFilter,limit:50})).then(o=>{a!==this.globalReqSeq||!this.openState||(this.globalLoading=!1,Array.isArray(o)?(this.globalEntries=o,this.globalMyEntry=o.find(s=>s.isMe)??null):o&&Array.isArray(o.entries)?(this.globalEntries=o.entries,this.globalMyEntry=o.myEntry??o.entries.find(s=>s.isMe)??null):(this.globalEntries=[],this.globalMyEntry=null),this.isTabCrossFade=!1,this.render())}).catch(()=>{a!==this.globalReqSeq||!this.openState||(this.globalLoading=!1,this.globalError="잠시 후 다시 시도하시오",this.render())})}}class Zo{el;t;callbacks;isOpen=!1;activeTab="history";codexCat="weapons";achieveCat="all";lastSave=null;lastData=null;achievements=gs();ribbonTitle="";ribbonTimer=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="41",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.callbacks.onClose()})}open(e,t,a="history"){this.isOpen=!0,this.activeTab=a,this.lastSave=e,this.lastData=t,this.el.style.display="flex",this.render(),this.achievements.length===0&&zi().then(r=>{this.achievements=r,this.isOpen&&this.activeTab==="achievements"&&this.render()})}isOpenModal(){return this.isOpen}close(){this.isOpen&&(this.ribbonTimer!==null&&(window.clearTimeout(this.ribbonTimer),this.ribbonTimer=null),this.ribbonTitle="",this.isOpen=!1,this.el.style.display="none",this.el.innerHTML="")}showBrushRibbon(e){this.ribbonTimer!==null&&(window.clearTimeout(this.ribbonTimer),this.ribbonTimer=null),this.ribbonTitle=e,this.isOpen&&(this.render(),this.ribbonTimer=window.setTimeout(()=>{this.ribbonTimer=null,this.ribbonTitle="";const t=this.el.querySelector(".u1-ach-brush-ribbon");t&&t.remove()},2400))}render(){if(!this.lastSave||!this.lastData)return;const e=this.lastSave,t=this.lastData,a=this.t,r=[["history",a("ui.records.tabHistory")],["codex",a("ui.records.tabCodex")],["achievements",a("ui.records.tabAchieve")],["daily",a("ui.records.tabDaily")]].map(([c,d])=>`<button type="button" class="u1-seg-pill-btn ${this.activeTab===c?"active":""}" data-hub-tab="${c}">${n(d)}</button>`).join("");let o="";this.activeTab==="history"?o=this.renderHistoryBody(e,t):this.activeTab==="codex"?o=this.renderCodexBody(e,t):this.activeTab==="achievements"?o=this.renderAchievementsBody(e,t):o=this.renderDailyBody(e,t);const s=this.ribbonTitle?`
         <div class="u1-ach-brush-ribbon" role="status" aria-live="polite">
           <span class="u1-ach-ribbon-tag">업적 달성</span>
           <strong class="u1-ach-ribbon-title">${n(this.ribbonTitle)}</strong>
@@ -1920,7 +1964,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <div class="u1-sheet-head">
           <div class="u1-sheet-title">${n(a("ui.records.title"))}</div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(a("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
 
@@ -1934,23 +1978,23 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
         </div>
       </div>
-    `,ze(this.el),Xe(this.el),this.el.querySelectorAll('[data-action="close"]').forEach(d=>{d.addEventListener("click",()=>this.callbacks.onClose())}),this.el.querySelectorAll("[data-hub-tab]").forEach(d=>{d.addEventListener("click",()=>{this.activeTab=d.dataset.hubTab,this.activeTab==="achievements"&&this.achievements.length===0&&Si().then(c=>{this.achievements=c,this.isOpen&&this.render()}),this.render()})}),this.el.querySelectorAll("[data-codex-cat]").forEach(d=>{d.addEventListener("click",()=>{this.codexCat=d.dataset.codexCat,this.render()})}),this.el.querySelectorAll("[data-ach-cat]").forEach(d=>{d.addEventListener("click",()=>{this.achieveCat=d.dataset.achCat||"all",this.render()})}),this.el.querySelectorAll("[data-claim-ach]").forEach(d=>{d.addEventListener("click",()=>{const c=d.dataset.claimAch,u=this.achievements.find(g=>g.id===c);if(!u)return;const p=this.callbacks.onClaimAchievement(u);p&&(this.lastSave=p,this.showBrushRibbon(u.name))})}),this.el.querySelector('[data-action="start-daily"]')?.addEventListener("click",()=>{const d=aa();this.close(),this.callbacks.onStartDaily(d)}),this.el.querySelector('[data-action="empty-play"]')?.addEventListener("click",()=>{this.close(),this.callbacks.onQuickPlay?.()}),this.el.querySelector('[data-action="open-mastery"]')?.addEventListener("click",()=>{this.close(),this.callbacks.onOpenMastery?.()})}renderHistoryBody(e,t){const a=this.t,r=e.stats.bestSurvivalSec>0?le(e.stats.bestSurvivalSec):"--:--",o=Math.max(0,...Object.values(e.characterMastery).map(c=>c.score)),s=dt(o,t.meta),d=e.bestRecords.length===0?`
+    `,He(this.el),dt(this.el),this.el.querySelectorAll('[data-action="close"]').forEach(c=>{c.addEventListener("click",()=>this.callbacks.onClose())}),this.el.querySelectorAll("[data-hub-tab]").forEach(c=>{c.addEventListener("click",()=>{this.activeTab=c.dataset.hubTab,this.activeTab==="achievements"&&this.achievements.length===0&&zi().then(d=>{this.achievements=d,this.isOpen&&this.render()}),this.render()})}),this.el.querySelectorAll("[data-codex-cat]").forEach(c=>{c.addEventListener("click",()=>{this.codexCat=c.dataset.codexCat,this.render()})}),this.el.querySelectorAll("[data-ach-cat]").forEach(c=>{c.addEventListener("click",()=>{this.achieveCat=c.dataset.achCat||"all",this.render()})}),this.el.querySelectorAll("[data-claim-ach]").forEach(c=>{c.addEventListener("click",()=>{const d=c.dataset.claimAch,u=this.achievements.find(g=>g.id===d);if(!u)return;const p=this.callbacks.onClaimAchievement(u);p&&(this.lastSave=p,this.showBrushRibbon(u.name))})}),this.el.querySelector('[data-action="start-daily"]')?.addEventListener("click",()=>{const c=Ca();this.close(),this.callbacks.onStartDaily(c)}),this.el.querySelector('[data-action="empty-play"]')?.addEventListener("click",()=>{this.close(),this.callbacks.onQuickPlay?.()}),this.el.querySelector('[data-action="open-mastery"]')?.addEventListener("click",()=>{this.close(),this.callbacks.onOpenMastery?.()})}renderHistoryBody(e,t){const a=this.t,r=e.stats.bestSurvivalSec>0?me(e.stats.bestSurvivalSec):"--:--",o=Math.max(0,...Object.values(e.characterMastery).map(d=>d.score)),s=$t(o,t.meta),c=e.bestRecords.length===0?`
           <div class="u1-empty-card">
-            <div class="u1-empty-ico">${L("moon",26)}</div>
+            <div class="u1-empty-ico">${E("moon",26)}</div>
             <div class="u1-empty-title">${n(a("ui.records.emptyTitle"))}</div>
             <div class="u1-empty-sub">${n(a("ui.records.emptySub"))}</div>
             ${this.callbacks.onQuickPlay?`<button type="button" class="u1-btn u1-btn-sect u1-compact-btn" style="margin-top:6px" data-action="empty-play">
-                     ${L("play",15)}
+                     ${E("play",15)}
                      <span>${n(a("ui.records.emptyCta"))}</span>
                    </button>`:""}
           </div>
-        `:e.bestRecords.slice(0,10).map(c=>{const u=t.characters[c.characterId]??se[c.characterId],p=u?`${u.sect} ${u.name}`:c.characterId,g=Oe(c.stageId),h=c.isDaily?" · 일일":"";return`
+        `:e.bestRecords.slice(0,10).map(d=>{const u=t.characters[d.characterId]??ne[d.characterId],p=u?`${u.sect} ${u.name}`:d.characterId,g=Oe(d.stageId),h=d.isDaily?" · 일일":"";return`
                 <div class="u1-setting-row">
                   <div style="min-width:0">
                     <div class="u1-setting-name">${n(p)} · ${n(g)}${h}</div>
-                    <div class="u1-setting-desc">${le(c.elapsedSec)} · ${n(a("ui.hud.kills"))} ${F(c.kills)} · ${n(a("ui.common.levelPrefix"))} ${c.level}</div>
+                    <div class="u1-setting-desc">${me(d.elapsedSec)} · ${n(a("ui.hud.kills"))} ${U(d.kills)} · ${n(a("ui.common.levelPrefix"))} ${d.level}</div>
                   </div>
-                  <span class="u1-path-pill ${c.victory?"cleared":""}">${n(c.victory?a("ui.records.victory"):a("ui.records.defeat"))}</span>
+                  <span class="u1-path-pill ${d.victory?"cleared":""}">${n(d.victory?a("ui.records.victory"):a("ui.records.defeat"))}</span>
                 </div>
               `}).join("");return`
       <div class="u1-result-metrics">
@@ -1960,11 +2004,11 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         </div>
         <div class="u1-metric-card">
           <span class="u1-metric-k">${n(a("ui.records.totalKills"))}</span>
-          <span class="u1-metric-v">${F(e.stats.totalKills)}</span>
+          <span class="u1-metric-v">${U(e.stats.totalKills)}</span>
         </div>
         <div class="u1-metric-card">
           <span class="u1-metric-k">${n(a("ui.records.totalClears"))}</span>
-          <span class="u1-metric-v">${F(e.stats.totalClears)} / ${F(e.stats.totalRuns)}</span>
+          <span class="u1-metric-v">${U(e.stats.totalClears)} / ${U(e.stats.totalRuns)}</span>
         </div>
         <button type="button" class="u1-metric-card u1-metric-btn" data-action="open-mastery">
           <span class="u1-metric-k">${n(a("ui.charSelect.mastery"))} · 보기 ›</span>
@@ -1973,10 +2017,10 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       </div>
 
       <div class="u1-section-label">${n(a("ui.records.recentRuns"))}</div>
-      ${d}
-    `}renderCodexBody(e,t){const a=this.t,r=[["weapons",a("ui.codex.weapons")],["passives",a("ui.codex.passives")],["sect",a("ui.codex.sectSkills")],["evolutions",a("ui.codex.evolutions")],["enemies",a("ui.codex.enemies")]].map(([c,u])=>`<button type="button" class="u1-codex-pill ${this.codexCat===c?"active":""}" data-codex-cat="${c}">${n(u)}</button>`).join("");let o="",s=0,d=0;if(this.codexCat==="sect"){const c=gt(t.characters);d=c.length,o=c.map(u=>{const p=qe(e,u.id,u);p&&(s+=1);const g=u.sectSkill,h=t.skills[g],f=h?.name||Ze[g]||g,x=u.unlock.type==="clearStage"&&u.unlock.stage?`${Oe(u.unlock.stage)} 돌파 해금`:a("ui.common.locked"),v=h?.desc||`${u.sect} 문파 고유 절기`;return`
+      ${c}
+    `}renderCodexBody(e,t){const a=this.t,r=[["weapons",a("ui.codex.weapons")],["passives",a("ui.codex.passives")],["sect",a("ui.codex.sectSkills")],["evolutions",a("ui.codex.evolutions")],["enemies",a("ui.codex.enemies")]].map(([d,u])=>`<button type="button" class="u1-codex-pill ${this.codexCat===d?"active":""}" data-codex-cat="${d}">${n(u)}</button>`).join("");let o="",s=0,c=0;if(this.codexCat==="sect"){const d=Et(t.characters);c=d.length,o=d.map(u=>{const p=Ke(e,u.id,u);p&&(s+=1);const g=u.sectSkill,h=t.skills[g],f=h?.name||ct[g]||g,b=u.unlock.type==="clearStage"&&u.unlock.stage?`${Oe(u.unlock.stage)} 돌파 해금`:a("ui.common.locked"),v=h?.desc||`${u.sect} 문파 고유 절기`;return`
             <div class="u1-codex-card ${p?"":"unseen"}" style="--codex-sect-color:${n(u.color)}">
-              <div class="u1-equip-icon ${p?"":"locked-sect"}">${p?ue(h?.icon||g,28):L("lock",15)}</div>
+              <div class="u1-equip-icon ${p?"":"locked-sect"}">${p?ye(h?.icon||g,28):E("lock",15)}</div>
               <div style="min-width:0;flex:1">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:6px">
                   <span class="u1-equip-name">${n(f)}</span>
@@ -1985,24 +2029,24 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                     <span class="u1-path-pill ${p?"cleared":""}">${n(a(p?"ui.codex.unlockedTag":"ui.common.locked"))}</span>
                   </div>
                 </div>
-                <div class="u1-equip-meta">${n(p?v:x)}</div>
+                <div class="u1-equip-meta">${n(p?v:b)}</div>
                 <div class="u1-codex-power-pill">${n(a("ui.codex.sectPowerLine"))}</div>
               </div>
             </div>
-          `}).join("")}else if(this.codexCat==="enemies"){const c=Object.entries(t.enemies);d=c.length,o=c.map(([u,p])=>{const g=e.discoveredEnemies.includes(u);g&&(s+=1);const h=p.tier==="boss"?"마두":p.tier==="elite"?"정예":"무리";return g?`
+          `}).join("")}else if(this.codexCat==="enemies"){const d=Object.entries(t.enemies);c=d.length,o=d.map(([u,p])=>{const g=e.discoveredEnemies.includes(u);g&&(s+=1);const h=p.tier==="boss"?"마두":p.tier==="elite"?"정예":"무리";return g?`
             <div class="u1-codex-card">
-              <div class="u1-equip-icon" style="${p.tier==="boss"?"background:rgba(224,71,66,0.22);color:#ff9b95":""}">${L("skull",16)}</div>
+              <div class="u1-equip-icon" style="${p.tier==="boss"?"background:rgba(224,71,66,0.22);color:#ff9b95":""}">${E("skull",16)}</div>
               <div style="min-width:0;flex:1">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:6px">
                   <span class="u1-equip-name">${n(p.name)}</span>
                   <span class="u1-path-pill">${h}</span>
                 </div>
-                <div class="u1-equip-meta">체력 ${F(p.hp)} · 공격 ${p.damage} · 이동 ${p.speed}</div>
+                <div class="u1-equip-meta">체력 ${U(p.hp)} · 공격 ${p.damage} · 이동 ${p.speed}</div>
               </div>
             </div>
           `:`
               <div class="u1-codex-card unseen">
-                <div class="u1-equip-icon">${L("lock",15)}</div>
+                <div class="u1-equip-icon">${E("lock",15)}</div>
                 <div style="min-width:0;flex:1">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:6px">
                     <span class="u1-equip-name">???</span>
@@ -2011,9 +2055,9 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                   <div class="u1-equip-meta">${n(a("ui.codex.unknownEnemy"))}</div>
                 </div>
               </div>
-            `}).join("")}else{const c=this.codexCat==="weapons"?"weapon":this.codexCat==="passives"?"passive":"evolution",u=Object.entries(t.skills).filter(([,p])=>p.kind===c);d=u.length,o=u.map(([p,g])=>{const h=c==="evolution"&&e.discoveredEvolutions.includes(p)||e.discoveredSkills.includes(p);h&&(s+=1);const f=g.owner?t.characters[g.owner]?.sect??se[g.owner]?.sect??"":"공용";if(!h){const v=a(c==="evolution"?"ui.codex.unknownEvo":"ui.codex.unknownSkill");return`
+            `}).join("")}else{const d=this.codexCat==="weapons"?"weapon":this.codexCat==="passives"?"passive":"evolution",u=Object.entries(t.skills).filter(([,p])=>p.kind===d);c=u.length,o=u.map(([p,g])=>{const h=d==="evolution"&&e.discoveredEvolutions.includes(p)||e.discoveredSkills.includes(p);h&&(s+=1);const f=g.owner?t.characters[g.owner]?.sect??ne[g.owner]?.sect??"":"공용";if(!h){const v=a(d==="evolution"?"ui.codex.unknownEvo":"ui.codex.unknownSkill");return`
               <div class="u1-codex-card unseen">
-                <div class="u1-equip-icon">${L("lock",15)}</div>
+                <div class="u1-equip-icon">${E("lock",15)}</div>
                 <div style="min-width:0;flex:1">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:6px">
                     <span class="u1-equip-name">???</span>
@@ -2022,27 +2066,27 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                   <div class="u1-equip-meta">${n(v)}</div>
                 </div>
               </div>
-            `}const x=g.evolve&&t.skills[g.evolve.into]?`오의: ${t.skills[g.evolve.into].name}`:g.desc||(g.maxLevel?`최대 ${g.maxLevel}성`:"");return`
+            `}const b=g.evolve&&t.skills[g.evolve.into]?`오의: ${t.skills[g.evolve.into].name}`:g.desc||(g.maxLevel?`최대 ${g.maxLevel}성`:"");return`
             <div class="u1-codex-card">
-              <div class="u1-equip-icon ${c==="passive"?"passive":""}">${ue(g.icon||p,28)}</div>
+              <div class="u1-equip-icon ${d==="passive"?"passive":""}">${ye(g.icon||p,28)}</div>
               <div style="min-width:0;flex:1">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:6px">
                   <span class="u1-equip-name">${n(g.name)}</span>
                   <span class="u1-path-pill">${n(f)}</span>
                 </div>
-                <div class="u1-equip-meta">${n(x)}</div>
+                <div class="u1-equip-meta">${n(b)}</div>
               </div>
             </div>
           `}).join("")}return`
       <div class="u1-codex-cats">${r}</div>
-      <div class="u1-section-label">${n(a("ui.codex.foundLabel",{found:s,total:d}))}</div>
+      <div class="u1-section-label">${n(a("ui.codex.foundLabel",{found:s,total:c}))}</div>
       <div class="u1-codex-list">${o}</div>
-    `}renderAchievementsBody(e,t){const a=this.t,r=this.achievements.map(p=>nn(p,e,t.meta)),o=r.filter(p=>p.completed).length,s=an.map(p=>`<button type="button" class="u1-codex-pill ${this.achieveCat===p.id?"active":""}" data-ach-cat="${p.id}">${n(p.label)}</button>`).join(""),c=[...this.achieveCat==="all"?r:r.filter(p=>p.def.category===this.achieveCat)].sort((p,g)=>{const h=p.completed&&!p.claimed?0:p.completed?2:1,f=g.completed&&!g.claimed?0:g.completed?2:1;return h-f}),u=c.length===0?'<div class="u1-setting-row" style="justify-content:center;color:var(--text-secondary)">업적 데이터를 불러오는 중...</div>':c.map(p=>{const g=Math.round(p.current/Math.max(1,p.target)*100),h=p.def.reward.type==="gold"&&p.def.reward.amount?`+${F(p.def.reward.amount)}${a("ui.common.silverUnit")}`:p.def.reward.type==="unlockCharacter"&&p.def.reward.id?`${t.characters[p.def.reward.id]?.sect??p.def.reward.id} 해금`:"";let f=`<span class="u1-path-pill u1-ach-prog-pill u1-tabular-num">${F(p.current)}/${F(p.target)}</span>`;p.completed&&!p.claimed?f=`<button type="button" class="u1-claim-btn u1-tabular-num" data-claim-ach="${n(p.def.id)}">${n(a("ui.achieve.claimBtn"))}${h?` ${n(h)}`:""}</button>`:p.claimed&&(f=`<span class="u1-path-pill cleared u1-ach-prog-pill">${n(a("ui.achieve.claimed"))}</span>`);const x=p.def.storyLine&&p.def.storyLine.trim()||(()=>{const b=`achieve.${p.def.id}.story`,A=a(b);return A&&A!==b?A:""})();let v=(p.def.desc||"").trim();x&&v.startsWith(x)&&(v=v.slice(x.length).replace(/^\s*[—–\-·:]\s*/,"").trim());const k=`${v} (${F(p.current)} / ${F(p.target)})${h&&!p.completed?` · 보상 ${h}`:""}`;return`
+    `}renderAchievementsBody(e,t){const a=this.t,r=this.achievements.map(p=>hs(p,e,t.meta)),o=r.filter(p=>p.completed).length,s=ps.map(p=>`<button type="button" class="u1-codex-pill ${this.achieveCat===p.id?"active":""}" data-ach-cat="${p.id}">${n(p.label)}</button>`).join(""),d=[...this.achieveCat==="all"?r:r.filter(p=>p.def.category===this.achieveCat)].sort((p,g)=>{const h=p.completed&&!p.claimed?0:p.completed?2:1,f=g.completed&&!g.claimed?0:g.completed?2:1;return h-f}),u=d.length===0?'<div class="u1-setting-row" style="justify-content:center;color:var(--text-secondary)">업적 데이터를 불러오는 중...</div>':d.map(p=>{const g=Math.round(p.current/Math.max(1,p.target)*100),h=p.def.reward.type==="gold"&&p.def.reward.amount?`+${U(p.def.reward.amount)}${a("ui.common.silverUnit")}`:p.def.reward.type==="unlockCharacter"&&p.def.reward.id?`${t.characters[p.def.reward.id]?.sect??p.def.reward.id} 해금`:"";let f=`<span class="u1-path-pill u1-ach-prog-pill u1-tabular-num">${U(p.current)}/${U(p.target)}</span>`;p.completed&&!p.claimed?f=`<button type="button" class="u1-claim-btn u1-tabular-num" data-claim-ach="${n(p.def.id)}">${n(a("ui.achieve.claimBtn"))}${h?` ${n(h)}`:""}</button>`:p.claimed&&(f=`<span class="u1-path-pill cleared u1-ach-prog-pill">${n(a("ui.achieve.claimed"))}</span>`);const b=p.def.storyLine&&p.def.storyLine.trim()||(()=>{const x=`achieve.${p.def.id}.story`,T=a(x);return T&&T!==x?T:""})();let v=(p.def.desc||"").trim();b&&v.startsWith(b)&&(v=v.slice(b.length).replace(/^\s*[—–\-·:]\s*/,"").trim());const k=`${v} (${U(p.current)} / ${U(p.target)})${h&&!p.completed?` · 보상 ${h}`:""}`;return`
                 <div class="u1-ach-card ${p.completed?"done":""}">
                   <div class="u1-ach-head-grid">
                     <div class="u1-ach-copy">
                       <div class="u1-setting-name">${n(p.def.name)}</div>
-                      ${x?`<div class="u1-ach-story-line">${n(x)}</div>`:""}
+                      ${b?`<div class="u1-ach-story-line">${n(b)}</div>`:""}
                       <div class="u1-setting-desc u1-tabular-num">${n(k)}</div>
                     </div>
                     <div class="u1-ach-right">${f}</div>
@@ -2055,7 +2099,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <div class="u1-codex-cats">${s}</div>
       <div class="u1-section-label">${n(a("ui.achieve.progress",{done:o,total:r.length}))}</div>
       <div class="u1-codex-list">${u}</div>
-    `}renderDailyBody(e,t){const a=this.t,r=aa(),o=t.characters[r.characterId]??se[r.characterId]??se.huashan,s=Oe(r.stageId),d=e.dailyRecords[r.dateKey],c=de(r.characterId,o.color,o.secondaryColor,"avatar",o.name),u=d?`${le(d.bestTimeSec)} · ${a("ui.hud.kills")} ${F(d.bestKills)} (${d.attempts}회 도전)`:a("ui.daily.notTried");return`
+    `}renderDailyBody(e,t){const a=this.t,r=Ca(),o=t.characters[r.characterId]??ne[r.characterId]??ne.huashan,s=Oe(r.stageId),c=e.dailyRecords[r.dateKey],d=xe(r.characterId,o.color,o.secondaryColor,"avatar",o.name),u=c?`${me(c.bestTimeSec)} · ${a("ui.hud.kills")} ${U(c.bestKills)} (${c.attempts}회 도전)`:a("ui.daily.notTried");return`
       <div class="u1-daily-hero-card">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px">
           <span class="u1-path-pill" style="background:rgba(224,71,66,0.22);color:#ffb4ae">${n(r.dateKey)}</span>
@@ -2063,12 +2107,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         </div>
 
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
-          <div style="width:52px;height:52px;flex-shrink:0">${c}</div>
+          <div style="width:52px;height:52px;flex-shrink:0">${d}</div>
           <div style="min-width:0">
             <div style="font-size:17px;font-weight:800;color:#fff">${n(s)}</div>
             <div style="font-size:12px;font-weight:600;color:var(--text-secondary)">${n(o.sect)} ${n(o.name)} · 은자 보상 +${r.silverBonusPct}%</div>
           </div>
-          ${d?.cleared?`<span class="u1-path-pill cleared">${n(a("ui.daily.clearedTag"))}</span>`:""}
+          ${c?.cleared?`<span class="u1-path-pill cleared">${n(a("ui.daily.clearedTag"))}</span>`:""}
         </div>
 
         <div class="u1-daily-rule-box">
@@ -2083,24 +2127,24 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         </div>
 
         <button type="button" class="u1-btn u1-btn-cta" style="width:100%" data-action="start-daily">
-          ${L("play",18)}
+          ${E("play",18)}
           <span>${n(a("ui.daily.startBtn"))}</span>
         </button>
       </div>
-    `}}let Zt=null,Vi=null;function Uo(i,e,t){const a=k=>{const b=k.stats.maxHp??100,A=Math.max(.5,k.stats.damageTakenMult??1),$=k.stats.armor??0,T=k.stats.regen??0,q=k.stats.stillDamagePenalty??0;return b/A+$*16+T*38-q*35},r=k=>{const b=t[k.startSkill],A=Number(b?.base?.damage??12),$=Math.max(.2,Number(b?.base?.cooldown??1)),T=Math.max(1,Number(b?.base?.count??1)),q=A*T/$,S=k.stats.critChance??.05,y=1/Math.max(.5,k.stats.cooldown??1),C=k.stats.might??1,z=k.stats.eliteDamageMult??1,N=k.stats.summonDurationMult??1;return q*C*y*(1+S*.9)*(.7+.3*z)*(.8+.2*N)},o=k=>k.stats.moveSpeed??3.2,s=(k,b,A,$,T)=>{if(A<=b+.001)return Math.round(($+T)/2);const q=Math.max(0,Math.min(1,(k-b)/(A-b)));return Math.round($+q*(T-$))},d=e.map(a),c=e.map(r),u=e.map(o),p=Math.min(70,...d),g=Math.max(162,...d),h=Math.min(...c),f=Math.max(...c),x=Math.min(2.9,...u),v=Math.max(3.6,...u);return{attack:s(r(i),h,f,42,96),survive:s(a(i),p,g,24,96),mobility:s(o(i),x,v,40,96)}}function Go(i,e,t,a,r,o,s){const d=gt(t.characters),c=Math.max(0,d.findIndex(H=>H.id===a)),u=d[c]??d[0],p=qe(e,u.id,u),g=Nt()?d.length:d.filter(H=>qe(e,H.id,H)).length,h=e.characterMastery[u.id],f=dt(h?.score??0,t.meta),x=o(f.nameKey)||f.fallbackName,v=H=>t.skills[H]?.name||Ze[H]||H,k=Ta(u.id,u.startSkill,t),b=Ta(u.id,u.sectSkill,t),A=Ta(u.id,u.ultimate,t),$=Uo(u,d,t.skills),T=wt(),q=r!==0&&Zt!==null&&Vi!==u.id,S=q&&Zt?{...Zt}:{attack:0,survive:0,mobility:0},y={attack:q?$.attack-S.attack:0,survive:q?$.survive-S.survive:0,mobility:q?$.mobility-S.mobility:0};Zt={...$},Vi=u.id;const C=H=>!q||H===0?'<span class="u1-stat-delta empty" aria-hidden="true"></span>':`<span class="u1-stat-delta ${H>0?"up":"down"}" aria-hidden="true">${H>0?"▲":"▼"}</span>`,z=Math.round(u.stats.maxHp??100),N=u.unlock.type==="default"?o("ui.charSelect.unlockDefault"):u.unlock.type==="clearStage"&&u.unlock.stage?o("ui.charSelect.unlockStage",{stage:Oe(u.unlock.stage)}):o("ui.common.locked"),O=u.color,I=ut(O,.42),P=yt(O),D=r>0?"slide-from-right":r<0?"slide-from-left":"",G=d.map((H,ie)=>{const ee=ie===c,V=qe(e,H.id,H);return`<button type="button" class="u1-dot-btn ${ee?"active":""} ${V?"":"locked"}" data-char-id="${n(H.id)}" aria-label="${n(H.sect)}"></button>`}).join("");i.innerHTML=`
+    `}}let wa=null,nn=null;function Xo(i,e,t){const a=k=>{const x=k.stats.maxHp??100,T=Math.max(.5,k.stats.damageTakenMult??1),$=k.stats.armor??0,A=k.stats.regen??0,q=k.stats.stillDamagePenalty??0;return x/T+$*16+A*38-q*35},r=k=>{const x=t[k.startSkill],T=Number(x?.base?.damage??12),$=Math.max(.2,Number(x?.base?.cooldown??1)),A=Math.max(1,Number(x?.base?.count??1)),q=T*A/$,S=k.stats.critChance??.05,y=1/Math.max(.5,k.stats.cooldown??1),P=k.stats.might??1,O=k.stats.eliteDamageMult??1,F=k.stats.summonDurationMult??1;return q*P*y*(1+S*.9)*(.7+.3*O)*(.8+.2*F)},o=k=>k.stats.moveSpeed??3.2,s=(k,x,T,$,A)=>{if(T<=x+.001)return Math.round(($+A)/2);const q=Math.max(0,Math.min(1,(k-x)/(T-x)));return Math.round($+q*(A-$))},c=e.map(a),d=e.map(r),u=e.map(o),p=Math.min(70,...c),g=Math.max(162,...c),h=Math.min(...d),f=Math.max(...d),b=Math.min(2.9,...u),v=Math.max(3.6,...u);return{attack:s(r(i),h,f,42,96),survive:s(a(i),p,g,24,96),mobility:s(o(i),b,v,40,96)}}function Jo(i,e,t,a,r,o,s){const c=Et(t.characters),d=Math.max(0,c.findIndex(H=>H.id===a)),u=c[d]??c[0],p=Ke(e,u.id,u),g=ra()?c.length:c.filter(H=>Ke(e,H.id,H)).length,h=e.characterMastery[u.id],f=$t(h?.score??0,t.meta),b=o(f.nameKey)||f.fallbackName,v=H=>t.skills[H]?.name||ct[H]||H,k=Ya(u.id,u.startSkill,t),x=Ya(u.id,u.sectSkill,t),T=Ya(u.id,u.ultimate,t),$=Xo(u,c,t.skills),A=_t(),q=r!==0&&wa!==null&&nn!==u.id,S=q&&wa?{...wa}:{attack:0,survive:0,mobility:0},y={attack:q?$.attack-S.attack:0,survive:q?$.survive-S.survive:0,mobility:q?$.mobility-S.mobility:0};wa={...$},nn=u.id;const P=H=>!q||H===0?'<span class="u1-stat-delta empty" aria-hidden="true"></span>':`<span class="u1-stat-delta ${H>0?"up":"down"}" aria-hidden="true">${H>0?"▲":"▼"}</span>`,O=Math.round(u.stats.maxHp??100),F=u.unlock.type==="default"?o("ui.charSelect.unlockDefault"):u.unlock.type==="clearStage"&&u.unlock.stage?o("ui.charSelect.unlockStage",{stage:Oe(u.unlock.stage)}):o("ui.common.locked"),L=u.color,I=Mt(L,.42),D=Ht(L),N=r>0?"slide-from-right":r<0?"slide-from-left":"",j=c.map((H,te)=>{const Z=te===d,G=Ke(e,H.id,H);return`<button type="button" class="u1-dot-btn ${Z?"active":""} ${G?"":"locked"}" data-char-id="${n(H.id)}" aria-label="${n(H.sect)}"></button>`}).join("");i.innerHTML=`
     <div
       class="u1-screen u1-char-fullbleed-screen"
-      style="--sect-color:${n(O)};--sect-glow:${I};--sect-contrast:${P}"
+      style="--sect-color:${n(L)};--sect-glow:${I};--sect-contrast:${D}"
     >
       <!-- Full-bleed top ~62% hero portrait with seamless dark fade into info card -->
-      <div class="u1-char-hero-layer ${D}" data-ref="swipeZone">
-        ${de(u.id,O,u.secondaryColor,"fullbleed",`${u.sect} ${u.name}`,!p)}
+      <div class="u1-char-hero-layer ${N}" data-ref="swipeZone">
+        ${xe(u.id,L,u.secondaryColor,"fullbleed",`${u.sect} ${u.name}`,!p)}
         <div class="u1-char-hero-sect-wash"></div>
         <div class="u1-char-hero-fade"></div>
         ${p?"":`
               <div class="u1-char-silhouette-badge">
-                <div class="u1-char-lock-circle">${L("lock",26)}</div>
-                <div class="u1-char-lock-caption">${n(N)}</div>
+                <div class="u1-char-lock-circle">${E("lock",26)}</div>
+                <div class="u1-char-lock-caption">${n(F)}</div>
               </div>
             `}
       </div>
@@ -2108,29 +2152,29 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <!-- Floating Top Navigation (QA-020: single-line title, no '1 / 10' overlapping portrait head!) -->
       <header class="u1-topbar u1-char-topbar">
         <button type="button" class="u1-icon-circle-btn u1-char-top-btn" data-action="back" aria-label="${n(o("ui.common.back"))}">
-          ${L("back",20)}
+          ${E("back",20)}
         </button>
         <div class="u1-topbar-center">
           <div class="u1-topbar-title">${n(o("ui.charSelect.heading"))}</div>
         </div>
-        <span class="u1-silver-chip u1-char-top-btn">해금 ${g}/${d.length}</span>
+        <span class="u1-silver-chip u1-char-top-btn">해금 ${g}/${c.length}</span>
       </header>
 
       <!-- Inset Swipe Chevrons (always inside viewport bounds, zero right clipping!) -->
       <button type="button" class="u1-swipe-arrow prev" data-action="prev" aria-label="이전 문파">
-        ${L("chevronLeft",22)}
+        ${E("chevronLeft",22)}
       </button>
       <button type="button" class="u1-swipe-arrow next" data-action="next" aria-label="다음 문파">
-        ${L("chevronRight",22)}
+        ${E("chevronRight",22)}
       </button>
 
       <!-- Lower Anchored Info Card + Dots + Always-Visible CTA -->
       <div class="u1-char-lower-stack" data-ref="swipeLower">
-        <section class="u1-char-info-sheet ${D}">
+        <section class="u1-char-info-sheet ${N}">
           <div class="u1-char-head-row">
             <div style="min-width:0;flex:1 1 auto">
               <div class="u1-char-sect-big">${n(u.sect)}</div>
-              <div class="u1-char-subname">${n(u.title??"")} ${n(u.name)} · ${n(u.weaponName??"")} · 체력 ${z}</div>
+              <div class="u1-char-subname">${n(u.title??"")} ${n(u.name)} · ${n(u.weaponName??"")} · 체력 ${O}</div>
             </div>
             <div class="u1-char-meta-right">
               <div class="u1-char-pill-row">
@@ -2138,37 +2182,37 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
                   무공 보기 ›
                 </button>
                 <button type="button" class="u1-rank-pill u1-rank-pill-btn" data-action="mastery" aria-label="문파 경지 보기">
-                  ${n(x)} · 경지 ›
+                  ${n(b)} · 경지 ›
                 </button>
               </div>
-              <span class="u1-diff-stars" aria-label="${n(o("ui.charSelect.difficulty"))}">${Ia(u.difficulty??1,3)}</span>
+              <span class="u1-diff-stars" aria-label="${n(o("ui.charSelect.difficulty"))}">${Ja(u.difficulty??1,3)}</span>
             </div>
           </div>
 
           <div class="u1-char-playstyle-line">${n(u.playstyle??"")}</div>
 
-          <div class="u1-stat-bars ${T.reduceMotion?"reduced":""}">
+          <div class="u1-stat-bars ${A.reduceMotion?"reduced":""}">
             <div class="u1-stat-bar-row" style="--bar-delay:0ms">
               <span>${n(o("ui.charSelect.statAttack"))}</span>
               <div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" data-stat-bar="attack" data-from="${S.attack}" data-to="${$.attack}" style="width:${S.attack}%"></div></div>
-              <span class="u1-stat-bar-val-wrap"><span class="u1-stat-bar-val u1-tabular-num" data-stat-num="attack">${S.attack}</span>${C(y.attack)}</span>
+              <span class="u1-stat-bar-val-wrap"><span class="u1-stat-bar-val u1-tabular-num" data-stat-num="attack">${S.attack}</span>${P(y.attack)}</span>
             </div>
             <div class="u1-stat-bar-row" style="--bar-delay:60ms">
               <span>${n(o("ui.charSelect.statSurvive"))}</span>
               <div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" data-stat-bar="survive" data-from="${S.survive}" data-to="${$.survive}" style="width:${S.survive}%"></div></div>
-              <span class="u1-stat-bar-val-wrap"><span class="u1-stat-bar-val u1-tabular-num" data-stat-num="survive">${S.survive}</span>${C(y.survive)}</span>
+              <span class="u1-stat-bar-val-wrap"><span class="u1-stat-bar-val u1-tabular-num" data-stat-num="survive">${S.survive}</span>${P(y.survive)}</span>
             </div>
             <div class="u1-stat-bar-row" style="--bar-delay:120ms">
               <span>${n(o("ui.charSelect.statMobility"))}</span>
               <div class="u1-stat-bar-track"><div class="u1-stat-bar-fill u1-bar-glow" data-stat-bar="mobility" data-from="${S.mobility}" data-to="${$.mobility}" style="width:${S.mobility}%"></div></div>
-              <span class="u1-stat-bar-val-wrap"><span class="u1-stat-bar-val u1-tabular-num" data-stat-num="mobility">${S.mobility}</span>${C(y.mobility)}</span>
+              <span class="u1-stat-bar-val-wrap"><span class="u1-stat-bar-val u1-tabular-num" data-stat-num="mobility">${S.mobility}</span>${P(y.mobility)}</span>
             </div>
           </div>
 
           <div class="u1-kit-inline">
             <span class="u1-kit-chip own-sect">${n(o("ui.charSelect.startSkill"))}<strong>${n(v(u.startSkill))}</strong><em class="u1-kit-pwr-tag u1-tabular-num">${k.totalPct}%</em></span>
-            <span class="u1-kit-chip own-sect">${n(o("ui.charSelect.sectSkill"))}<strong>${n(v(u.sectSkill))}</strong><em class="u1-kit-pwr-tag u1-tabular-num">${b.totalPct}%</em></span>
-            <span class="u1-kit-chip own-sect">${n(o("ui.charSelect.ultimate"))}<strong>${n(v(u.ultimate))}</strong><em class="u1-kit-pwr-tag u1-tabular-num">${A.totalPct}%</em></span>
+            <span class="u1-kit-chip own-sect">${n(o("ui.charSelect.sectSkill"))}<strong>${n(v(u.sectSkill))}</strong><em class="u1-kit-pwr-tag u1-tabular-num">${x.totalPct}%</em></span>
+            <span class="u1-kit-chip own-sect">${n(o("ui.charSelect.ultimate"))}<strong>${n(v(u.ultimate))}</strong><em class="u1-kit-pwr-tag u1-tabular-num">${T.totalPct}%</em></span>
           </div>
           <div class="u1-char-sect-bonus-line">
             <span>본문 시작 무공·오의·절초·절기 <strong>위력 ${k.totalPct}% (본문 +${k.bonusPct}%)</strong> · 타문·공용 100%</span>
@@ -2177,8 +2221,8 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         </section>
 
         <div class="u1-dots-row" role="tablist" aria-label="문파 목록">
-          ${G}
-          <span class="u1-dots-index" aria-live="polite">${c+1}/${d.length}</span>
+          ${j}
+          <span class="u1-dots-index" aria-live="polite">${d+1}/${c.length}</span>
         </div>
 
         <footer class="u1-char-cta-bar">
@@ -2197,13 +2241,30 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             data-action="confirm"
             ${p?"":"disabled"}
           >
-            ${p?L("play",18):L("lock",16)}
+            ${p?E("play",18):E("lock",16)}
             <span>${n(o(p?"ui.charSelect.nextCompanion":"ui.charSelect.lockedBtn"))}</span>
           </button>
         </footer>
       </div>
     </div>
-  `,ze(i),ne("charselect");const w=T.reduceMotion?150:500,M=["attack","survive","mobility"];window.requestAnimationFrame(()=>{M.forEach((H,ie)=>{const ee=i.querySelector(`[data-stat-bar="${H}"]`),V=i.querySelector(`[data-stat-num="${H}"]`),Q=S[H],ve=$[H],Ce=T.reduceMotion?0:ie*60;ee&&(ee.style.transitionDelay=`${Ce}ms`,ee.style.width=`${ve}%`),V&&(Q===ve?V.textContent=String(ve):window.setTimeout(()=>{V.isConnected&&be({el:V,from:Q,to:ve,durationMs:w,format:Re=>String(Math.round(Re)),scope:"charselect",popOnFinish:!1,sound:"none"})},Ce))})});const j=H=>{const ie=(c+H+d.length)%d.length;s.onSelectCharacter(d[ie].id,H)};i.querySelector('[data-action="prev"]')?.addEventListener("click",()=>j(-1)),i.querySelector('[data-action="next"]')?.addEventListener("click",()=>j(1)),i.querySelector('[data-action="back"]')?.addEventListener("click",s.onBack),i.querySelector('[data-action="mastery"]')?.addEventListener("click",()=>{s.onOpenMastery(u.id)}),i.querySelector('[data-action="open-power-help"]')?.addEventListener("click",H=>{H.stopPropagation(),s.onOpenPowerHelp?.()}),i.querySelector('[data-action="open-sect-manual"]')?.addEventListener("click",H=>{H.stopPropagation(),s.onOpenManual?.(u.id)}),i.querySelector('[data-action="stage-pick"]')?.addEventListener("click",()=>{p&&s.onConfirm(u.id)}),i.querySelector('[data-action="confirm"]')?.addEventListener("click",()=>{p&&s.onQuickStart(u.id)}),i.querySelectorAll("[data-char-id]").forEach(H=>{H.addEventListener("click",()=>{const ie=H.dataset.charId;if(!ie||ie===u.id)return;const V=d.findIndex(Q=>Q.id===ie)>=c?1:-1;s.onSelectCharacter(ie,V)})});const U=H=>{if(!H)return;let ie=null;H.addEventListener("pointerdown",ee=>{ee.target?.closest("button")||(ie=ee.clientX)}),H.addEventListener("pointerup",ee=>{if(ie===null)return;const V=ee.clientX-ie;ie=null,Math.abs(V)>=40&&j(V<0?1:-1)})};U(i.querySelector('[data-ref="swipeZone"]')),U(i.querySelector('[data-ref="swipeLower"]'))}function Vo(i,e,t,a,r){const o=a.characters[i.characterId]??se[i.characterId]??se.huashan,s=Ae.find(S=>S.id===i.stageId)??Ae[0],d=ca(i.stageId,a.stages,a.enemies),c=[];if(e&&e.newlyUnlockedStages.length>0){const S=e.newlyUnlockedStages.map(y=>Oe(y)).join(", ");c.push(`${S} 해금`)}if(e&&e.newlyUnlockedCharacters.length>0){const S=e.newlyUnlockedCharacters.map(y=>a.characters[y]?.sect??se[y]?.sect??y).join(", ");c.push(`새 문파 ${S}`)}if(e&&e.rankedUp){const S=r(`meta.rank.${e.newRankId}`),y=o.masteryTraits?.[e.newRankId];c.push(y?.name?`${S} 돌파 (${y.name})`:`${S} 경지 돌파`)}e&&e.newlyUnlockedCostume2.length>0&&c.push("문파 복장 2번"),i.victory&&c.length===0&&c.push(`${s.order}장 수호 완료`),e?.isNewBestTime&&c.length===0&&c.push(`최고 생존 ${le(i.elapsedSec)}`);const u=Ya(a.meta),p=[];let g=null;for(const S of u){const y=Qa(t,S.id),C=Xi(S,y);if(C!==null)if(t.silver>=C)p.push({name:S.name,cost:C});else{const z=C-t.silver;(!g||z<g.diff)&&(g={name:S.name,diff:z})}}p.sort((S,y)=>S.cost-y.cost);let h="";if(p.length>0){const S=p[0],y=p.length===1?`${S.name} 강화 가능 (보유 ${F(t.silver)}냥)`:`${S.name} 등 ${p.length}종 강화 가능 (보유 ${F(t.silver)}냥)`;h=`
+  `,He(i),re("charselect");const w=A.reduceMotion?150:500,C=["attack","survive","mobility"];window.requestAnimationFrame(()=>{C.forEach((H,te)=>{const Z=i.querySelector(`[data-stat-bar="${H}"]`),G=i.querySelector(`[data-stat-num="${H}"]`),Q=S[H],pe=$[H],_e=A.reduceMotion?0:te*60;Z&&(Z.style.transitionDelay=`${_e}ms`,Z.style.width=`${pe}%`),G&&(Q===pe?G.textContent=String(pe):window.setTimeout(()=>{G.isConnected&&Se({el:G,from:Q,to:pe,durationMs:w,format:et=>String(Math.round(et)),scope:"charselect",popOnFinish:!1,sound:"none"})},_e))})});const _=H=>{const te=(d+H+c.length)%c.length;s.onSelectCharacter(c[te].id,H)};i.querySelector('[data-action="prev"]')?.addEventListener("click",()=>_(-1)),i.querySelector('[data-action="next"]')?.addEventListener("click",()=>_(1)),i.querySelector('[data-action="back"]')?.addEventListener("click",s.onBack),i.querySelector('[data-action="mastery"]')?.addEventListener("click",()=>{s.onOpenMastery(u.id)}),i.querySelector('[data-action="open-power-help"]')?.addEventListener("click",H=>{H.stopPropagation(),s.onOpenPowerHelp?.()}),i.querySelector('[data-action="open-sect-manual"]')?.addEventListener("click",H=>{H.stopPropagation(),s.onOpenManual?.(u.id)}),i.querySelector('[data-action="stage-pick"]')?.addEventListener("click",()=>{p&&s.onConfirm(u.id)}),i.querySelector('[data-action="confirm"]')?.addEventListener("click",()=>{p&&s.onQuickStart(u.id)}),i.querySelectorAll("[data-char-id]").forEach(H=>{H.addEventListener("click",()=>{const te=H.dataset.charId;if(!te||te===u.id)return;const G=c.findIndex(Q=>Q.id===te)>=d?1:-1;s.onSelectCharacter(te,G)})});const V=H=>{if(!H)return;let te=null;H.addEventListener("pointerdown",Z=>{Z.target?.closest("button")||(te=Z.clientX)}),H.addEventListener("pointerup",Z=>{if(te===null)return;const G=Z.clientX-te;te=null,Math.abs(G)>=40&&_(G<0?1:-1)})};V(i.querySelector('[data-ref="swipeZone"]')),V(i.querySelector('[data-ref="swipeLower"]'))}const er={ch01:0,ch02:10,ch03:19,ch04:29,ch05:35,ch06:38,ch07:43,ch08:50,ch09:55,ch10:61,ch11:66},mi=15,qn=2*Math.PI*mi;function tr(i){let e=0;for(const t of Object.values(i.upgrades??{}))typeof t=="number"&&Number.isFinite(t)&&t>0&&(e+=Math.floor(t));return e}function ar(i,e){const t=e.stages[i],a=t?.recommendedTraining?.totalLevels,r=typeof a=="number"&&Number.isFinite(a)&&a>=0?Math.round(a):er[i]??0,o=t?.recommendedTraining?.label?.trim()||(r>0?`수련 ${r}단계`:"");return{totalLevels:r,label:o}}function sn(i){return`
+    <span class="u1-next-ring-wrap" aria-hidden="true">
+      <svg class="u1-next-ring-svg" viewBox="0 0 36 36" width="32" height="32">
+        <circle class="u1-next-ring-track" cx="18" cy="18" r="${mi}" />
+        <circle
+          class="u1-next-ring-fg"
+          data-ref="autoRingFg"
+          cx="18"
+          cy="18"
+          r="${mi}"
+          stroke-dasharray="${qn.toFixed(2)}"
+          stroke-dashoffset="0"
+          transform="rotate(-90 18 18)"
+        />
+      </svg>
+      <span class="u1-next-ring-num u1-tabular-num" data-ref="autoRingNum">${i}</span>
+    </span>
+  `}function ir(i,e,t,a,r){const o=a.characters[i.characterId]??ne[i.characterId]??ne.huashan,s=Ce.find(S=>S.id===i.stageId)??Ce[0],c=za(i.stageId,a.stages,a.enemies),d=[];if(e&&e.newlyUnlockedStages.length>0){const S=e.newlyUnlockedStages.map(y=>Oe(y)).join(", ");d.push(`${S} 해금`)}if(e&&e.newlyUnlockedCharacters.length>0){const S=e.newlyUnlockedCharacters.map(y=>a.characters[y]?.sect??ne[y]?.sect??y).join(", ");d.push(`새 문파 ${S}`)}if(e&&e.rankedUp){const S=r(`meta.rank.${e.newRankId}`),y=o.masteryTraits?.[e.newRankId];d.push(y?.name?`${S} 돌파 (${y.name})`:`${S} 경지 돌파`)}e&&e.newlyUnlockedCostume2.length>0&&d.push("문파 복장 2번"),i.victory&&d.length===0&&d.push(`${s.order}장 수호 완료`),e?.isNewBestTime&&d.length===0&&d.push(`최고 생존 ${me(i.elapsedSec)}`);const u=xi(a.meta),p=[];let g=null;for(const S of u){const y=vi(t,S.id),P=un(S,y);if(P!==null)if(t.silver>=P)p.push({name:S.name,cost:P});else{const O=P-t.silver;(!g||O<g.diff)&&(g={name:S.name,diff:O})}}p.sort((S,y)=>S.cost-y.cost);let h="";if(p.length>0){const S=p[0],y=p.length===1?`${S.name} 강화 가능 (보유 ${U(t.silver)}냥)`:`${S.name} 등 ${p.length}종 강화 가능 (보유 ${U(t.silver)}냥)`;h=`
       <button type="button" class="u1-next-row actionable" data-action="training">
         <span class="u1-next-badge ready">${n(r("ui.result.nextTrainReady"))}</span>
         <span class="u1-next-text">${n(y)}</span>
@@ -2212,12 +2273,12 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
     `}else g&&(h=`
       <div class="u1-next-row">
         <span class="u1-next-badge muted">${n(r("ui.result.nextTrainWait"))}</span>
-        <span class="u1-next-text">${n(`${g.name}까지 ${F(g.diff)}냥 남음`)}</span>
+        <span class="u1-next-text">${n(`${g.name}까지 ${U(g.diff)}냥 남음`)}</span>
       </div>
-    `);let f="",x="",v=0;const k=t.clearedStages[i.stageId],b=Is[i.stageId],A=b?a.characters[b]?.sect??se[b]?.sect??"":"",$=s.order<11?s.order+1:null;if(!i.victory&&!k?.cleared){const S=$?A?`${$}장·${A} 해금`:`${$}장 해금`:`${s.order}장 수호 완료`,y=d.find(N=>N.atSec>i.elapsedSec+1),z=d[d.length-1]?.name||s.bossName;if(!y)f=`마두 ${z}의 목전에 다다랐다`,x=`${z} 격파 시 ${S}`,v=92;else{const N=Math.max(1,Math.round(y.atSec-i.elapsedSec)),O=jn(N);if(v=Math.max(5,Math.min(98,Math.round(i.elapsedSec/Math.max(1,y.atSec)*100))),y.kind==="midboss"){const I=y.ordinal===1?"첫 소두목":"둘째 소두목";f=`어둠 너머 ${y.name}의 기척이 가까웠다`,x=`${I}까지 ${O} 남음 (${le(i.elapsedSec)} / ${le(y.atSec)})`}else f=`혈월의 정점, ${y.name}까지 한 걸음`,x=`마두 출현까지 ${O} 남음 · ${S}`}}else{const S=$?Ae.find(M=>M.order===$):null,y=S&&!t.clearedStages[S.id]?.cleared,C=Za(a.meta),N=t.characterMastery[i.characterId]?.score??0,O=dt(N,a.meta),I=C.findIndex(M=>M.id===O.id),P=I>=0&&I<C.length-1?C[I+1]:null,D=k?.clearedDifficulties??[],G=aa(),w=!!t.dailyRecords[G.dateKey]?.cleared;if(y&&S){const M=Object.values(t.clearedStages).filter(j=>j.cleared).length;f=`다음 산문, ${S.name}이 부른다`,x=`${S.order}장 ${S.name} 수호 (${M} / 11장)`,v=Math.round(M/11*100)}else if(P&&P.reqScore-N<=800){const M=r(P.nameKey)||P.fallbackName;f=`${o.sect}의 검기가 새 경지에 닿으려 한다`,x=`${M} 경지까지 ${F(Math.max(1,P.reqScore-N))}점 (${F(N)} / ${F(P.reqScore)})`;const j=Math.max(1,P.reqScore-O.reqScore);v=Math.max(4,Math.min(99,Math.round((N-O.reqScore)/j*100)))}else if(!D.includes("master"))f="더 짙은 혈월 아래 실력을 시험할 때",x=`${s.order}장 고수 난이도 돌파 (은자 +40%)`,v=33;else if(!w)f="오늘 밤 강호의 시험이 열렸다",x=`일일 도전(${G.ruleTitle}) 완료 · 은자 +${G.silverBonusPct}%`,v=0;else if(P){const M=r(P.nameKey)||P.fallbackName;f=`${o.sect} ${M}의 경지를 향해`,x=`경지 점수 ${F(N)} / ${F(P.reqScore)}점`;const j=Math.max(1,P.reqScore-O.reqScore);v=Math.max(4,Math.min(99,Math.round((N-O.reqScore)/j*100)))}else f="생사의 경계에서 이름을 새길 때",x=`${s.order}장 생사 난이도 완주 (은자 +100%)`,v=66}const T=c.length>0?`
+    `);let f="",b="",v=0;const k=t.clearedStages[i.stageId],x=Fn[i.stageId],T=x?a.characters[x]?.sect??ne[x]?.sect??"":"",$=s.order<11?s.order+1:null;if(!i.victory&&!k?.cleared){const S=$?T?`${$}장·${T} 해금`:`${$}장 해금`:`${s.order}장 수호 완료`,y=c.find(F=>F.atSec>i.elapsedSec+1),O=c[c.length-1]?.name||s.bossName;if(!y)f=`마두 ${O}의 목전에 다다랐다`,b=`${O} 격파 시 ${S}`,v=92;else{const F=Math.max(1,Math.round(y.atSec-i.elapsedSec)),L=Zs(F);if(v=Math.max(5,Math.min(98,Math.round(i.elapsedSec/Math.max(1,y.atSec)*100))),y.kind==="midboss"){const I=y.ordinal===1?"첫 소두목":"둘째 소두목";f=`어둠 너머 ${y.name}의 기척이 가까웠다`,b=`${I}까지 ${L} 남음 (${me(i.elapsedSec)} / ${me(y.atSec)})`}else f=`혈월의 정점, ${y.name}까지 한 걸음`,b=`마두 출현까지 ${L} 남음 · ${S}`}}else{const S=$?Ce.find(C=>C.order===$):null,y=S&&!t.clearedStages[S.id]?.cleared,P=yi(a.meta),F=t.characterMastery[i.characterId]?.score??0,L=$t(F,a.meta),I=P.findIndex(C=>C.id===L.id),D=I>=0&&I<P.length-1?P[I+1]:null,N=k?.clearedDifficulties??[],j=Ca(),w=!!t.dailyRecords[j.dateKey]?.cleared;if(y&&S){const C=Object.values(t.clearedStages).filter(_=>_.cleared).length;f=`다음 산문, ${S.name}이 부른다`,b=`${S.order}장 ${S.name} 수호 (${C} / 11장)`,v=Math.round(C/11*100)}else if(D&&D.reqScore-F<=800){const C=r(D.nameKey)||D.fallbackName;f=`${o.sect}의 검기가 새 경지에 닿으려 한다`,b=`${C} 경지까지 ${U(Math.max(1,D.reqScore-F))}점 (${U(F)} / ${U(D.reqScore)})`;const _=Math.max(1,D.reqScore-L.reqScore);v=Math.max(4,Math.min(99,Math.round((F-L.reqScore)/_*100)))}else if(!N.includes("master"))f="더 짙은 혈월 아래 실력을 시험할 때",b=`${s.order}장 고수 난이도 돌파 (은자 +40%)`,v=33;else if(!w)f="오늘 밤 강호의 시험이 열렸다",b=`일일 도전(${j.ruleTitle}) 완료 · 은자 +${j.silverBonusPct}%`,v=0;else if(D){const C=r(D.nameKey)||D.fallbackName;f=`${o.sect} ${C}의 경지를 향해`,b=`경지 점수 ${U(F)} / ${U(D.reqScore)}점`;const _=Math.max(1,D.reqScore-L.reqScore);v=Math.max(4,Math.min(99,Math.round((F-L.reqScore)/_*100)))}else f="생사의 경계에서 이름을 새길 때",b=`${s.order}장 생사 난이도 완주 (은자 +100%)`,v=66}const A=d.length>0?`
         <div class="u1-next-row unlocked">
           <span class="u1-next-badge unlock">${n(r("ui.result.nextUnlockedLabel"))}</span>
-          <span class="u1-next-text">${n(c.join(" · "))}</span>
+          <span class="u1-next-text">${n(d.join(" · "))}</span>
         </div>
       `:"",q=`
     <div class="u1-next-goal-card">
@@ -2225,7 +2286,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <span class="u1-next-badge goal">${n(r("ui.result.nextGoalLabel"))}</span>
         <strong class="u1-next-goal-title">${n(f)}</strong>
       </div>
-      <div class="u1-next-goal-cond u1-tabular-num">${n(x)}</div>
+      <div class="u1-next-goal-cond u1-tabular-num">${n(b)}</div>
       <div class="u1-next-goal-track" aria-hidden="true">
         <div class="u1-next-goal-fill" style="width:${v}%"></div>
       </div>
@@ -2233,20 +2294,20 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
   `;return{html:`
       <section class="u1-next-steps-card" aria-label="${n(r("ui.result.nextStepsTitle"))}">
         <div class="u1-next-steps-title">${n(r("ui.result.nextStepsTitle"))}</div>
-        ${T}
+        ${A}
         ${h}
         ${q}
       </section>
-    `,affordableCount:p.length}}function Ko(i,e,t,a){const r=Za(t.meta),s=i.characterMastery[e]?.score??0,d=dt(s,t.meta),c=r.findIndex(b=>b.id===d.id),u=c>=0&&c<r.length-1?r[c+1]:null,p=a(d.nameKey)||d.fallbackName;let g=100,h=a("ui.result.masteryMax",{cur:p}),f=`${F(s)}점`;if(u){const b=Math.max(1,u.reqScore-d.reqScore);g=Math.max(0,Math.min(100,Math.round((s-d.reqScore)/b*100)));const A=a(u.nameKey)||u.fallbackName;h=a("ui.result.masteryNext",{cur:p,next:A}),f=`${F(s)} / ${F(u.reqScore)}점`}const x=gt(t.characters),v=x.find(b=>!qe(i,b.id));let k="";if(v){const b=v.unlock.type==="clearStage"&&v.unlock.stage?a("ui.charSelect.unlockStage",{stage:Oe(v.unlock.stage)}):a("ui.common.locked"),A=i.unlockedCharacters.length,$=Math.round(A/Math.max(1,x.length)*100);k=`
+    `,affordableCount:p.length}}function nr(i,e,t,a){const r=yi(t.meta),s=i.characterMastery[e]?.score??0,c=$t(s,t.meta),d=r.findIndex(x=>x.id===c.id),u=d>=0&&d<r.length-1?r[d+1]:null,p=a(c.nameKey)||c.fallbackName;let g=100,h=a("ui.result.masteryMax",{cur:p}),f=`${U(s)}점`;if(u){const x=Math.max(1,u.reqScore-c.reqScore);g=Math.max(0,Math.min(100,Math.round((s-c.reqScore)/x*100)));const T=a(u.nameKey)||u.fallbackName;h=a("ui.result.masteryNext",{cur:p,next:T}),f=`${U(s)} / ${U(u.reqScore)}점`}const b=Et(t.characters),v=b.find(x=>!Ke(i,x.id));let k="";if(v){const x=v.unlock.type==="clearStage"&&v.unlock.stage?a("ui.charSelect.unlockStage",{stage:Oe(v.unlock.stage)}):a("ui.common.locked"),T=i.unlockedCharacters.length,$=Math.round(T/Math.max(1,b.length)*100);k=`
       <div class="u1-unlock-row">
         <div class="u1-unlock-row-head">
           <span>${n(a("ui.result.nextSectUnlock",{sect:v.sect}))}</span>
-          <span class="u1-unlock-meta">${A} / ${x.length} 문파</span>
+          <span class="u1-unlock-meta">${T} / ${b.length} 문파</span>
         </div>
         <div class="u1-unlock-track">
           <div class="u1-unlock-fill sect" style="width:${$}%"></div>
         </div>
-        <div class="u1-unlock-hint">${n(b)}</div>
+        <div class="u1-unlock-hint">${n(x)}</div>
       </div>
     `}return`
     <section class="u1-unlock-card">
@@ -2262,157 +2323,230 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       </div>
       ${k}
     </section>
-  `}function Wo(i,e,t,a,r,o,s,d,c,u){ne("result");const p=wt(),g=r.characters[e.characterId]??se[e.characterId]??se.huashan,h=Oe(e.stageId),f=o(`ui.stageSelect.diff.${e.difficultyId}`),x=d||a.profile?.nickname||"",v=Zs(a,x,{characterId:e.characterId,stageId:e.stageId,victory:e.victory,elapsedSec:e.elapsedSec,kills:e.kills}),k=!!(t?.isNewBestTime||t?.isNewBestKills||v.isNewPersonalBest),b=`story.${e.stageId}.outro`,A=o(b),$=e.victory&&A!==b?A:"",T=e.damageBreakdown.reduce((R,Z)=>R+Math.max(0,Z.totalDamage),0),q=[...e.damageBreakdown].sort((R,Z)=>Z.totalDamage-R.totalDamage),S=Math.max(1,q[0]?.totalDamage??1),y=q[0]??null,C=y&&T>0?Math.round(y.totalDamage/T*100):0,z=q.map((R,Z)=>{const ge=T>0?Math.round(R.totalDamage/T*100):0,Se=Math.max(5,Math.round(R.totalDamage/S*100)),Ht=R.evolved?`<span class="u1-path-pill" style="background:rgba(255,126,84,0.22);color:#ffb89c">${n(o("ui.levelup.badgeAwaken"))}</span>`:R.kind==="ultimate"?`<span class="u1-path-pill" style="background:rgba(224,71,66,0.22);color:#ffb4ae">${n(o("ui.hud.ultimate"))}</span>`:`<span style="font-size:11px;color:var(--text-muted)">${R.level}${n(o("ui.common.starSuffix"))}</span>`;return`
-        <div class="u1-dmg-row ${Z===0?"top-skill":""}">
-          <div class="u1-equip-icon">${ue(R.icon,24)}</div>
+  `}function sr(i,e,t,a,r,o,s,c,d,u,p){re("result");const g=_t(),h=r.characters[e.characterId]??ne[e.characterId]??ne.huashan,f=Ce.find(R=>R.id===e.stageId)??Ce[0],b=f.order<11?Ce.find(R=>R.order===f.order+1)??null:null,v=e.victory&&f.order===11,k=b?r.stages[b.id]:void 0,x=k?.unlock,T=!!b&&e.victory&&(!x||x.type==="default"||x.type==="clearStage"&&x.stage===e.stageId),$=!!(b&&(T||Za(a,b.order,k))),A=!b||$?"":x?.type==="clearStage"&&x.stage?`${Oe(x.stage)} 돌파 시 해금`:`${f.order}장 돌파 시 해금`,q=tr(a),S=b?ar(b.id,r):{totalLevels:0},y=e.victory&&!!b&&$&&S.totalLevels>0&&q<S.totalLevels,P=y&&q<=Math.floor(S.totalLevels*.5),O=Math.max(0,Math.floor(p?.chapterStreak??(e.victory?1:0))),F=Math.max(2,Math.min(15,Math.round(p?.autoContinueDelaySec??6))),L=a.settings.autoContinueChapter!==!1,D=e.victory&&(!!b&&$&&!!s.onNextChapter||v&&!!s.onGoEnding)&&L&&!P,N=Oe(e.stageId),j=o(`ui.stageSelect.diff.${e.difficultyId}`),w=c||a.profile?.nickname||"",C=rs(a,w,{characterId:e.characterId,stageId:e.stageId,victory:e.victory,elapsedSec:e.elapsedSec,kills:e.kills}),_=!!(t?.isNewBestTime||t?.isNewBestKills||C.isNewPersonalBest),V=`story.${e.stageId}.outro`,H=o(V),te=e.victory&&H!==V?H:"",Z=e.damageBreakdown.reduce((R,ee)=>R+Math.max(0,ee.totalDamage),0),G=[...e.damageBreakdown].sort((R,ee)=>ee.totalDamage-R.totalDamage),Q=Math.max(1,G[0]?.totalDamage??1),pe=G[0]??null,_e=pe&&Z>0?Math.round(pe.totalDamage/Z*100):0,et=G.map((R,ee)=>{const le=Z>0?Math.round(R.totalDamage/Z*100):0,Me=Math.max(5,Math.round(R.totalDamage/Q*100)),Bt=R.evolved?`<span class="u1-path-pill" style="background:rgba(255,126,84,0.22);color:#ffb89c">${n(o("ui.levelup.badgeAwaken"))}</span>`:R.kind==="ultimate"?`<span class="u1-path-pill" style="background:rgba(224,71,66,0.22);color:#ffb4ae">${n(o("ui.hud.ultimate"))}</span>`:`<span style="font-size:11px;color:var(--text-muted)">${R.level}${n(o("ui.common.starSuffix"))}</span>`;return`
+        <div class="u1-dmg-row ${ee===0?"top-skill":""}">
+          <div class="u1-equip-icon">${ye(R.icon,24)}</div>
           <div style="min-width:0">
             <div style="display:flex;align-items:center;gap:6px">
               <span style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${n(R.name)}</span>
-              ${Ht}
+              ${Bt}
             </div>
             <div class="u1-dmg-track">
-              <div class="u1-dmg-fill" data-dmg-bar-pct="${Se}" style="width:${p.reduceMotion?Se:0}%"></div>
+              <div class="u1-dmg-fill" data-dmg-bar-pct="${Me}" style="width:${g.reduceMotion?Me:0}%"></div>
             </div>
           </div>
           <div class="u1-dmg-right">
-            <div class="u1-tabular-num" data-dmg-val="${Math.round(R.totalDamage)}">${ot(R.totalDamage)}</div>
-            <div class="u1-dmg-sub">${ge}% · 초당 ${ot(R.dps)}</div>
+            <div class="u1-tabular-num" data-dmg-val="${Math.round(R.totalDamage)}">${yt(R.totalDamage)}</div>
+            <div class="u1-dmg-sub">${le}% · 초당 ${yt(R.dps)}</div>
           </div>
         </div>
-      `}).join(""),N=[];if(t?.isNewBestTime&&N.push(o("ui.result.newRecordTime")),t?.isNewBestKills&&N.push(o("ui.result.newRecordKills")),t&&t.newlyUnlockedStages.length>0){const R=t.newlyUnlockedStages.map(Z=>Oe(Z)).join(", ");N.push(`새 장 해금: ${R}`)}if(t&&t.newlyUnlockedCharacters.length>0){const R=t.newlyUnlockedCharacters.map(Z=>r.characters[Z]?.sect??se[Z]?.sect??Z).join(", ");N.push(o("ui.result.newUnlockBanner",{names:R}))}if(t&&t.newlyUnlockedCostume2.length>0&&N.push(o("ui.result.costumeUnlockBanner")),t&&t.rankedUp){const R=o(`meta.rank.${t.newRankId}`);N.push(o("ui.result.rankUpBanner",{rank:R}));const Z=g.masteryTraits?.[t.newRankId];Z?.name&&N.push(o("ui.result.traitUnlockBanner",{name:Z.name,desc:Z.desc??""}))}const O=N.length>0?`<div class="u1-result-celebrate">${N.map(R=>`<div class="u1-celebrate-line">✦ ${n(R)}</div>`).join("")}</div>`:"",I=de(e.characterId,g.color,g.secondaryColor,"avatar",g.name),P=vs(r.meta),D=e.companionId??null,G=D?r.characters[D]??se[D]??null:null;let w="";if(G&&D){const R=ys({...G,id:D},r),Z=de(D,G.color,G.secondaryColor,"avatar",G.name);w=`
-      <div class="u1-result-mode-badge ally" style="--ally-color:${n(G.color)}">
-        <span class="u1-result-mode-avatar">${Z}</span>
+      `}).join(""),we=[];if(t?.isNewBestTime&&we.push(o("ui.result.newRecordTime")),t?.isNewBestKills&&we.push(o("ui.result.newRecordKills")),t&&t.newlyUnlockedStages.length>0){const R=t.newlyUnlockedStages.map(ee=>Oe(ee)).join(", ");we.push(`새 장 해금: ${R}`)}if(t&&t.newlyUnlockedCharacters.length>0){const R=t.newlyUnlockedCharacters.map(ee=>r.characters[ee]?.sect??ne[ee]?.sect??ee).join(", ");we.push(o("ui.result.newUnlockBanner",{names:R}))}if(t&&t.newlyUnlockedCostume2.length>0&&we.push(o("ui.result.costumeUnlockBanner")),t&&t.rankedUp){const R=o(`meta.rank.${t.newRankId}`);we.push(o("ui.result.rankUpBanner",{rank:R}));const ee=h.masteryTraits?.[t.newRankId];ee?.name&&we.push(o("ui.result.traitUnlockBanner",{name:ee.name,desc:ee.desc??""}))}const ca=we.length>0?`<div class="u1-result-celebrate">${we.map(R=>`<div class="u1-celebrate-line">✦ ${n(R)}</div>`).join("")}</div>`:"",ut=xe(e.characterId,h.color,h.secondaryColor,"avatar",h.name),ge=Rn(r.meta),Ie=e.companionId??null,oe=Ie?r.characters[Ie]??ne[Ie]??null:null;let Le="";if(oe&&Ie){const R=In({...oe,id:Ie},r),ee=xe(Ie,oe.color,oe.secondaryColor,"avatar",oe.name);Le=`
+      <div class="u1-result-mode-badge ally" style="--ally-color:${n(oe.color)}">
+        <span class="u1-result-mode-avatar">${ee}</span>
         <span class="u1-result-mode-pill">${n(o("ui.result.modeCompanion"))}</span>
-        <strong class="u1-result-mode-name">${n(G.sect)} ${n(G.name)}</strong>
-        <span class="u1-result-mode-meta">${n(R.skillName)} · ${P.intervalMin}분마다 합격기</span>
+        <strong class="u1-result-mode-name">${n(oe.sect)} ${n(oe.name)}</strong>
+        <span class="u1-result-mode-meta">${n(R.skillName)} · ${ge.intervalMin}분마다 합격기</span>
       </div>
-    `}else w=`
+    `}else Le=`
       <div class="u1-result-mode-badge solo">
         <span class="u1-result-mode-pill solo">${n(o("ui.result.modeSolo"))}</span>
         <span class="u1-result-mode-meta">본문 무공 집중 · 전부 위력 150%</span>
       </div>
-    `;const M=[];v.fastestClearRank!==null&&M.push(`장 최단 돌파 ${v.fastestClearRank}위`),v.bestTimeRank!==null&&M.push(`최고 생존 ${v.bestTimeRank}위`),v.mostKillsRank!==null&&M.push(`최다 처치 ${v.mostKillsRank}위`);const j=k||M.length>0?`
-      <div class="u1-result-rank-card u1-res-stagger ${k?"is-best":""}" style="--u1-stagger-i:1">
-        ${k?`<div class="u1-result-pb-banner ${p.reduceMotion?"":"has-sheen"}">${L("trophy",15)}<span>${n(o("ui.result.personalBestBanner"))}</span></div>`:""}
+    `;const ze=[];C.fastestClearRank!==null&&ze.push(`장 최단 돌파 ${C.fastestClearRank}위`),C.bestTimeRank!==null&&ze.push(`최고 생존 ${C.bestTimeRank}위`),C.mostKillsRank!==null&&ze.push(`최다 처치 ${C.mostKillsRank}위`);const Ft=_||ze.length>0?`
+      <div class="u1-result-rank-card u1-res-stagger ${_?"is-best":""}" style="--u1-stagger-i:1">
+        ${_?`<div class="u1-result-pb-banner ${g.reduceMotion?"":"has-sheen"}">${E("trophy",15)}<span>${n(o("ui.result.personalBestBanner"))}</span></div>`:""}
         <div class="u1-result-rank-row">
           <div class="u1-result-rank-info">
             <span class="u1-result-rank-label">${n(o("ui.result.localRankLabel"))}</span>
-            <strong class="u1-result-rank-values">${M.length>0?M.map(R=>`<span class="u1-nowrap-seg">${n(R)}</span>`).join('<span class="u1-seg-dot" aria-hidden="true">·</span>'):`<span class="u1-nowrap-seg">${n(`총 ${v.totalLocalRuns}판 기록`)}</span>`}</strong>
+            <strong class="u1-result-rank-values">${ze.length>0?ze.map(R=>`<span class="u1-nowrap-seg">${n(R)}</span>`).join('<span class="u1-seg-dot" aria-hidden="true">·</span>'):`<span class="u1-nowrap-seg">${n(`총 ${C.totalLocalRuns}판 기록`)}</span>`}</strong>
           </div>
-          ${s.onRanking?`<button type="button" class="u1-btn u1-btn-glass u1-result-rank-btn" data-action="ranking">${L("trophy",13)}<span>${n(o("ui.ranking.title"))}</span></button>`:""}
+          ${s.onRanking?`<button type="button" class="u1-btn u1-btn-glass u1-result-rank-btn" data-action="ranking">${E("trophy",13)}<span>${n(o("ui.ranking.title"))}</span></button>`:""}
         </div>
       </div>
-    `:"",U=!e.victory&&c&&Number.isFinite(c.hpPct)&&c.hpPct>0&&c.hpPct<100,H=U?Math.max(1,Math.min(99,Math.round(c.hpPct))):0,ie=U?`
+    `:"",X=!e.victory&&d&&Number.isFinite(d.hpPct)&&d.hpPct>0&&d.hpPct<100,Y=X?Math.max(1,Math.min(99,Math.round(d.hpPct))):0,Lt=X?`
       <div class="u1-boss-closecall u1-res-stagger" style="--u1-stagger-i:1" role="status">
         <div class="u1-boss-closecall-head">
-          <span class="u1-boss-closecall-name">${n(c.name)} 남은 체력</span>
-          <strong class="u1-boss-closecall-pct u1-tabular-num" data-ref="bossClosePct">아깝다 ${H}%</strong>
+          <span class="u1-boss-closecall-name">${n(d.name)} 남은 체력</span>
+          <strong class="u1-boss-closecall-pct u1-tabular-num" data-ref="bossClosePct">아깝다 ${Y}%</strong>
         </div>
         <div class="u1-boss-closecall-track">
-          <div class="u1-boss-closecall-fill" data-ref="bossCloseFill" style="width:${p.reduceMotion?H:100}%"></div>
+          <div class="u1-boss-closecall-fill" data-ref="bossCloseFill" style="width:${g.reduceMotion?Y:100}%"></div>
         </div>
       </div>
-    `:"",ee=Math.max(0,Math.round(e.silverEarned)),V=!D&&P.silverPct>0?P.silverPct:0,Q=V>0&&ee>0?Math.max(1,Math.round(ee/(1+V/100))):ee,ve=V>0&&ee>0?`<em class="u1-silver-bonus-chip" data-ref="silverBonusChip">+${V}%</em>`:"",Ce=Math.max(0,Math.round(t?.masteryGained??0)),Re=Ce>0?`<span class="u1-metric-sub-xp u1-tabular-num" data-ref="metricMasteryGain">+${F(Ce)} 숙련</span>`:"",Ot=e.victory?"승":"패",ye=`<div class="u1-result-stamp ${e.victory?"win":"lose"}" aria-hidden="true">${Ot}</div>`,He=e.victory?"":'<div class="u1-ink-splatter-bg" aria-hidden="true"></div>',we=Math.max(0,Math.floor(e.maxCombo??0)),Pe=Math.max(0,Math.round(e.damageTaken??0)),K=Vo(e,t,a,r,o),W=Ko(a,e.characterId,r,o);i.innerHTML=`
-    <div class="u1-screen u1-modern-bg u1-result-screen ${e.victory?"victory":"defeat"} ${p.reduceMotion?"u1-motion-reduced":""}" data-ref="resultRoot">
-      <div class="u1-result-rays" aria-hidden="true"></div>
-      ${He}
-
-      <header class="u1-result-hero u1-res-stagger" style="--u1-stagger-i:0">
-        ${ye}
-        <span class="u1-result-tag">${n(h)} · ${n(f)}${x?` · ${n(x)}`:""}</span>
-        <div class="u1-result-head-flex">
-          <div class="u1-result-avatar-wrap">${I}</div>
-          <div style="text-align:left;min-width:0">
-            <h2 class="u1-result-title">${n(e.victory?o("ui.result.victoryTitle"):o("ui.result.defeatTitle"))}</h2>
-            <div class="u1-result-sub">${n(`${g.sect} ${g.name} · `)}${n(e.victory?o("ui.result.victorySub"):o("ui.result.defeatSub"))}</div>
-          </div>
-        </div>
-        ${w}
-        ${$?`<p class="u1-result-outro">“${n($)}”</p>`:""}
-      </header>
-
-      <div class="u1-scroll-body">
-        ${ie}
-        ${j}
-        ${O}
-
-        <div class="u1-result-metrics u1-res-stagger" style="--u1-stagger-i:2">
-          <div class="u1-metric-card ${t?.isNewBestTime?"new-record":""}">
-            <span class="u1-metric-k">${n(o("ui.result.survivalTime"))}${t?.isNewBestTime?' <em class="u1-new-rec-chip">신기록!</em>':""}</span>
-            <span class="u1-metric-v u1-tabular-num" data-ref="metricTime">${le(e.elapsedSec)}</span>
-          </div>
-          <div class="u1-metric-card ${t?.isNewBestKills?"new-record":""}">
-            <span class="u1-metric-k">${n(o("ui.result.kills"))}${t?.isNewBestKills?' <em class="u1-new-rec-chip">신기록!</em>':""}</span>
-            <span class="u1-metric-v u1-tabular-num" data-ref="metricKills">${F(e.kills)}</span>
-          </div>
-          <div class="u1-metric-card u1-silver-wallet-card" data-ref="silverWalletCard">
-            <span class="u1-metric-k">${n(o("ui.result.silver"))} ${ve}</span>
-            <span class="u1-metric-v silver u1-tabular-num" data-ref="metricSilver">+${F(ee)}${n(o("ui.common.silverUnit"))}</span>
-          </div>
-          <div class="u1-metric-card">
-            <span class="u1-metric-k">${n(o("ui.result.levelReached"))}</span>
-            <span class="u1-metric-v u1-tabular-num" data-ref="metricLevel">${n(o("ui.common.levelPrefix"))} ${e.level}</span>
-            ${Re}
-          </div>
-        </div>
-
-        <div class="u1-res-stagger" style="--u1-stagger-i:3">${K.html}</div>
-
-        <!-- U1_5 Run Summary Card: Top Skill / Max Combo / Damage Taken -->
-        <section class="u1-summary-strip u1-res-stagger" style="--u1-stagger-i:4" aria-label="${n(o("ui.result.summaryTitle"))}">
-          <div class="u1-summary-cell">
-            <span class="u1-summary-k">${n(o("ui.result.bestSkill"))}</span>
-            <span class="u1-summary-v">${y?n(y.name):"-"}</span>
-            <span class="u1-summary-sub">${y?`${C}%`:""}</span>
-          </div>
-          <div class="u1-summary-cell">
-            <span class="u1-summary-k">${n(o("ui.result.maxCombo"))}</span>
-            <span class="u1-summary-v u1-tabular-num" data-ref="metricCombo">${F(we)}</span>
-            <span class="u1-summary-sub">${n(o("ui.hud.comboUnit"))}</span>
-          </div>
-          <div class="u1-summary-cell">
-            <span class="u1-summary-k">${n(o("ui.result.damageTaken"))}</span>
-            <span class="u1-summary-v u1-tabular-num" data-ref="metricDmgTaken">${F(Pe)}</span>
-            <span class="u1-summary-sub">체력</span>
-          </div>
-        </section>
-
-        <div class="u1-res-stagger" style="--u1-stagger-i:5">${W}</div>
-
-        <section class="u1-dmg-card u1-res-stagger" style="--u1-stagger-i:6">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-            <span style="font-size:13px;font-weight:800;color:#fff">${n(o("ui.result.damageTableTitle"))}</span>
-            <span class="u1-tabular-num" data-ref="metricTotalDmg" style="font-size:11px;font-weight:700;color:var(--text-muted)">총 ${ot(T)}</span>
-          </div>
-          ${z}
-        </section>
-
-        <div class="u1-result-ver-corner">
-          <span class="u1-result-cloud-badge" data-ref="resultCloudBadge" style="display:none"></span>
-          <button type="button" class="u1-result-ver-btn u1-tabular-num" data-action="open-changelog" aria-label="판본 바뀐 점 보기">
-            ${n(Ge().version)}${Ge().label?` · ${n(Ge().label)}`:""}
-          </button>
-        </div>
+    `:"",Be=Math.max(0,Math.round(e.silverEarned)),J=!Ie&&ge.silverPct>0?ge.silverPct:0,be=J>0&&Be>0?Math.max(1,Math.round(Be/(1+J/100))):Be,ae=J>0&&Be>0?`<em class="u1-silver-bonus-chip" data-ref="silverBonusChip">+${J}%</em>`:"",Te=Math.max(0,Math.round(t?.masteryGained??0)),Ee=Te>0?`<span class="u1-metric-sub-xp u1-tabular-num" data-ref="metricMasteryGain">+${U(Te)} 숙련</span>`:"",Ye=e.victory?"승":"패",fe=`<div class="u1-result-stamp ${e.victory?"win":"lose"}" aria-hidden="true">${Ye}</div>`,tt=e.victory?"":'<div class="u1-ink-splatter-bg" aria-hidden="true"></div>',ve=Math.max(0,Math.floor(e.maxCombo??0)),Pe=Math.max(0,Math.round(e.damageTaken??0)),it=ir(e,t,a,r,o),pt=nr(a,e.characterId,r,o),jt=e.victory&&O>=1?`<span class="u1-result-streak-badge ${O>=2?"hot":""} u1-tabular-num" data-ref="chapterStreakBadge">연전 ${O}장</span>`:"",da=P?`
+      <div class="u1-result-train-warn" role="status" data-ref="trainWarnBanner">
+        <span class="u1-train-warn-pill">권장 수련 미달</span>
+        <span class="u1-train-warn-text">수련장에 들르시오 · 현재 ${q} / 권장 ${S.totalLevels}단계</span>
       </div>
-
-      <footer class="u1-sticky-bottom u1-result-cta-stack u1-res-stagger" style="--u1-stagger-i:7">
-        <button type="button" class="u1-btn u1-btn-cta u1-result-primary-cta" data-action="retry">
-          ${L("play",20)}
-          <span>${n(o("ui.result.oneMore"))}</span>
+    `:"",ua=e.victory&&b&&!$?`
+        <div class="u1-result-next-locked" role="status" data-ref="nextLockedNotice">
+          ${E("lock",14)}
+          <span>${b.order}장 · ${n(b.name)} 잠김 (${n(A)})</span>
+        </div>
+      `:"",Pa=y?'<span class="u1-train-under-badge" data-ref="trainUnderBadge">권장 수련 미달</span>':it.affordableCount>0?'<span class="u1-btn-badge-dot" aria-label="강화 가능"></span>':"",de=e.victory&&b&&$&&s.onNextChapter?`
+        ${da}
+        <button
+          type="button"
+          class="u1-btn u1-btn-cta u1-result-primary-cta u1-result-next-cta ${D?"has-countdown":""}"
+          data-action="next-chapter"
+          data-next-stage="${n(b.id)}"
+        >
+          ${D?sn(F):E("play",20)}
+          <span class="u1-result-next-copy">
+            <strong class="u1-result-next-main">다음 장으로 ▶ ${b.order}장 · ${n(b.name)}</strong>
+            ${D?`<em class="u1-result-countdown-sub u1-tabular-num" data-ref="autoCountdownLabel">${F}초 뒤 다음 장으로</em>`:P?'<em class="u1-result-countdown-sub muted">자동 이어 하기 멈춤 · 먼저 수련장을 권한다</em>':""}
+          </span>
         </button>
-        <div class="u1-result-secondary-row">
-          <button type="button" class="u1-btn u1-btn-glass" data-action="training" style="position:relative">
-            ${L("training",16)}
+        <div class="u1-result-secondary-row cols-3">
+          <button
+            type="button"
+            class="u1-btn u1-btn-glass u1-result-sec-train ${y?"warn-emphasis":""} ${P?"severe":""}"
+            data-action="training"
+            style="position:relative"
+          >
+            ${E("training",15)}
             <span>${n(o("ui.result.goTraining"))}</span>
-            ${K.affordableCount>0?'<span class="u1-btn-badge-dot" aria-label="강화 가능"></span>':""}
+            ${Pa}
+          </button>
+          <button type="button" class="u1-btn u1-btn-glass" data-action="retry">
+            <span>다시 하기</span>
           </button>
           <button type="button" class="u1-btn u1-btn-glass" data-action="title">
             <span>${n(o("ui.result.goTitle"))}</span>
           </button>
         </div>
+      `:v&&s.onGoEnding?`
+        <button
+          type="button"
+          class="u1-btn u1-btn-cta u1-result-primary-cta u1-result-next-cta ${D?"has-countdown":""}"
+          data-action="go-ending"
+        >
+          ${D?sn(F):E("trophy",20)}
+          <span class="u1-result-next-copy">
+            <strong class="u1-result-next-main">결말 · 만든 이 보기 ▶</strong>
+            ${D?`<em class="u1-result-countdown-sub u1-tabular-num" data-ref="autoCountdownLabel">${F}초 뒤 결말로</em>`:""}
+          </span>
+        </button>
+        <div class="u1-result-secondary-row cols-3">
+          <button type="button" class="u1-btn u1-btn-glass" data-action="training" style="position:relative">
+            ${E("training",15)}
+            <span>${n(o("ui.result.goTraining"))}</span>
+            ${it.affordableCount>0?'<span class="u1-btn-badge-dot" aria-label="강화 가능"></span>':""}
+          </button>
+          <button type="button" class="u1-btn u1-btn-glass" data-action="retry">
+            <span>다시 하기</span>
+          </button>
+          <button type="button" class="u1-btn u1-btn-glass" data-action="title">
+            <span>${n(o("ui.result.goTitle"))}</span>
+          </button>
+        </div>
+      `:`
+      ${ua}
+      <button type="button" class="u1-btn u1-btn-cta u1-result-primary-cta" data-action="retry">
+        ${E("play",20)}
+        <span>${n(e.victory?o("ui.result.oneMore"):"다시 하기")}</span>
+      </button>
+      <div class="u1-result-secondary-row">
+        <button type="button" class="u1-btn u1-btn-glass" data-action="training" style="position:relative">
+          ${E("training",16)}
+          <span>${n(o("ui.result.goTraining"))}</span>
+          ${it.affordableCount>0?'<span class="u1-btn-badge-dot" aria-label="강화 가능"></span>':""}
+        </button>
+        <button type="button" class="u1-btn u1-btn-glass" data-action="title">
+          <span>${n(o("ui.result.goTitle"))}</span>
+        </button>
+      </div>
+    `;i.innerHTML=`
+    <div class="u1-screen u1-modern-bg u1-result-screen ${e.victory?"victory":"defeat"} ${g.reduceMotion?"u1-motion-reduced":""}" data-ref="resultRoot">
+      <div class="u1-result-rays" aria-hidden="true"></div>
+      ${tt}
+
+      <header class="u1-result-hero u1-res-stagger" style="--u1-stagger-i:0">
+        ${fe}
+        <div class="u1-result-tag-row">
+          <span class="u1-result-tag">${n(N)} · ${n(j)}${w?` · ${n(w)}`:""}</span>
+          ${jt}
+        </div>
+        <div class="u1-result-head-flex">
+          <div class="u1-result-avatar-wrap">${ut}</div>
+          <div style="text-align:left;min-width:0">
+            <h2 class="u1-result-title">${n(e.victory?o("ui.result.victoryTitle"):o("ui.result.defeatTitle"))}</h2>
+            <div class="u1-result-sub">${n(`${h.sect} ${h.name} · `)}${n(e.victory?o("ui.result.victorySub"):o("ui.result.defeatSub"))}</div>
+          </div>
+        </div>
+        ${Le}
+        ${te?`<p class="u1-result-outro">“${n(te)}”</p>`:""}
+      </header>
+
+      <div class="u1-scroll-body">
+        ${Lt}
+        ${Ft}
+        ${ca}
+
+        <div class="u1-result-metrics u1-res-stagger" style="--u1-stagger-i:2">
+          <div class="u1-metric-card ${t?.isNewBestTime?"new-record":""}">
+            <span class="u1-metric-k">${n(o("ui.result.survivalTime"))}${t?.isNewBestTime?' <em class="u1-new-rec-chip">신기록!</em>':""}</span>
+            <span class="u1-metric-v u1-tabular-num" data-ref="metricTime">${me(e.elapsedSec)}</span>
+          </div>
+          <div class="u1-metric-card ${t?.isNewBestKills?"new-record":""}">
+            <span class="u1-metric-k">${n(o("ui.result.kills"))}${t?.isNewBestKills?' <em class="u1-new-rec-chip">신기록!</em>':""}</span>
+            <span class="u1-metric-v u1-tabular-num" data-ref="metricKills">${U(e.kills)}</span>
+          </div>
+          <div class="u1-metric-card u1-silver-wallet-card" data-ref="silverWalletCard">
+            <span class="u1-metric-k">${n(o("ui.result.silver"))} ${ae}</span>
+            <span class="u1-metric-v silver u1-tabular-num" data-ref="metricSilver">+${U(Be)}${n(o("ui.common.silverUnit"))}</span>
+          </div>
+          <div class="u1-metric-card">
+            <span class="u1-metric-k">${n(o("ui.result.levelReached"))}</span>
+            <span class="u1-metric-v u1-tabular-num" data-ref="metricLevel">${n(o("ui.common.levelPrefix"))} ${e.level}</span>
+            ${Ee}
+          </div>
+        </div>
+
+        <div class="u1-res-stagger" style="--u1-stagger-i:3">${it.html}</div>
+
+        <!-- U1_5 Run Summary Card: Top Skill / Max Combo / Damage Taken -->
+        <section class="u1-summary-strip u1-res-stagger" style="--u1-stagger-i:4" aria-label="${n(o("ui.result.summaryTitle"))}">
+          <div class="u1-summary-cell">
+            <span class="u1-summary-k">${n(o("ui.result.bestSkill"))}</span>
+            <span class="u1-summary-v">${pe?n(pe.name):"-"}</span>
+            <span class="u1-summary-sub">${pe?`${_e}%`:""}</span>
+          </div>
+          <div class="u1-summary-cell">
+            <span class="u1-summary-k">${n(o("ui.result.maxCombo"))}</span>
+            <span class="u1-summary-v u1-tabular-num" data-ref="metricCombo">${U(ve)}</span>
+            <span class="u1-summary-sub">${n(o("ui.hud.comboUnit"))}</span>
+          </div>
+          <div class="u1-summary-cell">
+            <span class="u1-summary-k">${n(o("ui.result.damageTaken"))}</span>
+            <span class="u1-summary-v u1-tabular-num" data-ref="metricDmgTaken">${U(Pe)}</span>
+            <span class="u1-summary-sub">체력</span>
+          </div>
+        </section>
+
+        <div class="u1-res-stagger" style="--u1-stagger-i:5">${pt}</div>
+
+        <section class="u1-dmg-card u1-res-stagger" style="--u1-stagger-i:6">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+            <span style="font-size:13px;font-weight:800;color:#fff">${n(o("ui.result.damageTableTitle"))}</span>
+            <span class="u1-tabular-num" data-ref="metricTotalDmg" style="font-size:11px;font-weight:700;color:var(--text-muted)">총 ${yt(Z)}</span>
+          </div>
+          ${et}
+        </section>
+
+        <div class="u1-result-ver-corner">
+          <span class="u1-result-cloud-badge" data-ref="resultCloudBadge" style="display:none"></span>
+          <button type="button" class="u1-result-ver-btn u1-tabular-num" data-action="open-changelog" aria-label="판본 바뀐 점 보기">
+            ${n(We().version)}${We().label?` · ${n(We().label)}`:""}
+          </button>
+        </div>
+      </div>
+
+      <footer class="u1-sticky-bottom u1-result-cta-stack u1-res-stagger" style="--u1-stagger-i:7">
+        ${de}
       </footer>
     </div>
-  `,ze(i),Xe(i);const $e=i.querySelector('[data-ref="resultRoot"]'),Je=i.querySelector('[data-ref="metricTime"]'),J=i.querySelector('[data-ref="metricKills"]'),ce=i.querySelector('[data-ref="metricSilver"]'),te=i.querySelector('[data-ref="silverWalletCard"]'),Le=i.querySelector('[data-ref="silverBonusChip"]'),ke=i.querySelector('[data-ref="metricLevel"]'),De=i.querySelector('[data-ref="metricMasteryGain"]'),re=i.querySelector('[data-ref="metricCombo"]'),_e=i.querySelector('[data-ref="metricDmgTaken"]'),pe=i.querySelector('[data-ref="metricTotalDmg"]'),Me=i.querySelector('[data-ref="bossCloseFill"]'),Ve=i.querySelector('[data-ref="bossClosePct"]'),et=o("ui.common.silverUnit"),kt=o("ui.common.levelPrefix");Je&&e.elapsedSec>0&&be({el:Je,from:0,to:e.elapsedSec,durationMs:920,delayMs:180,format:R=>le(R),scope:"result",sound:"tickAndConfirm"}),J&&e.kills>0&&be({el:J,from:0,to:e.kills,durationMs:1050,delayMs:260,format:R=>F(Math.round(R)),scope:"result",sound:"tickAndConfirm"}),ce&&ee>0?(Tn({el:ce,baseTo:Q,finalTo:ee,badgeEl:Le,baseDurationMs:820,bonusDurationMs:480,delayMs:320,format:R=>`+${F(Math.round(R))}${et}`,scope:"result"}),$e&&te&&An($e,te,Math.min(11,Math.max(6,Math.round(ee/45))),"result")):Le&&Le.classList.add("shown"),ke&&e.level>1&&be({el:ke,from:1,to:e.level,durationMs:820,delayMs:360,format:R=>`${kt} ${Math.max(1,Math.round(R))}`,scope:"result",sound:"confirmOnly"}),De&&Ce>0&&be({el:De,from:0,to:Ce,durationMs:860,delayMs:420,format:R=>`+${F(Math.round(R))} 숙련`,scope:"result",popOnFinish:!1,sound:"none"}),re&&we>0&&be({el:re,from:0,to:we,durationMs:900,delayMs:440,format:R=>F(Math.round(R)),scope:"result",sound:"confirmOnly"}),_e&&Pe>0&&be({el:_e,from:0,to:Pe,durationMs:940,delayMs:480,format:R=>F(Math.round(R)),scope:"result",sound:"none"}),pe&&T>0&&be({el:pe,from:0,to:T,durationMs:960,delayMs:520,format:R=>`총 ${ot(Math.round(R))}`,scope:"result",popOnFinish:!1,sound:"none"}),i.querySelectorAll("[data-dmg-val]").forEach((R,Z)=>{const ge=Number(R.dataset.dmgVal||"0");ge>0&&be({el:R,from:0,to:ge,durationMs:880,delayMs:520+Z*55,format:Se=>ot(Math.round(Se)),scope:"result",popOnFinish:!1,sound:"none"})});const tt=i.querySelectorAll("[data-dmg-bar-pct]");!p.reduceMotion&&tt.length>0&&Dt({scope:"result",durationMs:780,delayMs:520,onStep:R=>{const Z=qa(R);tt.forEach(ge=>{const Se=Number(ge.dataset.dmgBarPct||"0");ge.style.width=`${(Se*Z).toFixed(1)}%`})},onFinish:()=>{tt.forEach(R=>{R.style.width=`${R.dataset.dmgBarPct||"0"}%`})}}),U&&Me&&Ve&&!p.reduceMotion&&Dt({scope:"result",durationMs:980,delayMs:240,onStep:R=>{const Z=qa(R),ge=100-(100-H)*Z;Me.style.width=`${ge.toFixed(1)}%`,Ve.textContent=`아깝다 ${Math.max(H,Math.round(ge))}%`},onFinish:()=>{Me.style.width=`${H}%`,Ve.textContent=`아깝다 ${H}%`}}),e.victory&&$e&&Rn($e,18,"result"),$e&&(qt("result",()=>{$e.classList.add("u1-motion-skipped"),tt.forEach(R=>{R.style.width=`${R.dataset.dmgBarPct||"0"}%`}),Me&&(Me.style.width=`${H}%`),Ve&&(Ve.textContent=`아깝다 ${H}%`)}),$e.addEventListener("pointerdown",R=>{if(!us("result"))return;const Z=R.target;ea("result"),(!Z||!Z.closest("button"))&&R.stopPropagation()},{capture:!0})),i.querySelector('[data-action="retry"]')?.addEventListener("click",()=>{ne("result"),s.onRetry()}),i.querySelectorAll('[data-action="training"]').forEach(R=>{R.addEventListener("click",()=>{ne("result"),s.onTraining()})}),i.querySelector('[data-action="title"]')?.addEventListener("click",()=>{ne("result"),s.onTitle()}),i.querySelector('[data-action="ranking"]')?.addEventListener("click",()=>{ea("result"),s.onRanking?.()}),i.querySelector('[data-action="open-changelog"]')?.addEventListener("click",()=>{ea("result"),s.onOpenChangelog?.()});const Te=i.querySelector('[data-ref="resultCloudBadge"]');if(Te){const R=()=>{if(!Te.isConnected)return;const Z=u??{mode:"guest"},ge=ss(Z);Z.mode==="google"&&ge.saveOk?(Te.style.display="inline-flex",Te.className="u1-result-cloud-badge ok",Te.title=ge.saveText,Te.innerHTML=`${Ei(13)}<span>저장됨</span>`):ge.saveIsError?(Te.style.display="inline-flex",Te.className="u1-result-cloud-badge err",Te.title=ge.saveText,Te.innerHTML=`${Ei(13)}<span>저장 실패</span>`):Te.style.display="none"};R(),window.setTimeout(R,650),window.setTimeout(R,1800),window.setTimeout(R,3600)}}const Yo=["normal","master","lethal"];function Qo(i){return i<=3?1:i<=7?2:3}function Zo(i,e,t){const a=e?e.startsWith("boss_")?e:`boss_${e}`:null,r=a?vt(`${a}_face`)??vt(a)??(e?vt(e):null):null,o=i===11?"#ff4a42":t?"#e56b60":"#7b87a8";let s="";switch(i){case 1:s=`<path d="M5 17 Q20 8 35 17 Q20 20 5 17 Z" fill="#0d0f1a"/><path d="M13 19 L27 19 L29 36 L11 36 Z" fill="#0d0f1a"/><path d="M28 14 L36 30" stroke="${o}" stroke-width="2.2" stroke-linecap="round"/>`;break;case 2:s=`<path d="M11 9 Q20 6 29 9 L31 24 Q20 35 9 24 Z" fill="#0d0f1a"/><path d="M14 17 Q16.5 15 19 17 M21 17 Q23.5 15 26 17" stroke="${o}" stroke-width="1.8" fill="none"/><path d="M15 25 Q20 28 25 25" stroke="${o}" stroke-width="1.6" fill="none"/>`;break;case 3:s=`<path d="M11 8 L15 15 L25 15 L29 8 L28 19 L34 36 L6 36 L12 19 Z" fill="#0d0f1a"/><circle cx="16.5" cy="20" r="1.7" fill="${o}"/><circle cx="23.5" cy="20" r="1.7" fill="${o}"/>`;break;case 4:s=`<circle cx="14" cy="14" r="4.5" fill="#0d0f1a"/><path d="M7 36 L10 20 L18 20 L20 36 Z" fill="#0d0f1a"/><circle cx="26" cy="14" r="4.5" fill="#171b2d"/><path d="M20 36 L22 20 L30 20 L33 36 Z" fill="#171b2d"/><path d="M20 8 L20 35" stroke="${o}" stroke-width="1.4" stroke-dasharray="2 2"/>`;break;case 5:s='<path d="M20 7 Q30 10 30 23 L33 36 L7 36 L10 23 Q10 10 20 7 Z" fill="#0d0f1a"/><circle cx="20" cy="21" r="3.2" fill="#4ade80" opacity="0.88"/>';break;case 6:s='<rect x="10" y="9" width="20" height="4.5" rx="1.5" fill="#0d0f1a"/><path d="M13 13.5 L27 13.5 L31 36 L9 36 Z" fill="#0d0f1a"/><rect x="18.2" y="13.5" width="3.6" height="10" rx="1" fill="#fbbf24"/>';break;case 7:s=`<path d="M20 20 C13 9 4 11 7 20 C9 25 14 25 20 23 C26 25 31 25 33 20 C36 11 27 9 20 20 Z" fill="#0d0f1a"/><path d="M17 24 L11 35 L20 30 L29 35 L23 24 Z" fill="#0d0f1a"/><circle cx="20" cy="18" r="2.2" fill="${o}"/>`;break;case 8:s=`<path d="M15 8 Q28 20 15 32" stroke="#0d0f1a" stroke-width="3.2" fill="none" stroke-linecap="round"/><line x1="15" y1="9" x2="15" y2="31" stroke="rgba(255,255,255,0.45)" stroke-width="1.2"/><line x1="8" y1="20" x2="33" y2="20" stroke="${o}" stroke-width="2"/><polygon points="35,20 30,17 30,23" fill="${o}"/>`;break;case 9:s=`<circle cx="20" cy="11" r="4.5" fill="#0d0f1a"/><path d="M4 22 Q20 14 36 22 L33 36 L7 36 Z" fill="#0d0f1a"/><path d="M15 24 L25 24" stroke="${o}" stroke-width="2" stroke-linecap="round"/>`;break;case 10:s=`<path d="M12 11 L20 16 L28 11 L32 36 L8 36 Z" fill="#0d0f1a"/><circle cx="20" cy="12" r="3.8" fill="#0d0f1a"/><line x1="31" y1="6" x2="31" y2="36" stroke="${o}" stroke-width="2"/>`;break;default:s='<circle cx="20" cy="18" r="13" fill="#e03a34" opacity="0.45"/><path d="M9 14 L14 9 L20 13 L26 9 L31 14 L29 22 L35 36 L5 36 L11 22 Z" fill="#0b0812"/><circle cx="16.5" cy="19.5" r="1.8" fill="#ffe08a"/><circle cx="23.5" cy="19.5" r="1.8" fill="#ffe08a"/>';break}const d=r?`<img class="u1-stage-boss-img" src="${n(r)}" alt="" decoding="async" loading="lazy"/>`:"";return`
+  `,He(i),dt(i);const ue=i.querySelector('[data-ref="resultRoot"]'),pa=i.querySelector('[data-ref="metricTime"]'),Fe=i.querySelector('[data-ref="metricKills"]'),Ut=i.querySelector('[data-ref="metricSilver"]'),nt=i.querySelector('[data-ref="silverWalletCard"]'),he=i.querySelector('[data-ref="silverBonusChip"]'),gt=i.querySelector('[data-ref="metricLevel"]'),Tt=i.querySelector('[data-ref="metricMasteryGain"]'),Gt=i.querySelector('[data-ref="metricCombo"]'),At=i.querySelector('[data-ref="metricDmgTaken"]'),je=i.querySelector('[data-ref="metricTotalDmg"]'),Ae=i.querySelector('[data-ref="bossCloseFill"]'),Ue=i.querySelector('[data-ref="bossClosePct"]'),Vt=o("ui.common.silverUnit"),De=o("ui.common.levelPrefix");pa&&e.elapsedSec>0&&Se({el:pa,from:0,to:e.elapsedSec,durationMs:920,delayMs:180,format:R=>me(R),scope:"result",sound:"tickAndConfirm"}),Fe&&e.kills>0&&Se({el:Fe,from:0,to:e.kills,durationMs:1050,delayMs:260,format:R=>U(Math.round(R)),scope:"result",sound:"tickAndConfirm"}),Ut&&Be>0?(qs({el:Ut,baseTo:be,finalTo:Be,badgeEl:he,baseDurationMs:820,bonusDurationMs:480,delayMs:320,format:R=>`+${U(Math.round(R))}${Vt}`,scope:"result"}),ue&&nt&&Os(ue,nt,Math.min(11,Math.max(6,Math.round(Be/45))),"result")):he&&he.classList.add("shown"),gt&&e.level>1&&Se({el:gt,from:1,to:e.level,durationMs:820,delayMs:360,format:R=>`${De} ${Math.max(1,Math.round(R))}`,scope:"result",sound:"confirmOnly"}),Tt&&Te>0&&Se({el:Tt,from:0,to:Te,durationMs:860,delayMs:420,format:R=>`+${U(Math.round(R))} 숙련`,scope:"result",popOnFinish:!1,sound:"none"}),Gt&&ve>0&&Se({el:Gt,from:0,to:ve,durationMs:900,delayMs:440,format:R=>U(Math.round(R)),scope:"result",sound:"confirmOnly"}),At&&Pe>0&&Se({el:At,from:0,to:Pe,durationMs:940,delayMs:480,format:R=>U(Math.round(R)),scope:"result",sound:"none"}),je&&Z>0&&Se({el:je,from:0,to:Z,durationMs:960,delayMs:520,format:R=>`총 ${yt(Math.round(R))}`,scope:"result",popOnFinish:!1,sound:"none"}),i.querySelectorAll("[data-dmg-val]").forEach((R,ee)=>{const le=Number(R.dataset.dmgVal||"0");le>0&&Se({el:R,from:0,to:le,durationMs:880,delayMs:520+ee*55,format:Me=>yt(Math.round(Me)),scope:"result",popOnFinish:!1,sound:"none"})});const ht=i.querySelectorAll("[data-dmg-bar-pct]");!g.reduceMotion&&ht.length>0&&oa({scope:"result",durationMs:780,delayMs:520,onStep:R=>{const ee=si(R);ht.forEach(le=>{const Me=Number(le.dataset.dmgBarPct||"0");le.style.width=`${(Me*ee).toFixed(1)}%`})},onFinish:()=>{ht.forEach(R=>{R.style.width=`${R.dataset.dmgBarPct||"0"}%`})}}),X&&Ae&&Ue&&!g.reduceMotion&&oa({scope:"result",durationMs:980,delayMs:240,onStep:R=>{const ee=si(R),le=100-(100-Y)*ee;Ae.style.width=`${le.toFixed(1)}%`,Ue.textContent=`아깝다 ${Math.max(Y,Math.round(le))}%`},onFinish:()=>{Ae.style.width=`${Y}%`,Ue.textContent=`아깝다 ${Y}%`}}),e.victory&&ue&&Hs(ue,18,"result");let Qe=null,se=null,ft=!1,at=!1,mt=!1;const Rt=i.querySelector('[data-ref="autoRingFg"]'),Ze=i.querySelector('[data-ref="autoRingNum"]'),ot=i.querySelector('[data-ref="autoCountdownLabel"]'),It=i.querySelector('[data-action="next-chapter"], [data-action="go-ending"]'),Kt=()=>{mt||(mt=!0,Ge(!1),re("result"),v&&s.onGoEnding?s.onGoEnding():b&&$&&s.onNextChapter&&s.onNextChapter(b.id))},Ge=R=>{at=!0,ft=!1,se!==null&&(window.clearInterval(se),se=null),Qe!==null&&(window.cancelAnimationFrame(Qe),Qe=null),It&&(It.classList.remove("is-counting"),R&&It.classList.add("is-paused")),R&&ot&&(ot.textContent="자동 이어 하기 멈춤"),R&&Ze&&(Ze.textContent="▶")},Da=()=>{if(!D||at||ft||mt||!ue||!ue.isConnected)return;ft=!0,It?.classList.add("is-counting");const R=F*1e3,ee=performance.now(),le=v?"결말로":"다음 장으로",Me=Bt=>{if(at||mt||!ue.isConnected){Qe=null;return}const Wt=Math.max(0,Bt-ee),Yt=Math.max(0,R-Wt),Qt=Math.min(1,Wt/R),l=Math.max(1,Math.ceil(Yt/1e3));if(Rt&&(Rt.style.strokeDashoffset=(qn*Qt).toFixed(2)),Ze&&(Ze.textContent=String(l)),ot&&(ot.textContent=`${l}초 뒤 ${le}`),Yt<=0){Qe=null,Kt();return}Qe=window.requestAnimationFrame(Me)};Qe=window.requestAnimationFrame(Me)};if(D&&ue){const R=performance.now();se=window.setInterval(()=>{if(at||mt||!ue.isConnected){se!==null&&(window.clearInterval(se),se=null);return}const le=performance.now()-R;(!ri("result")||le>=1750)&&(se!==null&&(window.clearInterval(se),se=null),Da())},100);const ee=()=>{if(!ue.isConnected){window.removeEventListener("keydown",ee,!0);return}(ft||!at)&&Ge(!0),window.removeEventListener("keydown",ee,!0)};window.addEventListener("keydown",ee,!0)}ue&&(la("result",()=>{ue.classList.add("u1-motion-skipped"),ht.forEach(R=>{R.style.width=`${R.dataset.dmgBarPct||"0"}%`}),Ae&&(Ae.style.width=`${Y}%`),Ue&&(Ue.textContent=`아깝다 ${Y}%`)}),ue.addEventListener("pointerdown",R=>{const ee=R.target,le=!!ee?.closest('[data-action="next-chapter"], [data-action="go-ending"]');D&&!at&&!le&&Ge(!0),ri("result")&&($a("result"),(!ee||!ee.closest("button"))&&R.stopPropagation())},{capture:!0})),i.querySelector('[data-action="next-chapter"]')?.addEventListener("click",()=>{Kt()}),i.querySelector('[data-action="go-ending"]')?.addEventListener("click",()=>{Kt()}),i.querySelector('[data-action="retry"]')?.addEventListener("click",()=>{Ge(!1),re("result"),s.onRetry()}),i.querySelectorAll('[data-action="training"]').forEach(R=>{R.addEventListener("click",()=>{Ge(!1),re("result"),s.onTraining()})}),i.querySelector('[data-action="title"]')?.addEventListener("click",()=>{Ge(!1),re("result"),s.onTitle()}),i.querySelector('[data-action="ranking"]')?.addEventListener("click",()=>{Ge(!0),$a("result"),s.onRanking?.()}),i.querySelector('[data-action="open-changelog"]')?.addEventListener("click",()=>{Ge(!0),$a("result"),s.onOpenChangelog?.()});const K=i.querySelector('[data-ref="resultCloudBadge"]');if(K){const R=()=>{if(!K.isConnected)return;const ee=u??{mode:"guest"},le=bn(ee);ee.mode==="google"&&le.saveOk?(K.style.display="inline-flex",K.className="u1-result-cloud-badge ok",K.title=le.saveText,K.innerHTML=`${Ni(13)}<span>저장됨</span>`):le.saveIsError?(K.style.display="inline-flex",K.className="u1-result-cloud-badge err",K.title=le.saveText,K.innerHTML=`${Ni(13)}<span>저장 실패</span>`):K.style.display="none"};R(),window.setTimeout(R,650),window.setTimeout(R,1800),window.setTimeout(R,3600)}}const or=["normal","master","lethal"];function rr(i){return i<=3?1:i<=7?2:3}function lr(i,e,t){const a=e?e.startsWith("boss_")?e:`boss_${e}`:null,r=a?Ot(`${a}_face`)??Ot(a)??(e?Ot(e):null):null,o=i===11?"#ff4a42":t?"#e56b60":"#7b87a8";let s="";switch(i){case 1:s=`<path d="M5 17 Q20 8 35 17 Q20 20 5 17 Z" fill="#0d0f1a"/><path d="M13 19 L27 19 L29 36 L11 36 Z" fill="#0d0f1a"/><path d="M28 14 L36 30" stroke="${o}" stroke-width="2.2" stroke-linecap="round"/>`;break;case 2:s=`<path d="M11 9 Q20 6 29 9 L31 24 Q20 35 9 24 Z" fill="#0d0f1a"/><path d="M14 17 Q16.5 15 19 17 M21 17 Q23.5 15 26 17" stroke="${o}" stroke-width="1.8" fill="none"/><path d="M15 25 Q20 28 25 25" stroke="${o}" stroke-width="1.6" fill="none"/>`;break;case 3:s=`<path d="M11 8 L15 15 L25 15 L29 8 L28 19 L34 36 L6 36 L12 19 Z" fill="#0d0f1a"/><circle cx="16.5" cy="20" r="1.7" fill="${o}"/><circle cx="23.5" cy="20" r="1.7" fill="${o}"/>`;break;case 4:s=`<circle cx="14" cy="14" r="4.5" fill="#0d0f1a"/><path d="M7 36 L10 20 L18 20 L20 36 Z" fill="#0d0f1a"/><circle cx="26" cy="14" r="4.5" fill="#171b2d"/><path d="M20 36 L22 20 L30 20 L33 36 Z" fill="#171b2d"/><path d="M20 8 L20 35" stroke="${o}" stroke-width="1.4" stroke-dasharray="2 2"/>`;break;case 5:s='<path d="M20 7 Q30 10 30 23 L33 36 L7 36 L10 23 Q10 10 20 7 Z" fill="#0d0f1a"/><circle cx="20" cy="21" r="3.2" fill="#4ade80" opacity="0.88"/>';break;case 6:s='<rect x="10" y="9" width="20" height="4.5" rx="1.5" fill="#0d0f1a"/><path d="M13 13.5 L27 13.5 L31 36 L9 36 Z" fill="#0d0f1a"/><rect x="18.2" y="13.5" width="3.6" height="10" rx="1" fill="#fbbf24"/>';break;case 7:s=`<path d="M20 20 C13 9 4 11 7 20 C9 25 14 25 20 23 C26 25 31 25 33 20 C36 11 27 9 20 20 Z" fill="#0d0f1a"/><path d="M17 24 L11 35 L20 30 L29 35 L23 24 Z" fill="#0d0f1a"/><circle cx="20" cy="18" r="2.2" fill="${o}"/>`;break;case 8:s=`<path d="M15 8 Q28 20 15 32" stroke="#0d0f1a" stroke-width="3.2" fill="none" stroke-linecap="round"/><line x1="15" y1="9" x2="15" y2="31" stroke="rgba(255,255,255,0.45)" stroke-width="1.2"/><line x1="8" y1="20" x2="33" y2="20" stroke="${o}" stroke-width="2"/><polygon points="35,20 30,17 30,23" fill="${o}"/>`;break;case 9:s=`<circle cx="20" cy="11" r="4.5" fill="#0d0f1a"/><path d="M4 22 Q20 14 36 22 L33 36 L7 36 Z" fill="#0d0f1a"/><path d="M15 24 L25 24" stroke="${o}" stroke-width="2" stroke-linecap="round"/>`;break;case 10:s=`<path d="M12 11 L20 16 L28 11 L32 36 L8 36 Z" fill="#0d0f1a"/><circle cx="20" cy="12" r="3.8" fill="#0d0f1a"/><line x1="31" y1="6" x2="31" y2="36" stroke="${o}" stroke-width="2"/>`;break;default:s='<circle cx="20" cy="18" r="13" fill="#e03a34" opacity="0.45"/><path d="M9 14 L14 9 L20 13 L26 9 L31 14 L29 22 L35 36 L5 36 L11 22 Z" fill="#0b0812"/><circle cx="16.5" cy="19.5" r="1.8" fill="#ffe08a"/><circle cx="23.5" cy="19.5" r="1.8" fill="#ffe08a"/>';break}const c=r?`<img class="u1-stage-boss-img" src="${n(r)}" alt="" decoding="async" loading="lazy"/>`:"";return`
     <div class="u1-stage-boss-chip ${i===11?"finale":""}" aria-hidden="true">
       <svg viewBox="0 0 40 40" class="u1-stage-boss-svg">
         <defs>
@@ -2424,55 +2558,55 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <rect width="40" height="40" rx="11" fill="url(#sbBg${i})"/>
         ${s}
       </svg>
-      ${d}
+      ${c}
     </div>
-  `}function Xo(i,e,t,a,r,o,s,d){const c=fs(t.stages),u=c.find(y=>y.id===r)??c[0],p=t.characters[a]??se[a],g=p?.color??"#e58aa5",h=ut(g,.34),f=yt(g),x=Nt(),v=c.filter(y=>e.clearedStages[y.id]?.cleared).length,b=yi(e,u.order,t.stages[u.id]),A=Yo.map(y=>`
+  `}function cr(i,e,t,a,r,o,s,c){const d=En(t.stages),u=d.find(y=>y.id===r)??d[0],p=t.characters[a]??ne[a],g=p?.color??"#e58aa5",h=Mt(g,.34),f=Ht(g),b=ra(),v=d.filter(y=>e.clearedStages[y.id]?.cleared).length,x=Za(e,u.order,t.stages[u.id]),T=or.map(y=>`
       <button type="button" class="u1-seg-pill-btn ${y===o?"active":""}" data-diff-id="${y}">
         ${n(s(`ui.stageSelect.diff.${y}`))}
       </button>
-    `).join(""),$=c.map((y,C)=>{const z=t.stages[y.id],N=yi(e,y.order,z),O=e.clearedStages[y.id],I=y.id===u.id,P=Math.round(y.durationSec/60),D=Qo(y.order),G=O?.clearedDifficulties?.length??(O?.cleared?1:0),w=C%2===1?"bend-right":"bend-left",M=y.order===11,j=O?.cleared?L("check",13):N?String(y.order):L("lock",11);let U="";O?.cleared?U=`<span class="u1-path-pill cleared">${n(s("ui.common.cleared"))} ${Ia(G,3)}</span>`:N?U=`<span class="u1-path-pill u1-tier-stars" aria-label="위험도">${Ia(D,3)}</span>`:U=`<span class="u1-path-pill">${n(s("ui.common.locked"))}</span>`;let H="";if(!N&&y.order>1){const we=`ch${String(y.order-1).padStart(2,"0")}`,Pe=Oe(we),K=e.clearedStages[we],W=c[y.order-2]?.durationSec??600,$e=K&&K.bestTimeSec>0?` (최고 ${le(K.bestTimeSec)} / ${le(W)})`:"";H=`<div class="u1-path-lock-note">${n(`${Pe}에서 새벽까지 버티면 해금${$e}`)}</div>`}const ie=O&&O.bestTimeSec>0?`<div class="u1-path-best">${n(s("ui.common.bestRecord"))} ${le(O.bestTimeSec)} · ${n(s("ui.hud.kills"))} ${F(O.bestKills)}</div>`:H,ee=z?.boss,V=ee&&t.enemies[ee]?.name||y.bossName,Q=Zo(y.order,ee,N),ve=Be(`${y.id}_thumb`)??Be(`${y.id}_1`),Ce=`<div class="u1-path-card-art${ve?" loaded":""}" data-story-art="${n(y.id)}"${ve?` style="background-image:url('${n(ve)}')"`:""} aria-hidden="true"></div>`,Re=M?`<div class="u1-finale-crown-badge">${n(s("ui.stageSelect.finaleBadge"))}</div>`:"",He=`<div class="u1-path-schedule" aria-label="등장 시간표">${ca(y.id,t.stages,t.enemies).map(we=>{const Pe=Math.floor(we.atSec/60),K=String(we.atSec%60).padStart(2,"0"),W=we.kind==="boss"?"마두":"소두목";return`<div class="u1-sched-row ${we.kind==="boss"?"boss":"mid"}"><em class="u1-sched-time u1-tabular-num">${Pe}:${K}</em><span class="u1-sched-role">${W}</span><span class="u1-sched-name">${n(we.name)}</span></div>`}).join("")}</div>`;return`
-        <div class="u1-path-node-wrap ${w} ${M?"finale":""} ${I?"selected":""} ${O?.cleared?"cleared":""} ${N?"":"locked"}">
-          <div class="u1-path-dot">${j}</div>
-          <button type="button" class="u1-path-card${ve?" has-story-art":""}" data-stage-id="${n(y.id)}" aria-current="${I?"true":"false"}">
-            ${Ce}
-            ${Re}
+    `).join(""),$=d.map((y,P)=>{const O=t.stages[y.id],F=Za(e,y.order,O),L=e.clearedStages[y.id],I=y.id===u.id,D=Math.round(y.durationSec/60),N=rr(y.order),j=L?.clearedDifficulties?.length??(L?.cleared?1:0),w=P%2===1?"bend-right":"bend-left",C=y.order===11,_=L?.cleared?E("check",13):F?String(y.order):E("lock",11);let V="";L?.cleared?V=`<span class="u1-path-pill cleared">${n(s("ui.common.cleared"))} ${Ja(j,3)}</span>`:F?V=`<span class="u1-path-pill u1-tier-stars" aria-label="위험도">${Ja(N,3)}</span>`:V=`<span class="u1-path-pill">${n(s("ui.common.locked"))}</span>`;let H="";if(!F&&y.order>1){const ge=`ch${String(y.order-1).padStart(2,"0")}`,Ie=Oe(ge),oe=e.clearedStages[ge],Le=d[y.order-2]?.durationSec??600,ze=oe&&oe.bestTimeSec>0?` (최고 ${me(oe.bestTimeSec)} / ${me(Le)})`:"";H=`<div class="u1-path-lock-note">${n(`${Ie}에서 새벽까지 버티면 해금${ze}`)}</div>`}const te=L&&L.bestTimeSec>0?`<div class="u1-path-best">${n(s("ui.common.bestRecord"))} ${me(L.bestTimeSec)} · ${n(s("ui.hud.kills"))} ${U(L.bestKills)}</div>`:H,Z=O?.boss,G=Z&&t.enemies[Z]?.name||y.bossName,Q=lr(y.order,Z,F),pe=qe(`${y.id}_thumb`)??qe(`${y.id}_1`),_e=`<div class="u1-path-card-art${pe?" loaded":""}" data-story-art="${n(y.id)}"${pe?` style="background-image:url('${n(pe)}')"`:""} aria-hidden="true"></div>`,et=C?`<div class="u1-finale-crown-badge">${n(s("ui.stageSelect.finaleBadge"))}</div>`:"",ut=`<div class="u1-path-schedule" aria-label="등장 시간표">${za(y.id,t.stages,t.enemies).map(ge=>{const Ie=Math.floor(ge.atSec/60),oe=String(ge.atSec%60).padStart(2,"0"),Le=ge.kind==="boss"?"마두":"소두목";return`<div class="u1-sched-row ${ge.kind==="boss"?"boss":"mid"}"><em class="u1-sched-time u1-tabular-num">${Ie}:${oe}</em><span class="u1-sched-role">${Le}</span><span class="u1-sched-name">${n(ge.name)}</span></div>`}).join("")}</div>`;return`
+        <div class="u1-path-node-wrap ${w} ${C?"finale":""} ${I?"selected":""} ${L?.cleared?"cleared":""} ${F?"":"locked"}">
+          <div class="u1-path-dot">${_}</div>
+          <button type="button" class="u1-path-card${pe?" has-story-art":""}" data-stage-id="${n(y.id)}" aria-current="${I?"true":"false"}">
+            ${_e}
+            ${et}
             <div class="u1-path-card-body">
               ${Q}
               <div class="u1-path-card-copy">
                 <div class="u1-path-card-head">
                   <span class="u1-path-title">${y.order}장 · ${n(y.name)}</span>
-                  ${U}
+                  ${V}
                 </div>
                 <div class="u1-path-story">${n(y.storyLine)}</div>
                 <div class="u1-path-meta">
-                  <span>${n(s("ui.stageSelect.bossLabel"))} ${n(V)}</span>
-                  <span>${P}${n(s("ui.common.minUnit"))}</span>
+                  <span>${n(s("ui.stageSelect.bossLabel"))} ${n(G)}</span>
+                  <span>${D}${n(s("ui.common.minUnit"))}</span>
                   <span>${n(y.guardianSect)}</span>
                 </div>
-                ${He}
-                ${ie}
+                ${ut}
+                ${te}
               </div>
             </div>
           </button>
         </div>
-      `}).join(""),T=b?`${u.order}장 · ${s("ui.stageSelect.startRun")}`:`${u.order-1}장에서 새벽까지 버티면 해금`,q=i.querySelector(".u1-scroll-body")?.scrollTop??0;i.innerHTML=`
+      `}).join(""),A=x?`${u.order}장 · ${s("ui.stageSelect.startRun")}`:`${u.order-1}장에서 새벽까지 버티면 해금`,q=i.querySelector(".u1-scroll-body")?.scrollTop??0;i.innerHTML=`
     <div
       class="u1-screen u1-modern-bg"
       style="--sect-color:${n(g)};--sect-glow:${h};--sect-contrast:${f}"
     >
       <header class="u1-topbar">
         <button type="button" class="u1-icon-circle-btn" data-action="back" aria-label="${n(s("ui.common.back"))}">
-          ${L("back",20)}
+          ${E("back",20)}
         </button>
         <div class="u1-topbar-center">
           <div class="u1-topbar-title">${n(s("ui.stageSelect.heading"))}</div>
-          <div class="u1-topbar-sub">${n(x?"전 산문 개방 (11/11장)":s("ui.stageSelect.mapProgress",{cleared:v,total:c.length}))}</div>
+          <div class="u1-topbar-sub">${n(b?"전 산문 개방 (11/11장)":s("ui.stageSelect.mapProgress",{cleared:v,total:d.length}))}</div>
         </div>
         ${p?`<span class="u1-silver-chip" style="color:${n(g)}">${n(p.name)}</span>`:'<span style="width:48px"></span>'}
       </header>
 
       <div class="u1-seg-pill" role="radiogroup" aria-label="${n(s("ui.stageSelect.difficultyLabel"))}">
-        ${A}
+        ${T}
       </div>
       <div class="u1-diff-caption">${n(s(`ui.stageSelect.diffDesc.${o}`))}</div>
 
@@ -2481,29 +2615,29 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       </div>
 
       <footer class="u1-sticky-bottom">
-        <button type="button" class="u1-btn u1-btn-cta u1-grow" data-action="start" ${b?"":"disabled"}>
-          ${L("play",18)}
-          <span>${n(T)}</span>
+        <button type="button" class="u1-btn u1-btn-cta u1-grow" data-action="start" ${x?"":"disabled"}>
+          ${E("play",18)}
+          <span>${n(A)}</span>
         </button>
       </footer>
     </div>
-  `;const S=i.querySelector(".u1-scroll-body");S&&(q>0?S.scrollTop=q:u.order>=5&&window.requestAnimationFrame(()=>{i.querySelector('[aria-current="true"]')?.scrollIntoView({block:"center"})})),i.querySelectorAll(".u1-stage-boss-img").forEach(y=>{const C=y.closest(".u1-stage-boss-chip"),z=()=>{y.classList.add("loaded"),C?.classList.add("has-real-portrait")};y.addEventListener("load",z),y.addEventListener("error",()=>y.remove()),y.complete&&y.naturalWidth>0&&z()}),pt(()=>{i.isConnected&&i.querySelectorAll("[data-story-art]").forEach(y=>{if(y.classList.contains("loaded"))return;const C=y.dataset.storyArt;if(!C)return;const z=Be(`${C}_thumb`)??Be(`${C}_1`);z&&(y.style.backgroundImage=`url("${z}")`,y.classList.add("loaded"),y.closest(".u1-path-card")?.classList.add("has-story-art"))})}),i.querySelectorAll("[data-diff-id]").forEach(y=>{y.addEventListener("click",()=>{const C=y.dataset.diffId;C&&d.onSelectDifficulty(C)})}),i.querySelectorAll("[data-stage-id]").forEach(y=>{y.addEventListener("click",()=>{const C=y.dataset.stageId;C&&d.onSelectStage(C)})}),i.querySelector('[data-action="back"]')?.addEventListener("click",d.onBack),i.querySelector('[data-action="start"]')?.addEventListener("click",()=>{b&&d.onStartRun(u.id,o)})}const Jo=["full","reduced","off"],er=["auto","low","medium","high"],tr=["normal","large","xlarge"],ar=["low","normal","high"],Wa=[{id:"red",hex:"#e54840"},{id:"orange",hex:"#ff8c24"},{id:"cyan",hex:"#22d3ee"},{id:"yellow",hex:"#facc15"}];class ir{el;t;callbacks;openState=!1;allowReset=!1;confirmReset=!1;importDrawerOpen=!1;statusNotice="";statusIsError=!1;accountState=ia();couponDraft="";couponSubmitting=!1;couponError="";couponRewards=[];couponFailStreak=0;couponLockUntil=0;couponLockTimer=null;couponHistory=[];vvHandler=null;settings=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="42",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.callbacks.onClose()})}isOpenModal(){return this.openState}open(e,t){this.openState=!0,this.allowReset=t,this.confirmReset=!1,this.importDrawerOpen=!1,this.statusNotice="",this.statusIsError=!1,this.accountState=ia(this.callbacks.getAuthInfo?.().session.displayName||""),this.couponError="",this.couponRewards=[],this.couponSubmitting=!1,this.couponHistory=as(),this.settings=Ue({...e}),this.el.style.display="flex",this.attachVisualViewport(),this.startLockCountdownIfNeeded(),this.render()}refreshAuth(){if(!this.openState)return;const e=this.callbacks.getAuthInfo?.();e&&!this.accountState.nickEditing&&(this.accountState.nickDraft=e.session.displayName||""),this.render()}syncSettings(e){this.settings=Ue({...e}),this.openState&&this.render()}close(){this.openState&&(ne("coupon"),this.clearLockTimer(),this.detachVisualViewport(),this.el.style.removeProperty("--u1-kb-pad"),this.openState=!1,this.confirmReset=!1,this.importDrawerOpen=!1,this.statusNotice="",this.el.style.display="none",this.el.innerHTML="")}clearLockTimer(){this.couponLockTimer!==null&&(window.clearInterval(this.couponLockTimer),this.couponLockTimer=null)}getCouponLockRemainSec(){return Math.max(0,Math.ceil((this.couponLockUntil-Date.now())/1e3))}startLockCountdownIfNeeded(){this.clearLockTimer(),!(this.getCouponLockRemainSec()<=0)&&(this.couponLockTimer=window.setInterval(()=>{if(!this.openState){this.clearLockTimer();return}const e=this.getCouponLockRemainSec(),t=this.el.querySelector('[data-ref="couponError"]');e<=0?(this.clearLockTimer(),this.couponFailStreak=0,this.couponError="",this.render()):t&&(t.textContent=this.t("ui.coupon.errLocked",{sec:e}))},500))}attachVisualViewport(){this.detachVisualViewport();const e=window.visualViewport;if(!e)return;const t=()=>{if(!this.openState)return;const a=Math.max(0,window.innerHeight-e.height-e.offsetTop);a>80?this.el.style.setProperty("--u1-kb-pad",`${Math.round(a+12)}px`):this.el.style.removeProperty("--u1-kb-pad")};this.vvHandler=t,e.addEventListener("resize",t)}detachVisualViewport(){const e=window.visualViewport;e&&this.vvHandler&&e.removeEventListener("resize",this.vvHandler),this.vvHandler=null}updateSetting(e){this.settings&&(this.settings=Ue({...this.settings,...e}),this.callbacks.onChange({...this.settings}),this.render())}render(){if(!this.settings)return;const e=this.settings,t=this.t,a=Jo.map(w=>`
+  `;const S=i.querySelector(".u1-scroll-body");S&&(q>0?S.scrollTop=q:u.order>=5&&window.requestAnimationFrame(()=>{i.querySelector('[aria-current="true"]')?.scrollIntoView({block:"center"})})),i.querySelectorAll(".u1-stage-boss-img").forEach(y=>{const P=y.closest(".u1-stage-boss-chip"),O=()=>{y.classList.add("loaded"),P?.classList.add("has-real-portrait")};y.addEventListener("load",O),y.addEventListener("error",()=>y.remove()),y.complete&&y.naturalWidth>0&&O()}),Ct(()=>{i.isConnected&&i.querySelectorAll("[data-story-art]").forEach(y=>{if(y.classList.contains("loaded"))return;const P=y.dataset.storyArt;if(!P)return;const O=qe(`${P}_thumb`)??qe(`${P}_1`);O&&(y.style.backgroundImage=`url("${O}")`,y.classList.add("loaded"),y.closest(".u1-path-card")?.classList.add("has-story-art"))})}),i.querySelectorAll("[data-diff-id]").forEach(y=>{y.addEventListener("click",()=>{const P=y.dataset.diffId;P&&c.onSelectDifficulty(P)})}),i.querySelectorAll("[data-stage-id]").forEach(y=>{y.addEventListener("click",()=>{const P=y.dataset.stageId;P&&c.onSelectStage(P)})}),i.querySelector('[data-action="back"]')?.addEventListener("click",c.onBack),i.querySelector('[data-action="start"]')?.addEventListener("click",()=>{x&&c.onStartRun(u.id,o)})}const dr=["full","reduced","off"],ur=["auto","low","medium","high"],pr=["normal","large","xlarge"],gr=["low","normal","high"],bi=[{id:"red",hex:"#e54840"},{id:"orange",hex:"#ff8c24"},{id:"cyan",hex:"#22d3ee"},{id:"yellow",hex:"#facc15"}];class hr{el;t;callbacks;openState=!1;allowReset=!1;confirmReset=!1;importDrawerOpen=!1;statusNotice="";statusIsError=!1;accountState=Ea();couponDraft="";couponSubmitting=!1;couponError="";couponRewards=[];couponFailStreak=0;couponLockUntil=0;couponLockTimer=null;couponHistory=[];vvHandler=null;settings=null;constructor(e,t){this.t=e,this.callbacks=t,this.el=document.createElement("div"),this.el.className="u1-sheet-backdrop",this.el.style.zIndex="42",this.el.style.display="none",this.el.setAttribute("role","dialog"),this.el.setAttribute("aria-modal","true"),this.el.addEventListener("click",a=>{a.target===this.el&&this.callbacks.onClose()})}isOpenModal(){return this.openState}open(e,t){this.openState=!0,this.allowReset=t,this.confirmReset=!1,this.importDrawerOpen=!1,this.statusNotice="",this.statusIsError=!1,this.accountState=Ea(this.callbacks.getAuthInfo?.().session.displayName||""),this.couponError="",this.couponRewards=[],this.couponSubmitting=!1,this.couponHistory=fn(),this.settings=Je({...e}),this.el.style.display="flex",this.attachVisualViewport(),this.startLockCountdownIfNeeded(),this.render()}refreshAuth(){if(!this.openState)return;const e=this.callbacks.getAuthInfo?.();e&&!this.accountState.nickEditing&&(this.accountState.nickDraft=e.session.displayName||""),this.render()}syncSettings(e){this.settings=Je({...e}),this.openState&&this.render()}close(){this.openState&&(re("coupon"),this.clearLockTimer(),this.detachVisualViewport(),this.el.style.removeProperty("--u1-kb-pad"),this.openState=!1,this.confirmReset=!1,this.importDrawerOpen=!1,this.statusNotice="",this.el.style.display="none",this.el.innerHTML="")}clearLockTimer(){this.couponLockTimer!==null&&(window.clearInterval(this.couponLockTimer),this.couponLockTimer=null)}getCouponLockRemainSec(){return Math.max(0,Math.ceil((this.couponLockUntil-Date.now())/1e3))}startLockCountdownIfNeeded(){this.clearLockTimer(),!(this.getCouponLockRemainSec()<=0)&&(this.couponLockTimer=window.setInterval(()=>{if(!this.openState){this.clearLockTimer();return}const e=this.getCouponLockRemainSec(),t=this.el.querySelector('[data-ref="couponError"]');e<=0?(this.clearLockTimer(),this.couponFailStreak=0,this.couponError="",this.render()):t&&(t.textContent=this.t("ui.coupon.errLocked",{sec:e}))},500))}attachVisualViewport(){this.detachVisualViewport();const e=window.visualViewport;if(!e)return;const t=()=>{if(!this.openState)return;const a=Math.max(0,window.innerHeight-e.height-e.offsetTop);a>80?this.el.style.setProperty("--u1-kb-pad",`${Math.round(a+12)}px`):this.el.style.removeProperty("--u1-kb-pad")};this.vvHandler=t,e.addEventListener("resize",t)}detachVisualViewport(){const e=window.visualViewport;e&&this.vvHandler&&e.removeEventListener("resize",this.vvHandler),this.vvHandler=null}updateSetting(e){this.settings&&(this.settings=Je({...this.settings,...e}),this.callbacks.onChange({...this.settings}),this.render())}render(){if(!this.settings)return;const e=this.settings,t=this.t,a=dr.map(w=>`
         <button type="button" class="u1-mini-seg-btn ${e.screenShake===w?"active":""}" data-shake="${w}">
           ${n(t(`ui.settings.shake.${w}`))}
         </button>
-      `).join(""),r=er.map(w=>`
+      `).join(""),r=ur.map(w=>`
         <button type="button" class="u1-mini-seg-btn ${e.quality===w?"active":""}" data-quality="${w}">
           ${n(t(`ui.settings.quality.${w}`))}
         </button>
-      `).join(""),o=tr.map(w=>`
+      `).join(""),o=pr.map(w=>`
         <button type="button" class="u1-mini-seg-btn ${e.textScale===w?"active":""}" data-text-scale="${w}">
           ${n(t(`ui.settings.textScale.${w}`))}
         </button>
-      `).join(""),s=ar.map(w=>`
+      `).join(""),s=gr.map(w=>`
         <button type="button" class="u1-mini-seg-btn ${e.swipeDashSensitivity===w?"active":""}" data-swipe-sens="${w}" ${e.swipeDashEnabled?"":"disabled"}>
           ${n(t(`ui.settings.swipeSens.${w}`))}
         </button>
-      `).join(""),d=Wa.map(w=>`
+      `).join(""),c=bi.map(w=>`
         <button
           type="button"
           class="u1-rim-swatch-btn ${e.colorblindEnemyRim===w.id?"active":""}"
@@ -2513,15 +2647,15 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <span class="u1-rim-dot" style="background:${w.hex};box-shadow:0 0 8px ${w.hex}"></span>
           <span>${n(t(`ui.settings.rim.${w.id}`))}</span>
         </button>
-      `).join(""),c=Do(),u=Ka(),p=$s(),g=this.callbacks.onOpenHelp?`
+      `).join(""),d=Uo(),u=fi(),p=Dn(),g=this.callbacks.onOpenHelp?`
         <div class="u1-section-label">${n(t("ui.settings.helpSection"))}</div>
         <div class="u1-save-btn-row">
           <button type="button" class="u1-btn u1-btn-glass u1-compact-btn" data-action="open-help">
-            ${L("records",15)}
+            ${E("records",15)}
             <span>${n(t("ui.settings.openHelp"))}</span>
           </button>
           <button type="button" class="u1-btn u1-btn-glass u1-compact-btn" data-action="open-credits">
-            ${L("trophy",15)}
+            ${E("trophy",15)}
             <span>${n(t("ui.settings.openCredits"))}</span>
           </button>
         </div>
@@ -2529,11 +2663,11 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <div class="u1-section-label">${n(t("ui.settings.pwaSection"))}</div>
       <div class="u1-save-btn-row">
         <button type="button" class="u1-btn u1-btn-glass u1-compact-btn" data-action="fullscreen">
-          ${L("fullscreen",16)}
-          <span>${n(t(c?"ui.settings.exitFullscreen":"ui.settings.fullscreen"))}</span>
+          ${E("fullscreen",16)}
+          <span>${n(t(d?"ui.settings.exitFullscreen":"ui.settings.fullscreen"))}</span>
         </button>
         ${u?`<button type="button" class="u1-btn u1-btn-sect u1-compact-btn" data-action="install-pwa">
-                 ${L("download",16)}
+                 ${E("download",16)}
                  <span>${n(t("ui.settings.installApp"))}</span>
                </button>`:""}
       </div>
@@ -2543,7 +2677,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-setting-desc" style="margin-bottom:6px">${n(t("ui.settings.importHint"))}</div>
           <div class="u1-save-btn-row" style="margin-bottom:6px">
             <label class="u1-btn u1-btn-glass u1-compact-btn" style="cursor:pointer">
-              ${L("upload",15)}
+              ${E("upload",15)}
               <span>${n(t("ui.settings.importFile"))}</span>
               <input type="file" accept=".json,application/json" data-ref="importFile" style="display:none"/>
             </label>
@@ -2553,21 +2687,21 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <span>${n(t("ui.settings.importApply"))}</span>
           </button>
         </div>
-      `:"",x=this.callbacks.getAuthInfo?.(),v={mode:"guest",displayName:t("ui.settings.accountGuest")},k=`
+      `:"",b=this.callbacks.getAuthInfo?.(),v={mode:"guest",displayName:t("ui.settings.accountGuest")},k=`
       <div class="u1-section-label">${n(t("ui.settings.accountSection")||"계정")}</div>
-      ${ns(x?.session??v,x?.config,this.accountState,t,{onLinkGoogle:this.callbacks.onLinkGoogle,onSignOut:this.callbacks.onSignOut,onChangeNickname:this.callbacks.onChangeNickname})}
-    `,b=this.getCouponLockRemainSec(),A=b>0,$=A?t("ui.coupon.errLocked",{sec:b}):this.couponError,T=w=>{try{const M=new Date(w);return`${String(M.getMonth()+1).padStart(2,"0")}.${String(M.getDate()).padStart(2,"0")}`}catch{return"--.--"}},q=this.couponRewards.length>0?`
+      ${xn(b?.session??v,b?.config,this.accountState,t,{onLinkGoogle:this.callbacks.onLinkGoogle,onSignOut:this.callbacks.onSignOut,onChangeNickname:this.callbacks.onChangeNickname})}
+    `,x=this.getCouponLockRemainSec(),T=x>0,$=T?t("ui.coupon.errLocked",{sec:x}):this.couponError,A=w=>{try{const C=new Date(w);return`${String(C.getMonth()+1).padStart(2,"0")}.${String(C.getDate()).padStart(2,"0")}`}catch{return"--.--"}},q=this.couponRewards.length>0?`
           <div class="u1-coupon-reward-card" role="status" data-ref="couponRewardCard">
             <div class="u1-coupon-reward-head">
-              ${L("trophy",15)}
+              ${E("trophy",15)}
               <span>${n(t("ui.coupon.rewardTitle"))}</span>
             </div>
             <div class="u1-coupon-reward-items">
-              ${this.couponRewards.map((w,M)=>{const j=w.type==="silver"||w.type==="gold",U=w.type==="reroll"||w.type==="rerollTicket",H=L(j?"silver":U?"reroll":"check",18),ie=w.label?w.label:j?"은자":U?"새로고침권":w.type,ee=j?"냥":U?"장":"";return`
+              ${this.couponRewards.map((w,C)=>{const _=w.type==="silver"||w.type==="gold",V=w.type==="reroll"||w.type==="rerollTicket",H=E(_?"silver":V?"reroll":"check",18),te=w.label?w.label:_?"은자":V?"새로고침권":w.type,Z=_?"냥":V?"장":"";return`
                     <div class="u1-coupon-reward-pill">
                       <span class="u1-coupon-reward-ico">${H}</span>
-                      <span class="u1-coupon-reward-k">${n(ie)}</span>
-                      <strong class="u1-coupon-reward-v u1-tabular-num" data-coupon-count="${M}" data-coupon-target="${w.amount}" data-coupon-unit="${n(ee)}">+${F(w.amount)}${n(ee)}</strong>
+                      <span class="u1-coupon-reward-k">${n(te)}</span>
+                      <strong class="u1-coupon-reward-v u1-tabular-num" data-coupon-count="${C}" data-coupon-target="${w.amount}" data-coupon-unit="${n(Z)}">+${U(w.amount)}${n(Z)}</strong>
                     </div>
                   `}).join("")}
             </div>
@@ -2579,7 +2713,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
               ${this.couponHistory.slice(0,8).map(w=>`
                     <div class="u1-coupon-history-row">
                       <code class="u1-coupon-hist-code u1-tabular-num">${n(w.prefix4)}****</code>
-                      <span class="u1-coupon-hist-date u1-tabular-num">${n(T(w.redeemedAt))}</span>
+                      <span class="u1-coupon-hist-date u1-tabular-num">${n(A(w.redeemedAt))}</span>
                       <span class="u1-coupon-hist-reward">${n(w.rewardSummary)}</span>
                     </div>
                   `).join("")}
@@ -2594,19 +2728,19 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             class="u1-nick-input u1-coupon-input u1-tabular-num"
             data-ref="couponInput"
             value="${n(this.couponDraft)}"
-            maxlength="${Xa}"
+            maxlength="${wi}"
             placeholder="${n(t("ui.coupon.placeholder"))}"
             autocomplete="off"
             autocapitalize="characters"
             spellcheck="false"
             aria-label="${n(t("ui.coupon.section"))}"
-            ${A||this.couponSubmitting?"disabled":""}
+            ${T||this.couponSubmitting?"disabled":""}
           />
           <button
             type="button"
             class="u1-btn u1-btn-sect u1-compact-btn u1-coupon-submit-btn"
             data-action="redeem-coupon"
-            ${A||this.couponSubmitting||this.couponDraft.length<Ra?"disabled":""}
+            ${T||this.couponSubmitting||this.couponDraft.length<Xa?"disabled":""}
           >
             <span>${n(t("ui.coupon.submitBtn"))}</span>
           </button>
@@ -2616,16 +2750,16 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         ${q}
         ${S}
       </div>
-    `,C=this.statusNotice?`<div class="u1-settings-notice ${this.statusIsError?"error":""}">${n(this.statusNotice)}</div>`:"",z=this.allowReset?`
+    `,P=this.statusNotice?`<div class="u1-settings-notice ${this.statusIsError?"error":""}">${n(this.statusNotice)}</div>`:"",O=this.allowReset?`
         <div class="u1-section-label">${n(t("ui.settings.dataSection"))}</div>
-        ${C}
+        ${P}
         <div class="u1-save-btn-row">
           <button type="button" class="u1-btn u1-btn-glass u1-compact-btn" data-action="export-save">
-            ${L("download",15)}
+            ${E("download",15)}
             <span>${n(t("ui.settings.exportSave"))}</span>
           </button>
           <button type="button" class="u1-btn u1-btn-glass u1-compact-btn" data-action="toggle-import">
-            ${L("upload",15)}
+            ${E("upload",15)}
             <span>${n(t("ui.settings.importSave"))}</span>
           </button>
         </div>
@@ -2633,13 +2767,13 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
         <button type="button" class="u1-btn ${this.confirmReset?"u1-btn-danger":"u1-btn-glass"} u1-compact-btn" style="width:100%;margin-top:6px" data-action="reset-save">
           <span>${n(this.confirmReset?t("ui.settings.resetConfirm"):t("ui.settings.resetSave"))}</span>
         </button>
-      `:"",N=this.el.querySelector(".u1-sheet-body")?.scrollTop??0;this.el.innerHTML=`
+      `:"",F=this.el.querySelector(".u1-sheet-body")?.scrollTop??0;this.el.innerHTML=`
       <div class="u1-sheet-panel">
         <div class="u1-sheet-handle"></div>
         <div class="u1-sheet-head">
           <div class="u1-sheet-title">${n(t("ui.settings.title"))}</div>
           <button type="button" class="u1-icon-circle-btn" data-action="close" aria-label="${n(t("ui.common.close"))}">
-            ${L("close",18)}
+            ${E("close",18)}
           </button>
         </div>
 
@@ -2651,7 +2785,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-audio-bus-card ${e.bgmEnabled&&!e.muted?"":"is-off"}">
             <div class="u1-audio-bus-top">
               <div class="u1-audio-bus-label-wrap">
-                <span class="u1-audio-bus-ico">${L(e.bgmEnabled&&!e.muted?"musicOn":"musicOff",18)}</span>
+                <span class="u1-audio-bus-ico">${E(e.bgmEnabled&&!e.muted?"musicOn":"musicOff",18)}</span>
                 <div>
                   <div class="u1-setting-name">${n(t("ui.audio.bgmLabel"))}</div>
                   <div class="u1-audio-bus-pct u1-tabular-num" data-ref="bgmPctLabel">${Math.round(e.bgmVolume*100)}%${e.bgmEnabled&&!e.muted?"":` · ${n(t("ui.audio.stateOff"))}`}</div>
@@ -2665,7 +2799,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           <div class="u1-audio-bus-card ${e.sfxEnabled&&!e.muted?"":"is-off"}">
             <div class="u1-audio-bus-top">
               <div class="u1-audio-bus-label-wrap">
-                <span class="u1-audio-bus-ico">${L(e.sfxEnabled&&!e.muted?"sfxOn":"sfxOff",18)}</span>
+                <span class="u1-audio-bus-ico">${E(e.sfxEnabled&&!e.muted?"sfxOn":"sfxOff",18)}</span>
                 <div>
                   <div class="u1-setting-name">${n(t("ui.audio.sfxLabel"))}</div>
                   <div class="u1-audio-bus-pct u1-tabular-num" data-ref="sfxPctLabel">${Math.round(e.sfxVolume*100)}%${e.sfxEnabled&&!e.muted?"":` · ${n(t("ui.audio.stateOff"))}`}</div>
@@ -2690,7 +2824,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
           <div class="u1-setting-row u1-setting-col">
             <span class="u1-setting-name">${n(t("ui.settings.colorblindRim"))}</span>
-            <div class="u1-rim-swatches">${d}</div>
+            <div class="u1-rim-swatches">${c}</div>
           </div>
 
           <div class="u1-section-label">${n(t("ui.settings.visualSection"))}</div>
@@ -2743,6 +2877,14 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
           <div class="u1-setting-row">
             <div style="min-width:0;flex:1">
+              <div class="u1-setting-name">장을 깨면 자동으로 이어 하기</div>
+              <div class="u1-setting-desc">승리 결과 뒤 6초가 지나면 같은 문파·동료로 다음 장에 바로 들어간다</div>
+            </div>
+            <button type="button" class="u1-switch ${e.autoContinueChapter!==!1?"on":""}" data-toggle="autoContinueChapter" role="switch" aria-checked="${e.autoContinueChapter!==!1}" aria-label="장을 깨면 자동으로 이어 하기"></button>
+          </div>
+
+          <div class="u1-setting-row">
+            <div style="min-width:0;flex:1">
               <div class="u1-setting-name">${n(t("ui.settings.dashAim"))}</div>
               <div class="u1-setting-desc">${n(t("ui.settings.dashAimDesc"))}</div>
             </div>
@@ -2782,13 +2924,13 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
             <button type="button" class="u1-switch ${e.leftHandMode?"on":""}" data-toggle="leftHandMode" role="switch" aria-checked="${e.leftHandMode}" aria-label="${n(t("ui.settings.leftHandMode"))}"></button>
           </div>
 
-          ${ks(t)}
+          ${zn(t)}
 
           ${g}
           ${h}
           ${y}
-          ${z}
-          ${(()=>{const w=Ge();return`
+          ${O}
+          ${(()=>{const w=We();return`
               <div class="u1-settings-ver-row">
                 <span class="u1-settings-ver-meta u1-tabular-num">판본 ${n(w.version)}${w.label?` · ${n(w.label)}`:""}</span>
                 <button type="button" class="u1-settings-ver-btn" data-action="open-changelog">바뀐 점 ›</button>
@@ -2802,7 +2944,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
           </button>
         </div>
       </div>
-    `;const O=this.el.querySelector(".u1-sheet-body");O&&N>0&&(O.scrollTop=N),this.el.querySelectorAll('[data-action="close"]').forEach(w=>{w.addEventListener("click",()=>this.callbacks.onClose())}),this.el.querySelector('[data-action="open-changelog"]')?.addEventListener("click",()=>{this.callbacks.onOpenChangelog?.()}),this.el.querySelectorAll("[data-toggle]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.toggle;if(!this.settings)return;if((M==="bgmEnabled"||M==="sfxEnabled")&&this.settings.muted){this.updateSetting({muted:!1,[M]:!0});return}const j=M==="dashAimEnabled"||M==="showRecommendations"||M==="bloodEffect"?this.settings[M]!==!1:!!this.settings[M];this.updateSetting({[M]:!j})})}),this.el.querySelectorAll("[data-dash-aim-timeout]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.dashAimTimeout==="cancel"?"cancel":"dash";this.updateSetting({dashAimTimeoutAction:M})})}),this.el.querySelectorAll("[data-swipe-sens]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.swipeSens;this.updateSetting({swipeDashSensitivity:M})})}),this.el.querySelectorAll("[data-range]").forEach(w=>{w.addEventListener("input",()=>{const M=w.dataset.range,j=Math.max(0,Math.min(1,Number(w.value)/100));if(!this.settings)return;this.settings=Ue({...this.settings,[M]:j}),this.callbacks.onChange({...this.settings});const U=M==="sfxVolume"?"sfxPctLabel":"bgmPctLabel",H=this.el.querySelector(`[data-ref="${U}"]`);H&&(H.textContent=`${Math.round(j*100)}%`)})}),this.el.querySelectorAll("[data-shake]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.shake;this.updateSetting({screenShake:M})})}),this.el.querySelectorAll("[data-quality]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.quality;this.updateSetting({quality:M})})}),this.el.querySelectorAll("[data-text-scale]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.textScale;this.updateSetting({textScale:M})})}),this.el.querySelectorAll("[data-enemy-rim]").forEach(w=>{w.addEventListener("click",()=>{const M=w.dataset.enemyRim;this.updateSetting({colorblindEnemyRim:M})})}),this.el.querySelector('[data-action="open-help"]')?.addEventListener("click",()=>{this.callbacks.onOpenHelp?.("power")}),this.el.querySelector('[data-action="open-credits"]')?.addEventListener("click",()=>{this.callbacks.onOpenHelp?.("credits")}),os(this.el,this.accountState,t,{onLinkGoogle:this.callbacks.onLinkGoogle,onSignOut:this.callbacks.onSignOut,onChangeNickname:this.callbacks.onChangeNickname},()=>{this.openState&&this.render()});const I=this.el.querySelector('[data-ref="couponInput"]'),P=this.el.querySelector('[data-action="redeem-coupon"]');if(I){const w=()=>{const M=At(I.value);I.value!==M&&(I.value=M),this.couponDraft=M,P&&(P.disabled=this.getCouponLockRemainSec()>0||this.couponSubmitting||M.length<Ra)};I.addEventListener("input",w),I.addEventListener("paste",M=>{const j=M.clipboardData?.getData("text")??"";if(j){M.preventDefault();const U=At(j);I.value=U,w()}}),I.addEventListener("focus",()=>{window.setTimeout(()=>{I.scrollIntoView({block:"center",behavior:"smooth"})},180)}),I.addEventListener("keydown",M=>{M.key==="Enter"&&(M.preventDefault(),P?.click())})}const D=w=>{if(w.message&&w.message.trim())return w.message.trim();switch(w.reason){case"invalid_format":return t("ui.coupon.errFormat");case"already_used":return t("ui.coupon.errAlreadyUsed");case"expired":return t("ui.coupon.errExpired");case"rate_limited":case"error":return t("ui.coupon.errRetry");default:return t("ui.coupon.errNotFound")}};P?.addEventListener("click",()=>{if(this.couponSubmitting||this.getCouponLockRemainSec()>0)return;const w=At(I?I.value:this.couponDraft);if(this.couponDraft=w,!ts(w)){this.couponError=t("ui.coupon.errFormat"),this.couponRewards=[],this.render();return}this.couponSubmitting=!0,this.couponError="",this.couponRewards=[],this.render(),(this.callbacks.onRedeemCoupon?Promise.resolve(this.callbacks.onRedeemCoupon(w)):is(w)).then(j=>{if(this.couponSubmitting=!1,j.ok){const U=Ja(j);this.couponFailStreak=0,this.couponLockUntil=0,this.clearLockTimer(),this.couponError="",this.couponRewards=U,this.couponDraft="",this.couponHistory=en(w,U,j.redeemedAt??Date.now()),this.openState&&(this.render(),this.animateCouponRewardCounts())}else this.couponRewards=[],this.couponFailStreak+=1,this.couponFailStreak>=Xs?(this.couponLockUntil=Date.now()+ki,this.couponError=t("ui.coupon.errLocked",{sec:Math.ceil(ki/1e3)}),this.startLockCountdownIfNeeded()):this.couponError=D(j),this.openState&&this.render()})}),this.el.querySelector('[data-action="fullscreen"]')?.addEventListener("click",()=>{No().then(()=>{this.openState&&this.render()})}),this.el.querySelector('[data-action="install-pwa"]')?.addEventListener("click",()=>{Ms().then(()=>{this.openState&&this.render()})}),this.el.querySelector('[data-action="export-save"]')?.addEventListener("click",()=>{const w=this.callbacks.onExportSave();try{const M=new Blob([w],{type:"application/json"}),j=URL.createObjectURL(M),U=document.createElement("a");U.href=j,U.download="gupa-survivors-save.json",document.body.appendChild(U),U.click(),U.remove(),window.setTimeout(()=>URL.revokeObjectURL(j),1e3)}catch{}navigator.clipboard?.writeText&&navigator.clipboard.writeText(w).catch(()=>{}),this.statusNotice=t("ui.settings.exportDone"),this.statusIsError=!1,this.render()}),this.el.querySelector('[data-action="toggle-import"]')?.addEventListener("click",()=>{this.importDrawerOpen=!this.importDrawerOpen,this.statusNotice="",this.render()});const G=this.el.querySelector('[data-ref="importFile"]');G?.addEventListener("change",()=>{const w=G.files?.[0];w&&w.text().then(M=>{const j=this.el.querySelector('[data-ref="importText"]');j&&(j.value=M)})}),this.el.querySelector('[data-action="apply-import"]')?.addEventListener("click",()=>{const M=this.el.querySelector('[data-ref="importText"]')?.value.trim()??"";if(!M){this.statusNotice=t("ui.settings.importError"),this.statusIsError=!0,this.render();return}this.callbacks.onImportSave(M)?(this.importDrawerOpen=!1,this.statusNotice=t("ui.settings.importSuccess"),this.statusIsError=!1,this.render()):(this.statusNotice=t("ui.settings.importError"),this.statusIsError=!0,this.render())}),this.el.querySelector('[data-action="reset-save"]')?.addEventListener("click",()=>{this.confirmReset?(this.confirmReset=!1,this.callbacks.onResetSave()):(this.confirmReset=!0,this.render())})}animateCouponRewardCounts(){ne("coupon"),this.el.querySelectorAll("[data-coupon-count]").forEach(t=>{const a=Number(t.dataset.couponTarget??0),r=t.dataset.couponUnit??"";!Number.isFinite(a)||a<=0||be({el:t,from:0,to:a,durationMs:460,format:o=>`+${F(Math.round(o))}${r}`,scope:"coupon",popOnFinish:!0,sound:"confirmOnly"})})}}const sr="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",nr=Math.round(1e3/22);function Ki(i,e){return i===0?`
+    `;const L=this.el.querySelector(".u1-sheet-body");L&&F>0&&(L.scrollTop=F),this.el.querySelectorAll('[data-action="close"]').forEach(w=>{w.addEventListener("click",()=>this.callbacks.onClose())}),this.el.querySelector('[data-action="open-changelog"]')?.addEventListener("click",()=>{this.callbacks.onOpenChangelog?.()}),this.el.querySelectorAll("[data-toggle]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.toggle;if(!this.settings)return;if((C==="bgmEnabled"||C==="sfxEnabled")&&this.settings.muted){this.updateSetting({muted:!1,[C]:!0});return}const _=C==="dashAimEnabled"||C==="showRecommendations"||C==="bloodEffect"||C==="autoContinueChapter"?this.settings[C]!==!1:!!this.settings[C];this.updateSetting({[C]:!_})})}),this.el.querySelectorAll("[data-dash-aim-timeout]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.dashAimTimeout==="cancel"?"cancel":"dash";this.updateSetting({dashAimTimeoutAction:C})})}),this.el.querySelectorAll("[data-swipe-sens]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.swipeSens;this.updateSetting({swipeDashSensitivity:C})})}),this.el.querySelectorAll("[data-range]").forEach(w=>{w.addEventListener("input",()=>{const C=w.dataset.range,_=Math.max(0,Math.min(1,Number(w.value)/100));if(!this.settings)return;this.settings=Je({...this.settings,[C]:_}),this.callbacks.onChange({...this.settings});const V=C==="sfxVolume"?"sfxPctLabel":"bgmPctLabel",H=this.el.querySelector(`[data-ref="${V}"]`);H&&(H.textContent=`${Math.round(_*100)}%`)})}),this.el.querySelectorAll("[data-shake]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.shake;this.updateSetting({screenShake:C})})}),this.el.querySelectorAll("[data-quality]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.quality;this.updateSetting({quality:C})})}),this.el.querySelectorAll("[data-text-scale]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.textScale;this.updateSetting({textScale:C})})}),this.el.querySelectorAll("[data-enemy-rim]").forEach(w=>{w.addEventListener("click",()=>{const C=w.dataset.enemyRim;this.updateSetting({colorblindEnemyRim:C})})}),this.el.querySelector('[data-action="open-help"]')?.addEventListener("click",()=>{this.callbacks.onOpenHelp?.("power")}),this.el.querySelector('[data-action="open-credits"]')?.addEventListener("click",()=>{this.callbacks.onOpenHelp?.("credits")}),vn(this.el,this.accountState,t,{onLinkGoogle:this.callbacks.onLinkGoogle,onSignOut:this.callbacks.onSignOut,onChangeNickname:this.callbacks.onChangeNickname},()=>{this.openState&&this.render()});const I=this.el.querySelector('[data-ref="couponInput"]'),D=this.el.querySelector('[data-action="redeem-coupon"]');if(I){const w=()=>{const C=ea(I.value);I.value!==C&&(I.value=C),this.couponDraft=C,D&&(D.disabled=this.getCouponLockRemainSec()>0||this.couponSubmitting||C.length<Xa)};I.addEventListener("input",w),I.addEventListener("paste",C=>{const _=C.clipboardData?.getData("text")??"";if(_){C.preventDefault();const V=ea(_);I.value=V,w()}}),I.addEventListener("focus",()=>{window.setTimeout(()=>{I.scrollIntoView({block:"center",behavior:"smooth"})},180)}),I.addEventListener("keydown",C=>{C.key==="Enter"&&(C.preventDefault(),D?.click())})}const N=w=>{if(w.message&&w.message.trim())return w.message.trim();switch(w.reason){case"invalid_format":return t("ui.coupon.errFormat");case"already_used":return t("ui.coupon.errAlreadyUsed");case"expired":return t("ui.coupon.errExpired");case"rate_limited":case"error":return t("ui.coupon.errRetry");default:return t("ui.coupon.errNotFound")}};D?.addEventListener("click",()=>{if(this.couponSubmitting||this.getCouponLockRemainSec()>0)return;const w=ea(I?I.value:this.couponDraft);if(this.couponDraft=w,!hn(w)){this.couponError=t("ui.coupon.errFormat"),this.couponRewards=[],this.render();return}this.couponSubmitting=!0,this.couponError="",this.couponRewards=[],this.render(),(this.callbacks.onRedeemCoupon?Promise.resolve(this.callbacks.onRedeemCoupon(w)):mn(w)).then(_=>{if(this.couponSubmitting=!1,_.ok){const V=ki(_);this.couponFailStreak=0,this.couponLockUntil=0,this.clearLockTimer(),this.couponError="",this.couponRewards=V,this.couponDraft="",this.couponHistory=ds(w,V,_.redeemedAt??Date.now()),this.openState&&(this.render(),this.animateCouponRewardCounts())}else this.couponRewards=[],this.couponFailStreak+=1,this.couponFailStreak>=ls?(this.couponLockUntil=Date.now()+Bi,this.couponError=t("ui.coupon.errLocked",{sec:Math.ceil(Bi/1e3)}),this.startLockCountdownIfNeeded()):this.couponError=N(_),this.openState&&this.render()})}),this.el.querySelector('[data-action="fullscreen"]')?.addEventListener("click",()=>{Go().then(()=>{this.openState&&this.render()})}),this.el.querySelector('[data-action="install-pwa"]')?.addEventListener("click",()=>{Nn().then(()=>{this.openState&&this.render()})}),this.el.querySelector('[data-action="export-save"]')?.addEventListener("click",()=>{const w=this.callbacks.onExportSave();try{const C=new Blob([w],{type:"application/json"}),_=URL.createObjectURL(C),V=document.createElement("a");V.href=_,V.download="gupa-survivors-save.json",document.body.appendChild(V),V.click(),V.remove(),window.setTimeout(()=>URL.revokeObjectURL(_),1e3)}catch{}navigator.clipboard?.writeText&&navigator.clipboard.writeText(w).catch(()=>{}),this.statusNotice=t("ui.settings.exportDone"),this.statusIsError=!1,this.render()}),this.el.querySelector('[data-action="toggle-import"]')?.addEventListener("click",()=>{this.importDrawerOpen=!this.importDrawerOpen,this.statusNotice="",this.render()});const j=this.el.querySelector('[data-ref="importFile"]');j?.addEventListener("change",()=>{const w=j.files?.[0];w&&w.text().then(C=>{const _=this.el.querySelector('[data-ref="importText"]');_&&(_.value=C)})}),this.el.querySelector('[data-action="apply-import"]')?.addEventListener("click",()=>{const C=this.el.querySelector('[data-ref="importText"]')?.value.trim()??"";if(!C){this.statusNotice=t("ui.settings.importError"),this.statusIsError=!0,this.render();return}this.callbacks.onImportSave(C)?(this.importDrawerOpen=!1,this.statusNotice=t("ui.settings.importSuccess"),this.statusIsError=!1,this.render()):(this.statusNotice=t("ui.settings.importError"),this.statusIsError=!0,this.render())}),this.el.querySelector('[data-action="reset-save"]')?.addEventListener("click",()=>{this.confirmReset?(this.confirmReset=!1,this.callbacks.onResetSave()):(this.confirmReset=!0,this.render())})}animateCouponRewardCounts(){re("coupon"),this.el.querySelectorAll("[data-coupon-count]").forEach(t=>{const a=Number(t.dataset.couponTarget??0),r=t.dataset.couponUnit??"";!Number.isFinite(a)||a<=0||Se({el:t,from:0,to:a,durationMs:460,format:o=>`+${U(Math.round(o))}${r}`,scope:"coupon",popOnFinish:!0,sound:"confirmOnly"})})}}const fr="어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",mr=Math.round(1e3/22);function on(i,e){return i===0?`
       <svg class="u1-story-art-svg" viewBox="0 0 390 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <defs>
           <linearGradient id="st1Sky" x1="0" y1="0" x2="0" y2="1">
@@ -2856,25 +2998,25 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
       <path d="M24 440 L366 196" stroke="${e}" stroke-width="3" stroke-opacity="0.55" stroke-linecap="round"/>
       <path d="M0 475 Q195 430 390 480 L390 640 L0 640 Z" fill="#0a0e1b"/>
     </svg>
-  `}function or(i,e,t,a,r,o){const s=Ae.find(C=>C.id===e)??Ae[0],d=a.characters[t]??se[t]??se.huashan,c=d.color,u=ut(c,.38),p=yt(c),g=[1,2,3].map(C=>{const z=`story.${e}.cut${C}`,N=r(z);return N!==z?N:C===1&&e==="ch01"?sr:C===1?`${s.order}장 ${s.name}. 붉은 달빛이 산문을 덮쳤다.`:C===2?`마두 ${s.bossName}의 무리가 사방에서 밀려온다.`:`${d.sect} ${d.name}, 동이 틀 때까지 이 자리를 지켜 내라.`}),h=wt();let f=null,x=!1,v=null,k="";const b=(C=!1)=>{f!==null&&(window.clearInterval(f),f=null),C&&v&&k&&(v.textContent=k),x=!1},A=(C,z,N,O)=>{if(b(!1),!C)return;const I=ei(z,22);if(v=C,k=I,N&&!h.reduceMotion){const D=I.indexOf(",");D>0&&D<I.length-1?C.innerHTML=`<span class="u1-brush-line l1">${n(I.slice(0,D+1).trim())}</span><span class="u1-brush-line l2">${n(I.slice(D+1).trim())}</span>`:C.innerHTML=`<span class="u1-brush-line l1">${n(I)}</span>`,C.classList.add("u1-brush-tagline"),window.setTimeout(()=>{O&&O.isConnected&&O.classList.add("moon-lit")},1600);return}if(C.classList.remove("u1-brush-tagline"),h.reduceMotion||I.length<=2){C.textContent=I;return}x=!0;let P=0;C.textContent="",f=window.setInterval(()=>{if(!C.isConnected){b(!1);return}P+=1,C.textContent=I.slice(0,P),P>=I.length&&b(!1)},nr)},$=e==="ch01"||!!(Be(`${e}_2`)||Be(`${e}_3`));let T=0;function q(C,z,N){pt(()=>{if(!z||!z.isConnected)return;const I=Be(N);if(!I||z.querySelector("img"))return;const P=document.createElement("img");P.className="u1-story-photo",P.alt="",P.decoding="async",P.onload=()=>{P.classList.add("loaded"),C?.classList.add("has-story-photo")},P.onerror=()=>P.remove(),P.src=I,z.appendChild(P)})}function S(){const C=g.map((U,H)=>`<div class="u1-story-prog-seg"><div class="u1-story-prog-fill ${H===0?"active":""}" data-seg="${H}"></div></div>`).join("");i.innerHTML=`
+  `}function br(i,e,t,a,r,o,s){const c=Ce.find(L=>L.id===e)??Ce[0],d=a.characters[t]??ne[t]??ne.huashan,u=d.color,p=Mt(u,.38),g=Ht(u),h=!!s?.singleCut,f=[1,2,3].map(L=>{const I=`story.${e}.cut${L}`,D=r(I);return D!==I?D:L===1&&e==="ch01"?fr:L===1?`${c.order}장 ${c.name}. 붉은 달빛이 산문을 덮쳤다.`:L===2?`마두 ${c.bossName}의 무리가 사방에서 밀려온다.`:`${d.sect} ${d.name}, 동이 틀 때까지 이 자리를 지켜 내라.`}),b=h?[f[0]]:f,v=_t();let k=null,x=!1,T=null,$="";const A=(L=!1)=>{k!==null&&(window.clearInterval(k),k=null),L&&T&&$&&(T.textContent=$),x=!1},q=(L,I,D,N)=>{if(A(!1),!L)return;const j=Si(I,22);if(T=L,$=j,D&&!v.reduceMotion){const C=j.indexOf(",");C>0&&C<j.length-1?L.innerHTML=`<span class="u1-brush-line l1">${n(j.slice(0,C+1).trim())}</span><span class="u1-brush-line l2">${n(j.slice(C+1).trim())}</span>`:L.innerHTML=`<span class="u1-brush-line l1">${n(j)}</span>`,L.classList.add("u1-brush-tagline"),window.setTimeout(()=>{N&&N.isConnected&&N.classList.add("moon-lit")},1600);return}if(L.classList.remove("u1-brush-tagline"),v.reduceMotion||j.length<=2){L.textContent=j;return}x=!0;let w=0;L.textContent="",k=window.setInterval(()=>{if(!L.isConnected){A(!1);return}w+=1,L.textContent=j.slice(0,w),w>=j.length&&A(!1)},mr)},S=!h&&(e==="ch01"||!!(qe(`${e}_2`)||qe(`${e}_3`)));let y=0;function P(L,I,D){Ct(()=>{if(!I||!I.isConnected)return;const j=qe(D);if(!j||I.querySelector("img"))return;const w=document.createElement("img");w.className="u1-story-photo",w.alt="",w.decoding="async",w.onload=()=>{w.classList.add("loaded"),L?.classList.add("has-story-photo")},w.onerror=()=>w.remove(),w.src=j,I.appendChild(w)})}function O(){const L=b.map((Z,G)=>`<div class="u1-story-prog-seg"><div class="u1-story-prog-fill ${G===0?"active":""}" data-seg="${G}"></div></div>`).join("");i.innerHTML=`
       <div
         class="u1-screen u1-story-screen is-single-art"
-        style="--sect-color:${n(c)};--sect-glow:${u};--sect-contrast:${p}"
+        style="--sect-color:${n(u)};--sect-glow:${p};--sect-contrast:${g}"
       >
         <div class="u1-story-stage" data-action="advance">
           <div class="u1-story-kenburns single-art" data-ref="kenBurns">
-            ${Ki(0,c)}
+            ${on(0,u)}
           </div>
           <div class="u1-story-disciple-wrap u1-story-disciple-hidden" data-ref="discipleWrap">
-            ${de(d.id??t,c,d.secondaryColor,"hero",d.name,!1)}
+            ${xe(d.id??t,u,d.secondaryColor,"hero",d.name,!1)}
           </div>
           <div class="u1-story-vignette"></div>
         </div>
 
         <header class="u1-story-top">
-          <div class="u1-story-progress">${C}</div>
+          <div class="u1-story-progress">${L}</div>
           <div class="u1-story-top-row">
-            <span class="u1-story-chapter-tag">${s.order}장 · ${n(s.name)}</span>
+            <span class="u1-story-chapter-tag">${c.order}장 · ${n(c.name)}</span>
             <button type="button" class="u1-btn u1-btn-glass u1-story-skip" data-action="skip">
               ${n(r("ui.story.skip"))}
             </button>
@@ -2883,32 +3025,32 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
         <footer class="u1-story-band" data-action="advance">
           <div class="u1-story-band-meta">
-            <span class="u1-story-step-num" data-ref="stepNum">1 / ${g.length}</span>
+            <span class="u1-story-step-num" data-ref="stepNum">1 / ${b.length}</span>
             <span class="u1-story-tap-hint" data-ref="tapHint">${n(r("ui.story.tapToNext"))}</span>
           </div>
-          <p class="u1-story-text" data-ref="storyText">${n(g[0])}</p>
+          <p class="u1-story-text" data-ref="storyText">${n(b[0])}</p>
           <div data-ref="beginSlot"></div>
         </footer>
       </div>
-    `,ze(i);const z=i.querySelector(".u1-story-stage"),N=i.querySelector('[data-ref="kenBurns"]');q(z,N,`${e}_1`);const O=i.querySelector('[data-ref="stepNum"]'),I=i.querySelector('[data-ref="tapHint"]'),P=i.querySelector('[data-ref="storyText"]'),D=i.querySelector('[data-ref="beginSlot"]'),G=i.querySelector('[data-ref="discipleWrap"]'),w=i.querySelectorAll("[data-seg]"),M=()=>{const U=T===g.length-1;w.forEach((H,ie)=>{H.classList.toggle("done",ie<T),H.classList.toggle("active",ie===T)}),O&&(O.textContent=`${T+1} / ${g.length}`),I&&(I.textContent=r(U?"ui.story.begin":"ui.story.tapToNext")),P&&(P.classList.remove("u1-story-line-enter"),P.offsetWidth,P.classList.add("u1-story-line-enter"),A(P,g[T],!1,i.querySelector(".u1-story-screen"))),G&&G.classList.toggle("u1-story-disciple-hidden",!U),D&&(D.innerHTML=U?`<button type="button" class="u1-btn u1-btn-cta" style="width:100%;margin-top:10px" data-action="next">
+    `,He(i);const I=i.querySelector(".u1-story-stage"),D=i.querySelector('[data-ref="kenBurns"]');P(I,D,`${e}_1`);const N=i.querySelector('[data-ref="stepNum"]'),j=i.querySelector('[data-ref="tapHint"]'),w=i.querySelector('[data-ref="storyText"]'),C=i.querySelector('[data-ref="beginSlot"]'),_=i.querySelector('[data-ref="discipleWrap"]'),V=i.querySelectorAll("[data-seg]"),H=()=>{const Z=y===b.length-1;V.forEach((G,Q)=>{G.classList.toggle("done",Q<y),G.classList.toggle("active",Q===y)}),N&&(N.textContent=`${y+1} / ${b.length}`),j&&(j.textContent=r(Z?"ui.story.begin":"ui.story.tapToNext")),w&&(w.classList.remove("u1-story-line-enter"),w.offsetWidth,w.classList.add("u1-story-line-enter"),q(w,b[y],!1,i.querySelector(".u1-story-screen"))),_&&_.classList.toggle("u1-story-disciple-hidden",!Z),C&&(C.innerHTML=Z?`<button type="button" class="u1-btn u1-btn-cta" style="width:100%;margin-top:10px" data-action="next">
                <span>${n(r("ui.story.begin"))}</span>
-             </button>`:"",D.querySelector('[data-action="next"]')?.addEventListener("click",H=>{H.stopPropagation(),o.onComplete()}))};A(P,g[0],!1,i.querySelector(".u1-story-screen"));const j=()=>{if(x){b(!0);return}T<g.length-1?(T+=1,M()):(b(!1),o.onComplete())};i.querySelector('[data-action="skip"]')?.addEventListener("click",U=>{U.stopPropagation(),b(!1),o.onSkip()}),i.querySelectorAll('[data-action="advance"]').forEach(U=>{U.addEventListener("click",j)})}function y(){const C=`${e}_${T+1}`,z=T===g.length-1,N=g.map((M,j)=>`<div class="u1-story-prog-seg"><div class="u1-story-prog-fill ${j<T?"done":j===T?"active":""}"></div></div>`).join(""),O=T===2?`<div class="u1-story-disciple-wrap">${de(d.id??t,c,d.secondaryColor,"hero",d.name,!1)}</div>`:"";i.innerHTML=`
+             </button>`:"",C.querySelector('[data-action="next"]')?.addEventListener("click",G=>{G.stopPropagation(),o.onComplete()}))};h?H():q(w,b[0],!1,i.querySelector(".u1-story-screen"));const te=()=>{if(h){A(!1),o.onComplete();return}if(x){A(!0);return}y<b.length-1?(y+=1,H()):(A(!1),o.onComplete())};i.querySelector('[data-action="skip"]')?.addEventListener("click",Z=>{Z.stopPropagation(),A(!1),o.onSkip()}),i.querySelectorAll('[data-action="advance"]').forEach(Z=>{Z.addEventListener("click",te)})}function F(){const L=`${e}_${y+1}`,I=y===b.length-1,D=b.map((H,te)=>`<div class="u1-story-prog-seg"><div class="u1-story-prog-fill ${te<y?"done":te===y?"active":""}"></div></div>`).join(""),N=y===2?`<div class="u1-story-disciple-wrap">${xe(d.id??t,u,d.secondaryColor,"hero",d.name,!1)}</div>`:"";i.innerHTML=`
       <div
         class="u1-screen u1-story-screen"
-        style="--sect-color:${n(c)};--sect-glow:${u};--sect-contrast:${p}"
+        style="--sect-color:${n(u)};--sect-glow:${p};--sect-contrast:${g}"
       >
         <div class="u1-story-stage" data-action="advance">
           <div class="u1-story-kenburns" data-ref="kenBurns">
-            ${Ki(T,c)}
+            ${on(y,u)}
           </div>
-          ${O}
+          ${N}
           <div class="u1-story-vignette"></div>
         </div>
 
         <header class="u1-story-top">
-          <div class="u1-story-progress">${N}</div>
+          <div class="u1-story-progress">${D}</div>
           <div class="u1-story-top-row">
-            <span class="u1-story-chapter-tag">${s.order}장 · ${n(s.name)}</span>
+            <span class="u1-story-chapter-tag">${c.order}장 · ${n(c.name)}</span>
             <button type="button" class="u1-btn u1-btn-glass u1-story-skip" data-action="skip">
               ${n(r("ui.story.skip"))}
             </button>
@@ -2917,16 +3059,16 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
         <footer class="u1-story-band" data-action="advance">
           <div class="u1-story-band-meta">
-            <span class="u1-story-step-num">${T+1} / ${g.length}</span>
-            <span class="u1-story-tap-hint">${n(r(z?"ui.story.begin":"ui.story.tapToNext"))}</span>
+            <span class="u1-story-step-num">${y+1} / ${b.length}</span>
+            <span class="u1-story-tap-hint">${n(r(I?"ui.story.begin":"ui.story.tapToNext"))}</span>
           </div>
-          <p class="u1-story-text">${n(g[T])}</p>
-          ${z?`<button type="button" class="u1-btn u1-btn-cta" style="width:100%;margin-top:10px" data-action="next">
+          <p class="u1-story-text">${n(b[y])}</p>
+          ${I?`<button type="button" class="u1-btn u1-btn-cta" style="width:100%;margin-top:10px" data-action="next">
                    <span>${n(r("ui.story.begin"))}</span>
                  </button>`:""}
         </footer>
       </div>
-    `,ze(i);const I=i.querySelector(".u1-story-stage"),P=i.querySelector('[data-ref="kenBurns"]');q(I,P,C);const D=i.querySelector(".u1-story-text"),G=e==="ch01"&&T===0;A(D,g[T],G,i.querySelector(".u1-story-screen"));const w=()=>{if(x){b(!0);return}T<g.length-1?(T+=1,y()):(b(!1),o.onComplete())};i.querySelector('[data-action="skip"]')?.addEventListener("click",M=>{M.stopPropagation(),b(!1),o.onSkip()}),i.querySelector('[data-action="next"]')?.addEventListener("click",M=>{M.stopPropagation(),w()}),i.querySelectorAll('[data-action="advance"]').forEach(M=>{M.addEventListener("click",w)})}$?y():S()}const Wi="gupa-u1-styles",Yi="gupa-u1-fonts",Qi="gupa-u1-pretendard";function rr(){if(typeof document>"u")return;if(!document.getElementById(Qi)){const t=document.createElement("link");t.id=Qi,t.rel="stylesheet",t.href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",document.head.appendChild(t)}if(!document.getElementById(Yi)){const t=document.createElement("link");t.id=Yi,t.rel="stylesheet",t.href="https://fonts.googleapis.com/css2?family=Yeon+Sung&display=swap",document.head.appendChild(t)}const i=document.getElementById(Wi);if(i){i.textContent=Zi;return}const e=document.createElement("style");e.id=Wi,e.textContent=Zi,document.head.appendChild(e)}const Zi=`
+    `,He(i);const j=i.querySelector(".u1-story-stage"),w=i.querySelector('[data-ref="kenBurns"]');P(j,w,L);const C=i.querySelector(".u1-story-text"),_=e==="ch01"&&y===0;q(C,b[y],_,i.querySelector(".u1-story-screen"));const V=()=>{if(x){A(!0);return}y<b.length-1?(y+=1,F()):(A(!1),o.onComplete())};i.querySelector('[data-action="skip"]')?.addEventListener("click",H=>{H.stopPropagation(),A(!1),o.onSkip()}),i.querySelector('[data-action="next"]')?.addEventListener("click",H=>{H.stopPropagation(),V()}),i.querySelectorAll('[data-action="advance"]').forEach(H=>{H.addEventListener("click",V)})}S?F():O()}const rn="gupa-u1-styles",ln="gupa-u1-fonts",cn="gupa-u1-pretendard";function xr(){if(typeof document>"u")return;if(!document.getElementById(cn)){const t=document.createElement("link");t.id=cn,t.rel="stylesheet",t.href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",document.head.appendChild(t)}if(!document.getElementById(ln)){const t=document.createElement("link");t.id=ln,t.rel="stylesheet",t.href="https://fonts.googleapis.com/css2?family=Yeon+Sung&display=swap",document.head.appendChild(t)}const i=document.getElementById(rn);if(i){i.textContent=dn;return}const e=document.createElement("style");e.id=rn,e.textContent=dn,document.head.appendChild(e)}const dn=`
 @font-face {
   font-family: 'GupaBrushFallback';
   src: local('Malgun Gothic'), local('Apple SD Gothic Neo'), local('Noto Sans KR'), local('Batang');
@@ -16949,6 +17091,7 @@ import{g as dt,r as Ya,c as Qa,i as Nt,d as qe,D as Rs,e as Za,M as xi,f as vi,h
 
 /* Hide behind-card coaching/callout/control overlays & dim Dash/Ult to 40% while Level-Up cards float */
 html.u1-lu-open [data-e1-qi-hint],
+html.u1-lu-open #move-guide-overlay,
 html.u1-lu-open .u1-coach-layer,
 html.u1-lu-open .u1-swipe-guide,
 html.u1-lu-open .u1-opening-ctrl-bar,
@@ -17383,6 +17526,997 @@ html.u1-lu-open .u1-ult-btn {
   }
 }
 
+/* ============================================================================
+ * 46. U1_42 3-Bar Ultimate Ring, Codex 3 Forms, & Level-Up '초식 강화' Badges
+ * ============================================================================ */
+.u1-ult-seg-svg {
+  overflow: visible;
+}
+
+.u1-ult-seg-track {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.16);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+
+.u1-ult-seg-fill {
+  fill: none;
+  stroke: var(--sect-color, #f5c66c);
+  stroke-width: 4.8;
+  stroke-linecap: round;
+  transition: stroke-dasharray 120ms ease, opacity 120ms ease;
+}
+
+.u1-ult-seg-fill.filled {
+  stroke: #ffd87a;
+  filter: drop-shadow(0 0 5px rgba(255, 214, 110, 0.82));
+}
+
+.u1-ult-btn.full-bars .u1-ult-seg-fill.filled {
+  stroke: #ff9c54;
+  filter: drop-shadow(0 0 7px rgba(255, 160, 80, 0.92));
+}
+
+.u1-ult-bar-pip {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffe08a, #d89428);
+  border: 1.5px solid #121622;
+  color: #1c1204;
+  font-size: 11px;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.52);
+  z-index: 3;
+}
+
+/* Codex Sect Ultimate 3-Form Showcase */
+.u1-manual-ult-stages {
+  margin-top: 6px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  background: rgba(245, 198, 108, 0.09);
+  border: 1px solid rgba(255, 214, 122, 0.36);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.u1-manual-ult-stages-title {
+  font-size: 11.5px;
+  font-weight: 900;
+  color: #ffe8a3;
+}
+
+.u1-manual-ult-stage-row {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+  padding-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.u1-manual-ult-stage-row:first-of-type {
+  padding-top: 0;
+  border-top: none;
+}
+
+.u1-manual-ult-stage-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: stretch;
+}
+
+.u1-manual-ult-stage-num {
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
+  font-size: 10px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.u1-manual-ult-role {
+  padding: 1px 5px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.u1-manual-ult-role.role-sweep {
+  background: rgba(56, 189, 248, 0.2);
+  color: #bae6fd;
+}
+
+.u1-manual-ult-role.role-escape {
+  background: rgba(52, 211, 153, 0.2);
+  color: #a7f3d0;
+}
+
+.u1-manual-ult-role.role-finisher {
+  background: rgba(248, 113, 113, 0.24);
+  color: #fecaca;
+}
+
+.u1-manual-ult-stage-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.u1-manual-ult-stage-body strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.u1-manual-ult-stage-body span {
+  color: var(--text-secondary);
+}
+
+/* Level-Up Card '초식 강화' Highlight */
+.u1-lu-min-tag.ult-upg {
+  background: linear-gradient(180deg, #ff7b6b, #c73446);
+  color: #fff8f0;
+  border: 1px solid rgba(255, 218, 148, 0.65);
+}
+
+.u1-lu-sum-lv.sum-lv-ult {
+  background: linear-gradient(90deg, rgba(220, 62, 78, 0.28), rgba(245, 198, 108, 0.26));
+  border-color: rgba(255, 196, 118, 0.72);
+  color: #ffefc2;
+}
+
+/* ============================================================================
+ * 47. U1_44 Taller 3-Line Floating Cards + Separate '스킬 설명' Strip + 3D Flip
+ * ============================================================================ */
+.u1-lu-flip-cluster {
+  gap: 8px;
+}
+
+.u1-lu-flip-row {
+  align-items: start !important;
+  overflow: visible !important;
+  gap: 7px !important;
+}
+
+.u1-lu-card-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  min-width: 0;
+  z-index: 1;
+  transition: transform 260ms var(--ease-spring), opacity 220ms ease;
+  animation: u1-lu-rise-in 250ms var(--ease-spring) backwards;
+}
+
+.u1-lu-card-col.is-receded {
+  opacity: 0.42;
+  transform: scale(0.94);
+  z-index: 1;
+}
+
+.u1-lu-card-col.is-flipped {
+  z-index: 14;
+}
+
+.u1-lu-card-col.absorbing {
+  transform: scale(1.06) translateY(-10px);
+  opacity: 0.96;
+  transition: transform 180ms var(--ease-spring), opacity 180ms ease;
+}
+
+.u1-lu-card-col.dimmed {
+  opacity: 0.18;
+  transform: scale(0.92);
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+
+.u1-lu-flip-stage {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  perspective: 1000px;
+}
+
+.u1-lu-flip-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateY(0deg);
+  transition:
+    transform 350ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 280ms var(--ease-spring),
+    height 280ms var(--ease-spring),
+    top 280ms var(--ease-spring);
+}
+
+.u1-lu-card-col.align-center .u1-lu-flip-inner {
+  left: 50%;
+  transform: translateX(-50%) rotateY(0deg);
+}
+
+.u1-lu-card-col.align-right .u1-lu-flip-inner {
+  left: auto;
+  right: 0;
+}
+
+.u1-lu-card-col.is-flipped .u1-lu-flip-inner {
+  width: clamp(180px, 50vw, 248px);
+  height: 258px;
+  top: -28px;
+  transform: rotateY(180deg);
+}
+
+.u1-lu-card-col.align-center.is-flipped .u1-lu-flip-inner {
+  width: clamp(180px, 50vw, 248px);
+  height: 258px;
+  top: -28px;
+  transform: translateX(-50%) rotateY(180deg);
+}
+
+.u1-lu-card-col.align-right.is-flipped .u1-lu-flip-inner {
+  width: clamp(180px, 50vw, 248px);
+  height: 258px;
+  top: -28px;
+  transform: rotateY(180deg);
+}
+
+.u1-lu-face {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  animation: none !important;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.u1-lu-face-front {
+  z-index: 2;
+  pointer-events: auto;
+  padding: 19px 5px 8px !important;
+  gap: 3px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+.u1-lu-face-front.is-hovered {
+  transform: translateY(-5px);
+}
+
+.u1-lu-card-col.is-flipped .u1-lu-face-front {
+  pointer-events: none;
+  z-index: 1;
+}
+
+.u1-lu-face-front .u1-lu-orb-top {
+  width: 44px !important;
+  height: 44px !important;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.u1-lu-face-front .u1-lu-name {
+  font-size: clamp(11px, 3.05vw, 13px) !important;
+  line-height: 1.2 !important;
+  height: 2.4em;
+  min-height: 2.4em;
+  max-height: 2.4em;
+  width: 100%;
+  overflow: hidden;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.u1-lu-info-3lines {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.u1-lu-line1 {
+  width: 100%;
+  height: 15px;
+  min-height: 15px !important;
+  line-height: 15px !important;
+  font-size: clamp(10px, 2.75vw, 11.5px) !important;
+  font-weight: 700;
+  color: #dbeafe;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.u1-lu-line2 {
+  width: 100%;
+  height: 15px;
+  line-height: 15px;
+  font-size: clamp(9.5px, 2.6vw, 11px);
+  font-weight: 600;
+  color: #9fb4dc;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.u1-lu-line3 {
+  width: 100%;
+  max-width: 100%;
+  height: 21px;
+  line-height: 17px !important;
+  margin-top: 2px !important;
+  padding: 1px 5px !important;
+  font-size: clamp(9.5px, 2.6vw, 11px) !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+
+.u1-lu-sum-pwr {
+  margin-top: auto;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #cbd5e1;
+  font-size: 9.5px;
+  font-weight: 800;
+  line-height: 1.25;
+  flex-shrink: 0;
+}
+
+.u1-lu-sum-pwr.own {
+  background: rgba(245, 198, 108, 0.2);
+  border-color: rgba(255, 214, 122, 0.46);
+  color: #ffe8a3;
+}
+
+/* Back Face (Detailed Effects, Scrollable Inside, Zero Cutoff) */
+.u1-lu-face-back {
+  z-index: 1;
+  pointer-events: none;
+  transform: rotateY(180deg);
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  text-align: left !important;
+  padding: 9px 9px 6px !important;
+  gap: 5px !important;
+  background: linear-gradient(180deg, rgba(16, 22, 40, 0.98), rgba(9, 13, 26, 0.99)) !important;
+  border: 1.5px solid rgba(255, 216, 130, 0.56) !important;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.72) !important;
+  cursor: pointer;
+}
+
+.u1-lu-card-col.is-flipped .u1-lu-face-back {
+  z-index: 3;
+  pointer-events: auto;
+}
+
+.u1-lu-back-scroll {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 216, 130, 0.35) transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0 1px 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #e2e8f0;
+  text-align: left;
+}
+
+.u1-lu-back-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.u1-lu-back-name {
+  font-size: 12.5px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.25;
+  word-break: keep-all;
+}
+
+.u1-lu-back-head .u1-lu-lv-pill {
+  font-size: 10px;
+  padding: 1px 6px;
+  line-height: 1.3;
+}
+
+.u1-lu-back-desc {
+  font-size: 12px;
+  line-height: 1.35;
+  color: #dbe7fb;
+  word-break: keep-all;
+}
+
+.u1-lu-back-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 5px 6px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.u1-lu-back-stat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11.5px;
+  line-height: 1.3;
+}
+
+.u1-lu-back-stat-row span {
+  color: #a9bcdb;
+  font-weight: 700;
+}
+
+.u1-lu-back-stat-row strong {
+  color: #86efac;
+  font-weight: 800;
+  text-align: right;
+}
+
+.u1-lu-back-pwr {
+  font-size: 11px;
+  line-height: 1.3;
+  padding: 3px 6px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #cbd8f5;
+  word-break: keep-all;
+}
+
+.u1-lu-back-pwr strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.u1-lu-back-pwr.own {
+  background: rgba(245, 198, 108, 0.16);
+  color: #ffe8a3;
+}
+
+.u1-lu-back-pwr.own strong {
+  color: #ffeeb8;
+}
+
+.u1-lu-back-extra {
+  font-size: 11px;
+  line-height: 1.3;
+  padding: 3px 6px;
+  border-radius: 7px;
+  background: rgba(167, 139, 250, 0.16);
+  color: #e9d5ff;
+  font-weight: 700;
+  word-break: keep-all;
+}
+
+.u1-lu-back-extra.evo {
+  background: rgba(251, 191, 36, 0.16);
+  color: #fde68a;
+}
+
+.u1-lu-back-cta-hint {
+  flex-shrink: 0;
+  width: 100%;
+  text-align: center;
+  padding: 3px 6px;
+  border-radius: 8px;
+  background: rgba(255, 214, 122, 0.16);
+  border: 1px solid rgba(255, 214, 122, 0.36);
+  color: #ffeab0;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+/* Separate '스킬 설명' / '앞면으로' Strip Button Directly Below Each Card */
+@keyframes u1-lu-strip-pulse {
+  0%, 100% {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4), 0 0 0 0 rgba(147, 197, 253, 0.36);
+    border-color: rgba(154, 186, 245, 0.42);
+  }
+  50% {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.44), 0 0 0 3px rgba(147, 197, 253, 0.24);
+    border-color: rgba(191, 219, 254, 0.78);
+  }
+}
+
+.u1-lu-more-strip {
+  width: 100%;
+  min-height: 34px;
+  height: 34px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: rgba(22, 32, 54, 0.92);
+  border: 1px solid rgba(154, 186, 245, 0.38);
+  color: #dbeafe;
+  font-size: clamp(10px, 2.75vw, 11.5px);
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.42);
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms var(--ease-spring);
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.u1-lu-more-strip:hover {
+  background: rgba(34, 48, 82, 0.96);
+  border-color: rgba(191, 219, 254, 0.72);
+  color: #ffffff;
+}
+
+.u1-lu-more-strip:active {
+  transform: scale(0.97);
+}
+
+.u1-lu-more-strip.pulse-hint {
+  animation: u1-lu-strip-pulse 1.9s ease-in-out infinite;
+}
+
+.u1-lu-card-col.is-flipped .u1-lu-more-strip {
+  background: rgba(58, 42, 18, 0.95);
+  border-color: rgba(255, 214, 122, 0.74);
+  color: #ffeab0;
+  animation: none;
+}
+
+/* Short-Height Mobile Guard (<= 600px height, e.g. 320x568 SE) */
+@media (max-width: 759px) and (max-height: 600px) {
+  .u1-lu-flip-stage {
+    height: 196px;
+  }
+
+  .u1-lu-card-col.is-flipped .u1-lu-flip-inner,
+  .u1-lu-card-col.align-center.is-flipped .u1-lu-flip-inner,
+  .u1-lu-card-col.align-right.is-flipped .u1-lu-flip-inner {
+    width: clamp(164px, 50vw, 224px);
+    height: 222px;
+    top: -26px;
+  }
+
+  .u1-lu-face-front {
+    padding: 15px 3px 6px !important;
+    gap: 2px !important;
+  }
+
+  .u1-lu-face-front .u1-lu-orb-top {
+    width: 36px !important;
+    height: 36px !important;
+    margin-top: 0;
+  }
+
+  .u1-lu-face-front .u1-lu-name {
+    font-size: 10.5px !important;
+  }
+
+  .u1-lu-line1,
+  .u1-lu-line2 {
+    height: 13px;
+    min-height: 13px !important;
+    line-height: 13px !important;
+    font-size: 9px !important;
+  }
+
+  .u1-lu-line3 {
+    height: 18px;
+    line-height: 14px !important;
+    font-size: 8.8px !important;
+    padding: 1px 3px !important;
+  }
+
+  .u1-lu-sum-pwr {
+    font-size: 8.5px;
+    padding: 0 5px;
+  }
+
+  .u1-lu-more-strip {
+    font-size: 9.5px;
+    gap: 3px;
+  }
+}
+
+/* PC Wide (>= 760px): ~184x276px Taller Cards + 236px Expanded Back */
+@media (min-width: 760px) and (min-height: 520px) {
+  .u1-lu-flip-row {
+    gap: 14px !important;
+  }
+
+  .u1-lu-flip-stage {
+    height: 276px;
+  }
+
+  .u1-lu-card-col.is-flipped .u1-lu-flip-inner,
+  .u1-lu-card-col.align-center.is-flipped .u1-lu-flip-inner,
+  .u1-lu-card-col.align-right.is-flipped .u1-lu-flip-inner {
+    width: 244px;
+    height: 294px;
+    top: -18px;
+  }
+
+  .u1-lu-face-front {
+    padding: 22px 10px 12px !important;
+    gap: 6px !important;
+  }
+
+  .u1-lu-face-front .u1-lu-orb-top {
+    width: 54px !important;
+    height: 54px !important;
+    margin-top: 4px;
+  }
+
+  .u1-lu-face-front .u1-lu-name {
+    font-size: 15px !important;
+  }
+
+  .u1-lu-info-3lines {
+    gap: 4px;
+  }
+
+  .u1-lu-line1 {
+    height: 18px;
+    min-height: 18px !important;
+    line-height: 18px !important;
+    font-size: 12.5px !important;
+  }
+
+  .u1-lu-line2 {
+    height: 18px;
+    line-height: 18px;
+    font-size: 12px;
+  }
+
+  .u1-lu-line3 {
+    height: 25px;
+    line-height: 21px !important;
+    font-size: 12px !important;
+    padding: 2px 9px !important;
+  }
+
+  .u1-lu-sum-pwr {
+    font-size: 10.5px;
+    padding: 2px 8px;
+  }
+
+  .u1-lu-face-back {
+    padding: 12px 12px 8px !important;
+    gap: 7px !important;
+  }
+
+  .u1-lu-back-name {
+    font-size: 14px;
+  }
+
+  .u1-lu-more-strip {
+    min-height: 36px;
+    height: 36px;
+    font-size: 12px;
+    gap: 5px;
+  }
+}
+
+/* Reduce-Motion: Cross-Fade Front/Back Instead of 3D Spin */
+.u1-root.reduce-motion .u1-lu-flip-inner,
+.u1-root.reduce-motion .u1-lu-card-col.is-flipped .u1-lu-flip-inner,
+.u1-root.reduce-motion .u1-lu-card-col.align-right.is-flipped .u1-lu-flip-inner {
+  transform: none !important;
+}
+
+.u1-root.reduce-motion .u1-lu-card-col.align-center .u1-lu-flip-inner,
+.u1-root.reduce-motion .u1-lu-card-col.align-center.is-flipped .u1-lu-flip-inner {
+  transform: translateX(-50%) !important;
+}
+
+.u1-root.reduce-motion .u1-lu-face-back {
+  transform: none !important;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.u1-root.reduce-motion .u1-lu-card-col.is-flipped .u1-lu-face-front {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.u1-root.reduce-motion .u1-lu-card-col.is-flipped .u1-lu-face-back {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .u1-lu-flip-inner,
+  .u1-lu-card-col.is-flipped .u1-lu-flip-inner,
+  .u1-lu-card-col.align-right.is-flipped .u1-lu-flip-inner {
+    transform: none !important;
+  }
+
+  .u1-lu-card-col.align-center .u1-lu-flip-inner,
+  .u1-lu-card-col.align-center.is-flipped .u1-lu-flip-inner {
+    transform: translateX(-50%) !important;
+  }
+
+  .u1-lu-face-back {
+    transform: none !important;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .u1-lu-card-col.is-flipped .u1-lu-face-front {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .u1-lu-card-col.is-flipped .u1-lu-face-back {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* ============================================================================
+ * 48. U1_43 Victory Auto-Continue CTA, 6s Circular Ring Countdown, Streak & Training Warning
+ * ============================================================================ */
+.u1-result-tag-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.u1-result-streak-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(255, 208, 102, 0.2);
+  border: 1px solid rgba(255, 214, 122, 0.62);
+  color: #ffefc4;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.u1-result-streak-badge.hot {
+  background: linear-gradient(90deg, rgba(236, 98, 64, 0.34), rgba(255, 204, 86, 0.3));
+  border-color: rgba(255, 190, 92, 0.85);
+  color: #fff3c4;
+  box-shadow: 0 0 12px rgba(255, 178, 72, 0.35);
+}
+
+.u1-result-next-cta {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 9px 14px !important;
+  text-align: left;
+}
+
+.u1-result-next-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  gap: 1px;
+}
+
+.u1-result-next-main {
+  font-size: clamp(13.5px, 3.8vw, 15.5px);
+  font-weight: 900;
+  line-height: 1.22;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.u1-result-countdown-sub {
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: rgba(26, 18, 6, 0.82);
+}
+
+.u1-result-countdown-sub.muted {
+  color: rgba(26, 18, 6, 0.72);
+}
+
+.u1-result-next-cta.is-paused .u1-result-countdown-sub {
+  opacity: 0.78;
+}
+
+.u1-next-ring-wrap {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.u1-next-ring-svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
+
+.u1-next-ring-track {
+  fill: rgba(16, 12, 4, 0.22);
+  stroke: rgba(26, 18, 6, 0.24);
+  stroke-width: 3.2;
+}
+
+.u1-next-ring-fg {
+  fill: none;
+  stroke: #1b1204;
+  stroke-width: 3.4;
+  stroke-linecap: round;
+}
+
+.u1-next-ring-num {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 900;
+  color: #1b1204;
+  line-height: 1;
+}
+
+.u1-result-secondary-row.cols-3 {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr 0.9fr;
+  gap: 7px;
+  width: 100%;
+}
+
+.u1-result-secondary-row.cols-3 .u1-btn {
+  min-height: 44px;
+  padding: 6px 6px !important;
+  font-size: clamp(11.5px, 3.1vw, 13px) !important;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.u1-result-sec-train.warn-emphasis {
+  border-color: rgba(251, 191, 36, 0.72) !important;
+  background: rgba(245, 158, 11, 0.2) !important;
+  color: #fef3c7 !important;
+  box-shadow: 0 0 14px rgba(245, 158, 11, 0.24);
+}
+
+.u1-result-sec-train.severe {
+  border-color: rgba(251, 146, 60, 0.92) !important;
+  background: linear-gradient(180deg, rgba(234, 88, 12, 0.34), rgba(180, 83, 9, 0.36)) !important;
+  color: #fff7ed !important;
+  box-shadow: 0 0 18px rgba(249, 115, 22, 0.38);
+}
+
+.u1-train-under-badge {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fb923c, #dc2626);
+  border: 1px solid rgba(255, 237, 213, 0.72);
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 900;
+  line-height: 1.25;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.u1-result-train-warn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 11px;
+  background: rgba(180, 62, 18, 0.28);
+  border: 1px solid rgba(251, 146, 60, 0.65);
+  color: #ffedd5;
+  font-size: 11.5px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.u1-train-warn-pill {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #ea580c;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.u1-result-next-locked {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #cbd5e1;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
 .u1-root.reduce-motion *,
 .u1-root.reduce-motion *::before,
 .u1-root.reduce-motion *::after {
@@ -17398,17 +18532,17 @@ html.u1-lu-open .u1-ult-btn {
     transition-duration: 0.01ms !important;
   }
 }
-`;function lr(i,e,t,a,r,o,s,d){const c=Bs(e,t),u=aa(),p=!!e.dailyRecords[u.dateKey]?.cleared,g=!$s()&&!Po(),h=Ka(),f=o?.serverLabel??a("ui.auth.serverLabel"),x=Ge(),v=x.version||o?.buildVersion||"v0.005",k=x.label||"",b=s||d?.displayName||e.profile?.nickname||"무명객",$=d?.mode==="google"?`<button type="button" class="u1-title-nick-pill is-google" data-action="account" aria-label="구글 계정 연결됨 · ${n(b)} · 계정 정보 열기">
-         <span class="u1-title-g-wrap" aria-hidden="true">${za(14)}<span class="u1-acc-online-dot"></span></span>
-         <span class="u1-title-nick-text">${n(b)}</span>
+`;function vr(i,e,t,a,r,o,s,c){const d=jn(e,t),u=Ca(),p=!!e.dailyRecords[u.dateKey]?.cleared,g=!Dn()&&!jo(),h=fi(),f=o?.serverLabel??a("ui.auth.serverLabel"),b=We(),v=b.version||o?.buildVersion||"v0.005",k=b.label||"",x=s||c?.displayName||e.profile?.nickname||"무명객",$=c?.mode==="google"?`<button type="button" class="u1-title-nick-pill is-google" data-action="account" aria-label="구글 계정 연결됨 · ${n(x)} · 계정 정보 열기">
+         <span class="u1-title-g-wrap" aria-hidden="true">${ti(14)}<span class="u1-acc-online-dot"></span></span>
+         <span class="u1-title-nick-text">${n(x)}</span>
          <span class="u1-title-acc-state linked">연결됨</span>
-       </button>`:`<button type="button" class="u1-title-nick-pill is-guest" data-action="account" aria-label="손님 계정 · ${n(b)} · 계정 정보 열기">
+       </button>`:`<button type="button" class="u1-title-nick-pill is-guest" data-action="account" aria-label="손님 계정 · ${n(x)} · 계정 정보 열기">
          <span class="u1-acc-guest-tag">손님</span>
-         <span class="u1-title-nick-text">${n(b)}</span>
-       </button>`,T=!e.settings.muted&&e.settings.bgmEnabled!==!1,q=!e.settings.muted&&e.settings.sfxEnabled!==!1,S=g?`
+         <span class="u1-title-nick-text">${n(x)}</span>
+       </button>`,A=!e.settings.muted&&e.settings.bgmEnabled!==!1,q=!e.settings.muted&&e.settings.sfxEnabled!==!1,S=g?`
       <div class="u1-install-hint-bar" data-ref="installHint">
         <button type="button" class="u1-install-hint-main" data-action="install-hint" ${h?"":'aria-label="홈 화면에 추가 안내"'}>
-          ${L("download",13)}
+          ${E("download",13)}
           <span>${n(a(h?"ui.pwa.installHintPrompt":"ui.pwa.installHintManual"))}</span>
           ${h?`<em class="u1-install-hint-pill">${n(a("ui.pwa.installNow"))}</em>`:""}
         </button>
@@ -17416,7 +18550,7 @@ html.u1-lu-open .u1-ult-btn {
       </div>
     `:"";i.innerHTML=`
     <div class="u1-screen u1-title-screen">
-      ${cn()}
+      ${xs()}
       <div class="u1-title-photo-slot" data-ref="titlePhotoSlot"></div>
       <div class="u1-title-scrim" aria-hidden="true"></div>
 
@@ -17433,11 +18567,11 @@ html.u1-lu-open .u1-ult-btn {
           </div>
           <div class="u1-title-top-right-btns">
             <button type="button" class="u1-title-ranking-btn" data-action="ranking">
-              ${L("trophy",14)}
+              ${E("trophy",14)}
               <span>${n(a("ui.ranking.title"))}</span>
             </button>
             <button type="button" class="u1-daily-pill-btn ${p?"done":""}" data-action="daily">
-              ${L(p?"check":"ultimate",14)}
+              ${E(p?"check":"ultimate",14)}
               <span>${n(a("ui.daily.titleChip"))}</span>
             </button>
           </div>
@@ -17459,12 +18593,12 @@ html.u1-lu-open .u1-ult-btn {
             ><span class="u1-help-q-dot" aria-hidden="true">?</span><span>${n(a("ui.settings.openHelp"))}</span></button>
             <button
               type="button"
-              class="u1-quick-audio-btn ${T?"":"off"}"
+              class="u1-quick-audio-btn ${A?"":"off"}"
               data-action="toggle-bgm"
-              aria-pressed="${T}"
-              aria-label="${n(`${a("ui.audio.bgmLabel")} ${a(T?"ui.audio.stateOn":"ui.audio.stateOff")}`)}"
+              aria-pressed="${A}"
+              aria-label="${n(`${a("ui.audio.bgmLabel")} ${a(A?"ui.audio.stateOn":"ui.audio.stateOff")}`)}"
               title="${n(a("ui.audio.bgmLabel"))}"
-            >${L(T?"musicOn":"musicOff",16)}</button>
+            >${E(A?"musicOn":"musicOff",16)}</button>
             <button
               type="button"
               class="u1-quick-audio-btn ${q?"":"off"}"
@@ -17472,7 +18606,7 @@ html.u1-lu-open .u1-ult-btn {
               aria-pressed="${q}"
               aria-label="${n(`${a("ui.audio.sfxLabel")} ${a(q?"ui.audio.stateOn":"ui.audio.stateOff")}`)}"
               title="${n(a("ui.audio.sfxLabel"))}"
-            >${L(q?"sfxOn":"sfxOff",16)}</button>
+            >${E(q?"sfxOn":"sfxOff",16)}</button>
           </div>
         </div>
       </div>
@@ -17481,10 +18615,10 @@ html.u1-lu-open .u1-ult-btn {
         <div class="u1-title-seal-mark">${n(a("ui.game.sealText"))}</div>
         <h1 class="u1-title-logo-main">${n(a("ui.game.titleMain"))}</h1>
         <div class="u1-title-logo-sub">${n(a("ui.game.titleSub"))}</div>
-        ${(()=>{const I=a("ui.game.tagline")||"어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",P=I.indexOf(",");if(P>0&&P<I.length-1){const D=I.slice(0,P+1).trim(),G=I.slice(P+1).trim();return`
+        ${(()=>{const I=a("ui.game.tagline")||"어둠이 가장 짙은 혈월 아래, 진짜 고수들의 밤이 시작된다.",D=I.indexOf(",");if(D>0&&D<I.length-1){const N=I.slice(0,D+1).trim(),j=I.slice(D+1).trim();return`
               <p class="u1-title-tagline u1-brush-tagline" aria-label="${n(I)}">
-                <span class="u1-brush-line l1">${n(D)}</span>
-                <span class="u1-brush-line l2">${n(G)}</span>
+                <span class="u1-brush-line l1">${n(N)}</span>
+                <span class="u1-brush-line l2">${n(j)}</span>
               </p>
             `}return`<p class="u1-title-tagline u1-brush-tagline"><span class="u1-brush-line l1">${n(I)}</span></p>`})()}
       </div>
@@ -17492,32 +18626,32 @@ html.u1-lu-open .u1-ult-btn {
       <div class="u1-title-lower">
         ${S}
         <button type="button" class="u1-btn u1-btn-cta u1-title-start-btn" data-action="start">
-          ${L("play",20)}
+          ${E("play",20)}
           <span>${n(a("ui.title.start"))}</span>
         </button>
 
         <nav class="u1-dock" aria-label="주 메뉴">
           <button type="button" class="u1-dock-item active" data-action="start">
-            ${L("plumSword",20)}
+            ${E("plumSword",20)}
             <span>${n(a("ui.title.tabPlay"))}</span>
           </button>
           <button type="button" class="u1-dock-item" data-action="training">
-            ${L("training",20)}
+            ${E("training",20)}
             <span>${n(a("ui.title.training"))}</span>
-            ${c?'<span class="u1-dock-badge" aria-label="강화 가능"></span>':""}
+            ${d?'<span class="u1-dock-badge" aria-label="강화 가능"></span>':""}
           </button>
           <button type="button" class="u1-dock-item" data-action="records">
-            ${L("records",20)}
+            ${E("records",20)}
             <span>${n(a("ui.title.records"))}</span>
           </button>
           <button type="button" class="u1-dock-item" data-action="settings">
-            ${L("settings",20)}
+            ${E("settings",20)}
             <span>${n(a("ui.title.settings"))}</span>
           </button>
         </nav>
       </div>
     </div>
-  `;const y=i.querySelector(".u1-title-screen");y&&window.setTimeout(()=>{y.isConnected&&y.classList.add("moon-lit")},1600);const C=i.querySelector('[data-ref="titlePhotoSlot"]');pt(()=>{if(!C||!C.isConnected)return;const I=Be("title");if(!I||C.querySelector("img"))return;const P=document.createElement("img");P.className="u1-title-bg-photo",P.alt="",P.decoding="async",P.onload=()=>P.classList.add("loaded"),P.onerror=()=>P.remove(),P.src=I,C.appendChild(P)}),i.querySelectorAll('[data-action="start"]').forEach(I=>{I.addEventListener("click",r.onStart)}),i.querySelector('[data-action="training"]')?.addEventListener("click",r.onTraining),i.querySelector('[data-action="records"]')?.addEventListener("click",r.onRecords),i.querySelector('[data-action="ranking"]')?.addEventListener("click",r.onRanking),i.querySelector('[data-action="daily"]')?.addEventListener("click",r.onDaily),i.querySelector('[data-action="manual"]')?.addEventListener("click",()=>r.onManual?.()),i.querySelector('[data-action="help"]')?.addEventListener("click",()=>r.onHelp?.()),i.querySelector('[data-action="changelog"]')?.addEventListener("click",()=>r.onOpenChangelog?.());const N=i.querySelector('[data-ref="titleVerNum"]'),O=i.querySelector('[data-ref="titleBuildLabel"]');Pn(I=>{N&&N.isConnected&&(N.textContent=I.version),O&&O.isConnected&&I.label&&(O.textContent=I.label,O.style.display="")}),i.querySelector('[data-action="toggle-bgm"]')?.addEventListener("click",()=>r.onToggleBgm?.()),i.querySelector('[data-action="toggle-sfx"]')?.addEventListener("click",()=>r.onToggleSfx?.()),i.querySelectorAll('[data-action="settings"]').forEach(I=>{I.addEventListener("click",r.onSettings)}),i.querySelector('[data-action="account"]')?.addEventListener("click",()=>{r.onOpenAccount?r.onOpenAccount():r.onSettings()}),i.querySelector('[data-action="dismiss-install"]')?.addEventListener("click",()=>{Va(),i.querySelector('[data-ref="installHint"]')?.remove()}),i.querySelector('[data-action="install-hint"]')?.addEventListener("click",()=>{Ka()?Ms().then(I=>{I==="accepted"&&(Va(),i.querySelector('[data-ref="installHint"]')?.remove())}):r.onSettings()})}function cr(i,e,t,a,r,o,s,d){ne("training");const c=Ya(t),u=zs(e,t),p=c.map(g=>{const h=Qa(e,g.id),f=h>=g.maxLevel,x=Xi(g,h),v=Ps(e,g),k=r===g.id,b=!f&&!v&&x!==null?Math.max(1,x-e.silver):0;let A="";for(let S=0;S<g.maxLevel;S+=1)A+=`<span class="u1-upg-seg ${S<h?"filled":""}"></span>`;const $=f?"max":v?"ready":"cant",T=f?o("ui.common.max"):`${F(x??0)}${o("ui.common.silverUnit")}`,q=f?"":v?`<span class="u1-upg-buy-tag">+${n(o("ui.training.buy"))}</span>`:`<span class="u1-upg-deficit">${n(o("ui.training.shortBy",{diff:F(b)}))}</span>`;return`
+  `;const y=i.querySelector(".u1-title-screen");y&&window.setTimeout(()=>{y.isConnected&&y.classList.add("moon-lit")},1600);const P=i.querySelector('[data-ref="titlePhotoSlot"]');Ct(()=>{if(!P||!P.isConnected)return;const I=qe("title");if(!I||P.querySelector("img"))return;const D=document.createElement("img");D.className="u1-title-bg-photo",D.alt="",D.decoding="async",D.onload=()=>D.classList.add("loaded"),D.onerror=()=>D.remove(),D.src=I,P.appendChild(D)}),i.querySelectorAll('[data-action="start"]').forEach(I=>{I.addEventListener("click",r.onStart)}),i.querySelector('[data-action="training"]')?.addEventListener("click",r.onTraining),i.querySelector('[data-action="records"]')?.addEventListener("click",r.onRecords),i.querySelector('[data-action="ranking"]')?.addEventListener("click",r.onRanking),i.querySelector('[data-action="daily"]')?.addEventListener("click",r.onDaily),i.querySelector('[data-action="manual"]')?.addEventListener("click",()=>r.onManual?.()),i.querySelector('[data-action="help"]')?.addEventListener("click",()=>r.onHelp?.()),i.querySelector('[data-action="changelog"]')?.addEventListener("click",()=>r.onOpenChangelog?.());const F=i.querySelector('[data-ref="titleVerNum"]'),L=i.querySelector('[data-ref="titleBuildLabel"]');Us(I=>{F&&F.isConnected&&(F.textContent=I.version),L&&L.isConnected&&I.label&&(L.textContent=I.label,L.style.display="")}),i.querySelector('[data-action="toggle-bgm"]')?.addEventListener("click",()=>r.onToggleBgm?.()),i.querySelector('[data-action="toggle-sfx"]')?.addEventListener("click",()=>r.onToggleSfx?.()),i.querySelectorAll('[data-action="settings"]').forEach(I=>{I.addEventListener("click",r.onSettings)}),i.querySelector('[data-action="account"]')?.addEventListener("click",()=>{r.onOpenAccount?r.onOpenAccount():r.onSettings()}),i.querySelector('[data-action="dismiss-install"]')?.addEventListener("click",()=>{hi(),i.querySelector('[data-ref="installHint"]')?.remove()}),i.querySelector('[data-action="install-hint"]')?.addEventListener("click",()=>{fi()?Nn().then(I=>{I==="accepted"&&(hi(),i.querySelector('[data-ref="installHint"]')?.remove())}):r.onSettings()})}function yr(i,e,t,a,r,o,s,c){re("training");const d=xi(t),u=Un(e,t),p=d.map(g=>{const h=vi(e,g.id),f=h>=g.maxLevel,b=un(g,h),v=Gn(e,g),k=r===g.id,x=!f&&!v&&b!==null?Math.max(1,b-e.silver):0;let T="";for(let S=0;S<g.maxLevel;S+=1)T+=`<span class="u1-upg-seg ${S<h?"filled":""}"></span>`;const $=f?"max":v?"ready":"cant",A=f?o("ui.common.max"):`${U(b??0)}${o("ui.common.silverUnit")}`,q=f?"":v?`<span class="u1-upg-buy-tag">+${n(o("ui.training.buy"))}</span>`:`<span class="u1-upg-deficit">${n(o("ui.training.shortBy",{diff:U(x)}))}</span>`;return`
         <button
           type="button"
           class="u1-upg-card ${f?"maxed":v?"affordable":"unaffordable"} ${k?"u1-upg-just-bought":""}"
@@ -17525,17 +18659,17 @@ html.u1-lu-open .u1-ult-btn {
           ${f||!v?'aria-disabled="true"':""}
         >
           <div class="u1-upg-top">
-            <div class="u1-upg-icon">${L(g.id,18)}</div>
+            <div class="u1-upg-icon">${E(g.id,18)}</div>
             <div style="min-width:0;flex:1">
               <div class="u1-upg-name">${n(g.name)}</div>
-              <div class="u1-upg-desc">${ra(g.desc??"",18)}</div>
+              <div class="u1-upg-desc">${Ia(g.desc??"",18)}</div>
             </div>
           </div>
-          <div class="u1-upg-bars">${A}</div>
+          <div class="u1-upg-bars">${T}</div>
           <div class="u1-upg-foot">
             <span class="u1-upg-lv">${h}/${g.maxLevel}</span>
             <div class="u1-upg-price-col">
-              <span class="u1-upg-price ${$}">${n(T)}</span>
+              <span class="u1-upg-price ${$}">${n(A)}</span>
               ${q}
             </div>
           </div>
@@ -17544,13 +18678,13 @@ html.u1-lu-open .u1-ult-btn {
     <div class="u1-screen u1-modern-bg">
       <header class="u1-topbar">
         <button type="button" class="u1-icon-circle-btn" data-action="back" aria-label="${n(o("ui.common.back"))}">
-          ${L("back",20)}
+          ${E("back",20)}
         </button>
         <div class="u1-topbar-center">
           <div class="u1-topbar-title">${n(o("ui.training.heading"))}</div>
           <div class="u1-topbar-sub">${n(o("ui.training.subheading"))}</div>
         </div>
-        <span class="u1-silver-chip">${L("silver",14)} <span class="u1-tabular-num" data-ref="trainingSilverVal">${F(e.silver)}${n(o("ui.common.silverUnit"))}</span></span>
+        <span class="u1-silver-chip">${E("silver",14)} <span class="u1-tabular-num" data-ref="trainingSilverVal">${U(e.silver)}${n(o("ui.common.silverUnit"))}</span></span>
       </header>
 
       <div class="u1-scroll-body">
@@ -17564,22 +18698,22 @@ html.u1-lu-open .u1-ult-btn {
           data-action="refund"
           ${u<=0?"disabled":""}
         >
-          ${L("reroll",16)}
-          <span>${n(a?o("ui.training.refundConfirm"):`${o("ui.training.refund")} (${F(u)}${o("ui.common.silverUnit")})`)}</span>
+          ${E("reroll",16)}
+          <span>${n(a?o("ui.training.refundConfirm"):`${o("ui.training.refund")} (${U(u)}${o("ui.common.silverUnit")})`)}</span>
         </button>
       </footer>
     </div>
-  `,typeof d=="number"&&d!==e.silver){const g=i.querySelector('[data-ref="trainingSilverVal"]');if(g){const h=o("ui.common.silverUnit");be({el:g,from:d,to:e.silver,durationMs:420,format:f=>`${F(Math.round(f))}${h}`,scope:"training",popOnFinish:!0,sound:"confirmOnly"})}}i.querySelectorAll("[data-upgrade-id]").forEach(g=>{g.addEventListener("click",()=>{const h=g.dataset.upgradeId,f=c.find(x=>x.id===h);f&&s.onPurchase(f)})}),i.querySelector('[data-action="back"]')?.addEventListener("click",s.onBack),i.querySelector('[data-action="refund"]')?.addEventListener("click",()=>{u>0&&s.onRefundAll()})}const dr=[{sec:1,id:"grunt"},{sec:30,id:"wolf"},{sec:90,id:"jiangshi"},{sec:180,id:"archer"},{sec:240,id:"bomber"},{sec:300,id:"shield"},{sec:390,id:"assassin"},{sec:480,id:"shaman"}];function pr(i,e){rr(),zo(),cs();const t=e.getData(),a=po(t.texts),r=lo(i,a),o=Ds();let s=o.data;const d=window.__GUPA_AUTH_PROVIDER__??window.__game?.authProvider,c=d&&typeof d.getSession=="function"&&typeof d.onChange=="function"?d:new Ws(Ks(t),s.profile?.nickname);let u=c.getSession().mode,p=0,g=null,h=!1;function f(){return g?{...g}:c.getSession()}const x="구글 계정에 연결되었다 — 기록이 계정에 저장된다";function v(){const l=Date.now();l-p<1200||(p=l,fe(x))}function k(){p=0,we.delete(`toast:${x}`)}let b="title",A=!1,$=e.getRunState(),T=null,q="",S=!1,y=0,C=null,z=null,N="",O=null,I=null,P=null,D=null,G=null,w="",M=!1,j=0,U=0,H=null,ie=null,ee=null,V,Q=null;try{const l=new URLSearchParams(window.location.search).get("input");(l==="touch"||l==="keyboard")&&(Q=l)}catch{Q=null}function ve(){return Q==="touch"?!1:Q==="keyboard"?!0:!(typeof window<"u"&&typeof window.matchMedia=="function"&&window.matchMedia("(pointer: coarse)").matches&&!window.matchMedia("(pointer: fine)").matches)}let Ce=ve();function Re(){G!==null&&(window.clearTimeout(G),G=null),w="",J.el.classList.remove("cinematic-hide")}function Ot(l){return typeof l.resultRevealDelayMs=="number"?Math.max(0,l.resultRevealDelayMs):0}const ye=[];let He=null;const we=new Map;function Pe(){return!!window.__game}const K=document.createElement("div");K.className="u1-root",i.innerHTML="",i.appendChild(K),K.addEventListener("pointerdown",l=>{l.pointerType==="touch"&&Q!=="keyboard"&&ua(!1);const m=l.target;m&&m.closest("button:not(:disabled)")&&Mi(s.settings.vibration,10)});const W=document.createElement("div");W.style.cssText="position:absolute;inset:0;pointer-events:none;",K.appendChild(W);const $e=document.createElement("div");$e.className="u1-hurt-vignette",K.appendChild($e);function Je(){let l="";try{l=new URLSearchParams(window.location.search).get("rule")??""}catch{l=""}const m=z?.ruleId||$?.dailyRuleId||l;return m==="noDash"||m==="no_dash"||$!==null&&$.dash.maxCharges<=0}const J=new yo(a,{onPause:()=>e.setPaused(!0),onDash:()=>{Je()||(te.getActiveTip()==="dash"&&Ke("dash"),e.triggerDash())},onUltimate:()=>{J.setFirstUltHighlight(!1),te.getActiveTip()==="ultimate"&&Ke("ultimate"),e.triggerUltimate()},onBossAppear:l=>ci(l)});J.setGameData(t),J.el.style.display="none",K.appendChild(J.el);const ce=new $o(a,{onChoose:l=>{te.getActiveTip()==="levelUp"&&Ke("levelUp"),e.chooseLevelUp(l)},onReroll:()=>e.rerollLevelUp(),onBanish:l=>e.banishLevelUp(l),onOpenPowerHelp:()=>re.open(s,t,"power")});K.appendChild(ce.el);const te=new Ro(a,{onDismissTip:l=>Ke(l),onDismissAll:()=>{s={...s,onboarding:{...s.onboarding,dismissedAll:!0}},oe(s)}});K.appendChild(te.el);const Le=new Io(a,{onResume:()=>e.setPaused(!1),onOpenSettings:()=>R.open(s.settings,!1),onOpenHelp:l=>re.open(s,t,l),onOpenManual:(l,m)=>re.openManual(s,t,{sectId:l,equippedSkillIds:m}),onToggleBgm:()=>da(),onToggleSfx:()=>tt(),onAbandon:()=>{Le.hide(),te.hide(),at(),z=null,J.setDailyRule(null),e.endRun("abandon")}});K.appendChild(Le.el);const ke=new Fo(a,{onClose:()=>ke.close(),onClaimAchievement:l=>{const m=on(s,l);return m?(s=m,oe(s),fe(`${l.name} 보상 수령!`),s):null},onStartDaily:l=>{z=l,Mt(l.characterId,l.stageId,l.difficultyId,l.seed)},onQuickPlay:()=>{y=0,b="characters",X()},onOpenMastery:()=>{De.open(s,t,s.selectedCharacterId)}});K.appendChild(ke.el);const De=new To(a,()=>De.close());K.appendChild(De.el);const re=new mo(a,()=>re.close());K.appendChild(re.el);const _e=new On(a);K.appendChild(_e.el);const pe=new jo(a,{onClose:()=>pe.close(),onStartPlay:()=>{y=0,b="characters",X()}});K.appendChild(pe.el);function Me(){return s.profile?.nickname||c.getSession().displayName}function Ve(l){s={...s,profile:{nickname:l,updatedAt:Date.now()}},oe(s),pe.refresh(s,l),(b==="title"||b==="result")&&X()}function et(l){const m=Ue(l),_=_s(m);e.applySettings({..._,reduceFlash:m.reduceFlash||m.bloodEffect===!1});const E=window.__game,B=!m.muted&&m.bgmEnabled,Y=!m.muted&&m.sfxEnabled;E?.setBgmEnabled?.(B),E?.setSfxEnabled?.(Y),E?.audio?.setBgmEnabled?.(B),E?.audio?.setSfxEnabled?.(Y)}function kt(l){const m=Ue(l);s={...s,settings:m},oe(s),$t(m),et(m),Le.refreshAudio(m),R.isOpenModal()&&R.syncSettings(m),b==="title"&&X()}function da(){const l=Ue(s.settings),m=l.muted?!0:!l.bgmEnabled;kt({...l,muted:!1,bgmEnabled:m}),fe(a(m?"ui.audio.bgmOnToast":"ui.audio.bgmOffToast"))}function tt(){const l=Ue(s.settings),m=l.muted?!0:!l.sfxEnabled;kt({...l,muted:!1,sfxEnabled:m}),fe(a(m?"ui.audio.sfxOnToast":"ui.audio.sfxOffToast"))}function Te(){const l=Ue(s.settings),m=!l.muted;kt({...l,muted:m}),fe(a(m?"ui.audio.muteOnToast":"ui.audio.muteOffToast"))}const R=new ir(a,{onChange:l=>{const m=Ue(l);s={...s,settings:m},oe(s),$t(m),et(m),Le.refreshAudio(m),b==="title"&&X()},onExportSave:()=>Os(s),onImportSave:l=>{const m=qs(l);return m?(s=m,s.profile?.nickname&&c.setNickname(s.profile.nickname),$t(s.settings),et(s.settings),X(),!0):!1},onResetSave:()=>{s=Ns(),$t(s.settings),et(s.settings),fe(a("ui.settings.resetDone")),R.close(),X()},onOpenHelp:l=>{R.close(),re.open(s,t,l)},onOpenChangelog:()=>{R.close(),_e.open()},onLinkGoogle:async()=>{const l=await c.linkGuestToGoogle();if(l.ok&&b==="title"&&X(),l.ok)v();else{const m=l.message||a("ui.auth.errRetry");fe(m)}return{ok:l.ok,message:l.message||(l.ok?"구글 계정에 연결되었다":a("ui.auth.errRetry"))}},onSignOut:async()=>{await c.signOut(),fe(a("ui.settings.signedOutToast")),b==="title"&&X()},onChangeNickname:async l=>{const m=await c.setNickname(l);return m.ok&&m.nickname&&Ve(m.nickname),m},onRedeemCoupon:async l=>{const m=await is(l);if(m.ok){const _=Ja(m);let E=0;for(const B of _)(B.type==="silver"||B.type==="gold")&&(E+=Math.max(0,Math.floor(B.amount)));E>0&&(s={...s,silver:s.silver+E,stats:{...s.stats,totalSilverEarned:s.stats.totalSilverEarned+E},updatedAt:Date.now()},oe(s),b==="training"&&X()),fe(a("ui.coupon.rewardTitle"))}return m},getAuthInfo:()=>({session:f(),config:c.getConfig()}),onClose:()=>R.close()});K.appendChild(R.el);const Z=new gn(a,{getAuthInfo:()=>({session:f(),config:c.getConfig()}),onLinkGoogle:async()=>{const l=await c.linkGuestToGoogle();return l.ok&&(b==="title"||b==="result")&&X(),l.ok?v():fe(l.message||a("ui.auth.errRetry")),{ok:l.ok,message:l.message||(l.ok?"구글 계정에 연결되었다":a("ui.auth.errRetry"))}},onSignOut:async()=>{await c.signOut(),fe(a("ui.settings.signedOutToast")),(b==="title"||b==="result")&&X()},onChangeNickname:async l=>{const m=await c.setNickname(l);return m.ok&&m.nickname&&Ve(m.nickname),m},onClose:()=>{}});K.appendChild(Z.el);const ge=c.onChange(l=>{const m=u;u=l.mode,l.displayName&&l.displayName!==s.profile?.nickname&&(s={...s,profile:{nickname:l.displayName,updatedAt:Date.now()}},oe(s)),Z.refresh(),R.refreshAuth(),pe.refresh(s,l.displayName||Me()),(b==="title"||b==="result")&&X(),l.mode!=="google"?k():m!=="google"&&l.mode==="google"&&v()}),Se=new Lo(c,a,{onEnteredAsGuest:l=>{Ve(l)},onNotice:l=>fe(l)});K.appendChild(Se.el);const Ht=Kn(K,a,s.settings.reduceFlash),St=new Wn(a);K.appendChild(St.el);const he=document.createElement("div");he.className="u1-banner-slot",he.style.display="none",K.appendChild(he);const _t=new zn(a);K.appendChild(_t.el);function ua(l){Ce=l,K.classList.toggle("u1-kbd-mode",l),K.classList.toggle("u1-touch-mode",!l),te.setKeyboardMode(l)}function oi(l){const m=s.selectedCompanionId??null;if(!m||m===l)return null;const _=t.characters[m]??se[m];return _&&(Nt()||qe(s,m,_))?m:null}function pa(l,m){const _=Date.now();if(_-U<3200)return;const E=window.__game?.stats?.();let B=l||E?.companionId||null;if(!B&&m){for(const[it,ft]of Object.entries({...se,...t.characters}))if(ft.name&&m.includes(ft.name)||ft.sect&&m.includes(ft.sect)){B=it;break}}if(!B)try{const it=new URLSearchParams(window.location.search);B=it.get("companion")||it.get("ally")||s.selectedCompanionId||null}catch{B=s.selectedCompanionId||null}if(!B)return;const Y=t.characters[B]??se[B];if(!Y)return;U=_;const ae=t.skills[Y.ultimate]?.name||Ze[Y.ultimate]||"합격 지원",Ye=a("ui.companion.alertJoined",{name:ae});J.showCompanionAlert(B,Y.sect,Y.name,Y.color,Y.secondaryColor??"#1a1e2e",Ye,3400)}function Ke(l){l==="ultimate"&&J.setFirstUltHighlight(!1),te.hide(),!s.onboarding.seenTips.includes(l)&&(s={...s,onboarding:{...s.onboarding,seenTips:[...s.onboarding.seenTips,l]}},oe(s))}function We(l){s.onboarding.seenTips.includes(l)||(s={...s,onboarding:{...s.onboarding,seenTips:[...s.onboarding.seenTips,l]}},oe(s))}function $t(l){J.setLeftHandMode(l.leftHandMode),te.setLeftHandMode(l.leftHandMode),K.classList.toggle("reduce-motion",l.reduceFlash),K.classList.toggle("blood-off",l.bloodEffect===!1),document.documentElement.dataset.bloodEffect=l.bloodEffect===!1?"0":"1",Ht.setReduceMotion(l.reduceFlash),kn({reduceMotion:l.reduceFlash,lowSpec:l.quality==="low",muted:l.muted||l.sfxEnabled===!1,sfxVolume:Math.max(0,Math.min(1,l.sfxVolume*l.masterVolume))}),K.classList.toggle("u1-text-large",l.textScale==="large"),K.classList.toggle("u1-text-xlarge",l.textScale==="xlarge");const m=Wa.find(E=>E.id===l.colorblindEnemyRim)??Wa[0];K.style.setProperty("--enemy-rim-color",m.hex),document.documentElement.dataset.enemyRim=m.id,document.documentElement.dataset.quality=l.quality,document.documentElement.dataset.swipeDash=l.swipeDashEnabled?"1":"0",document.documentElement.dataset.swipeDashSensitivity=l.swipeDashSensitivity,document.documentElement.dataset.dashAim=l.dashAimEnabled!==!1?"1":"0",document.documentElement.dataset.dashAimTimeout=l.dashAimTimeoutAction==="cancel"?"cancel":"dash",document.documentElement.style.setProperty("--enemy-rim-color",m.hex),window.__game?.setDashAimSettings?.({enabled:l.dashAimEnabled!==!1,timeoutAction:l.dashAimTimeoutAction==="cancel"?"cancel":"dash"})}function ga(){I!==null&&(window.clearTimeout(I),I=null),P!==null&&(window.clearTimeout(P),P=null)}function je(){at()}function at(){ga(),ye.length=0,He=null,he.innerHTML="",he.style.display="none",_t.hide()}function ri(){if(He!==null||P!==null)return;const l=ye.shift();if(!l){he.innerHTML="",he.style.display="none";return}if(b==="playing"&&($?.phase==="paused"||$?.phase==="levelUp")){ye.length=0,he.innerHTML="",he.style.display="none";return}if(He=l.key,K.classList.toggle("in-combat",b==="playing"),K.classList.toggle("has-top-banner",J.hasTopBanner()),K.classList.toggle("has-perf-chip",J.hasPerfChip()),l.kind==="bossEntry"){const m=l.boss.introLine?`<div class="u1-boss-entry-quote">“${n(l.boss.introLine)}”</div>`:"";he.innerHTML=`
+  `,typeof c=="number"&&c!==e.silver){const g=i.querySelector('[data-ref="trainingSilverVal"]');if(g){const h=o("ui.common.silverUnit");Se({el:g,from:c,to:e.silver,durationMs:420,format:f=>`${U(Math.round(f))}${h}`,scope:"training",popOnFinish:!0,sound:"confirmOnly"})}}i.querySelectorAll("[data-upgrade-id]").forEach(g=>{g.addEventListener("click",()=>{const h=g.dataset.upgradeId,f=d.find(b=>b.id===h);f&&s.onPurchase(f)})}),i.querySelector('[data-action="back"]')?.addEventListener("click",s.onBack),i.querySelector('[data-action="refund"]')?.addEventListener("click",()=>{u>0&&s.onRefundAll()})}const wr=[{sec:1,id:"grunt"},{sec:30,id:"wolf"},{sec:90,id:"jiangshi"},{sec:180,id:"archer"},{sec:240,id:"bomber"},{sec:300,id:"shield"},{sec:390,id:"assassin"},{sec:480,id:"shaman"}];function Sr(i,e){xr(),Fo(),kn();const t=e.getData(),a=wo(t.texts),r=xo(i,a),o=Vn();let s=o.data;const c=window.__GUPA_AUTH_PROVIDER__??window.__game?.authProvider,d=c&&typeof c.getSession=="function"&&typeof c.onChange=="function"?c:new ns(is(t),s.profile?.nickname);let u=d.getSession().mode,p=0,g=null,h=!1;function f(){return g?{...g}:d.getSession()}const b="구글 계정에 연결되었다 — 기록이 계정에 저장된다";function v(){const l=Date.now();l-p<1200||(p=l,se(b))}function k(){p=0,ze.delete(`toast:${b}`)}let x="title",T=!1,$=e.getRunState(),A=null,q="",S=!1,y=0,P=null,O=null,F="",L=null,I=null,D=null,N=null,j=null,w="",C=!1,_=0,V=0,H=null,te=null,Z=null,G,Q=0,pe,_e=!1,et=!1,we=null;try{const l=new URLSearchParams(window.location.search).get("input");(l==="touch"||l==="keyboard")&&(we=l)}catch{we=null}function ca(){return we==="touch"?!1:we==="keyboard"?!0:!(typeof window<"u"&&typeof window.matchMedia=="function"&&window.matchMedia("(pointer: coarse)").matches&&!window.matchMedia("(pointer: fine)").matches)}let ut=ca();function ge(){j!==null&&(window.clearTimeout(j),j=null),w="",J.el.classList.remove("cinematic-hide")}function Ie(l){return typeof l.resultRevealDelayMs=="number"?Math.max(0,l.resultRevealDelayMs):0}const oe=[];let Le=null;const ze=new Map;function Ft(){return!!window.__game}const X=document.createElement("div");X.className="u1-root",i.innerHTML="",i.appendChild(X),X.addEventListener("pointerdown",l=>{l.pointerType==="touch"&&we!=="keyboard"&&Tt(!1);const m=l.target;m&&m.closest("button:not(:disabled)")&&Di(s.settings.vibration,10)});const Y=document.createElement("div");Y.style.cssText="position:absolute;inset:0;pointer-events:none;",X.appendChild(Y);const Lt=document.createElement("div");Lt.className="u1-hurt-vignette",X.appendChild(Lt);function Be(){let l="";try{l=new URLSearchParams(window.location.search).get("rule")??""}catch{l=""}const m=O?.ruleId||$?.dailyRuleId||l;return m==="noDash"||m==="no_dash"||$!==null&&$.dash.maxCharges<=0}const J=new To(a,{onPause:()=>e.setPaused(!0),onDash:()=>{Be()||(ae.getActiveTip()==="dash"&&je("dash"),e.triggerDash())},onUltimate:()=>{J.setFirstUltHighlight(!1),ae.getActiveTip()==="ultimate"&&je("ultimate"),e.triggerUltimate()},onBossAppear:l=>ft(l)});J.setGameData(t),J.el.style.display="none",X.appendChild(J.el);const be=new Io(a,{onChoose:l=>{ae.getActiveTip()==="levelUp"&&je("levelUp"),e.chooseLevelUp(l)},onReroll:()=>e.rerollLevelUp(),onBanish:l=>e.banishLevelUp(l),onOpenPowerHelp:()=>fe.open(s,t,"power")});X.appendChild(be.el);const ae=new Oo(a,{onDismissTip:l=>je(l),onDismissAll:()=>{s={...s,onboarding:{...s.onboarding,dismissedAll:!0}},ce(s)}});X.appendChild(ae.el);const Te=new Ho(a,{onResume:()=>e.setPaused(!1),onOpenSettings:()=>de.open(s.settings,!1),onOpenHelp:l=>fe.open(s,t,l),onOpenManual:(l,m)=>fe.openManual(s,t,{sectId:l,equippedSkillIds:m}),onToggleBgm:()=>da(),onToggleSfx:()=>ua(),onAbandon:()=>{Te.hide(),ae.hide(),st(),O=null,J.setDailyRule(null),e.endRun("abandon")}});X.appendChild(Te.el);const Ee=new Zo(a,{onClose:()=>Ee.close(),onClaimAchievement:l=>{const m=fs(s,l);return m?(s=m,ce(s),se(`${l.name} 보상 수령!`),s):null},onStartDaily:l=>{O=l,Ze(l.characterId,l.stageId,l.difficultyId,l.seed)},onQuickPlay:()=>{y=0,x="characters",K()},onOpenMastery:()=>{Ye.open(s,t,s.selectedCharacterId)}});X.appendChild(Ee.el);const Ye=new No(a,()=>Ye.close());X.appendChild(Ye.el);const fe=new Mo(a,()=>fe.close());X.appendChild(fe.el);const tt=new Ws(a);X.appendChild(tt.el);const ve=new Qo(a,{onClose:()=>ve.close(),onStartPlay:()=>{y=0,x="characters",K()}});X.appendChild(ve.el);function Pe(){return s.profile?.nickname||d.getSession().displayName}function it(l){s={...s,profile:{nickname:l,updatedAt:Date.now()}},ce(s),ve.refresh(s,l),(x==="title"||x==="result")&&K()}function pt(l){const m=Je(l),z=Zn(m);e.applySettings({...z,reduceFlash:m.reduceFlash||m.bloodEffect===!1});const M=window.__game,B=!m.muted&&m.bgmEnabled,W=!m.muted&&m.sfxEnabled;M?.setBgmEnabled?.(B),M?.setSfxEnabled?.(W),M?.audio?.setBgmEnabled?.(B),M?.audio?.setSfxEnabled?.(W)}function jt(l){const m=Je(l);s={...s,settings:m},ce(s),Ue(m),pt(m),Te.refreshAudio(m),de.isOpenModal()&&de.syncSettings(m),x==="title"&&K()}function da(){const l=Je(s.settings),m=l.muted?!0:!l.bgmEnabled;jt({...l,muted:!1,bgmEnabled:m}),se(a(m?"ui.audio.bgmOnToast":"ui.audio.bgmOffToast"))}function ua(){const l=Je(s.settings),m=l.muted?!0:!l.sfxEnabled;jt({...l,muted:!1,sfxEnabled:m}),se(a(m?"ui.audio.sfxOnToast":"ui.audio.sfxOffToast"))}function Pa(){const l=Je(s.settings),m=!l.muted;jt({...l,muted:m}),se(a(m?"ui.audio.muteOnToast":"ui.audio.muteOffToast"))}const de=new hr(a,{onChange:l=>{const m=Je(l);s={...s,settings:m},ce(s),Ue(m),pt(m),Te.refreshAudio(m),x==="title"&&K()},onExportSave:()=>Yn(s),onImportSave:l=>{const m=Wn(l);return m?(s=m,s.profile?.nickname&&d.setNickname(s.profile.nickname),Ue(s.settings),pt(s.settings),K(),!0):!1},onResetSave:()=>{s=Kn(),Ue(s.settings),pt(s.settings),se(a("ui.settings.resetDone")),de.close(),K()},onOpenHelp:l=>{de.close(),fe.open(s,t,l)},onOpenChangelog:()=>{de.close(),tt.open()},onLinkGoogle:async()=>{const l=await d.linkGuestToGoogle();if(l.ok&&x==="title"&&K(),l.ok)v();else{const m=l.message||a("ui.auth.errRetry");se(m)}return{ok:l.ok,message:l.message||(l.ok?"구글 계정에 연결되었다":a("ui.auth.errRetry"))}},onSignOut:async()=>{await d.signOut(),se(a("ui.settings.signedOutToast")),x==="title"&&K()},onChangeNickname:async l=>{const m=await d.setNickname(l);return m.ok&&m.nickname&&it(m.nickname),m},onRedeemCoupon:async l=>{const m=await mn(l);if(m.ok){const z=ki(m);let M=0;for(const B of z)(B.type==="silver"||B.type==="gold")&&(M+=Math.max(0,Math.floor(B.amount)));M>0&&(s={...s,silver:s.silver+M,stats:{...s.stats,totalSilverEarned:s.stats.totalSilverEarned+M},updatedAt:Date.now()},ce(s),x==="training"&&K()),se(a("ui.coupon.rewardTitle"))}return m},getAuthInfo:()=>({session:f(),config:d.getConfig()}),onClose:()=>de.close()});X.appendChild(de.el);const ue=new ks(a,{getAuthInfo:()=>({session:f(),config:d.getConfig()}),onLinkGoogle:async()=>{const l=await d.linkGuestToGoogle();return l.ok&&(x==="title"||x==="result")&&K(),l.ok?v():se(l.message||a("ui.auth.errRetry")),{ok:l.ok,message:l.message||(l.ok?"구글 계정에 연결되었다":a("ui.auth.errRetry"))}},onSignOut:async()=>{await d.signOut(),se(a("ui.settings.signedOutToast")),(x==="title"||x==="result")&&K()},onChangeNickname:async l=>{const m=await d.setNickname(l);return m.ok&&m.nickname&&it(m.nickname),m},onClose:()=>{}});X.appendChild(ue.el);const pa=d.onChange(l=>{const m=u;u=l.mode,l.displayName&&l.displayName!==s.profile?.nickname&&(s={...s,profile:{nickname:l.displayName,updatedAt:Date.now()}},ce(s)),ue.refresh(),de.refreshAuth(),ve.refresh(s,l.displayName||Pe()),(x==="title"||x==="result")&&K(),l.mode!=="google"?k():m!=="google"&&l.mode==="google"&&v()}),Fe=new Do(d,a,{onEnteredAsGuest:l=>{it(l)},onNotice:l=>se(l)});X.appendChild(Fe.el);const Ut=ao(X,a,s.settings.reduceFlash),nt=new io(a);X.appendChild(nt.el);const he=document.createElement("div");he.className="u1-banner-slot",he.style.display="none",X.appendChild(he);const gt=new js(a);X.appendChild(gt.el);function Tt(l){ut=l,X.classList.toggle("u1-kbd-mode",l),X.classList.toggle("u1-touch-mode",!l),ae.setKeyboardMode(l)}function Gt(l){const m=s.selectedCompanionId??null;if(!m||m===l)return null;const z=t.characters[m]??ne[m];return z&&(ra()||Ke(s,m,z))?m:null}function At(l,m){const z=Date.now();if(z-V<3200)return;const M=window.__game?.stats?.();let B=l||M?.companionId||null;if(!B&&m){for(const[bt,zt]of Object.entries({...ne,...t.characters}))if(zt.name&&m.includes(zt.name)||zt.sect&&m.includes(zt.sect)){B=bt;break}}if(!B)try{const bt=new URLSearchParams(window.location.search);B=bt.get("companion")||bt.get("ally")||s.selectedCompanionId||null}catch{B=s.selectedCompanionId||null}if(!B)return;const W=t.characters[B]??ne[B];if(!W)return;V=z;const ie=t.skills[W.ultimate]?.name||ct[W.ultimate]||"합격 지원",rt=a("ui.companion.alertJoined",{name:ie});J.showCompanionAlert(B,W.sect,W.name,W.color,W.secondaryColor??"#1a1e2e",rt,3400)}function je(l){l==="ultimate"&&J.setFirstUltHighlight(!1),ae.hide(),!s.onboarding.seenTips.includes(l)&&(s={...s,onboarding:{...s.onboarding,seenTips:[...s.onboarding.seenTips,l]}},ce(s))}function Ae(l){s.onboarding.seenTips.includes(l)||(s={...s,onboarding:{...s.onboarding,seenTips:[...s.onboarding.seenTips,l]}},ce(s))}function Ue(l){J.setLeftHandMode(l.leftHandMode),ae.setLeftHandMode(l.leftHandMode),X.classList.toggle("reduce-motion",l.reduceFlash),X.classList.toggle("blood-off",l.bloodEffect===!1),document.documentElement.dataset.bloodEffect=l.bloodEffect===!1?"0":"1",Ut.setReduceMotion(l.reduceFlash),Rs({reduceMotion:l.reduceFlash,lowSpec:l.quality==="low",muted:l.muted||l.sfxEnabled===!1,sfxVolume:Math.max(0,Math.min(1,l.sfxVolume*l.masterVolume))}),X.classList.toggle("u1-text-large",l.textScale==="large"),X.classList.toggle("u1-text-xlarge",l.textScale==="xlarge");const m=bi.find(M=>M.id===l.colorblindEnemyRim)??bi[0];X.style.setProperty("--enemy-rim-color",m.hex),document.documentElement.dataset.enemyRim=m.id,document.documentElement.dataset.quality=l.quality,document.documentElement.dataset.swipeDash=l.swipeDashEnabled?"1":"0",document.documentElement.dataset.swipeDashSensitivity=l.swipeDashSensitivity,document.documentElement.dataset.dashAim=l.dashAimEnabled!==!1?"1":"0",document.documentElement.dataset.dashAimTimeout=l.dashAimTimeoutAction==="cancel"?"cancel":"dash",document.documentElement.style.setProperty("--enemy-rim-color",m.hex),window.__game?.setDashAimSettings?.({enabled:l.dashAimEnabled!==!1,timeoutAction:l.dashAimTimeoutAction==="cancel"?"cancel":"dash"})}function Vt(){I!==null&&(window.clearTimeout(I),I=null),D!==null&&(window.clearTimeout(D),D=null)}function De(){st()}function st(){Vt(),oe.length=0,Le=null,he.innerHTML="",he.style.display="none",gt.hide()}function ht(){if(Le!==null||D!==null)return;const l=oe.shift();if(!l){he.innerHTML="",he.style.display="none";return}if(x==="playing"&&($?.phase==="paused"||$?.phase==="levelUp")){oe.length=0,he.innerHTML="",he.style.display="none";return}if(Le=l.key,X.classList.toggle("in-combat",x==="playing"),X.classList.toggle("has-top-banner",J.hasTopBanner()),X.classList.toggle("has-perf-chip",J.hasPerfChip()),l.kind==="bossEntry"){const m=l.boss.introLine?`<div class="u1-boss-entry-quote">“${n(l.boss.introLine)}”</div>`:"";he.innerHTML=`
         <div class="u1-boss-entry-banner u1-banner-capped" role="status">
           <div class="u1-boss-entry-tag">${n(a("ui.hud.bossTag"))}</div>
           <div class="u1-boss-entry-name">${n(l.boss.name)}</div>
           ${m}
         </div>
-      `}else l.kind==="cutin"?(l.sectColor&&ha(l.sectColor),he.innerHTML=`
+      `}else l.kind==="cutin"?(l.sectColor&&Rt(l.sectColor),he.innerHTML=`
         <div class="u1-cutin-banner u1-banner-capped" role="status">
           <div class="u1-cutin-tag">${n(l.tag)}</div>
           <div class="u1-cutin-name">${n(l.name)}</div>
         </div>
       `):he.innerHTML=`
         <div class="u1-toast u1-toast-queued" role="status">${n(l.text)}</div>
-      `;he.style.display="flex",I=window.setTimeout(()=>{I=null,He=null,he.innerHTML="",he.style.display="none",ye.length>0&&(P=window.setTimeout(()=>{P=null,ri()},120))},l.durationMs)}function li(l){const m=Date.now(),_=we.get(l.key)??0;if(m-_<2500||He===l.key||ye.some(B=>B.key===l.key))return;if(we.set(l.key,m),ye.length>=3){let B=ye.findIndex(Y=>Y.priority<=l.priority);if(B<0)return;ye.splice(B,1)}let E=ye.length;for(let B=0;B<ye.length;B+=1)if(l.priority>ye[B].priority){E=B;break}ye.splice(E,0,l),ri()}function fe(l){const m=l.trim();if(m&&!m.startsWith("마두 출현")&&!(Pe()&&m.startsWith("정예 등장"))){if(b==="playing"&&(m.includes("동행 합격")||m.includes("합격 지원"))){pa(void 0,m);return}b==="playing"&&$?.defenseEvent&&(m.includes("봉화대")||m.includes("사형제")||m.includes("현판")||m.includes("결계석"))&&!m.includes("성공")&&!m.includes("실패")||b==="playing"&&($?.phase==="paused"||$?.phase==="levelUp")||(m.includes("비급 상자")&&te.maybeShow("chest",s.onboarding)&&We("chest"),li({kind:"toast",priority:1,key:`toast:${m}`,durationMs:2e3,text:m}))}}function ci(l){ga(),ye.length=0,He=null,he.innerHTML="",he.style.display="none",_t.show(l),te.maybeShow("bossPatternAim",s.onboarding)&&We("bossPatternAim")}function di(l,m,_){_&&ha(_),!Pe()&&li({kind:"cutin",priority:2,key:`cutin:${l}:${m}`,durationMs:950,tag:l,name:m,sectColor:_})}function Es(){s.settings.reduceFlash||s.settings.bloodEffect===!1||($e.classList.add("active"),D!==null&&window.clearTimeout(D),D=window.setTimeout(()=>{$e.classList.remove("active"),D=null},150),Mi(s.settings.vibration,28))}function ha(l){K.style.setProperty("--sect-color",l),K.style.setProperty("--sect-glow",ut(l,.36)),K.style.setProperty("--sect-contrast",yt(l))}function Mt(l,m,_,E){Re(),q="",T=null,N="",M=!1,j=0,U=0,H=null,ne("result"),ne("training"),ne("hud-silver"),J.resetRunTracking(),J.setDailyRule(z?{id:z.ruleId,title:z.ruleTitle}:null),at(),te.hide();const B=oi(l);s={...s,selectedCharacterId:l,selectedCompanionId:B,selectedStageId:m,selectedDifficultyId:_},oe(s);const Y=Hs(s,t.meta);St.show({characterId:l,companionId:B,stageId:m,difficultyId:_,data:t,onRetry:()=>Mt(l,m,_,E)}),b="playing",W.innerHTML="",J.el.style.display="flex",e.startRun({characterId:l,companionId:B,stageId:m,difficultyId:_,metaBonuses:Y,seed:E,dailyRuleId:z?.ruleId,dailyRuleTitle:z?.ruleTitle,dailyRuleDesc:z?.ruleDesc})}function ui(l,m,_){z=null,s={...s,selectedCharacterId:l,selectedStageId:m,selectedDifficultyId:_},oe(s),s.onboarding.seenStories.includes(m)?Mt(l,m,_):(b="story",X())}function pi(l){s.onboarding.seenStories.includes(l)||(s={...s,onboarding:{...s.onboarding,seenStories:[...s.onboarding.seenStories,l]}},oe(s))}function Cs(l){let m=!1,_=s.discoveredSkills,E=s.discoveredEvolutions,B=s.discoveredEnemies,Y=s.stats.eventSuccessCounts;for(const ae of l.weapons)ae.id&&!_.includes(ae.id)&&(_===s.discoveredSkills&&(_=[..._]),_.push(ae.id),m=!0),ae.evolved&&ae.id&&!E.includes(ae.id)&&(E===s.discoveredEvolutions&&(E=[...E]),E.push(ae.id),m=!0);for(const ae of l.passives)ae.id&&!_.includes(ae.id)&&(_===s.discoveredSkills&&(_=[..._]),_.push(ae.id),m=!0);l.boss?.id&&!B.includes(l.boss.id)&&(B===s.discoveredEnemies&&(B=[...B]),B.push(l.boss.id),m=!0);for(const ae of dr)l.elapsedSec>=ae.sec&&t.enemies[ae.id]&&!B.includes(ae.id)&&(B===s.discoveredEnemies&&(B=[...B]),B.push(ae.id),m=!0);if(l.defenseEvent&&l.defenseEvent.status==="success"){const ae=`${l.defenseEvent.type}:${Math.floor(l.elapsedSec/30)}`;ae!==N&&(N=ae,Y={...Y,[l.defenseEvent.type]:(Y[l.defenseEvent.type]??0)+1},m=!0)}m&&(s={...s,discoveredSkills:_,discoveredEvolutions:E,discoveredEnemies:B,stats:{...s.stats,eventSuccessCounts:Y}},oe(s))}function X(){if(S=!1,ne("result"),ne("training"),ke.close(),pe.close(),re.close(),je(),at(),b==="playing"){W.innerHTML="",J.el.style.display="flex";return}if(J.el.style.display="none",h||ce.update(null),Le.hide(),te.hide(),b==="title")y=0,lr(W,s,t.meta,a,{onStart:()=>{y=0,b="characters",X()},onTraining:()=>{C=null,b="training",X()},onRecords:()=>{je(),ke.open(s,t,"history")},onRanking:()=>{je(),pe.open(s,t,Me(),c.getConfig(),{highlightRunId:ie,prevBestRank:ee})},onDaily:()=>{je(),ke.open(s,t,"daily")},onSettings:()=>{je(),R.open(s.settings,!0)},onOpenAccount:()=>{je(),Z.open()},onHelp:()=>{je(),re.open(s,t,"power")},onManual:()=>{je(),re.openManual(s,t,{sectId:s.selectedCharacterId})},onOpenChangelog:()=>{je(),_e.open()},onToggleBgm:()=>da(),onToggleSfx:()=>tt()},c.getConfig(),Me(),f());else if(b==="characters")Go(W,s,t,s.selectedCharacterId,y,a,{onSelectCharacter:(l,m)=>{y=m,s={...s,selectedCharacterId:l},oe(s),X()},onBack:()=>{y=0,b="title",X()},onConfirm:l=>{y=0;const m=s.selectedCompanionId===l?null:s.selectedCompanionId??null;s={...s,selectedCharacterId:l,selectedCompanionId:m},oe(s),b="stages",X()},onQuickStart:l=>{y=0;const m=s.selectedCompanionId===l?null:s.selectedCompanionId??null;s={...s,selectedCharacterId:l,selectedCompanionId:m},oe(s),b="companion",X()},onOpenMastery:l=>{De.open(s,t,l)},onOpenPowerHelp:()=>{re.open(s,t,"power")},onOpenManual:l=>{re.openManual(s,t,{sectId:l})}});else if(b==="companion"){const l=s.selectedCharacterId,m=oi(l);ro(W,s,t,l,m,a,{onSelectCompanion:_=>{s={...s,selectedCompanionId:_},oe(s),X()},onBack:()=>{y=0,b="characters",X()},onPickStage:()=>{b="stages",X()},onStartRun:_=>{s={...s,selectedCompanionId:_},oe(s),ui(l,s.selectedStageId,s.selectedDifficultyId)}})}else if(b==="stages")Xo(W,s,t,s.selectedCharacterId,s.selectedStageId,s.selectedDifficultyId,a,{onSelectStage:l=>{s={...s,selectedStageId:l},oe(s),X()},onSelectDifficulty:l=>{s={...s,selectedDifficultyId:l},oe(s),X()},onBack:()=>{y=0,b="companion",X()},onStartRun:(l,m)=>{ui(s.selectedCharacterId,l,m)}});else if(b==="story"){const l=s.selectedStageId,m=s.selectedCharacterId,_=s.selectedDifficultyId;or(W,l,m,t,a,{onComplete:()=>{pi(l),Mt(m,l,_)},onSkip:()=>{pi(l),Mt(m,l,_)}})}else if(b==="training")jt();else if(b==="result"){const l=$?.result??null;if(!l){b="title",X();return}const m=J.getRunTelemetry(),_=window.__game?.stats?.(),E=l.companionId!==void 0?l.companionId:_&&"companionId"in _?_.companionId??null:s.selectedCompanionId??null,B={...l,companionId:E,maxCombo:l.maxCombo??m.maxCombo,damageTaken:l.damageTaken??m.damageTaken};Wo(W,B,T,s,t,a,{onRetry:()=>{Re(),q="",T=null,N="",M=!1,j=0,U=0,J.resetRunTracking(),b="playing",W.innerHTML="",J.el.style.display="flex",e.retryRun()},onTraining:()=>{z=null,J.setDailyRule(null),e.endRun("returnToTitle"),C=null,b="training",X()},onTitle:()=>{z=null,J.setDailyRule(null),e.endRun("returnToTitle"),b="title",X()},onRanking:()=>{pe.open(s,t,Me(),c.getConfig(),{highlightRunId:ie,prevBestRank:ee})},onOpenChangelog:()=>{_e.open()}},Me(),H,f())}else if(b==="ending"){const l=!!$?.result;ho(W,a,{onGoResult:l?()=>{b="result",X()}:void 0,onGoTitle:()=>{z=null,J.setDailyRule(null),l&&e.endRun("returnToTitle"),b="title",X()}},A),A=!1}}function jt(){const l=V;V=void 0,cr(W,s,t.meta,S,C,a,{onPurchase:m=>{const _=s.silver,E=Us(s,m);if(!E){fe(a("ui.training.needSilver"));return}s=E,V=_,S=!1,C=m.id,oe(s),fe(a("ui.training.purchased",{name:m.name})),jt(),O!==null&&window.clearTimeout(O),O=window.setTimeout(()=>{C=null,O=null},620)},onRefundAll:()=>{if(!S){S=!0,jt();return}const m=s.silver;s=Fs(s,t.meta),V=m,S=!1,C=null,oe(s),fe(a("ui.training.refundDone")),jt()},onBack:()=>{ne("training"),C=null,b="title",X()}},l)}function Ls(l){const m=te.getActiveTip();if(m==="ultimate"&&(!l.ultimate.ready||l.ultimate.gauge<100)?(J.setFirstUltHighlight(!1),te.dismissIfActive("ultimate",!0)):m==="dash"&&l.dash.charges<=0?te.dismissIfActive("dash",!0):m==="levelUp"&&l.phase!=="levelUp"&&te.dismissIfActive("levelUp",!0),s.onboarding.dismissedAll)return;if(l.phase==="levelUp"&&l.levelUp){te.maybeShow("levelUp",s.onboarding)&&We("levelUp");return}if(l.phase!=="playing"){J.setFirstUltHighlight(!1),te.hide();return}if(!M&&l.elapsedSec<4.5&&(M=!0,s.onboarding.seenTips.includes("controlsBar")||(J.showOpeningControlBar(3e3),We("controlsBar")),!Je()&&!s.onboarding.seenTips.includes("swipeDash")&&(J.showSwipeDashGuide(Ce,3e3),We("swipeDash"))),l.ultimate.ready&&l.ultimate.gauge>=100&&!s.onboarding.seenTips.includes("ultimate")){te.getActiveTip()&&te.getActiveTip()!=="ultimate"&&te.hide(),te.maybeShow("ultimate",s.onboarding)&&(J.setFirstUltHighlight(!0),We("ultimate"));return}if(te.getActiveTip())return;if(!s.onboarding.seenTips.includes("qiGauge")&&(l.qiReady||typeof l.qiGauge=="number"&&l.qiGauge>=85)){te.maybeShow("qiGauge",s.onboarding)&&We("qiGauge");return}!Je()&&l.dash.charges>0&&l.elapsedSec>=4&&l.elapsedSec<=25&&te.maybeShow("dash",s.onboarding)&&We("dash")}function Ft(l){const m=l!==void 0?l:e.getRunState();if($=m,!m)return;if(ha(m.sectColor),m.phase==="victory"||m.phase==="defeat"){te.hide(),ce.update(null),Le.hide(),at();let E=!1,B=q;if(m.result){const Ye=`${m.result.characterId}:${m.result.stageId}:${Math.round(m.result.elapsedSec)}:${m.result.kills}:${m.result.silverEarned}:${m.result.victory}`;if(B=Ye,Ye!==q){q=Ye,E=!0;const it=z!==null,ft=it?Math.round(m.result.silverEarned*(z.silverBonusPct/100)):0,Ts=m.result.silverEarned+ft,ma=window.__game?.stats?.(),As=m.result.companionId!==void 0?m.result.companionId:ma&&"companionId"in ma?ma.companionId??null:s.selectedCompanionId??null,mi=Tt(s,Me(),{category:"bestTime",stageId:"all"});ee=mi.length>0?mi.length+1:null;const bi=js(s,{characterId:m.result.characterId,companionId:As,stageId:m.result.stageId,difficultyId:m.result.difficultyId,victory:m.result.victory,elapsedSec:m.result.elapsedSec,kills:m.result.kills,silverEarned:Ts,level:m.result.level,weaponIds:m.result.weapons.map(st=>st.id),passiveIds:m.result.passives.map(st=>st.id),evolvedIds:m.result.weapons.filter(st=>st.evolved).map(st=>st.id),isDaily:it,dailyDateKey:z?.dateKey},t.characters,t.meta);s=bi.save,ie=s.bestRecords[0]?.id??null,T=bi,oe(s)}}const Y=m.phase==="victory"&&m.result?.stageId==="ch11",ae=()=>{G=null,w="",J.el.classList.remove("cinematic-hide"),Y?(A=!1,b="ending"):b="result",X()};if(E){const Ye=Ot(m);if(Ye>0&&b==="playing"){Re(),w=B,J.el.classList.add("cinematic-hide"),G=window.setTimeout(()=>{w===B&&ae()},Ye);return}Re(),ae();return}if(G!==null)return;b!=="result"&&b!=="ending"&&ae();return}if(m.phase==="idle"){b==="playing"&&(b="title",X());return}b!=="playing"&&(b="playing",W.innerHTML="",J.el.style.display="flex"),m.phase==="playing"&&St.isActive()&&St.markReady(),Cs(m),m.boss&&m.boss.hp>0&&m.boss.maxHp>0?H={name:m.boss.name,hpPct:Math.max(1,Math.min(99,Math.round(m.boss.hp/m.boss.maxHp*100)))}:m.boss&&m.boss.hp<=0&&(H=null),J.update(m);const _=window.__game?.stats?.();if(_&&typeof _.companionStrikeCount=="number"&&(_.companionStrikeCount>j&&_.companionId?(j=_.companionStrikeCount,pa(_.companionId)):_.companionStrikeCount<j&&(j=_.companionStrikeCount)),J.el.classList.toggle("cinematic-hide",m.hp<=0),K.classList.toggle("in-combat",!0),K.classList.toggle("has-top-banner",J.hasTopBanner()),K.classList.toggle("has-perf-chip",J.hasPerfChip()),m.phase==="levelUp"&&m.levelUp){at(),Le.hide();const E=m.hp/Math.max(1,m.maxHp),B=!!m.boss||m.elapsedSec>=Math.max(120,(m.stageDurationSec||600)-90);ce.update(m.levelUp,m.characterId,m.sectColor,m.weapons,m.passives,t.skills,{showRecommendations:s.settings.showRecommendations!==!1,confirmTwoTap:s.settings.confirmLevelUpTwoTap===!0,hpRatio:E,bossSoon:B})}else h||ce.update(null);m.phase==="paused"?(je(),at(),Le.show(m,t.skills,s.settings)):Le.hide(),Ls(m)}function ht(l,m){if(l.length===0)return;const _=document.activeElement,E=_?l.indexOf(_):-1,B=E<0?0:(E+m+l.length)%l.length,Y=l[B];Y.focus(),Y.scrollIntoView({block:"nearest",behavior:"smooth"})}function gi(l){Q!=="touch"&&ua(!0);const m=document.activeElement?.tagName;if(m==="TEXTAREA"||m==="INPUT"){l.key==="Escape"&&R.isOpenModal()&&(l.preventDefault(),R.close());return}if((l.code==="KeyM"||l.key==="m"||l.key==="M")&&!l.ctrlKey&&!l.metaKey&&!l.altKey){l.preventDefault(),Te();return}if(Se.isOpenModal()){const E=Se.el.querySelector('[data-action="guest"]');E&&(l.key==="Enter"||l.code==="Space")&&(l.preventDefault(),E.click());return}if(pe.isOpenModal()){if(l.key==="Escape")l.preventDefault(),pe.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const E=Array.from(pe.el.querySelectorAll("[data-cat]")),B=E.findIndex(Y=>Y.classList.contains("active"));E.length>0&&E[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+E.length)%E.length].click()}return}if(re.isOpenModal()){if(l.key==="Escape")l.preventDefault(),re.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const E=Array.from(re.el.querySelectorAll("[data-help-tab]")),B=E.findIndex(Y=>Y.classList.contains("active"));E.length>0&&E[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+E.length)%E.length].click()}return}if(De.isOpenModal()){if(l.key==="Escape")l.preventDefault(),De.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const E=Array.from(De.el.querySelectorAll("[data-mastery-char]")),B=E.findIndex(Y=>Y.classList.contains("active"));E.length>0&&E[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+E.length)%E.length].click()}return}if(Z.isOpenModal()){l.key==="Escape"&&(l.preventDefault(),Z.close());return}if(R.isOpenModal()){l.key==="Escape"&&(l.preventDefault(),R.close());return}if(ke.isOpenModal()){if(l.key==="Escape")l.preventDefault(),ke.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const E=Array.from(ke.el.querySelectorAll("[data-hub-tab]")),B=E.findIndex(Y=>Y.classList.contains("active"));E.length>0&&E[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+E.length)%E.length].click()}return}if(ce.isOpen()){const E=ce.getChoiceCount(),B=Number(l.key);B>=1&&B<=E?(l.preventDefault(),te.getActiveTip()==="levelUp"&&Ke("levelUp"),ce.chooseByIndex(B-1)):l.key==="ArrowLeft"?(l.preventDefault(),ce.moveFocus(-1)):l.key==="ArrowRight"?(l.preventDefault(),ce.moveFocus(1)):l.key==="Enter"||l.code==="Space"?(l.preventDefault(),te.getActiveTip()==="levelUp"&&Ke("levelUp"),ce.confirmFocused()):l.key==="Escape"?(l.preventDefault(),ce.clearSelection()):(l.key==="r"||l.key==="R")&&ce.canReroll()&&(l.preventDefault(),ce.triggerRerollWithFlip());return}if(b==="title"){const E=Array.from(W.querySelectorAll(".u1-title-start-btn, .u1-dock-item, .u1-title-ranking-btn, .u1-daily-pill-btn"));if(l.key==="ArrowRight"||l.key==="ArrowDown")l.preventDefault(),ht(E,1);else if(l.key==="ArrowLeft"||l.key==="ArrowUp")l.preventDefault(),ht(E,-1);else if(l.key==="Enter"||l.code==="Space"){l.preventDefault();const B=document.activeElement;B&&E.includes(B)?B.click():W.querySelector(".u1-title-start-btn")?.click()}return}if(b==="story"){l.code==="Space"||l.key==="Enter"||l.key==="ArrowRight"?(l.preventDefault(),W.querySelector('[data-action="next"], [data-action="advance"]')?.click()):l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="skip"]')?.click());return}if(b==="ending"){l.code==="Space"||l.key==="Enter"||l.key==="ArrowRight"?(l.preventDefault(),W.querySelector('[data-action="next"], [data-action="advance"], [data-action="result"], [data-action="title"]')?.click()):l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="skip"], [data-action="title"]')?.click());return}if(b==="characters"){if(l.key==="ArrowLeft")l.preventDefault(),W.querySelector('[data-action="prev"]')?.click();else if(l.key==="ArrowRight")l.preventDefault(),W.querySelector('[data-action="next"]')?.click();else if(l.key==="Enter"||l.code==="Space"){l.preventDefault();const E=document.activeElement;E&&W.contains(E)&&E.tagName==="BUTTON"?E.click():W.querySelector('[data-action="confirm"]')?.click()}else l.key==="ArrowDown"?(l.preventDefault(),W.querySelector('[data-action="stage-pick"]')?.focus()):l.key==="m"||l.key==="M"?(l.preventDefault(),W.querySelector('[data-action="mastery"]')?.click()):l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="back"]')?.click());return}if(b==="companion"){const E=Array.from(W.querySelectorAll("[data-companion-id]"));if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const B=E.findIndex(Y=>Y.classList.contains("active"));if(E.length>0){const Y=E[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+E.length)%E.length];Y.click(),Y.scrollIntoView({inline:"nearest",block:"nearest"})}}else l.key==="Enter"||l.code==="Space"?(l.preventDefault(),W.querySelector('[data-action="start"]')?.click()):l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="back"]')?.click());return}if(b==="stages"){const E=Array.from(W.querySelectorAll("[data-stage-id]")),B=Array.from(W.querySelectorAll("[data-diff-id]"));if(l.key==="ArrowDown"||l.key==="ArrowUp"){l.preventDefault();const Y=E.findIndex(ae=>ae.getAttribute("aria-current")==="true");E.length>0&&(E[(Math.max(0,Y)+(l.key==="ArrowDown"?1:-1)+E.length)%E.length].click(),window.requestAnimationFrame(()=>{W.querySelector('[aria-current="true"]')?.scrollIntoView({block:"nearest"})}))}else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const Y=B.findIndex(ae=>ae.classList.contains("active"));B.length>0&&B[(Math.max(0,Y)+(l.key==="ArrowRight"?1:-1)+B.length)%B.length].click()}else l.key==="Enter"||l.code==="Space"?(l.preventDefault(),W.querySelector('[data-action="start"]')?.click()):l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="back"]')?.click());return}if(b==="training"){const E=Array.from(W.querySelectorAll("[data-upgrade-id]"));if(l.key==="ArrowRight")l.preventDefault(),ht(E,1);else if(l.key==="ArrowLeft")l.preventDefault(),ht(E,-1);else if(l.key==="ArrowDown")l.preventDefault(),ht(E,2);else if(l.key==="ArrowUp")l.preventDefault(),ht(E,-2);else if(l.key==="Enter"||l.code==="Space"){const B=document.activeElement;B&&E.includes(B)&&(l.preventDefault(),B.click())}else l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="back"]')?.click());return}if(b==="result"){l.key==="Enter"||l.code==="Space"?(l.preventDefault(),W.querySelector('[data-action="retry"]')?.click()):l.key==="Escape"&&(l.preventDefault(),W.querySelector('[data-action="title"]')?.click());return}if(b!=="playing"||!$)return;if(l.key==="Escape"||!Pe()&&(l.code==="KeyP"||l.key==="p"||l.key==="P"))l.preventDefault(),$.phase==="paused"?(R.close(),e.setPaused(!1)):$.phase==="playing"&&e.setPaused(!0);else if($.phase==="playing")if(l.code==="Space"){if(l.preventDefault(),Je())return;te.getActiveTip()==="dash"&&Ke("dash"),e.triggerDash()}else(l.key==="e"||l.key==="E")&&(l.preventDefault(),J.setFirstUltHighlight(!1),te.getActiveTip()==="ultimate"&&Ke("ultimate"),e.triggerUltimate())}function hi(l){l.preventDefault()}function fi(l){const m=l.target,_=Z.isOpenModal()||R.isOpenModal()||ke.isOpenModal()||pe.isOpenModal()||De.isOpenModal()||re.isOpenModal()||Se.isOpenModal();if(b==="playing"&&!_&&$?.phase==="playing"){l.preventDefault();return}(!m||!m.closest(".u1-scroll-body, .u1-sheet-body, .u1-mastery-strip, .u1-rank-filter-bar, .u1-login-backdrop, .u1-lu-detail-panel"))&&l.preventDefault()}window.addEventListener("keydown",gi),window.addEventListener("contextmenu",hi),window.addEventListener("wheel",fi,{passive:!1}),ua(Ce),$t(s.settings),et(s.settings),o.recoveredFromCorruption&&fe(a("ui.settings.recoveredToast"));let fa=null;if(e.subscribe&&(fa=e.subscribe(l=>Ft(l))),$&&$.phase!=="idle")Ft($);else{try{const l=new URLSearchParams(window.location.search).get("screen");l==="ending"?(A=!1,b="ending"):l==="credits"?(A=!0,b="ending"):(l==="stages"||l==="characters"||l==="companion"||l==="training"||l==="story")&&(b=l)}catch{}X(),b==="title"&&(Eo()||!c.hasEnteredOnce()&&!_i())?Se.open(Co()?"nickname":"choose"):b==="title"&&Ho()?pe.open(s,t,Me(),c.getConfig(),{scope:_o()}):b==="title"&&!_i()&&si().then(l=>{b==="title"&&!Se.isOpenModal()&&qn(l)&&_e.open()})}return window.__u1Qa={getData:()=>t,getSave:()=>s,showLevelUpOffer:(l,m)=>{h=!0,ce.update(l,s.selectedCharacterId||"huashan",t.characters[s.selectedCharacterId||"huashan"]?.color??"#e58aa5",[{id:"plumSword",name:"매화검",icon:"plumSword",level:4,maxLevel:6,evolved:!1}],[{id:"swiftStep",name:"신법",icon:"swiftStep",level:2,maxLevel:5}],t.skills,m??{showRecommendations:s.settings.showRecommendations!==!1,confirmTwoTap:s.settings.confirmLevelUpTwoTap===!0,hpRatio:.7,bossSoon:!1})},closeLevelUp:()=>{h=!1,ce.update(null)},openAccount:()=>Z.open(),closeAccount:()=>Z.close(),simulateAuthSession:l=>{const m=f().mode;g=l;const _=f();_.displayName&&(s={...s,profile:{nickname:_.displayName,updatedAt:Date.now()}}),Z.refresh(),R.refreshAuth(),(b==="title"||b==="result")&&X(),_.mode!=="google"?k():m!=="google"&&_.mode==="google"&&v()},openScreen:l=>{b=l,X()},openLogin:(l="choose")=>Se.open(l),closeLogin:()=>Se.close(),openSettings:()=>R.open(s.settings,!0),closeSettings:()=>R.close(),openHelp:(l="power")=>re.open(s,t,l),openManual:()=>re.openManual(s,t,{sectId:"huashan",subTab:"sects"}),closeHelp:()=>re.close(),openRecords:(l="achievements")=>ke.open(s,t,l),closeRecords:()=>ke.close(),openRanking:()=>pe.open(s,t,Me(),c.getConfig()),closeRanking:()=>pe.close(),openChangelog:()=>_e.open(),closeChangelog:()=>_e.close(),showBossIntro:l=>ci(l),showResult:l=>{b="result",$={phase:l.victory?"victory":"defeat",characterId:l.characterId,sectColor:t.characters[l.characterId]?.color??"#e58aa5",stageId:l.stageId,difficultyId:l.difficultyId,elapsedSec:l.elapsedSec,stageDurationSec:600,hp:l.victory?100:0,maxHp:100,shield:0,xp:0,xpToNext:100,level:l.level,kills:l.kills,silver:l.silverEarned,weapons:[],passives:[],dash:{cooldownRemaining:0,cooldownMax:3,charges:1,maxCharges:1},ultimate:{id:"petalStorm",name:"만천화우",gauge:0,ready:!1,activeRemaining:0},boss:null,defenseEvent:null,levelUp:null,result:l},X()},triggerAchRibbon:l=>ke.showBrushRibbon(l)},{render(l){Ft(l)},openScreen(l){Re(),y=0,b=l,l==="playing"&&$?Ft($):X()},openSettings(l){l?R.open(s.settings,b!=="playing"):R.close()},openRecords(l="history"){ke.open(s,t,l)},notify(l){l.type==="playerHurt"?Es():l.type==="ultimateCast"?di(a("ui.hud.ultimate"),l.name,l.sectColor):l.type==="evolutionAwaken"?di(a("ui.hud.evolutionAwaken"),l.name,l.sectColor):l.type==="companionAppear"?pa(l.companionId,l.skillName||l.name):l.type==="toast"&&fe(l.text)},destroy(){ne("result"),ne("ranking"),ne("training"),ne("levelup"),ne("hud-silver"),window.removeEventListener("keydown",gi),window.removeEventListener("contextmenu",hi),window.removeEventListener("wheel",fi),r.destroy(),_t.destroy(),Ht.destroy(),St.destroy(),ge(),fa&&fa(),O!==null&&window.clearTimeout(O),ga(),Re(),D!==null&&window.clearTimeout(D),K.remove()}}}export{Ws as L,Qe as g,pr as m,Fe as v};
+      `;he.style.display="flex",I=window.setTimeout(()=>{I=null,Le=null,he.innerHTML="",he.style.display="none",oe.length>0&&(D=window.setTimeout(()=>{D=null,ht()},120))},l.durationMs)}function Qe(l){const m=Date.now(),z=ze.get(l.key)??0;if(m-z<2500||Le===l.key||oe.some(B=>B.key===l.key))return;if(ze.set(l.key,m),oe.length>=3){let B=oe.findIndex(W=>W.priority<=l.priority);if(B<0)return;oe.splice(B,1)}let M=oe.length;for(let B=0;B<oe.length;B+=1)if(l.priority>oe[B].priority){M=B;break}oe.splice(M,0,l),ht()}function se(l){const m=l.trim();if(m&&!m.startsWith("마두 출현")&&!(Ft()&&m.startsWith("정예 등장"))){if(x==="playing"&&(m.includes("동행 합격")||m.includes("합격 지원"))){At(void 0,m);return}x==="playing"&&$?.defenseEvent&&(m.includes("봉화대")||m.includes("사형제")||m.includes("현판")||m.includes("결계석"))&&!m.includes("성공")&&!m.includes("실패")||x==="playing"&&($?.phase==="paused"||$?.phase==="levelUp")||(m.includes("비급 상자")&&ae.maybeShow("chest",s.onboarding)&&Ae("chest"),Qe({kind:"toast",priority:1,key:`toast:${m}`,durationMs:2e3,text:m}))}}function ft(l){Vt(),oe.length=0,Le=null,he.innerHTML="",he.style.display="none",gt.show(l),ae.maybeShow("bossPatternAim",s.onboarding)&&Ae("bossPatternAim")}function at(l,m,z){z&&Rt(z),!Ft()&&Qe({kind:"cutin",priority:2,key:`cutin:${l}:${m}`,durationMs:950,tag:l,name:m,sectColor:z})}function mt(){s.settings.reduceFlash||s.settings.bloodEffect===!1||(Lt.classList.add("active"),N!==null&&window.clearTimeout(N),N=window.setTimeout(()=>{Lt.classList.remove("active"),N=null},150),Di(s.settings.vibration,28))}function Rt(l){X.style.setProperty("--sect-color",l),X.style.setProperty("--sect-glow",Mt(l,.36)),X.style.setProperty("--sect-contrast",Ht(l))}function Ze(l,m,z,M){ge(),q="",A=null,F="",C=!1,_=0,V=0,H=null,re("result"),re("training"),re("hud-silver"),J.resetRunTracking(),J.setDailyRule(O?{id:O.ruleId,title:O.ruleTitle}:null),st(),ae.hide();const B=Gt(l);s={...s,selectedCharacterId:l,selectedCompanionId:B,selectedStageId:m,selectedDifficultyId:z},ce(s);const W=Qn(s,t.meta);nt.show({characterId:l,companionId:B,stageId:m,difficultyId:z,data:t,onRetry:()=>Ze(l,m,z,M)}),x="playing",Y.innerHTML="",J.el.style.display="flex",e.startRun({characterId:l,companionId:B,stageId:m,difficultyId:z,metaBonuses:W,seed:M,dailyRuleId:O?.ruleId,dailyRuleTitle:O?.ruleTitle,dailyRuleDesc:O?.ruleDesc})}function ot(l,m,z,M){if(O=null,s={...s,selectedCharacterId:l,selectedStageId:m,selectedDifficultyId:z},ce(s),M?.singleCutStory){_e=!0,x="story",K();return}s.onboarding.seenStories.includes(m)?Ze(l,m,z):(_e=!1,x="story",K())}async function It(){const l=window.__game?.cloudSave?.awaitLastRunSync;if(typeof l=="function")try{await Promise.race([Promise.resolve(l()),new Promise(z=>window.setTimeout(z,1500))])}catch{}const m=We().build;try{const z=await Promise.race([Ra(!0),new Promise(M=>window.setTimeout(()=>M(null),900))]);z&&m&&z.build&&z.build!==m&&se("새 판본이 반영되었다 — 다음 판 뒤 새로고침을 권한다")}catch{}}function Kt(l,m,z,M){et||(et=!0,It().finally(()=>{et=!1,ge(),O=null,J.setDailyRule(null),s={...s,selectedCharacterId:m,selectedCompanionId:z,selectedStageId:l,selectedDifficultyId:M},ce(s),ot(m,l,M,{singleCutStory:!0})}))}function Ge(l){s.onboarding.seenStories.includes(l)||(s={...s,onboarding:{...s.onboarding,seenStories:[...s.onboarding.seenStories,l]}},ce(s))}function Da(l){let m=!1,z=s.discoveredSkills,M=s.discoveredEvolutions,B=s.discoveredEnemies,W=s.stats.eventSuccessCounts;for(const ie of l.weapons)ie.id&&!z.includes(ie.id)&&(z===s.discoveredSkills&&(z=[...z]),z.push(ie.id),m=!0),ie.evolved&&ie.id&&!M.includes(ie.id)&&(M===s.discoveredEvolutions&&(M=[...M]),M.push(ie.id),m=!0);for(const ie of l.passives)ie.id&&!z.includes(ie.id)&&(z===s.discoveredSkills&&(z=[...z]),z.push(ie.id),m=!0);l.boss?.id&&!B.includes(l.boss.id)&&(B===s.discoveredEnemies&&(B=[...B]),B.push(l.boss.id),m=!0);for(const ie of wr)l.elapsedSec>=ie.sec&&t.enemies[ie.id]&&!B.includes(ie.id)&&(B===s.discoveredEnemies&&(B=[...B]),B.push(ie.id),m=!0);if(l.defenseEvent&&l.defenseEvent.status==="success"){const ie=`${l.defenseEvent.type}:${Math.floor(l.elapsedSec/30)}`;ie!==F&&(F=ie,W={...W,[l.defenseEvent.type]:(W[l.defenseEvent.type]??0)+1},m=!0)}m&&(s={...s,discoveredSkills:z,discoveredEvolutions:M,discoveredEnemies:B,stats:{...s.stats,eventSuccessCounts:W}},ce(s))}function K(){if(S=!1,re("result"),re("training"),Ee.close(),ve.close(),fe.close(),De(),st(),x==="playing"){Y.innerHTML="",J.el.style.display="flex";return}if(J.el.style.display="none",h||be.update(null),Te.hide(),ae.hide(),x==="title")y=0,vr(Y,s,t.meta,a,{onStart:()=>{y=0,x="characters",K()},onTraining:()=>{P=null,x="training",K()},onRecords:()=>{De(),Ee.open(s,t,"history")},onRanking:()=>{De(),ve.open(s,t,Pe(),d.getConfig(),{highlightRunId:te,prevBestRank:Z})},onDaily:()=>{De(),Ee.open(s,t,"daily")},onSettings:()=>{De(),de.open(s.settings,!0)},onOpenAccount:()=>{De(),ue.open()},onHelp:()=>{De(),fe.open(s,t,"power")},onManual:()=>{De(),fe.openManual(s,t,{sectId:s.selectedCharacterId})},onOpenChangelog:()=>{De(),tt.open()},onToggleBgm:()=>da(),onToggleSfx:()=>ua()},d.getConfig(),Pe(),f());else if(x==="characters")Jo(Y,s,t,s.selectedCharacterId,y,a,{onSelectCharacter:(l,m)=>{y=m,s={...s,selectedCharacterId:l},ce(s),K()},onBack:()=>{y=0,x="title",K()},onConfirm:l=>{y=0;const m=s.selectedCompanionId===l?null:s.selectedCompanionId??null;s={...s,selectedCharacterId:l,selectedCompanionId:m},ce(s),x="stages",K()},onQuickStart:l=>{y=0;const m=s.selectedCompanionId===l?null:s.selectedCompanionId??null;s={...s,selectedCharacterId:l,selectedCompanionId:m},ce(s),x="companion",K()},onOpenMastery:l=>{Ye.open(s,t,l)},onOpenPowerHelp:()=>{fe.open(s,t,"power")},onOpenManual:l=>{fe.openManual(s,t,{sectId:l})}});else if(x==="companion"){const l=s.selectedCharacterId,m=Gt(l);bo(Y,s,t,l,m,a,{onSelectCompanion:z=>{s={...s,selectedCompanionId:z},ce(s),K()},onBack:()=>{y=0,x="characters",K()},onPickStage:()=>{x="stages",K()},onStartRun:z=>{s={...s,selectedCompanionId:z},ce(s),ot(l,s.selectedStageId,s.selectedDifficultyId)}})}else if(x==="stages")cr(Y,s,t,s.selectedCharacterId,s.selectedStageId,s.selectedDifficultyId,a,{onSelectStage:l=>{s={...s,selectedStageId:l},ce(s),K()},onSelectDifficulty:l=>{s={...s,selectedDifficultyId:l},ce(s),K()},onBack:()=>{y=0,x="companion",K()},onStartRun:(l,m)=>{ot(s.selectedCharacterId,l,m)}});else if(x==="story"){const l=s.selectedStageId,m=s.selectedCharacterId,z=s.selectedDifficultyId,M=_e;_e=!1,br(Y,l,m,t,a,{onComplete:()=>{Ge(l),Ze(m,l,z)},onSkip:()=>{Ge(l),Ze(m,l,z)}},{singleCut:M})}else if(x==="training")R();else if(x==="result"){const l=$?.result??null;if(!l){x="title",K();return}const m=J.getRunTelemetry(),z=window.__game?.stats?.(),M=l.companionId!==void 0?l.companionId:z&&"companionId"in z?z.companionId??null:s.selectedCompanionId??null,B={...l,companionId:M,maxCombo:l.maxCombo??m.maxCombo,damageTaken:l.damageTaken??m.damageTaken};sr(Y,B,A,s,t,a,{onNextChapter:W=>{Kt(W,B.characterId,M??null,B.difficultyId)},onGoEnding:()=>{ge(),T=!1,x="ending",K()},onRetry:()=>{ge(),Q=0,q="",A=null,F="",C=!1,_=0,V=0,J.resetRunTracking(),x="playing",Y.innerHTML="",J.el.style.display="flex",e.retryRun()},onTraining:()=>{O=null,J.setDailyRule(null),e.endRun("returnToTitle"),P=null,x="training",K()},onTitle:()=>{Q=0,O=null,J.setDailyRule(null),e.endRun("returnToTitle"),x="title",K()},onRanking:()=>{ve.open(s,t,Pe(),d.getConfig(),{highlightRunId:te,prevBestRank:Z})},onOpenChangelog:()=>{tt.open()}},Pe(),H,f(),{chapterStreak:Q,autoContinueDelaySec:pe})}else if(x==="ending"){const l=!!$?.result;So(Y,a,{onGoResult:l?()=>{x="result",K()}:void 0,onGoTitle:()=>{O=null,J.setDailyRule(null),l&&e.endRun("returnToTitle"),x="title",K()}},T),T=!1}}function R(){const l=G;G=void 0,yr(Y,s,t.meta,S,P,a,{onPurchase:m=>{const z=s.silver,M=es(s,m);if(!M){se(a("ui.training.needSilver"));return}s=M,G=z,S=!1,P=m.id,ce(s),se(a("ui.training.purchased",{name:m.name})),R(),L!==null&&window.clearTimeout(L),L=window.setTimeout(()=>{P=null,L=null},620)},onRefundAll:()=>{if(!S){S=!0,R();return}const m=s.silver;s=Jn(s,t.meta),G=m,S=!1,P=null,ce(s),se(a("ui.training.refundDone")),R()},onBack:()=>{re("training"),P=null,x="title",K()}},l)}function ee(l){const m=ae.getActiveTip();if(m==="ultimate"&&!l.ultimate.ready?(J.setFirstUltHighlight(!1),ae.dismissIfActive("ultimate",!0)):m==="dash"&&l.dash.charges<=0?ae.dismissIfActive("dash",!0):m==="levelUp"&&l.phase!=="levelUp"&&ae.dismissIfActive("levelUp",!0),s.onboarding.dismissedAll)return;if(l.phase==="levelUp"&&l.levelUp){ae.maybeShow("levelUp",s.onboarding)&&Ae("levelUp");return}if(l.phase!=="playing"){J.setFirstUltHighlight(!1),ae.hide();return}if(!C&&l.elapsedSec<4.5&&(C=!0,s.onboarding.seenTips.includes("controlsBar")||(J.showOpeningControlBar(3e3),Ae("controlsBar")),!Be()&&!s.onboarding.seenTips.includes("swipeDash")&&(J.showSwipeDashGuide(ut,3e3),Ae("swipeDash"))),l.ultimate.ready&&!s.onboarding.seenTips.includes("ultimate")){ae.getActiveTip()&&ae.getActiveTip()!=="ultimate"&&ae.hide(),ae.maybeShow("ultimate",s.onboarding)&&(J.setFirstUltHighlight(!0),Ae("ultimate"));return}if(ae.getActiveTip())return;if(!s.onboarding.seenTips.includes("qiGauge")&&(l.qiReady||typeof l.qiGauge=="number"&&l.qiGauge>=85)){ae.maybeShow("qiGauge",s.onboarding)&&Ae("qiGauge");return}!Be()&&l.dash.charges>0&&l.elapsedSec>=4&&l.elapsedSec<=25&&ae.maybeShow("dash",s.onboarding)&&Ae("dash")}function le(l){const m=l!==void 0?l:e.getRunState();if($=m,!m)return;if(Rt(m.sectColor),m.phase==="victory"||m.phase==="defeat"){ae.hide(),be.update(null),Te.hide(),st();let M=!1,B=q;if(m.result){const rt=`${m.result.characterId}:${m.result.stageId}:${Math.round(m.result.elapsedSec)}:${m.result.kills}:${m.result.silverEarned}:${m.result.victory}`;if(B=rt,rt!==q){q=rt,M=!0;const bt=O!==null,zt=bt?Math.round(m.result.silverEarned*(O.silverBonusPct/100)):0,On=m.result.silverEarned+zt,Na=window.__game?.stats?.(),Hn=m.result.companionId!==void 0?m.result.companionId:Na&&"companionId"in Na?Na.companionId??null:s.selectedCompanionId??null,Li=Jt(s,Pe(),{category:"bestTime",stageId:"all"});Z=Li.length>0?Li.length+1:null;const Ti=Xn(s,{characterId:m.result.characterId,companionId:Hn,stageId:m.result.stageId,difficultyId:m.result.difficultyId,victory:m.result.victory,elapsedSec:m.result.elapsedSec,kills:m.result.kills,silverEarned:On,level:m.result.level,weaponIds:m.result.weapons.map(xt=>xt.id),passiveIds:m.result.passives.map(xt=>xt.id),evolvedIds:m.result.weapons.filter(xt=>xt.evolved).map(xt=>xt.id),isDaily:bt,dailyDateKey:O?.dateKey},t.characters,t.meta);s=Ti.save,te=s.bestRecords[0]?.id??null,A=Ti,Q=m.result.victory?Q+1:0,ce(s)}}const W=m.phase==="victory"&&m.result?.stageId==="ch11",ie=()=>{j=null,w="",J.el.classList.remove("cinematic-hide"),W?(T=!1,x="ending"):x="result",K()};if(M){const rt=Ie(m);if(rt>0&&x==="playing"){ge(),w=B,J.el.classList.add("cinematic-hide"),j=window.setTimeout(()=>{w===B&&ie()},rt);return}ge(),ie();return}if(j!==null)return;x!=="result"&&x!=="ending"&&ie();return}if(m.phase==="idle"){x==="playing"&&(x="title",K());return}x!=="playing"&&(x="playing",Y.innerHTML="",J.el.style.display="flex"),m.phase==="playing"&&nt.isActive()&&nt.markReady(),Da(m),m.boss&&m.boss.hp>0&&m.boss.maxHp>0?H={name:m.boss.name,hpPct:Math.max(1,Math.min(99,Math.round(m.boss.hp/m.boss.maxHp*100)))}:m.boss&&m.boss.hp<=0&&(H=null),J.update(m);const z=window.__game?.stats?.();if(z&&typeof z.companionStrikeCount=="number"&&(z.companionStrikeCount>_&&z.companionId?(_=z.companionStrikeCount,At(z.companionId)):z.companionStrikeCount<_&&(_=z.companionStrikeCount)),J.el.classList.toggle("cinematic-hide",m.hp<=0),X.classList.toggle("in-combat",!0),X.classList.toggle("has-top-banner",J.hasTopBanner()),X.classList.toggle("has-perf-chip",J.hasPerfChip()),m.phase==="levelUp"&&m.levelUp){st(),Te.hide();const M=m.hp/Math.max(1,m.maxHp),B=!!m.boss||m.elapsedSec>=Math.max(120,(m.stageDurationSec||600)-90);be.update(m.levelUp,m.characterId,m.sectColor,m.weapons,m.passives,t.skills,{showRecommendations:s.settings.showRecommendations!==!1,confirmTwoTap:s.settings.confirmLevelUpTwoTap===!0,hpRatio:M,bossSoon:B})}else h||be.update(null);m.phase==="paused"?(De(),st(),Te.show(m,t.skills,s.settings)):Te.hide(),ee(m)}function Me(l,m){if(l.length===0)return;const z=document.activeElement,M=z?l.indexOf(z):-1,B=M<0?0:(M+m+l.length)%l.length,W=l[B];W.focus(),W.scrollIntoView({block:"nearest",behavior:"smooth"})}function Bt(l){we!=="touch"&&Tt(!0);const m=document.activeElement?.tagName;if(m==="TEXTAREA"||m==="INPUT"){l.key==="Escape"&&de.isOpenModal()&&(l.preventDefault(),de.close());return}if((l.code==="KeyM"||l.key==="m"||l.key==="M")&&!l.ctrlKey&&!l.metaKey&&!l.altKey){l.preventDefault(),Pa();return}if(Fe.isOpenModal()){const M=Fe.el.querySelector('[data-action="guest"]');M&&(l.key==="Enter"||l.code==="Space")&&(l.preventDefault(),M.click());return}if(ve.isOpenModal()){if(l.key==="Escape")l.preventDefault(),ve.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const M=Array.from(ve.el.querySelectorAll("[data-cat]")),B=M.findIndex(W=>W.classList.contains("active"));M.length>0&&M[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+M.length)%M.length].click()}return}if(fe.isOpenModal()){if(l.key==="Escape")l.preventDefault(),fe.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const M=Array.from(fe.el.querySelectorAll("[data-help-tab]")),B=M.findIndex(W=>W.classList.contains("active"));M.length>0&&M[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+M.length)%M.length].click()}return}if(Ye.isOpenModal()){if(l.key==="Escape")l.preventDefault(),Ye.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const M=Array.from(Ye.el.querySelectorAll("[data-mastery-char]")),B=M.findIndex(W=>W.classList.contains("active"));M.length>0&&M[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+M.length)%M.length].click()}return}if(ue.isOpenModal()){l.key==="Escape"&&(l.preventDefault(),ue.close());return}if(de.isOpenModal()){l.key==="Escape"&&(l.preventDefault(),de.close());return}if(Ee.isOpenModal()){if(l.key==="Escape")l.preventDefault(),Ee.close();else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const M=Array.from(Ee.el.querySelectorAll("[data-hub-tab]")),B=M.findIndex(W=>W.classList.contains("active"));M.length>0&&M[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+M.length)%M.length].click()}return}if(be.isOpen()){const M=be.getChoiceCount();if(l.shiftKey&&(l.code==="Digit1"||l.code==="Digit2"||l.code==="Digit3")){const W=Number(l.code.slice(-1))-1;if(W>=0&&W<M){l.preventDefault(),be.toggleFlipByIndex(W);return}}const B=Number(l.key);!l.shiftKey&&B>=1&&B<=M?(l.preventDefault(),ae.getActiveTip()==="levelUp"&&je("levelUp"),be.chooseByIndex(B-1)):l.key==="ArrowLeft"?(l.preventDefault(),be.moveFocus(-1)):l.key==="ArrowRight"?(l.preventDefault(),be.moveFocus(1)):l.key==="Enter"||l.code==="Space"?(l.preventDefault(),ae.getActiveTip()==="levelUp"&&je("levelUp"),be.confirmFocused()):l.key==="Escape"?(l.preventDefault(),be.clearSelection()):(l.key==="r"||l.key==="R")&&be.canReroll()&&(l.preventDefault(),be.triggerRerollWithFlip());return}if(x==="title"){const M=Array.from(Y.querySelectorAll(".u1-title-start-btn, .u1-dock-item, .u1-title-ranking-btn, .u1-daily-pill-btn"));if(l.key==="ArrowRight"||l.key==="ArrowDown")l.preventDefault(),Me(M,1);else if(l.key==="ArrowLeft"||l.key==="ArrowUp")l.preventDefault(),Me(M,-1);else if(l.key==="Enter"||l.code==="Space"){l.preventDefault();const B=document.activeElement;B&&M.includes(B)?B.click():Y.querySelector(".u1-title-start-btn")?.click()}return}if(x==="story"){l.code==="Space"||l.key==="Enter"||l.key==="ArrowRight"?(l.preventDefault(),Y.querySelector('[data-action="next"], [data-action="advance"]')?.click()):l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="skip"]')?.click());return}if(x==="ending"){l.code==="Space"||l.key==="Enter"||l.key==="ArrowRight"?(l.preventDefault(),Y.querySelector('[data-action="next"], [data-action="advance"], [data-action="result"], [data-action="title"]')?.click()):l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="skip"], [data-action="title"]')?.click());return}if(x==="characters"){if(l.key==="ArrowLeft")l.preventDefault(),Y.querySelector('[data-action="prev"]')?.click();else if(l.key==="ArrowRight")l.preventDefault(),Y.querySelector('[data-action="next"]')?.click();else if(l.key==="Enter"||l.code==="Space"){l.preventDefault();const M=document.activeElement;M&&Y.contains(M)&&M.tagName==="BUTTON"?M.click():Y.querySelector('[data-action="confirm"]')?.click()}else l.key==="ArrowDown"?(l.preventDefault(),Y.querySelector('[data-action="stage-pick"]')?.focus()):l.key==="m"||l.key==="M"?(l.preventDefault(),Y.querySelector('[data-action="mastery"]')?.click()):l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="back"]')?.click());return}if(x==="companion"){const M=Array.from(Y.querySelectorAll("[data-companion-id]"));if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const B=M.findIndex(W=>W.classList.contains("active"));if(M.length>0){const W=M[(Math.max(0,B)+(l.key==="ArrowRight"?1:-1)+M.length)%M.length];W.click(),W.scrollIntoView({inline:"nearest",block:"nearest"})}}else l.key==="Enter"||l.code==="Space"?(l.preventDefault(),Y.querySelector('[data-action="start"]')?.click()):l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="back"]')?.click());return}if(x==="stages"){const M=Array.from(Y.querySelectorAll("[data-stage-id]")),B=Array.from(Y.querySelectorAll("[data-diff-id]"));if(l.key==="ArrowDown"||l.key==="ArrowUp"){l.preventDefault();const W=M.findIndex(ie=>ie.getAttribute("aria-current")==="true");M.length>0&&(M[(Math.max(0,W)+(l.key==="ArrowDown"?1:-1)+M.length)%M.length].click(),window.requestAnimationFrame(()=>{Y.querySelector('[aria-current="true"]')?.scrollIntoView({block:"nearest"})}))}else if(l.key==="ArrowLeft"||l.key==="ArrowRight"){l.preventDefault();const W=B.findIndex(ie=>ie.classList.contains("active"));B.length>0&&B[(Math.max(0,W)+(l.key==="ArrowRight"?1:-1)+B.length)%B.length].click()}else l.key==="Enter"||l.code==="Space"?(l.preventDefault(),Y.querySelector('[data-action="start"]')?.click()):l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="back"]')?.click());return}if(x==="training"){const M=Array.from(Y.querySelectorAll("[data-upgrade-id]"));if(l.key==="ArrowRight")l.preventDefault(),Me(M,1);else if(l.key==="ArrowLeft")l.preventDefault(),Me(M,-1);else if(l.key==="ArrowDown")l.preventDefault(),Me(M,2);else if(l.key==="ArrowUp")l.preventDefault(),Me(M,-2);else if(l.key==="Enter"||l.code==="Space"){const B=document.activeElement;B&&M.includes(B)&&(l.preventDefault(),B.click())}else l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="back"]')?.click());return}if(x==="result"){l.key==="Enter"||l.code==="Space"?(l.preventDefault(),Y.querySelector('[data-action="retry"]')?.click()):l.key==="Escape"&&(l.preventDefault(),Y.querySelector('[data-action="title"]')?.click());return}if(x!=="playing"||!$)return;if(l.key==="Escape"||!Ft()&&(l.code==="KeyP"||l.key==="p"||l.key==="P"))l.preventDefault(),$.phase==="paused"?(de.close(),e.setPaused(!1)):$.phase==="playing"&&e.setPaused(!0);else if($.phase==="playing")if(l.code==="Space"){if(l.preventDefault(),Be())return;ae.getActiveTip()==="dash"&&je("dash"),e.triggerDash()}else(l.key==="e"||l.key==="E")&&(l.preventDefault(),J.setFirstUltHighlight(!1),ae.getActiveTip()==="ultimate"&&je("ultimate"),e.triggerUltimate())}function Wt(l){l.preventDefault()}function Yt(l){const m=l.target,z=ue.isOpenModal()||de.isOpenModal()||Ee.isOpenModal()||ve.isOpenModal()||Ye.isOpenModal()||fe.isOpenModal()||Fe.isOpenModal();if(x==="playing"&&!z&&$?.phase==="playing"){l.preventDefault();return}(!m||!m.closest(".u1-scroll-body, .u1-sheet-body, .u1-mastery-strip, .u1-rank-filter-bar, .u1-login-backdrop, .u1-lu-detail-panel, .u1-lu-back-scroll"))&&l.preventDefault()}window.addEventListener("keydown",Bt),window.addEventListener("contextmenu",Wt),window.addEventListener("wheel",Yt,{passive:!1}),Tt(ut),Ue(s.settings),pt(s.settings),o.recoveredFromCorruption&&se(a("ui.settings.recoveredToast"));let Qt=null;if(e.subscribe&&(Qt=e.subscribe(l=>le(l))),$&&$.phase!=="idle")le($);else{try{const l=new URLSearchParams(window.location.search).get("screen");l==="ending"?(T=!1,x="ending"):l==="credits"?(T=!0,x="ending"):(l==="stages"||l==="characters"||l==="companion"||l==="training"||l==="story")&&(x=l)}catch{}K(),x==="title"&&(zo()||!d.hasEnteredOnce()&&!Xi())?Fe.open(Po()?"nickname":"choose"):x==="title"&&Wo()?ve.open(s,t,Pe(),d.getConfig(),{scope:Yo()}):x==="title"&&!Xi()&&Ra().then(l=>{x==="title"&&!Fe.isOpenModal()&&Ks(l)&&tt.open()})}return window.__u1Qa={getData:()=>t,getSave:()=>s,showLevelUpOffer:(l,m)=>{h=!0,be.update(l,s.selectedCharacterId||"huashan",t.characters[s.selectedCharacterId||"huashan"]?.color??"#e58aa5",[{id:"plumSword",name:"매화검",icon:"plumSword",level:4,maxLevel:6,evolved:!1}],[{id:"swiftStep",name:"신법",icon:"swiftStep",level:2,maxLevel:5}],t.skills,m??{showRecommendations:s.settings.showRecommendations!==!1,confirmTwoTap:s.settings.confirmLevelUpTwoTap===!0,hpRatio:.7,bossSoon:!1})},closeLevelUp:()=>{h=!1,be.update(null)},openAccount:()=>ue.open(),closeAccount:()=>ue.close(),simulateAuthSession:l=>{const m=f().mode;g=l;const z=f();z.displayName&&(s={...s,profile:{nickname:z.displayName,updatedAt:Date.now()}}),ue.refresh(),de.refreshAuth(),(x==="title"||x==="result")&&K(),z.mode!=="google"?k():m!=="google"&&z.mode==="google"&&v()},openScreen:l=>{x=l,K()},openLogin:(l="choose")=>Fe.open(l),closeLogin:()=>Fe.close(),openSettings:()=>de.open(s.settings,!0),closeSettings:()=>de.close(),openHelp:(l="power")=>fe.open(s,t,l),openManual:()=>fe.openManual(s,t,{sectId:"huashan",subTab:"sects"}),closeHelp:()=>fe.close(),openRecords:(l="achievements")=>Ee.open(s,t,l),closeRecords:()=>Ee.close(),openRanking:()=>ve.open(s,t,Pe(),d.getConfig()),closeRanking:()=>ve.close(),openChangelog:()=>tt.open(),closeChangelog:()=>tt.close(),showBossIntro:l=>ft(l),showResult:(l,m)=>{if(typeof m?.chapterStreak=="number"?Q=Math.max(0,Math.floor(m.chapterStreak)):Q=l.victory?Math.max(1,Q):0,pe=m?.autoContinueDelaySec,typeof m?.autoContinueChapter=="boolean"&&(s={...s,settings:{...s.settings,autoContinueChapter:m.autoContinueChapter}}),typeof m?.trainingTotalLevels=="number"){const z=Math.max(0,Math.floor(m.trainingTotalLevels));s={...s,upgrades:z>0?{attack:z}:{}}}x="result",$={phase:l.victory?"victory":"defeat",characterId:l.characterId,sectColor:t.characters[l.characterId]?.color??"#e58aa5",stageId:l.stageId,difficultyId:l.difficultyId,elapsedSec:l.elapsedSec,stageDurationSec:600,hp:l.victory?100:0,maxHp:100,shield:0,xp:0,xpToNext:100,level:l.level,kills:l.kills,silver:l.silverEarned,weapons:[],passives:[],dash:{cooldownRemaining:0,cooldownMax:3,charges:1,maxCharges:1},ultimate:{id:"petalStorm",name:"만천화우",gauge:0,ready:!1,activeRemaining:0},boss:null,defenseEvent:null,levelUp:null,result:l},K()},triggerAchRibbon:l=>Ee.showBrushRibbon(l)},{render(l){le(l)},openScreen(l){ge(),y=0,x=l,l==="playing"&&$?le($):K()},openSettings(l){l?de.open(s.settings,x!=="playing"):de.close()},openRecords(l="history"){Ee.open(s,t,l)},notify(l){l.type==="playerHurt"?mt():l.type==="ultimateCast"?at(a("ui.hud.ultimate"),l.name,l.sectColor):l.type==="evolutionAwaken"?at(a("ui.hud.evolutionAwaken"),l.name,l.sectColor):l.type==="companionAppear"?At(l.companionId,l.skillName||l.name):l.type==="toast"&&se(l.text)},destroy(){re("result"),re("ranking"),re("training"),re("levelup"),re("hud-silver"),window.removeEventListener("keydown",Bt),window.removeEventListener("contextmenu",Wt),window.removeEventListener("wheel",Yt),r.destroy(),gt.destroy(),Ut.destroy(),nt.destroy(),pa(),Qt&&Qt(),L!==null&&window.clearTimeout(L),Vt(),ge(),N!==null&&window.clearTimeout(N),X.remove()}}}export{ns as L,lt as g,Sr as m,Xe as v};

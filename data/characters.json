@@ -11,7 +11,7 @@
     "color": "#e58aa5",
     "secondaryColor": "#2d2932",
     "stats": {
-      "maxHp": 88,
+      "maxHp": 90,
       "moveSpeed": 3.2,
       "critChance": 0.15,
       "pickup": 2.1
@@ -113,9 +113,9 @@
     "color": "#e09a42",
     "secondaryColor": "#8d4c1c",
     "stats": {
-      "maxHp": 92,
-      "moveSpeed": 3.12,
-      "damageTakenMult": 0.95,
+      "maxHp": 96,
+      "moveSpeed": 3.1,
+      "damageTakenMult": 0.94,
       "pickup": 2.1
     },
     "startSkill": "arhatStaff",
@@ -216,7 +216,7 @@
     "color": "#7ab356",
     "secondaryColor": "#7a5a3a",
     "stats": {
-      "maxHp": 96,
+      "maxHp": 94,
       "moveSpeed": 3.2,
       "luck": 1.05,
       "greed": 1.15,
@@ -312,14 +312,13 @@
     "title": "도사",
     "gender": "m",
     "weaponName": "송문검",
-    "playstyle": "도는 검기·태극 장판(느려짐·반사)",
+    "playstyle": "느리지만 오래 가는 도는 검기·태극 장판",
     "difficulty": 2,
     "color": "#e8eef5",
     "secondaryColor": "#2c4875",
     "stats": {
-      "maxHp": 98,
-      "moveSpeed": 3.2,
-      "cooldown": 0.92,
+      "maxHp": 96,
+      "moveSpeed": 3.1,
       "duration": 1.15,
       "pickup": 2.1
     },
@@ -416,13 +415,14 @@
     "title": "검객",
     "gender": "f",
     "weaponName": "세검·아미자",
-    "playstyle": "적 사이를 튀는 연쇄·회복",
+    "playstyle": "연쇄 금침·받는 회복 강화",
     "difficulty": 2,
     "color": "#c59be8",
     "secondaryColor": "#d0d7e0",
     "stats": {
-      "maxHp": 98,
-      "moveSpeed": 3.2,
+      "maxHp": 92,
+      "moveSpeed": 3.18,
+      "healReceivedMult": 1.15,
       "pickup": 2.1
     },
     "startSkill": "goldenNeedle",
@@ -523,7 +523,7 @@
     "secondaryColor": "#222629",
     "stats": {
       "maxHp": 92,
-      "moveSpeed": 3.2,
+      "moveSpeed": 3.18,
       "summonDurationMult": 1.25,
       "pickup": 2.1
     },
@@ -625,10 +625,10 @@
     "color": "#4fd1a5",
     "secondaryColor": "#f0f5f2",
     "stats": {
-      "maxHp": 90,
-      "moveSpeed": 3.2,
+      "maxHp": 88,
+      "moveSpeed": 3.22,
       "projSpeed": 1.15,
-      "pickup": 2.52
+      "pickup": 2.5
     },
     "startSkill": "azureWindBlade",
     "sectSkill": "whirlwind",
@@ -727,9 +727,9 @@
     "color": "#d96236",
     "secondaryColor": "#1e3054",
     "stats": {
-      "maxHp": 100,
+      "maxHp": 90,
       "moveSpeed": 3.2,
-      "eliteDamageMult": 1.25,
+      "eliteDamageMult": 1.2,
       "pickup": 2.1
     },
     "startSkill": "sunPiercer",
@@ -825,13 +825,14 @@
     "title": "권사",
     "gender": "m",
     "weaponName": "맨주먹(철 팔찌)",
-    "playstyle": "체력을 깎아 폭발, 맞을수록 강함",
+    "playstyle": "체력 50% 이하 강타·근접 폭발",
     "difficulty": 3,
     "color": "#9c2c2c",
     "secondaryColor": "#b87333",
     "stats": {
       "maxHp": 90,
       "moveSpeed": 3.2,
+      "lowHpDamageBonus": 0.12,
       "pickup": 2.1,
       "armor": 0
     },

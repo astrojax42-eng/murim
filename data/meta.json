@@ -1109,5 +1109,31 @@
       "knockbackMult": 2.2
     }
   },
-  "build": "20261130-185124-7c2f02"
+  "hitRateCaps": {
+    "orbitTargetHitIntervalSec": 0.45,
+    "orbitMaxHitsPerSecPerTarget": 3.5,
+    "orbitDefaultVsBossMult": 0.6,
+    "pierceMaxHitsPerTarget": 1,
+    "bounceForbidSameTargetRehit": true,
+    "boomerangMaxHitsPerTarget": 2
+  },
+  "characterStatBudget": {
+    "targetPoints": 100,
+    "tolerancePct": 5,
+    "weights": {
+      "hpPerPoint": 1,
+      "moveSpeedPer01": 8,
+      "critChancePerPct": 0.8,
+      "damageTakenReductionPerPct": 2,
+      "durationPerPct": 0.8,
+      "cooldownReductionPerPct": 1.8,
+      "healReceivedPerPct": 0.8,
+      "lowHpDamageBonusPerPct": 1,
+      "summonDurationPerPct": 0.45,
+      "projSpeedPerPct": 0.6,
+      "eliteDamagePerPct": 0.55,
+      "stillPenaltyPerPct": -0.6
+    }
+  },
+  "build": "20261130-191940-52b965"
 }

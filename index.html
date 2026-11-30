@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>구파일방: 혈월의 밤 — 무협 생존 액션</title>
+    <meta name="description" content="해가 뜰 때까지만 버텨라. 구파일방 열 문파와 함께 혈월의 밤을 버티는 한 손 무협 생존 액션 웹 게임." />
+    <meta name="theme-color" content="#0a0e1b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/pwa/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./assets/pwa/favicon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="구파일방: 혈월의 밤 — 무협 생존 액션" />
+    <meta property="og:description" content="해가 뜰 때까지만 버텨라. 열 문파 · 11장 산문 수호 · 오의 각성." />
+    <meta property="og:image" content="./assets/pwa/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="구파일방: 혈월의 밤 — 무협 생존 액션" />
+    <meta name="twitter:description" content="해가 뜰 때까지만 버텨라. 열 문파 · 11장 산문 수호 · 오의 각성." />
+    <meta name="twitter:image" content="./assets/pwa/og-image.png" />
+    <style>
+      :root {
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        --safe-left: env(safe-area-inset-left, 0px);
+        --safe-right: env(safe-area-inset-right, 0px);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+        overscroll-behavior: none;
+        background: #141720;
+        color: #f4efe6;
+        font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+        touch-action: none;
+      }
+      #app {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 50% 25%, #2b3248 0%, #151926 70%, #0d1018 100%);
+      }
+      #game-shell {
+        position: relative;
+        width: min(100vw, calc(100vh * 390 / 844));
+        width: min(100%, calc((100dvh - var(--safe-top) - var(--safe-bottom)) * 390 / 844));
+        height: min(100vh, calc(100vw * 844 / 390));
+        height: min(100%, calc((100vw - var(--safe-left) - var(--safe-right)) * 844 / 390));
+        max-width: 100%;
+        max-height: 100%;
+        overflow: hidden;
+        background: #1a1e2c;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.65);
+      }
+      #game-canvas-host {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+      }
+      #game-canvas-host canvas {
+        width: 100% !important;
+        height: 100% !important;
+        display: block;
+      }
+      /* Dedicated opaque backdrop behind Title/Menu/Training screens so 3D canvas never bleeds through */
+      #menu-backdrop {
+        position: absolute;
+        inset: 0;
+        z-index: 4;
+        background: radial-gradient(circle at 50% 22%, #2c2536 0%, #1a1822 52%, #111018 100%);
+        pointer-events: none;
+        transition: opacity 0.22s ease;
+      }
+      #menu-backdrop.hidden {
+        opacity: 0;
+        display: none;
+      }
+      #hud-root {
+        position: absolute;
+        inset: 0;
+        z-index: 10;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      /* E1_50: Mobile phone landscape orientation prompt (desktop landscape is untouched via pointer: coarse & max-height) */
+      #rotate-portrait-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: radial-gradient(circle at 50% 35%, #23192c 0%, #0d1018 75%);
+        color: #f4efe6;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 20px;
+      }
+      #rotate-portrait-overlay .rot-icon {
+        width: 44px;
+        height: 64px;
+        border: 2.5px solid #ffd984;
+        border-radius: 10px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        padding-bottom: 6px;
+        animation: gupaRotateHint 1.8s ease-in-out infinite;
+      }
+      #rotate-portrait-overlay .rot-icon::after {
+        content: '';
+        width: 14px;
+        height: 3px;
+        border-radius: 2px;
+        background: #ffd984;
+      }
+      #rotate-portrait-overlay .rot-title {
+        font-size: 18px;
+        font-weight: 800;
+        color: #fff6e0;
+      }
+      #rotate-portrait-overlay .rot-sub {
+        font-size: 13px;
+        color: #c9c3b8;
+      }
+      @keyframes gupaRotateHint {
+        0%, 100% { transform: rotate(-90deg); }
+        45%, 65% { transform: rotate(0deg); }
+      }
+      @media (orientation: landscape) and (max-height: 540px) and (pointer: coarse) {
+        #rotate-portrait-overlay {
+          display: flex;
+        }
+      }
+      @keyframes gupaGuideDrag {
+        0%, 100% { transform: translate(-14px, 4px); }
+        50% { transform: translate(18px, -6px); }
+      }
+      .gupa-guide-finger {
+        animation: gupaGuideDrag 1.6s ease-in-out infinite;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BK-f-9Vv.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/sim-core-71EA8mOP.js">
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-shell">
+        <div id="game-canvas-host"></div>
+        <div id="menu-backdrop"></div>
+        <div id="hud-root"></div>
+      </div>
+    </div>
+    <div id="rotate-portrait-overlay" role="status" aria-live="polite">
+      <div class="rot-icon" aria-hidden="true"></div>
+      <div class="rot-title">세로 화면으로 돌려 주세요</div>
+      <div class="rot-sub">구파일방: 혈월의 밤은 한 손 세로 화면에 맞춰져 있습니다.</div>
+    </div>
+  </body>
+</html>

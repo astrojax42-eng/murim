@@ -1,0 +1,632 @@
+{
+  "id": "ch06",
+  "name": "종남 옛 능 숲",
+  "order": 6,
+  "sect": "zhongnan",
+  "duration": 720,
+  "bossAt": 720,
+  "bossHpMult": 1,
+  "map": "zhongnanTombs",
+  "boss": "boss_corpseking",
+  "floorColor": "#4c5c59",
+  "gridColor": "#5b6e6a",
+  "accentColor": "#2fa89c",
+  "unlock": {
+    "type": "clearStage",
+    "stage": "ch05"
+  },
+  "recommendedTraining": {
+    "ratio": 0.55,
+    "totalLevels": 38,
+    "label": "수련 38단계 (숙련)",
+    "masterRatio": 0.8,
+    "lethalRatio": 1
+  },
+  "hazard": {
+    "type": "corpseRevive",
+    "name": "강시 부활",
+    "desc": "쓰러진 강시가 25% 확률로 2초 뒤 절반 체력으로 한 번 더 일어난다.",
+    "reviveChance": 0.25,
+    "reviveDelay": 2,
+    "reviveHpRatio": 0.5
+  },
+  "waves": [
+    {
+      "from": 0,
+      "to": 4,
+      "theme": "도입 — 첫 척후 접근",
+      "spawnPattern": "singleSide",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 0.45,
+          "hpMult": 0.21,
+          "cap": 6
+        }
+      ]
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "theme": "도입 — 척후 합류",
+      "spawnPattern": "singleSide",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 0.95,
+          "hpMult": 0.23,
+          "cap": 10
+        }
+      ]
+    },
+    {
+      "from": 6,
+      "to": 15,
+      "theme": "도입 — 척후 무리 집결",
+      "spawnPattern": "singleSide",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 0.92,
+          "hpMult": 0.28,
+          "cap": 18
+        }
+      ]
+    },
+    {
+      "from": 15,
+      "to": 30,
+      "theme": "도입 — 사방 압박 시작",
+      "spawnPattern": "allAround",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 2.02,
+          "hpMult": 0.31,
+          "cap": 34
+        }
+      ]
+    },
+    {
+      "from": 30,
+      "to": 60,
+      "theme": "초반 접전 — 혈랑 합류",
+      "spawnPattern": "allAround",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 3.42,
+          "hpMult": 0.31,
+          "cap": 72
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 1.5,
+          "hpMult": 0.27,
+          "cap": 43
+        }
+      ]
+    },
+    {
+      "from": 60,
+      "to": 90,
+      "theme": "초반 확장 — 장별 전위 합류",
+      "spawnPattern": "allAround",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 3.97,
+          "hpMult": 0.72,
+          "cap": 62
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 1.89,
+          "hpMult": 0.59,
+          "cap": 34
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.85,
+          "hpMult": 0.59,
+          "cap": 20
+        }
+      ]
+    },
+    {
+      "from": 90,
+      "to": 180,
+      "theme": "본격 공세 — 대군 집결",
+      "spawnPattern": "allAround",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "charge",
+        "interval": 24,
+        "enemy": "jiangshi",
+        "count": 10
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.24,
+          "hpMult": 0.94,
+          "cap": 82
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 4.16,
+          "hpMult": 0.77,
+          "cap": 48
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 1.69,
+          "hpMult": 0.77,
+          "cap": 28
+        }
+      ]
+    },
+    {
+      "from": 180,
+      "to": 200,
+      "theme": "3분 정예 출현",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "ring",
+        "interval": 20,
+        "enemy": "jiangshi",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 5.51,
+          "hpMult": 5,
+          "cap": 94
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 3.79,
+          "hpMult": 4.32,
+          "cap": 94
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 0.83,
+          "hpMult": 3.88,
+          "cap": 71
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.63,
+          "hpMult": 3.66,
+          "cap": 71
+        }
+      ]
+    },
+    {
+      "from": 200,
+      "to": 210,
+      "theme": "3분 정예 후 숨 고르기",
+      "breather": true,
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 4.16,
+          "hpMult": 1.99,
+          "cap": 82
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 2.28,
+          "hpMult": 1.82,
+          "cap": 82
+        }
+      ]
+    },
+    {
+      "from": 210,
+      "to": 300,
+      "theme": "3분 부활 강시 포위망",
+      "formationChance": 0.06,
+      "formation": {
+        "type": "ring",
+        "interval": 20,
+        "enemy": "jiangshi",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 6.08,
+          "hpMult": 5.34,
+          "cap": 154
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 4.18,
+          "hpMult": 4.64,
+          "cap": 154
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 0.89,
+          "hpMult": 4.16,
+          "cap": 116
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.68,
+          "hpMult": 3.92,
+          "cap": 116
+        }
+      ]
+    },
+    {
+      "from": 300,
+      "to": 360,
+      "theme": "3분 부활 강시 포위망 — 파도 고조",
+      "formationChance": 0.06,
+      "formation": {
+        "type": "ring",
+        "interval": 20,
+        "enemy": "jiangshi",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 6.36,
+          "hpMult": 5.94,
+          "cap": 184
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 4.37,
+          "hpMult": 5.16,
+          "cap": 184
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 0.93,
+          "hpMult": 4.62,
+          "cap": 138
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.71,
+          "hpMult": 4.36,
+          "cap": 138
+        }
+      ]
+    },
+    {
+      "from": 360,
+      "to": 385,
+      "theme": "6분 정예·수호 사건 교전",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "charge",
+        "interval": 18,
+        "enemy": "jiangshi",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.01,
+          "hpMult": 19.25,
+          "cap": 200
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 5.07,
+          "hpMult": 16.68,
+          "cap": 200
+        },
+        {
+          "enemy": "shield",
+          "perSec": 1.26,
+          "hpMult": 14.98,
+          "cap": 150
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.15,
+          "hpMult": 14.12,
+          "cap": 150
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.75,
+          "hpMult": 13.69,
+          "cap": 150
+        }
+      ]
+    },
+    {
+      "from": 385,
+      "to": 395,
+      "theme": "6분 정예 후 숨 고르기",
+      "breather": true,
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 4.95,
+          "hpMult": 6.85,
+          "cap": 165
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 2.77,
+          "hpMult": 5.99,
+          "cap": 165
+        }
+      ]
+    },
+    {
+      "from": 395,
+      "to": 540,
+      "theme": "6분 무덤 행렬·독인 협공",
+      "formationChance": 0.07,
+      "formation": {
+        "type": "charge",
+        "interval": 18,
+        "enemy": "jiangshi",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.81,
+          "hpMult": 18.77,
+          "cap": 252
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 5.57,
+          "hpMult": 16.28,
+          "cap": 252
+        },
+        {
+          "enemy": "shield",
+          "perSec": 1.34,
+          "hpMult": 14.61,
+          "cap": 189
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.23,
+          "hpMult": 13.77,
+          "cap": 189
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.81,
+          "hpMult": 13.35,
+          "cap": 189
+        }
+      ]
+    },
+    {
+      "from": 540,
+      "to": 570,
+      "theme": "9분 쌍정예 공세",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "ring",
+        "interval": 16,
+        "enemy": "jiangshi",
+        "count": 16
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.01,
+          "hpMult": 20.97,
+          "cap": 248
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 4.61,
+          "hpMult": 18.3,
+          "cap": 248
+        },
+        {
+          "enemy": "shield",
+          "perSec": 1.25,
+          "hpMult": 15.97,
+          "cap": 186
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.16,
+          "hpMult": 15.3,
+          "cap": 186
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.79,
+          "hpMult": 13.98,
+          "cap": 186
+        }
+      ]
+    },
+    {
+      "from": 570,
+      "to": 580,
+      "theme": "9분 쌍정예 후 숨 고르기",
+      "breather": true,
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 5.45,
+          "hpMult": 9.98,
+          "cap": 205
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 3.07,
+          "hpMult": 8.84,
+          "cap": 205
+        }
+      ]
+    },
+    {
+      "from": 580,
+      "to": 720,
+      "theme": "9분 시해 군단 총궐기",
+      "formationChance": 0.07,
+      "formation": {
+        "type": "ring",
+        "interval": 16,
+        "enemy": "jiangshi",
+        "count": 16
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.13,
+          "hpMult": 36.25,
+          "cap": 302
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 4.23,
+          "hpMult": 30.07,
+          "cap": 302
+        },
+        {
+          "enemy": "shield",
+          "perSec": 1.59,
+          "hpMult": 27.6,
+          "cap": 227
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.48,
+          "hpMult": 25.96,
+          "cap": 227
+        },
+        {
+          "enemy": "assassin",
+          "perSec": 1.07,
+          "hpMult": 25.13,
+          "cap": 227
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.97,
+          "hpMult": 23.49,
+          "cap": 227
+        }
+      ]
+    }
+  ],
+  "elites": [
+    {
+      "at": 180,
+      "enemy": "elite_ch06_a",
+      "count": 1,
+      "hpMult": 1
+    },
+    {
+      "at": 360,
+      "enemy": "elite_ch06_b",
+      "count": 1,
+      "hpMult": 1
+    },
+    {
+      "at": 540,
+      "enemy": "elite_ch06_c",
+      "count": 1,
+      "hpMult": 1
+    },
+    {
+      "at": 552,
+      "enemy": "elite_ch06_c",
+      "count": 1,
+      "hpMult": 0.95
+    }
+  ],
+  "events": [
+    {
+      "at": 240,
+      "type": "ward",
+      "duration": 54,
+      "radius": 2.1,
+      "reward": "invuln_12s"
+    },
+    {
+      "at": 480,
+      "type": "beacon",
+      "duration": 38,
+      "hp": 3240,
+      "radius": 1.4,
+      "reward": "chest_and_wipe"
+    }
+  ]
+}

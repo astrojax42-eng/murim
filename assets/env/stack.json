@@ -1,0 +1,316 @@
+{
+  "version": 2,
+  "filter": "nearest",
+  "elevationDeg": 45,
+  "squash": 0.7071,
+  "spacing": 1.0,
+  "props": {
+    "lantern": {
+      "file": "stack_lantern.png",
+      "normalsFile": "stack_lantern_normals.png",
+      "emissiveFile": "stack_lantern_emissive.png",
+      "slices": 44,
+      "sliceWidth": 20,
+      "sliceHeight": 20,
+      "heightMeters": 1.8,
+      "widthMeters": 0.9,
+      "collisionRadiusMeters": 0.45,
+      "emissive": true,
+      "source": "gemini_4view"
+    },
+    "pillar": {
+      "file": "stack_pillar.png",
+      "normalsFile": "stack_pillar_normals.png",
+      "slices": 52,
+      "sliceWidth": 69,
+      "sliceHeight": 37,
+      "heightMeters": 3.6,
+      "widthMeters": 4.2,
+      "collisionRadiusMeters": 1.6,
+      "emissive": false,
+      "source": "gemini_4view"
+    }
+  },
+  "variants": {
+    "stack_hd": {
+      "lantern": {
+        "file": "stack_lantern_hd.png",
+        "normalsFile": "stack_lantern_hd_normals.png",
+        "emissiveFile": "stack_lantern_hd_emissive.png",
+        "layout": "grid",
+        "cols": 11,
+        "rows": 11,
+        "slices": 112,
+        "sliceWidth": 128,
+        "sliceHeight": 128,
+        "atlasSize": [
+          1408,
+          1408
+        ],
+        "png_kb": 728.0,
+        "normals_kb": 300.1,
+        "emissive_kb": 80.4,
+        "emissive_px": 24066,
+        "heightMeters": 1.8,
+        "widthMeters": 0.9,
+        "depthMeters": 0.9
+      },
+      "pillar": {
+        "file": "stack_gate_hd.png",
+        "normalsFile": "stack_gate_hd_normals.png",
+        "layout": "grid",
+        "cols": 9,
+        "rows": 13,
+        "slices": 112,
+        "sliceWidth": 160,
+        "sliceHeight": 98,
+        "atlasSize": [
+          1440,
+          1274
+        ],
+        "png_kb": 747.0,
+        "normals_kb": 104.0,
+        "heightMeters": 3.6,
+        "widthMeters": 4.2,
+        "depthMeters": 2.5
+      },
+      "gate": {
+        "file": "stack_gate_hd.png",
+        "normalsFile": "stack_gate_hd_normals.png",
+        "layout": "grid",
+        "cols": 9,
+        "rows": 13,
+        "slices": 112,
+        "sliceWidth": 160,
+        "sliceHeight": 98,
+        "atlasSize": [
+          1440,
+          1274
+        ],
+        "png_kb": 747.0,
+        "normals_kb": 104.0,
+        "heightMeters": 3.6,
+        "widthMeters": 4.2,
+        "depthMeters": 2.5
+      }
+    },
+    "mesh": {
+      "lantern": {
+        "file": "mesh_lantern.glb",
+        "verts": 2104,
+        "triangles": 2950,
+        "glb_kb": 198.3,
+        "heightMeters": 1.8,
+        "widthMeters": 0.9,
+        "depthMeters": 0.9,
+        "emissive": true,
+        "textureFormat": "webp",
+        "source": "ortho_lantern_a.png"
+      },
+      "pillar": {
+        "file": "mesh_gate.glb",
+        "verts": 2561,
+        "triangles": 2950,
+        "glb_kb": 263.1,
+        "heightMeters": 3.6,
+        "widthMeters": 4.2,
+        "depthMeters": 2.5,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_gate_a.png"
+      },
+      "gate": {
+        "file": "mesh_gate.glb",
+        "verts": 2561,
+        "triangles": 2950,
+        "glb_kb": 263.1,
+        "heightMeters": 3.6,
+        "widthMeters": 4.2,
+        "depthMeters": 2.5,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_gate_a.png"
+      },
+      "wall": {
+        "file": "mesh_wall.glb",
+        "verts": 1886,
+        "triangles": 2950,
+        "glb_kb": 174.5,
+        "heightMeters": 1.6,
+        "widthMeters": 4.0,
+        "depthMeters": 1.18,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_wall_a.png"
+      },
+      "pavilion": {
+        "file": "mesh_pavilion.glb",
+        "verts": 2988,
+        "triangles": 2950,
+        "glb_kb": 264.4,
+        "heightMeters": 4.5,
+        "widthMeters": 5.0,
+        "depthMeters": 4.0,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_pavilion_a.png"
+      },
+      "stairs": {
+        "file": "mesh_stairs.glb",
+        "verts": 2395,
+        "triangles": 2950,
+        "glb_kb": 241.8,
+        "heightMeters": 1.2,
+        "widthMeters": 4.0,
+        "depthMeters": 3.2,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_stairs_a.png"
+      },
+      "belltower": {
+        "file": "mesh_belltower.glb",
+        "verts": 3190,
+        "triangles": 2950,
+        "glb_kb": 274.2,
+        "heightMeters": 4.0,
+        "widthMeters": 3.0,
+        "depthMeters": 3.0,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_belltower_a.png"
+      },
+      "stele": {
+        "file": "mesh_stele.glb",
+        "verts": 2061,
+        "triangles": 2950,
+        "glb_kb": 220.3,
+        "heightMeters": 2.4,
+        "widthMeters": 1.1,
+        "depthMeters": 1.42,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_stele_a.png"
+      },
+      "stall": {
+        "file": "mesh_stall.glb",
+        "verts": 2882,
+        "triangles": 2950,
+        "glb_kb": 272.2,
+        "heightMeters": 2.6,
+        "widthMeters": 3.2,
+        "depthMeters": 2.62,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_stall_a.png"
+      },
+      "pagoda": {
+        "file": "mesh_pagoda.glb",
+        "verts": 2372,
+        "triangles": 2950,
+        "glb_kb": 210.2,
+        "heightMeters": 5.5,
+        "widthMeters": 2.8,
+        "depthMeters": 2.8,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_pagoda_a.png"
+      },
+      "taoist_gate": {
+        "file": "mesh_taoist_gate.glb",
+        "verts": 3663,
+        "triangles": 2950,
+        "glb_kb": 271.4,
+        "heightMeters": 4.0,
+        "widthMeters": 4.4,
+        "depthMeters": 2.4,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_taoist_gate_a.png"
+      },
+      "ch05_shrine": {
+        "file": "mesh_ch05_shrine.glb",
+        "verts": 2174,
+        "triangles": 2950,
+        "glb_kb": 268.4,
+        "heightMeters": 3.8,
+        "widthMeters": 4.2,
+        "depthMeters": 3.2,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch05_a.png"
+      },
+      "ch06_tomb_gate": {
+        "file": "mesh_ch06_tomb_gate.glb",
+        "verts": 1972,
+        "triangles": 2950,
+        "glb_kb": 217.3,
+        "heightMeters": 3.6,
+        "widthMeters": 4.6,
+        "depthMeters": 3.4,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch06_a.png"
+      },
+      "ch07_bamboo_pavilion": {
+        "file": "mesh_ch07_bamboo_pavilion.glb",
+        "verts": 3556,
+        "triangles": 2950,
+        "glb_kb": 301.2,
+        "heightMeters": 3.6,
+        "widthMeters": 4.0,
+        "depthMeters": 3.6,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch07_a.png"
+      },
+      "ch08_pier_pavilion": {
+        "file": "mesh_ch08_pier_pavilion.glb",
+        "verts": 3155,
+        "triangles": 2950,
+        "glb_kb": 288.8,
+        "heightMeters": 4.0,
+        "widthMeters": 4.2,
+        "depthMeters": 3.6,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch08_a.png"
+      },
+      "ch09_canyon_gate": {
+        "file": "mesh_ch09_canyon_gate.glb",
+        "verts": 2784,
+        "triangles": 2950,
+        "glb_kb": 268.0,
+        "heightMeters": 4.2,
+        "widthMeters": 4.8,
+        "depthMeters": 2.8,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch09_a.png"
+      },
+      "ch10_snow_gate": {
+        "file": "mesh_ch10_snow_gate.glb",
+        "verts": 3173,
+        "triangles": 2950,
+        "glb_kb": 286.9,
+        "heightMeters": 4.2,
+        "widthMeters": 4.6,
+        "depthMeters": 2.6,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch10_a.png"
+      },
+      "ch11_seal_altar": {
+        "file": "mesh_ch11_seal_altar.glb",
+        "verts": 2585,
+        "triangles": 2950,
+        "glb_kb": 207.4,
+        "heightMeters": 3.6,
+        "widthMeters": 4.8,
+        "depthMeters": 4.8,
+        "emissive": false,
+        "textureFormat": "webp",
+        "source": "ortho_ch11_a.png"
+      }
+    }
+  }
+}

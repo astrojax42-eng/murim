@@ -1,0 +1,76 @@
+{
+  "id": "boss_thousandface",
+  "image": "boss_thousandface.webp",
+  "atlasSize": [
+    1528,
+    1132
+  ],
+  "cell": [
+    504,
+    560
+  ],
+  "anchor": [
+    0.5,
+    0.9643
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.4,
+  "recommendedHeightMeters": 3.24,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            504,
+            560
+          ],
+          [
+            512,
+            4,
+            504,
+            560
+          ],
+          [
+            1020,
+            4,
+            504,
+            560
+          ],
+          [
+            4,
+            568,
+            504,
+            560
+          ],
+          [
+            512,
+            568,
+            504,
+            560
+          ],
+          [
+            1020,
+            568,
+            504,
+            560
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "boss_blackwind",
+  "image": "boss_blackwind.webp",
+  "atlasSize": [
+    1306,
+    1112
+  ],
+  "cell": [
+    430,
+    550
+  ],
+  "anchor": [
+    0.5,
+    0.9618
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.4,
+  "recommendedHeightMeters": 3.24,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            430,
+            550
+          ],
+          [
+            438,
+            4,
+            430,
+            550
+          ],
+          [
+            872,
+            4,
+            430,
+            550
+          ],
+          [
+            4,
+            558,
+            430,
+            550
+          ],
+          [
+            438,
+            558,
+            430,
+            550
+          ],
+          [
+            872,
+            558,
+            430,
+            550
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "ch01",
+  "pipelineVersion": "p1_11_clean_v1"
+}

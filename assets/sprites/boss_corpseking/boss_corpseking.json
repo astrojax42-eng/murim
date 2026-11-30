@@ -1,0 +1,76 @@
+{
+  "id": "boss_corpseking",
+  "image": "boss_corpseking.webp",
+  "atlasSize": [
+    1414,
+    1140
+  ],
+  "cell": [
+    466,
+    564
+  ],
+  "anchor": [
+    0.5,
+    0.9628
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.5,
+  "recommendedHeightMeters": 3.38,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            466,
+            564
+          ],
+          [
+            474,
+            4,
+            466,
+            564
+          ],
+          [
+            944,
+            4,
+            466,
+            564
+          ],
+          [
+            4,
+            572,
+            466,
+            564
+          ],
+          [
+            474,
+            572,
+            466,
+            564
+          ],
+          [
+            944,
+            572,
+            466,
+            564
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

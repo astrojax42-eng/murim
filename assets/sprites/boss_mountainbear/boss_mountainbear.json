@@ -1,0 +1,76 @@
+{
+  "id": "boss_mountainbear",
+  "image": "boss_mountainbear.webp",
+  "atlasSize": [
+    1432,
+    1120
+  ],
+  "cell": [
+    472,
+    554
+  ],
+  "anchor": [
+    0.5,
+    0.9621
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.65,
+  "recommendedHeightMeters": 3.58,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            472,
+            554
+          ],
+          [
+            480,
+            4,
+            472,
+            554
+          ],
+          [
+            956,
+            4,
+            472,
+            554
+          ],
+          [
+            4,
+            562,
+            472,
+            554
+          ],
+          [
+            480,
+            562,
+            472,
+            554
+          ],
+          [
+            956,
+            562,
+            472,
+            554
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "boss_bloodbutterfly",
+  "image": "boss_bloodbutterfly.webp",
+  "atlasSize": [
+    1216,
+    1702
+  ],
+  "cell": [
+    602,
+    562
+  ],
+  "anchor": [
+    0.5,
+    0.9644
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.35,
+  "recommendedHeightMeters": 3.17,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            602,
+            562
+          ],
+          [
+            610,
+            4,
+            602,
+            562
+          ],
+          [
+            4,
+            570,
+            602,
+            562
+          ],
+          [
+            610,
+            570,
+            602,
+            562
+          ],
+          [
+            4,
+            1136,
+            602,
+            562
+          ],
+          [
+            610,
+            1136,
+            602,
+            562
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

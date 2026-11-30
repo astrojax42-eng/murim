@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StageData",
+  "type": "object",
+  "required": ["id", "name", "duration", "map", "boss", "unlock", "waves", "elites", "events"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "order": { "type": "integer", "minimum": 1 },
+    "sect": { "type": "string", "minLength": 1 },
+    "duration": { "type": "number", "minimum": 60 },
+    "bossAt": { "type": "number", "minimum": 60 },
+    "bossHpMult": { "type": "number", "minimum": 0.1 },
+    "map": { "type": "string", "minLength": 1 },
+    "boss": { "type": "string", "minLength": 1 },
+    "unlock": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "enum": ["default", "clearStage", "achievement"] },
+        "stage": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 },
+        "value": { "type": "number" }
+      }
+    },
+    "recommendedTraining": {
+      "type": "object",
+      "properties": {
+        "ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "totalLevels": { "type": "integer", "minimum": 0 },
+        "label": { "type": "string" },
+        "masterRatio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "lethalRatio": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "floorColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "gridColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "accentColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "waves": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "spawns"],
+        "properties": {
+          "from": { "type": "number", "minimum": 0 },
+          "to": { "type": "number", "minimum": 1 },
+          "spawnPattern": { "type": "string", "enum": ["singleSide", "allAround"] },
+          "formationChance": { "type": "number", "minimum": 0, "maximum": 1 },
+          "spawns": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["enemy", "perSec", "hpMult", "cap"],
+              "properties": {
+                "enemy": { "type": "string", "minLength": 1 },
+                "perSec": { "type": "number", "minimum": 0.01 },
+                "hpMult": { "type": "number", "minimum": 0.1 },
+                "cap": { "type": "integer", "minimum": 1, "maximum": 400 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "elites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at", "enemy"],
+        "properties": {
+          "at": { "type": "number", "minimum": 1 },
+          "enemy": { "type": "string", "minLength": 1 },
+          "count": { "type": "integer", "minimum": 1 },
+          "hpMult": { "type": "number", "minimum": 0.1 }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at", "type"],
+        "properties": {
+          "at": { "type": "number", "minimum": 1 },
+          "type": { "type": "string", "enum": ["beacon", "ally", "plaque", "ward"] },
+          "duration": { "type": "number", "minimum": 5 },
+          "hp": { "type": "number", "minimum": 1 },
+        "radius": { "type": "number", "minimum": 0.2 },
+        "reward": { "type": "string" }
+      }
+    }
+  },
+  "bossRefights": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": ["at", "enemy"],
+      "properties": {
+        "at": { "type": "number", "minimum": 1 },
+        "enemy": { "type": "string", "minLength": 1 },
+        "hpMult": { "type": "number", "minimum": 0.1 },
+        "isRefight": { "type": "boolean" },
+        "bannerText": { "type": "string" },
+        "line": { "type": "string" }
+      }
+    }
+  },
+  "comboSupports": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": ["id", "sects", "name", "desc"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "at": { "type": "number", "minimum": 1 },
+        "trigger": { "type": "string" },
+        "sects": { "type": "array", "items": { "type": "string" } },
+        "name": { "type": "string" },
+        "desc": { "type": "string" },
+        "radius": { "type": "number" },
+        "damage": { "type": "number" },
+        "duration": { "type": "number" }
+      }
+    }
+  }
+}
+}

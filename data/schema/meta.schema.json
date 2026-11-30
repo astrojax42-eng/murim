@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MetaData",
+  "type": "object",
+  "required": ["upgrades", "difficulties", "defenseEvents", "dailyRules", "xpCurve", "ultGauge", "masteryRanks", "dropRates"],
+  "properties": {
+    "upgrades": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "desc", "descTemplate", "stat", "maxLevel", "perLevel", "costs"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "desc": { "type": "string", "minLength": 1 },
+          "descTemplate": { "type": "string", "minLength": 1 },
+          "stat": { "type": "string", "minLength": 1 },
+          "maxLevel": { "type": "integer", "minimum": 3, "maximum": 5 },
+          "perLevel": { "type": "number" },
+          "costs": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 5,
+            "items": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "difficulties": {
+      "type": "object",
+      "required": ["normal", "master", "lethal"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "name", "enemyHpMult", "enemySpeedMult", "spawnMult", "goldMult"]
+      }
+    },
+    "defenseEvents": {
+      "type": "object",
+      "required": ["beacon", "ally", "plaque", "ward"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "name", "desc", "duration", "radius", "rewardType"]
+      }
+    },
+    "dailyRules": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "desc", "modifiers"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "desc": { "type": "string", "minLength": 1 },
+          "modifiers": { "type": "object" }
+        }
+      }
+    },
+    "xpCurve": {
+      "type": "object",
+      "required": ["base", "linear", "powCoef", "powExp"],
+      "properties": {
+        "base": { "type": "number", "minimum": 1 },
+        "linear": { "type": "number", "minimum": 0 },
+        "powCoef": { "type": "number", "minimum": 0 },
+        "powExp": { "type": "number", "minimum": 1 }
+      }
+    },
+    "masteryRanks": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "reqScore"]
+      }
+    },
+    "dropRates": {
+      "type": "object",
+      "required": ["goldChance", "dumplingChance", "magnetChance", "firecrackerChance", "redOrbChance"]
+    }
+  }
+}

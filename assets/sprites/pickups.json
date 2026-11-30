@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "image": "pickups.png",
+  "atlasSize": [
+    512,
+    64
+  ],
+  "cell": [
+    64,
+    64
+  ],
+  "cols": 8,
+  "rows": 1,
+  "filter": "linear_mipmap",
+  "order": [
+    "xp_blue",
+    "xp_red",
+    "xp_gold",
+    "silver",
+    "dumpling",
+    "magnet",
+    "firecracker",
+    "chest"
+  ],
+  "items": {
+    "xp_blue": {
+      "index": 0,
+      "label": "경험 구슬(청옥)",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ]
+    },
+    "xp_red": {
+      "index": 1,
+      "label": "경험 구슬(홍옥)",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ]
+    },
+    "xp_gold": {
+      "index": 2,
+      "label": "경험 구슬(황금)",
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ]
+    },
+    "silver": {
+      "index": 3,
+      "label": "은자(마제은)",
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ]
+    },
+    "dumpling": {
+      "index": 4,
+      "label": "만두",
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ]
+    },
+    "magnet": {
+      "index": 5,
+      "label": "자석 부적",
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ]
+    },
+    "firecracker": {
+      "index": 6,
+      "label": "폭죽",
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ]
+    },
+    "chest": {
+      "index": 7,
+      "label": "비급 상자",
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ]
+    }
+  }
+}

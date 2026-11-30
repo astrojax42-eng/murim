@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AchievementsData",
+  "type": "array",
+  "minItems": 60,
+  "maxItems": 60,
+  "items": {
+    "type": "object",
+    "required": ["id", "category", "name", "desc", "condition", "reward"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "category": {
+        "type": "string",
+        "enum": ["survival", "combat", "stage", "sect", "build", "event", "meta", "challenge"]
+      },
+      "name": { "type": "string", "minLength": 1 },
+      "desc": { "type": "string", "minLength": 1 },
+      "condition": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": { "type": "string", "minLength": 1 }
+        }
+      },
+      "reward": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": { "type": "string", "enum": ["gold", "unlockCharacter", "unlockSkill", "cosmetic"] },
+          "amount": { "type": "integer", "minimum": 1 },
+          "id": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

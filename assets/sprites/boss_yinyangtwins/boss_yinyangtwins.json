@@ -1,0 +1,76 @@
+{
+  "id": "boss_yinyangtwins",
+  "image": "boss_yinyangtwins.webp",
+  "atlasSize": [
+    1672,
+    1128
+  ],
+  "cell": [
+    552,
+    558
+  ],
+  "anchor": [
+    0.5,
+    0.9624
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.4,
+  "recommendedHeightMeters": 3.24,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            552,
+            558
+          ],
+          [
+            560,
+            4,
+            552,
+            558
+          ],
+          [
+            1116,
+            4,
+            552,
+            558
+          ],
+          [
+            4,
+            566,
+            552,
+            558
+          ],
+          [
+            560,
+            566,
+            552,
+            558
+          ],
+          [
+            1116,
+            566,
+            552,
+            558
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

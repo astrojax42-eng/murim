@@ -1,0 +1,76 @@
+{
+  "id": "boss_cultlord",
+  "image": "boss_cultlord.webp",
+  "atlasSize": [
+    1234,
+    1108
+  ],
+  "cell": [
+    406,
+    548
+  ],
+  "anchor": [
+    0.5,
+    0.9617
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.7,
+  "recommendedHeightMeters": 3.65,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            406,
+            548
+          ],
+          [
+            414,
+            4,
+            406,
+            548
+          ],
+          [
+            824,
+            4,
+            406,
+            548
+          ],
+          [
+            4,
+            556,
+            406,
+            548
+          ],
+          [
+            414,
+            556,
+            406,
+            548
+          ],
+          [
+            824,
+            556,
+            406,
+            548
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

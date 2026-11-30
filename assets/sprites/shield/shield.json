@@ -1,0 +1,116 @@
+{
+  "id": "shield",
+  "image": "shield.webp",
+  "atlasSize": [
+    416,
+    914
+  ],
+  "cell": [
+    202,
+    178
+  ],
+  "anchor": [
+    0.5,
+    0.9438
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 1.1,
+  "recommendedHeightMeters": 1.49,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            202,
+            178
+          ],
+          [
+            210,
+            4,
+            202,
+            178
+          ],
+          [
+            4,
+            186,
+            202,
+            178
+          ],
+          [
+            210,
+            186,
+            202,
+            178
+          ],
+          [
+            4,
+            368,
+            202,
+            178
+          ],
+          [
+            210,
+            368,
+            202,
+            178
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            550,
+            202,
+            178
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            210,
+            550,
+            202,
+            178
+          ],
+          [
+            4,
+            732,
+            202,
+            178
+          ],
+          [
+            210,
+            732,
+            202,
+            178
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "ch01",
+  "pipelineVersion": "p1_11_clean_v1"
+}

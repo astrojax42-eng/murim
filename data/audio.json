@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "mix": {
+    "bgmNominalGain": 1.78,
+    "bgmCrossfadeSec": 0.8,
+    "sfxBusGain": 2.3,
+    "sfxVoiceMaxGain": 0.78,
+    "maxConcurrentSfx": 7,
+    "maxPrioritySfx": 9,
+    "defaultMaxPerId": 2,
+    "polyphonyExponent": 0.56,
+    "limiterThresholdDb": -3.5,
+    "sfxCompThresholdDb": -10.5
+  },
+  "bgm": {
+    "bgm_title": {
+      "volume": 1.0,
+      "where": "타이틀 · 문파 선택 · 수련장 · 도감 화면"
+    },
+    "bgm_battle_a": {
+      "volume": 1.0,
+      "where": "1 · 3 · 4 · 5 · 7 · 8장 일반 전투"
+    },
+    "bgm_battle_b": {
+      "volume": 1.0,
+      "where": "2 · 6 · 9 · 10장 일반 전투"
+    },
+    "bgm_boss": {
+      "volume": 1.0,
+      "where": "정예 출현 · 1~10장 마두(보스) 결전"
+    },
+    "bgm_final": {
+      "volume": 1.0,
+      "where": "11장 혈월 봉인지 20분 최종 결전"
+    },
+    "bgm_result": {
+      "volume": 1.0,
+      "where": "승리 · 패배 정산 및 엔딩 화면"
+    }
+  },
+  "sfx": {
+    "sfx_hit_blade": {
+      "volume": 0.72,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 72,
+      "where": "검·도 베기 적중 (화산·무당·종남·청성·점창·곤륜, 검기 선회)"
+    },
+    "sfx_hit_blunt": {
+      "volume": 0.78,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 78,
+      "where": "곤봉·타구봉 둔기 타격 적중 (소림·개방)"
+    },
+    "sfx_hit_fist": {
+      "volume": 0.92,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 74,
+      "where": "권법 맨손 강타 적중 (공동 칠상권, 공용 무공 권풍)"
+    },
+    "sfx_hit_throw": {
+      "volume": 1.05,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 68,
+      "where": "암기·비도·사슬표창 적중 (아미, 공용 비도·연환표)"
+    },
+    "sfx_hit_fire": {
+      "volume": 0.72,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 88,
+      "where": "장풍·화염 폭발·낙뢰 적중 (공용 화염탄·장풍·타격 이펙트)"
+    },
+    "sfx_hit_ice": {
+      "volume": 1.15,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 88,
+      "where": "빙결·한빙장 적중 (공용 한빙장 및 빙결 상태)"
+    },
+    "sfx_hit_crit": {
+      "volume": 0.76,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.05,
+      "maxSimultaneous": 2,
+      "cooldownMs": 78,
+      "where": "치명타 적중 및 방어 깨짐 강조음"
+    },
+    "sfx_swing_blade": {
+      "volume": 0.56,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 118,
+      "where": "검·도 계열 공격 휘두름"
+    },
+    "sfx_swing_blunt": {
+      "volume": 0.54,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 125,
+      "where": "곤봉·권법 계열 휘두름 및 공용 장풍 발사"
+    },
+    "sfx_swing_throw": {
+      "volume": 0.82,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.06,
+      "maxSimultaneous": 2,
+      "cooldownMs": 105,
+      "where": "암기·비도·연환표 투척 발사"
+    },
+    "sfx_kill_normal": {
+      "volume": 0.64,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.05,
+      "maxSimultaneous": 2,
+      "cooldownMs": 96,
+      "where": "일반 적 처치 (연속 처치 시 음높이 최대 +24% 상승)"
+    },
+    "sfx_kill_elite": {
+      "volume": 0.85,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.03,
+      "maxSimultaneous": 2,
+      "cooldownMs": 120,
+      "where": "정예 적 격파"
+    },
+    "sfx_pickup_xp": {
+      "volume": 0.76,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 2,
+      "cooldownMs": 56,
+      "where": "경험치 구슬 흡수 (연속 흡수 시 16단계 음계 상승)"
+    },
+    "sfx_pickup_silver": {
+      "volume": 0.92,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.04,
+      "maxSimultaneous": 2,
+      "cooldownMs": 64,
+      "where": "은화 주머니 획득"
+    },
+    "sfx_pickup_heal": {
+      "volume": 0.9,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.03,
+      "maxSimultaneous": 2,
+      "cooldownMs": 75,
+      "where": "만두(체력 회복)·자석·폭죽 아이템 획득"
+    },
+    "sfx_dash": {
+      "volume": 0.72,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.05,
+      "maxSimultaneous": 2,
+      "cooldownMs": 120,
+      "where": "경공(회피 이동) 발동"
+    },
+    "sfx_ultimate_cast": {
+      "volume": 0.84,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 300,
+      "where": "10문파 절초 발동 (문파별 음높이·필터 차등 적용)"
+    },
+    "sfx_evolve_awaken": {
+      "volume": 0.92,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 300,
+      "where": "무공 오의 각성 달성"
+    },
+    "sfx_level_up": {
+      "volume": 0.82,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 180,
+      "where": "레벨업 달성 및 3택 창 열림"
+    },
+    "sfx_player_hit": {
+      "volume": 0.92,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.04,
+      "maxSimultaneous": 2,
+      "cooldownMs": 110,
+      "where": "주인공 피격 (우선순위 통과 + BGM 순간 덕킹)"
+    },
+    "sfx_revive": {
+      "volume": 1.05,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 400,
+      "where": "영구 수련 부활 발동"
+    },
+    "sfx_danger_warn": {
+      "volume": 1.32,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 300,
+      "where": "마두·환경 기믹 위험 바닥 예고 등장"
+    },
+    "sfx_elite_spawn": {
+      "volume": 0.88,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 300,
+      "where": "중간 정예 출현 경고"
+    },
+    "sfx_boss_spawn": {
+      "volume": 0.72,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.01,
+      "maxSimultaneous": 1,
+      "cooldownMs": 500,
+      "where": "장별 마두(보스) 등장"
+    },
+    "sfx_boss_enrage": {
+      "volume": 0.78,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 400,
+      "where": "마두 2단계 광폭화 전환"
+    },
+    "sfx_boss_kill": {
+      "volume": 1.05,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.01,
+      "maxSimultaneous": 1,
+      "cooldownMs": 500,
+      "where": "마두 격파 마무리"
+    },
+    "sfx_chest_open": {
+      "volume": 1.15,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 200,
+      "where": "보물 상자 개봉 보상 연출"
+    },
+    "sfx_event_start": {
+      "volume": 0.82,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 250,
+      "where": "판 시작 출진 징·수호 사건 개시"
+    },
+    "sfx_event_success": {
+      "volume": 1.15,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 250,
+      "where": "봉화대·수호 사건 방어 성공"
+    },
+    "sfx_event_fail": {
+      "volume": 0.62,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.02,
+      "maxSimultaneous": 1,
+      "cooldownMs": 250,
+      "where": "수호 사건 실패"
+    },
+    "sfx_joint_strike": {
+      "volume": 0.92,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.03,
+      "maxSimultaneous": 1,
+      "cooldownMs": 250,
+      "where": "동료 문파 합공 발동"
+    },
+    "sfx_mass_kill": {
+      "volume": 0.66,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.04,
+      "maxSimultaneous": 1,
+      "cooldownMs": 220,
+      "where": "동시 대량 처치·폭죽 전멸"
+    },
+    "sfx_victory": {
+      "volume": 0.85,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.01,
+      "maxSimultaneous": 1,
+      "cooldownMs": 500,
+      "where": "장 클리어 승리 정산"
+    },
+    "sfx_defeat": {
+      "volume": 0.72,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.01,
+      "maxSimultaneous": 1,
+      "cooldownMs": 500,
+      "where": "패배 정산"
+    },
+    "sfx_ui_click": {
+      "volume": 0.78,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.04,
+      "maxSimultaneous": 2,
+      "cooldownMs": 45,
+      "where": "메뉴·탭·일반 버튼 클릭"
+    },
+    "sfx_ui_confirm": {
+      "volume": 1.25,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.03,
+      "maxSimultaneous": 2,
+      "cooldownMs": 60,
+      "where": "출진·레벨업 선택·수련 강화 확정"
+    },
+    "sfx_ui_cancel": {
+      "volume": 1.35,
+      "pitchBase": 1.0,
+      "pitchSpread": 0.03,
+      "maxSimultaneous": 2,
+      "cooldownMs": 60,
+      "where": "창 닫기·뒤로 가기·취소"
+    }
+  }
+}

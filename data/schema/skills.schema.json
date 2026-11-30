@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SkillsData",
+  "type": "object",
+  "minProperties": 74,
+  "additionalProperties": {
+    "type": "object",
+    "required": ["kind", "name", "desc", "descTemplate"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "kind": { "type": "string", "enum": ["weapon", "passive", "evolution", "sect", "ultimate"] },
+      "owner": { "type": "string", "minLength": 1 },
+      "name": { "type": "string", "minLength": 1 },
+      "desc": { "type": "string", "minLength": 1 },
+      "descTemplate": { "type": "string", "minLength": 1 },
+      "icon": { "type": "string", "minLength": 1 },
+      "behavior": {
+        "type": "string",
+        "enum": [
+          "fan",
+          "orbit",
+          "projectile",
+          "bounce",
+          "zone",
+          "strike",
+          "aura",
+          "line",
+          "trail",
+          "summon",
+          "boomerang",
+          "nova",
+          "comboZone",
+          "dashStrike",
+          "passive"
+        ]
+      },
+      "maxLevel": { "type": "integer", "minimum": 1, "maximum": 10 },
+      "base": { "type": "object" },
+      "levels": { "type": "array", "items": { "type": "object" } },
+      "perLevel": { "type": "object" },
+      "onHit": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["status", "duration"]
+        }
+      },
+      "evolve": {
+        "type": "object",
+        "required": ["needs", "into"],
+        "properties": {
+          "needs": { "type": "string", "minLength": 1 },
+          "into": { "type": "string", "minLength": 1 }
+        }
+      },
+      "fromWeapon": { "type": "string", "minLength": 1 },
+      "fromPassive": { "type": "string", "minLength": 1 },
+      "unlockLevel": { "type": "integer", "minimum": 1 },
+      "trigger": { "type": "string", "minLength": 1 },
+      "gaugeCost": { "type": "number", "minimum": 1 },
+      "freezeTime": { "type": "number", "minimum": 0 },
+      "unlock": { "type": "object" }
+    }
+  }
+}

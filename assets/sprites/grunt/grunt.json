@@ -1,0 +1,128 @@
+{
+  "id": "grunt",
+  "image": "grunt.webp",
+  "atlasSize": [
+    616,
+    748
+  ],
+  "cell": [
+    200,
+    182
+  ],
+  "anchor": [
+    0.5,
+    0.9396
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "anims": {
+    "run": {
+      "fps": 12,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            200,
+            182
+          ],
+          [
+            208,
+            4,
+            200,
+            182
+          ],
+          [
+            412,
+            4,
+            200,
+            182
+          ],
+          [
+            4,
+            190,
+            200,
+            182
+          ],
+          [
+            208,
+            190,
+            200,
+            182
+          ],
+          [
+            412,
+            190,
+            200,
+            182
+          ],
+          [
+            4,
+            376,
+            200,
+            182
+          ],
+          [
+            208,
+            376,
+            200,
+            182
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            412,
+            376,
+            200,
+            182
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            562,
+            200,
+            182
+          ],
+          [
+            208,
+            562,
+            200,
+            182
+          ],
+          [
+            412,
+            562,
+            200,
+            182
+          ]
+        ]
+      }
+    }
+  },
+  "recommendedHeightRatio": 0.85,
+  "recommendedHeightMeters": 1.15,
+  "sourceType": "veo_hires_clean_plus_hit_die_strip",
+  "tier": "enemy",
+  "priority": "boot",
+  "pipelineVersion": "p1_11_clean_v1"
+}

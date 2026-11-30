@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EnemiesData",
+  "type": "object",
+  "minProperties": 53,
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "name",
+      "hp",
+      "speed",
+      "damage",
+      "radius",
+      "xp",
+      "ai",
+      "sprite",
+      "weight"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "hp": {
+        "type": "number",
+        "minimum": 1
+      },
+      "speed": {
+        "type": "number",
+        "minimum": 0.1
+      },
+      "damage": {
+        "type": "number",
+        "minimum": 1
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.1
+      },
+      "xp": {
+        "type": "number",
+        "minimum": 0
+      },
+      "ai": {
+        "type": "string",
+        "enum": [
+          "chase",
+          "hop",
+          "ranged",
+          "bomber",
+          "shield",
+          "assassin",
+          "shaman",
+          "poisoner",
+          "elite",
+          "boss"
+        ]
+      },
+      "sprite": {
+        "type": "string",
+        "minLength": 1
+      },
+      "weight": {
+        "type": "number",
+        "minimum": 0.1
+      },
+      "knockbackResistance": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "armor": {
+        "type": "number",
+        "minimum": 0
+      },
+      "tier": {
+        "type": "string",
+        "enum": [
+          "normal",
+          "elite",
+          "boss"
+        ]
+      },
+      "minStage": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "color": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "shape": {
+        "type": "string",
+        "enum": [
+          "circle",
+          "triangle",
+          "square",
+          "diamond",
+          "pentagon",
+          "hex",
+          "boss"
+        ]
+      },
+      "xpOrb": {
+        "type": "string",
+        "enum": [
+          "blue",
+          "red",
+          "gold"
+        ]
+      },
+      "patterns": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "cooldown",
+            "telegraph",
+            "damage"
+          ]
+        }
+      },
+      "phase2": {
+        "type": "object",
+        "required": [
+          "triggerHpRatio",
+          "speedMult",
+          "cooldownMult"
+        ]
+      },
+      "attackCooldown": {
+        "type": "number",
+        "minimum": 0.1,
+        "maximum": 5
+      }
+    }
+  }
+}

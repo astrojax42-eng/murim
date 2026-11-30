@@ -1,0 +1,76 @@
+{
+  "id": "boss_leftenvoy",
+  "image": "boss_leftenvoy.webp",
+  "atlasSize": [
+    1416,
+    1684
+  ],
+  "cell": [
+    702,
+    556
+  ],
+  "anchor": [
+    0.5,
+    0.9622
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.45,
+  "recommendedHeightMeters": 3.31,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            702,
+            556
+          ],
+          [
+            710,
+            4,
+            702,
+            556
+          ],
+          [
+            4,
+            564,
+            702,
+            556
+          ],
+          [
+            710,
+            564,
+            702,
+            556
+          ],
+          [
+            4,
+            1124,
+            702,
+            556
+          ],
+          [
+            710,
+            1124,
+            702,
+            556
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

@@ -1,0 +1,1016 @@
+{
+  "huashan": {
+    "id": "huashan",
+    "name": "서하",
+    "sect": "화산파",
+    "title": "매화검수",
+    "gender": "f",
+    "weaponName": "장검",
+    "playstyle": "쾌검·출혈 중첩·치명타",
+    "difficulty": 1,
+    "color": "#e58aa5",
+    "secondaryColor": "#2d2932",
+    "stats": {
+      "maxHp": 100,
+      "moveSpeed": 3.2,
+      "critChance": 0.15,
+      "pickup": 2.1
+    },
+    "startSkill": "plumSword",
+    "sectSkill": "fallingPetals",
+    "ultimate": "petalStorm",
+    "sprite": "huashan",
+    "unlock": {
+      "type": "default"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "매화 입문",
+        "desc": "치명타 확률 +2%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "critChance",
+          "add": 0.02
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "쾌검 가속",
+        "desc": "치명타 적중 시 0.3초 공격 가속",
+        "effect": {
+          "type": "onCritHaste",
+          "duration": 0.3,
+          "cooldownMult": 0.75
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "깊은 매화흔",
+        "desc": "매화흔 최대 6중첩",
+        "effect": {
+          "type": "statusMaxStacks",
+          "status": "bleed",
+          "add": 1
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "경공 일섬",
+        "desc": "경공 뒤 첫 베기 피해 2배",
+        "effect": {
+          "type": "postDashDamageMult",
+          "mult": 2
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "매화 만개",
+        "desc": "낙화 폭발 범위 +25%, 치명타 피해 +15%",
+        "effect": {
+          "type": "sectAreaAndCritMult",
+          "areaAdd": 0.25,
+          "critMultAdd": 0.15
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "화우 호신",
+        "desc": "절초 발동 중 무적",
+        "effect": {
+          "type": "ultimateInvincible",
+          "value": true
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "자하 검선",
+        "desc": "시작 시 치명타 +5%, 매화검 재사용 대기 -10% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "critAdd": 0.05,
+          "startSkillCdMult": 0.9
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch01",
+      "costumeId": "huashan_alt",
+      "name": "설매 도복"
+    }
+  },
+  "shaolin": {
+    "id": "shaolin",
+    "name": "혜강",
+    "sect": "소림사",
+    "title": "무승",
+    "gender": "m",
+    "weaponName": "봉",
+    "playstyle": "360도 휩쓸기·밀쳐내기·단단함",
+    "difficulty": 1,
+    "color": "#e09a42",
+    "secondaryColor": "#8d4c1c",
+    "stats": {
+      "maxHp": 112,
+      "moveSpeed": 3,
+      "damageTakenMult": 0.9,
+      "pickup": 2.1
+    },
+    "startSkill": "arhatStaff",
+    "sectSkill": "goldenBell",
+    "ultimate": "goldenPalm",
+    "sprite": "shaolin",
+    "unlock": {
+      "type": "default"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "나한 기초",
+        "desc": "최대 체력 +5",
+        "effect": {
+          "type": "statAdd",
+          "stat": "maxHp",
+          "add": 5
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "강인한 종소리",
+        "desc": "금종조 재사용 대기 3초 감소",
+        "effect": {
+          "type": "skillCooldownAdd",
+          "skill": "goldenBell",
+          "add": -3
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "충격 연쇄",
+        "desc": "밀쳐낸 적이 벽이나 다른 적에 부딪치면 추가 피해",
+        "effect": {
+          "type": "knockbackCollisionDamage",
+          "damage": 12
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "불굴의 호흡",
+        "desc": "체력 50% 아래에서 재생 2배",
+        "effect": {
+          "type": "lowHpRegenMult",
+          "threshold": 0.5,
+          "mult": 2
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "금강 부동",
+        "desc": "최대 체력 +15, 받는 피해 추가 -5%",
+        "effect": {
+          "type": "capstoneDefense",
+          "maxHpAdd": 15,
+          "damageTakenMult": 0.95
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "이중 금종",
+        "desc": "금종조 2회 충전",
+        "effect": {
+          "type": "skillMaxCharges",
+          "skill": "goldenBell",
+          "charges": 2
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "달마 환생",
+        "desc": "나한봉 범위 +15%, 정예·마두 피해 +12% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "areaAdd": 0.15,
+          "bossDamageAdd": 0.12
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch03",
+      "costumeId": "shaolin_alt",
+      "name": "금강 가사"
+    }
+  },
+  "gaibang": {
+    "id": "gaibang",
+    "name": "막동",
+    "sect": "개방",
+    "title": "취걸",
+    "gender": "m",
+    "weaponName": "타구봉·술병",
+    "playstyle": "불 장판·행운·은자",
+    "difficulty": 1,
+    "color": "#7ab356",
+    "secondaryColor": "#7a5a3a",
+    "stats": {
+      "maxHp": 118,
+      "moveSpeed": 3.2,
+      "luck": 1.05,
+      "greed": 1.15,
+      "pickup": 2.1
+    },
+    "startSkill": "drunkStaff",
+    "sectSkill": "begging",
+    "ultimate": "dragonRoarPalm",
+    "sprite": "gaibang",
+    "unlock": {
+      "type": "default"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "강호 눈치",
+        "desc": "은자 획득 +5%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "greed",
+          "add": 0.05
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "취보 열기",
+        "desc": "불 장판 위에서 이동 +15%",
+        "effect": {
+          "type": "zoneMoveSpeedBonus",
+          "add": 0.15
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "눈썰미",
+        "desc": "재추첨 횟수 +1",
+        "effect": {
+          "type": "bonusReroll",
+          "add": 1
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "복주머니",
+        "desc": "비급 상자 선택지 +1",
+        "effect": {
+          "type": "chestExtraChoice",
+          "add": 1
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "만리 취화",
+        "desc": "불 장판 지속 +1초, 은자 획득 +10%",
+        "effect": {
+          "type": "zoneDurationAndGreed",
+          "durationAdd": 1,
+          "greedAdd": 0.1
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "매명전",
+        "desc": "죽을 피해를 한 번 은자 100냥으로 대신 낸다",
+        "effect": {
+          "type": "silverCheatDeath",
+          "cost": 100
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "천하 제일방",
+        "desc": "행운 +15%, 취타봉 화염 피해 +20% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "luckAdd": 0.15,
+          "zoneDamageAdd": 0.2
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch02",
+      "costumeId": "gaibang_alt",
+      "name": "야행 취의"
+    }
+  },
+  "wudang": {
+    "id": "wudang",
+    "name": "청허",
+    "sect": "무당파",
+    "title": "도사",
+    "gender": "m",
+    "weaponName": "송문검",
+    "playstyle": "도는 검기·태극 장판(느려짐·반사)",
+    "difficulty": 2,
+    "color": "#e8eef5",
+    "secondaryColor": "#2c4875",
+    "stats": {
+      "maxHp": 104,
+      "moveSpeed": 3.2,
+      "cooldown": 0.92,
+      "duration": 1.15,
+      "pickup": 2.1
+    },
+    "startSkill": "taijiSword",
+    "sectSkill": "yinYangField",
+    "ultimate": "wujiVortex",
+    "sprite": "wudang",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch01"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "태극 호흡",
+        "desc": "지속 시간 +5%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "duration",
+          "add": 0.05
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "청정 조식",
+        "desc": "태극 장판 안에서 체력 재생",
+        "effect": {
+          "type": "zoneRegen",
+          "regen": 1.5
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "삼재 검기",
+        "desc": "태극검 검기 +1",
+        "effect": {
+          "type": "skillAmountAdd",
+          "skill": "taijiSword",
+          "add": 1
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "차력타력",
+        "desc": "되돌린 투사체 피해 3배",
+        "effect": {
+          "type": "reflectDamageMult",
+          "mult": 3
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "양의 순환",
+        "desc": "재사용 대기 -6%, 모든 지속 시간 +10%",
+        "effect": {
+          "type": "capstoneCdDuration",
+          "cooldownAdd": -0.06,
+          "durationAdd": 0.1
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "부동심",
+        "desc": "가만히 서 있으면 2초 뒤 피해 +30%",
+        "effect": {
+          "type": "stationaryDamageBonus",
+          "delay": 2,
+          "add": 0.3
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "태극 무위",
+        "desc": "태극검 회전 속도 +20%, 피해 +12% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "orbitSpeedMult": 1.2,
+          "mightAdd": 0.12
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch04",
+      "costumeId": "wudang_alt",
+      "name": "성신 도포"
+    }
+  },
+  "emei": {
+    "id": "emei",
+    "name": "연화",
+    "sect": "아미파",
+    "title": "검객",
+    "gender": "f",
+    "weaponName": "세검·아미자",
+    "playstyle": "적 사이를 튀는 연쇄·회복",
+    "difficulty": 2,
+    "color": "#c59be8",
+    "secondaryColor": "#d0d7e0",
+    "stats": {
+      "maxHp": 118,
+      "moveSpeed": 3.2,
+      "pickup": 2.1
+    },
+    "startSkill": "goldenNeedle",
+    "sectSkill": "buddhaLight",
+    "ultimate": "buddhaRadiance",
+    "sprite": "emei",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch02"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "자비 입문",
+        "desc": "초당 체력 재생 +0.1",
+        "effect": {
+          "type": "statAdd",
+          "stat": "regen",
+          "add": 0.1
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "연쇄 예리함",
+        "desc": "튄 횟수만큼 치명타 확률 증가",
+        "effect": {
+          "type": "bounceCritAdd",
+          "perBounce": 0.05
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "두터운 불광",
+        "desc": "보호막 최대 40",
+        "effect": {
+          "type": "shieldMaxOverride",
+          "value": 40
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "자비의 파동",
+        "desc": "회복할 때 주변 적에게 피해",
+        "effect": {
+          "type": "onHealNova",
+          "radius": 2.2,
+          "damage": 15
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "자비 연쇄",
+        "desc": "금정자 튕김 +1회, 회복량 +15%",
+        "effect": {
+          "type": "bounceAndHeal",
+          "bounceAdd": 1,
+          "healMult": 1.15
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "금정 원광",
+        "desc": "절초 재사용 대기 25% 감소",
+        "effect": {
+          "type": "ultimateCostMult",
+          "mult": 0.75
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "금정 보살",
+        "desc": "초당 재생 +0.2, 보호막 최대 +15 (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "regenAdd": 0.2,
+          "shieldMaxAdd": 15
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch05",
+      "costumeId": "emei_alt",
+      "name": "백련 검복"
+    }
+  },
+  "zhongnan": {
+    "id": "zhongnan",
+    "name": "윤도",
+    "sect": "종남파",
+    "title": "검진사",
+    "gender": "m",
+    "weaponName": "쌍검",
+    "playstyle": "땅에 꽂는 검진(설치)·진 안에서 강함",
+    "difficulty": 2,
+    "color": "#2fa89c",
+    "secondaryColor": "#222629",
+    "stats": {
+      "maxHp": 116,
+      "moveSpeed": 3.2,
+      "summonDurationMult": 1.25,
+      "pickup": 2.1
+    },
+    "startSkill": "swordArray",
+    "sectSkill": "arrayEye",
+    "ultimate": "myriadSwords",
+    "sprite": "zhongnan",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch03"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "진법 기초",
+        "desc": "무공 범위 +4%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "area",
+          "add": 0.04
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "사상 검진",
+        "desc": "검진 최대 설치 수 +1자루",
+        "effect": {
+          "type": "skillAmountAdd",
+          "skill": "swordArray",
+          "add": 1
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "낙검 진동",
+        "desc": "검을 꽂을 때 충격파 발생",
+        "effect": {
+          "type": "summonImpactNova",
+          "radius": 1.8,
+          "damage": 18
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "진중 양기",
+        "desc": "검진 안에서 체력 재생",
+        "effect": {
+          "type": "zoneRegen",
+          "regen": 1.2
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "칠성 결계",
+        "desc": "설치물 유지 +20%, 진 안 피해 감소 12%",
+        "effect": {
+          "type": "summonDurationAndDr",
+          "durationAdd": 0.2,
+          "insideDr": 0.12
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "속박 검망",
+        "desc": "진 가장자리 통과 시 적 60% 느려짐",
+        "effect": {
+          "type": "arrayEdgeSlow",
+          "slow": 0.6
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "전진 검성",
+        "desc": "검진 범위 +15%, 절초 피해 +18% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "areaAdd": 0.15,
+          "ultDamageAdd": 0.18
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch06",
+      "costumeId": "zhongnan_alt",
+      "name": "현청 진복"
+    }
+  },
+  "qingcheng": {
+    "id": "qingcheng",
+    "name": "소율",
+    "sect": "청성파",
+    "title": "풍검",
+    "gender": "f",
+    "weaponName": "연검",
+    "playstyle": "돌아오는 바람 칼날·적 모으기",
+    "difficulty": 2,
+    "color": "#4fd1a5",
+    "secondaryColor": "#f0f5f2",
+    "stats": {
+      "maxHp": 100,
+      "moveSpeed": 3.2,
+      "projSpeed": 1.15,
+      "pickup": 2.52
+    },
+    "startSkill": "azureWindBlade",
+    "sectSkill": "whirlwind",
+    "ultimate": "windThunderRing",
+    "sprite": "qingcheng",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch04"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "청풍 보법",
+        "desc": "투사체 속도 +5%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "projSpeed",
+          "add": 0.05
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "회풍 예기",
+        "desc": "돌아오는 칼날 피해 +30%",
+        "effect": {
+          "type": "boomerangReturnDamageBonus",
+          "add": 0.3
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "풍압 균열",
+        "desc": "회오리 안 적이 받는 피해 +15%",
+        "effect": {
+          "type": "zoneVulnerability",
+          "add": 0.15
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "쌍풍인",
+        "desc": "청풍인 칼날 +1",
+        "effect": {
+          "type": "skillAmountAdd",
+          "skill": "azureWindBlade",
+          "add": 1
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "질풍 가속",
+        "desc": "투사체 속도 +15%, 이동 속도 +6%",
+        "effect": {
+          "type": "projAndMove",
+          "projSpeedAdd": 0.15,
+          "moveSpeedMult": 1.06
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "선풍 보법",
+        "desc": "경공이 지나간 자리에 회오리 생성",
+        "effect": {
+          "type": "dashSpawnZone",
+          "duration": 2
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "청성 풍신",
+        "desc": "청풍인 사거리 +15%, 치명타 +6% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "rangeAdd": 0.15,
+          "critAdd": 0.06
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch07",
+      "costumeId": "qingcheng_alt",
+      "name": "취죽 풍의"
+    }
+  },
+  "diancang": {
+    "id": "diancang",
+    "name": "위진",
+    "sect": "점창파",
+    "title": "사일검",
+    "gender": "m",
+    "weaponName": "세장검",
+    "playstyle": "먼 적·정예 저격, 일직선 관통",
+    "difficulty": 3,
+    "color": "#d96236",
+    "secondaryColor": "#1e3054",
+    "stats": {
+      "maxHp": 116,
+      "moveSpeed": 3.2,
+      "eliteDamageMult": 1.25,
+      "pickup": 2.1
+    },
+    "startSkill": "sunPiercer",
+    "sectSkill": "weakpointSight",
+    "ultimate": "settingSunBeam",
+    "sprite": "diancang",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch05"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "사일 조준",
+        "desc": "정예·마두 피해 +5%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "eliteDamageMult",
+          "add": 0.05
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "관통 가세",
+        "desc": "관통할 때마다 피해 +5%",
+        "effect": {
+          "type": "pierceDamageStack",
+          "perPierce": 0.05
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "연속 저격",
+        "desc": "처치 시 다음 찌르기 즉시 발동",
+        "effect": {
+          "type": "killResetCooldown",
+          "skill": "sunPiercer",
+          "icd": 0.4
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "급소 직격",
+        "desc": "치명타 피해 +50%",
+        "effect": {
+          "type": "statAdd",
+          "stat": "critMult",
+          "add": 0.5
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "천리 관통",
+        "desc": "정예·마두 피해 +12%, 투사체 폭 +12%",
+        "effect": {
+          "type": "eliteAndWidth",
+          "eliteDamageAdd": 0.12,
+          "widthMult": 1.12
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "쌍일 낙조",
+        "desc": "절초 2회 충전",
+        "effect": {
+          "type": "ultimateMaxCharges",
+          "charges": 2
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "사일 검제",
+        "desc": "사일검 재사용 대기 -10%, 치명타 피해 +20% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "startSkillCdMult": 0.9,
+          "critMultAdd": 0.2
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch08",
+      "costumeId": "diancang_alt",
+      "name": "낙조 검복"
+    }
+  },
+  "kongtong": {
+    "id": "kongtong",
+    "name": "철우",
+    "sect": "공동파",
+    "title": "권사",
+    "gender": "m",
+    "weaponName": "맨주먹(철 팔찌)",
+    "playstyle": "체력을 깎아 폭발, 맞을수록 강함",
+    "difficulty": 3,
+    "color": "#9c2c2c",
+    "secondaryColor": "#b87333",
+    "stats": {
+      "maxHp": 112,
+      "moveSpeed": 3.2,
+      "pickup": 2.1,
+      "armor": 0.5
+    },
+    "startSkill": "heartBreakerFist",
+    "sectSkill": "reverseBlood",
+    "ultimate": "bloodFrenzy",
+    "sprite": "kongtong",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch06"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "칠상 단련",
+        "desc": "방어력 +0.5",
+        "effect": {
+          "type": "statAdd",
+          "stat": "armor",
+          "add": 0.5
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "광폭 진동",
+        "desc": "폭발 범위 +25%",
+        "effect": {
+          "type": "skillAreaMult",
+          "skill": "heartBreakerFist",
+          "mult": 1.25
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "혈기 경화",
+        "desc": "체력 30% 아래에서 피해 감소 25%",
+        "effect": {
+          "type": "lowHpDamageReduction",
+          "threshold": 0.3,
+          "reduction": 0.25
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "파탄 철권",
+        "desc": "권격이 적의 투사체를 지운다",
+        "effect": {
+          "type": "meleeClearProjectiles",
+          "value": true
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "칠상 투기",
+        "desc": "최대 체력 +15, 폭발 피해 +18%",
+        "effect": {
+          "type": "hpAndExplode",
+          "maxHpAdd": 15,
+          "explodeMult": 1.18
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "불사 투혼",
+        "desc": "판당 1회 체력 1로 버티고 3초 무적",
+        "effect": {
+          "type": "deathDefy",
+          "invulnDuration": 3
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "파천 권성",
+        "desc": "방어력 +2, 저체력 흡혈 +1.5% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "armorAdd": 2,
+          "lowHpLifesteal": 0.015
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch09",
+      "costumeId": "kongtong_alt",
+      "name": "적철 무복"
+    }
+  },
+  "kunlun": {
+    "id": "kunlun",
+    "name": "설아",
+    "sect": "곤륜파",
+    "title": "운룡객",
+    "gender": "f",
+    "weaponName": "한광검",
+    "playstyle": "질주할수록 강함·번개 직선 베기",
+    "difficulty": 3,
+    "color": "#63c5f0",
+    "secondaryColor": "#e3ecf2",
+    "stats": {
+      "maxHp": 85,
+      "moveSpeed": 3.6,
+      "stillDamagePenalty": 0.2,
+      "pickup": 2.1
+    },
+    "startSkill": "lightningSlash",
+    "sectSkill": "cloudDragonStep",
+    "ultimate": "eightDragonFlash",
+    "sprite": "kunlun",
+    "unlock": {
+      "type": "clearStage",
+      "stage": "ch07"
+    },
+    "masteryTraits": {
+      "rank1": {
+        "rank": "삼류",
+        "name": "운룡 기초",
+        "desc": "이동 속도 +0.1m/초",
+        "effect": {
+          "type": "statAdd",
+          "stat": "moveSpeed",
+          "add": 0.1
+        }
+      },
+      "rank2": {
+        "rank": "이류",
+        "name": "경쾌한 발걸음",
+        "desc": "경공 재사용 대기 1초 감소",
+        "effect": {
+          "type": "dashCooldownAdd",
+          "add": -1
+        }
+      },
+      "rank3": {
+        "rank": "일류",
+        "name": "뇌전 일격",
+        "desc": "경공 직후 2초 치명타 +25%",
+        "effect": {
+          "type": "postDashCritBonus",
+          "duration": 2,
+          "add": 0.25
+        }
+      },
+      "rank4": {
+        "rank": "절정",
+        "name": "삼단 운룡보",
+        "desc": "경공 3회 충전",
+        "effect": {
+          "type": "dashMaxCharges",
+          "charges": 3
+        }
+      },
+      "rank5": {
+        "rank": "초절정",
+        "name": "전광 잔영",
+        "desc": "이동 속도 +6%, 질주 피해 상한 +15%",
+        "effect": {
+          "type": "speedAndRunCap",
+          "moveSpeedMult": 1.06,
+          "runCapAdd": 0.15
+        }
+      },
+      "rank6": {
+        "rank": "화경",
+        "name": "질풍 강기",
+        "desc": "이동 속도의 일부가 공격 피해로 전환",
+        "effect": {
+          "type": "speedToMightRatio",
+          "ratio": 0.5
+        }
+      },
+      "rank7": {
+        "rank": "현경",
+        "name": "곤륜 뇌제",
+        "desc": "경공 재사용 대기 -0.5초, 모든 피해 +10% (현경 칭호)",
+        "effect": {
+          "type": "capstoneStat",
+          "dashCdAdd": -0.5,
+          "mightAdd": 0.1
+        }
+      }
+    },
+    "costumeUnlock": {
+      "type": "clearOwnStage",
+      "stage": "ch10",
+      "costumeId": "kunlun_alt",
+      "name": "빙설 운의"
+    }
+  }
+}

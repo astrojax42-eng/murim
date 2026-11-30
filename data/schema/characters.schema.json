@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CharactersData",
+  "type": "object",
+  "minProperties": 10,
+  "additionalProperties": {
+    "type": "object",
+    "required": ["name", "sect", "color", "stats", "startSkill", "sectSkill", "ultimate", "sprite", "unlock"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "name": { "type": "string", "minLength": 1 },
+      "sect": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "gender": { "type": "string", "enum": ["m", "f"] },
+      "weaponName": { "type": "string", "minLength": 1 },
+      "playstyle": { "type": "string", "minLength": 1 },
+      "difficulty": { "type": "integer", "minimum": 1, "maximum": 3 },
+      "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+      "secondaryColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+      "stats": {
+        "type": "object",
+        "properties": {
+          "maxHp": { "type": "number", "minimum": 1 },
+          "regen": { "type": "number", "minimum": 0 },
+          "armor": { "type": "number", "minimum": 0 },
+          "moveSpeed": { "type": "number", "minimum": 0.5 },
+          "might": { "type": "number", "minimum": 0.1 },
+          "area": { "type": "number", "minimum": 0.1 },
+          "cooldown": { "type": "number", "minimum": 0.4 },
+          "duration": { "type": "number", "minimum": 0.1 },
+          "projSpeed": { "type": "number", "minimum": 0.1 },
+          "amount": { "type": "integer", "minimum": 0 },
+          "critChance": { "type": "number", "minimum": 0, "maximum": 1 },
+          "critMult": { "type": "number", "minimum": 1 },
+          "pickup": { "type": "number", "minimum": 0.2 },
+          "growth": { "type": "number", "minimum": 0.1 },
+          "greed": { "type": "number", "minimum": 0.1 },
+          "luck": { "type": "number", "minimum": 0.1 },
+          "revival": { "type": "integer", "minimum": 0 },
+          "damageTakenMult": { "type": "number", "minimum": 0.1, "maximum": 2 },
+          "eliteDamageMult": { "type": "number", "minimum": 0.5 },
+          "summonDurationMult": { "type": "number", "minimum": 0.5 },
+          "stillDamagePenalty": { "type": "number", "minimum": 0, "maximum": 0.9 }
+        },
+        "additionalProperties": false
+      },
+      "startSkill": { "type": "string", "minLength": 1 },
+      "sectSkill": { "type": "string", "minLength": 1 },
+      "ultimate": { "type": "string", "minLength": 1 },
+      "sprite": { "type": "string", "minLength": 1 },
+      "unlock": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": { "type": "string", "enum": ["default", "clearStage", "achievement"] },
+          "stage": { "type": "string" },
+          "id": { "type": "string" },
+          "value": { "type": "number" }
+        }
+      },
+      "masteryTraits": { "type": "object" }
+    }
+  }
+}

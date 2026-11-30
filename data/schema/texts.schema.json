@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TextsKoData",
+  "type": "object",
+  "required": [
+    "title",
+    "hp",
+    "level",
+    "kills",
+    "gold",
+    "dash",
+    "ultimate",
+    "pause",
+    "resume",
+    "levelUpTitle",
+    "levelUpSubtitle",
+    "evolveBanner",
+    "chestBanner",
+    "bossBanner",
+    "beaconTitle",
+    "victoryTitle",
+    "defeatTitle"
+  ],
+  "additionalProperties": {
+    "type": "string",
+    "minLength": 1
+  }
+}

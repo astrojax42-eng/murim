@@ -1,0 +1,116 @@
+{
+  "id": "shaman",
+  "image": "shaman.webp",
+  "atlasSize": [
+    396,
+    914
+  ],
+  "cell": [
+    192,
+    178
+  ],
+  "anchor": [
+    0.5,
+    0.9382
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.9,
+  "recommendedHeightMeters": 1.22,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            192,
+            178
+          ],
+          [
+            200,
+            4,
+            192,
+            178
+          ],
+          [
+            4,
+            186,
+            192,
+            178
+          ],
+          [
+            200,
+            186,
+            192,
+            178
+          ],
+          [
+            4,
+            368,
+            192,
+            178
+          ],
+          [
+            200,
+            368,
+            192,
+            178
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            550,
+            192,
+            178
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            200,
+            550,
+            192,
+            178
+          ],
+          [
+            4,
+            732,
+            192,
+            178
+          ],
+          [
+            200,
+            732,
+            192,
+            178
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "ch01",
+  "pipelineVersion": "p1_11_clean_v1"
+}

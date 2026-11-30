@@ -1,0 +1,76 @@
+{
+  "id": "boss_ghostarcher",
+  "image": "boss_ghostarcher.webp",
+  "atlasSize": [
+    1354,
+    1132
+  ],
+  "cell": [
+    446,
+    560
+  ],
+  "anchor": [
+    0.5,
+    0.9643
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.4,
+  "recommendedHeightMeters": 3.24,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            446,
+            560
+          ],
+          [
+            454,
+            4,
+            446,
+            560
+          ],
+          [
+            904,
+            4,
+            446,
+            560
+          ],
+          [
+            4,
+            568,
+            446,
+            560
+          ],
+          [
+            454,
+            568,
+            446,
+            560
+          ],
+          [
+            904,
+            568,
+            446,
+            560
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

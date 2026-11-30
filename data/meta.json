@@ -1,0 +1,527 @@
+{
+  "upgrades": [
+    {
+      "id": "hp",
+      "name": "단전 강화",
+      "desc": "최대 체력 +7",
+      "stat": "maxHp",
+      "maxLevel": 5,
+      "perLevel": 7,
+      "costs": [
+        130,
+        290,
+        335,
+        365,
+        420
+      ],
+      "descTemplate": "최대 체력 {perLevel:signed}"
+    },
+    {
+      "id": "might",
+      "name": "내공 증진",
+      "desc": "모든 피해 +4.2%",
+      "stat": "might",
+      "maxLevel": 5,
+      "perLevel": 0.042,
+      "costs": [
+        165,
+        360,
+        410,
+        430,
+        490
+      ],
+      "descTemplate": "모든 피해 {perLevel:signedPct}"
+    },
+    {
+      "id": "armor",
+      "name": "금강 호체",
+      "desc": "방어력 +0.5",
+      "stat": "armor",
+      "maxLevel": 4,
+      "perLevel": 0.5,
+      "costs": [
+        375,
+        525,
+        560,
+        595
+      ],
+      "descTemplate": "방어력 {perLevel:signed}"
+    },
+    {
+      "id": "speed",
+      "name": "신법 단련",
+      "desc": "이동 속도 +0.09m/초",
+      "stat": "moveSpeed",
+      "maxLevel": 5,
+      "perLevel": 0.09,
+      "costs": [
+        145,
+        325,
+        360,
+        385,
+        440
+      ],
+      "descTemplate": "이동 속도 {perLevel:signedMeterPerSec}"
+    },
+    {
+      "id": "pickup",
+      "name": "흡성 공력",
+      "desc": "흡수 범위 +0.11m",
+      "stat": "pickup",
+      "maxLevel": 5,
+      "perLevel": 0.11,
+      "costs": [
+        130,
+        290,
+        325,
+        345,
+        385
+      ],
+      "descTemplate": "흡수 범위 {perLevel:signedMeter}"
+    },
+    {
+      "id": "growth",
+      "name": "깨달음",
+      "desc": "경험 획득 +5%",
+      "stat": "growth",
+      "maxLevel": 5,
+      "perLevel": 0.05,
+      "costs": [
+        165,
+        380,
+        435,
+        440,
+        505
+      ],
+      "descTemplate": "경험 획득 {perLevel:signedPct}"
+    },
+    {
+      "id": "greed",
+      "name": "행상 수완",
+      "desc": "은자 획득 +10%",
+      "stat": "greed",
+      "maxLevel": 5,
+      "perLevel": 0.1,
+      "costs": [
+        145,
+        345,
+        390,
+        400,
+        460
+      ],
+      "descTemplate": "은자 획득 {perLevel:signedPct}"
+    },
+    {
+      "id": "regen",
+      "name": "운기 회복",
+      "desc": "초당 체력 재생 +0.01",
+      "stat": "regen",
+      "maxLevel": 4,
+      "perLevel": 0.005,
+      "costs": [
+        180,
+        425,
+        485,
+        500
+      ],
+      "descTemplate": "초당 체력 재생 {perLevel:signed}"
+    },
+    {
+      "id": "cooldown",
+      "name": "쾌수 수련",
+      "desc": "재사용 대기 -2.5%",
+      "stat": "cooldown",
+      "maxLevel": 4,
+      "perLevel": -0.025,
+      "costs": [
+        210,
+        490,
+        525,
+        555
+      ],
+      "descTemplate": "재사용 대기 {perLevel:signedPct}"
+    },
+    {
+      "id": "area",
+      "name": "기운 확장",
+      "desc": "무공 범위 +4.2%",
+      "stat": "area",
+      "maxLevel": 5,
+      "perLevel": 0.042,
+      "costs": [
+        180,
+        390,
+        435,
+        450,
+        515
+      ],
+      "descTemplate": "무공 범위 {perLevel:signedPct}"
+    },
+    {
+      "id": "projSpeed",
+      "name": "질풍 투척",
+      "desc": "투사체 속도 +8%",
+      "stat": "projSpeed",
+      "maxLevel": 4,
+      "perLevel": 0.08,
+      "costs": [
+        160,
+        350,
+        390,
+        395
+      ],
+      "descTemplate": "투사체 속도 {perLevel:signedPct}"
+    },
+    {
+      "id": "crit",
+      "name": "급소 간파",
+      "desc": "치명타 확률 +3%",
+      "stat": "critChance",
+      "maxLevel": 5,
+      "perLevel": 0.03,
+      "costs": [
+        195,
+        430,
+        485,
+        495,
+        565
+      ],
+      "descTemplate": "치명타 확률 {perLevel:signedPct}"
+    },
+    {
+      "id": "revival",
+      "name": "기사회생",
+      "desc": "판당 부활 +1회",
+      "stat": "revival",
+      "maxLevel": 3,
+      "perLevel": 1,
+      "costs": [
+        625,
+        1060,
+        1195
+      ],
+      "descTemplate": "판당 부활 {perLevel:signed}회"
+    },
+    {
+      "id": "reroll",
+      "name": "비급 다시뽑기",
+      "desc": "판당 재추첨 +1회",
+      "stat": "reroll",
+      "maxLevel": 4,
+      "perLevel": 1,
+      "costs": [
+        230,
+        505,
+        545,
+        585
+      ],
+      "descTemplate": "판당 재추첨 {perLevel:signed}회"
+    },
+    {
+      "id": "banish",
+      "name": "비급 제외",
+      "desc": "판당 제외 +1회",
+      "stat": "banish",
+      "maxLevel": 3,
+      "perLevel": 1,
+      "costs": [
+        175,
+        390,
+        510
+      ],
+      "descTemplate": "판당 제외 {perLevel:signed}회"
+    },
+    {
+      "id": "startLevel",
+      "name": "입문 선행",
+      "desc": "시작 레벨 +1",
+      "stat": "startLevel",
+      "maxLevel": 3,
+      "perLevel": 1,
+      "costs": [
+        310,
+        650,
+        825
+      ],
+      "descTemplate": "시작 레벨 {perLevel:signed}"
+    }
+  ],
+  "difficulties": {
+    "normal": {
+      "id": "normal",
+      "name": "보통",
+      "enemyHpMult": 1,
+      "enemySpeedMult": 1,
+      "spawnMult": 1,
+      "goldMult": 1,
+      "bossPhase2": false
+    },
+    "master": {
+      "id": "master",
+      "name": "고수",
+      "enemyHpMult": 1.32,
+      "enemySpeedMult": 1.09,
+      "spawnMult": 1.12,
+      "goldMult": 1.5,
+      "bossPhase2": false
+    },
+    "lethal": {
+      "id": "lethal",
+      "name": "생사",
+      "enemyHpMult": 1.65,
+      "enemySpeedMult": 1.15,
+      "spawnMult": 1.18,
+      "goldMult": 2.2,
+      "bossPhase2": true
+    }
+  },
+  "defenseEvents": {
+    "beacon": {
+      "id": "beacon",
+      "name": "봉화대 지키기",
+      "desc": "45초 동안 봉화대의 체력이 남도록 지켜 내면 화면의 적을 일소하고 비급 상자를 얻는다.",
+      "duration": 45,
+      "hp": 300,
+      "radius": 1.4,
+      "spawnDistance": 4.2,
+      "rewardType": "chest_and_wipe",
+      "wipeRadius": 12
+    },
+    "ally": {
+      "id": "ally",
+      "name": "사형제 구하기",
+      "desc": "다친 사형 곁의 원 안에 30초 동안 머물러 지켜 내면 사형이 60초간 함께 싸운다.",
+      "duration": 50,
+      "holdRequired": 30,
+      "radius": 2.5,
+      "spawnDistance": 4.2,
+      "rewardType": "ally_companion_60s",
+      "companionDuration": 60,
+      "companionDamage": 24,
+      "companionCooldown": 0.9
+    },
+    "plaque": {
+      "id": "plaque",
+      "name": "현판 되찾기",
+      "desc": "현판을 들고 달아나는 정예를 40초 안에 쓰러뜨리면 이번 판 은자 획득이 30% 늘고 상자를 얻는다.",
+      "duration": 40,
+      "carrierSpeed": 2,
+      "carrierHpMult": 0.75,
+      "radius": 0.9,
+      "spawnDistance": 5.5,
+      "rewardType": "silver_bonus_30pct",
+      "goldBonusMult": 1.3
+    },
+    "ward": {
+      "id": "ward",
+      "name": "결계석 세우기",
+      "desc": "전장 세 곳의 결계석을 차례로 5초씩 밟아 깨우면 12초 동안 무적 결계가 펼쳐진다.",
+      "duration": 48,
+      "stones": 3,
+      "holdPerStone": 5,
+      "radius": 1.9,
+      "spawnDistance": 4.5,
+      "rewardType": "invuln_barrier_12s",
+      "invulnDuration": 12
+    }
+  },
+  "dailyRules": [
+    {
+      "id": "no_dash",
+      "name": "경공 봉인",
+      "desc": "이번 판 동안 경공을 사용할 수 없다. 대신 이동 속도 +12%, 은자 +25%.",
+      "modifiers": {
+        "disableDash": true,
+        "moveSpeedBonus": 0.12,
+        "goldMult": 1.25
+      }
+    },
+    {
+      "id": "three_weapons",
+      "name": "삼검 일도",
+      "desc": "무공 칸이 3칸으로 제한되지만 모든 무공 피해가 30% 증가한다.",
+      "modifiers": {
+        "maxWeaponSlots": 3,
+        "mightBonus": 0.3,
+        "goldMult": 1.3
+      }
+    },
+    {
+      "id": "glass_cannon",
+      "name": "배수진",
+      "desc": "최대 체력이 절반으로 줄어들지만 피해가 45% 증가하고 치명타 확률 +15%.",
+      "modifiers": {
+        "maxHpMult": 0.5,
+        "mightBonus": 0.45,
+        "critBonus": 0.15,
+        "goldMult": 1.35
+      }
+    },
+    {
+      "id": "blood_moon_surge",
+      "name": "혈월 폭주",
+      "desc": "적 등장 수 1.35배, 이동 속도 1.15배. 대신 경험치 획득 +25%, 은자 +40%.",
+      "modifiers": {
+        "spawnMult": 1.35,
+        "enemySpeedMult": 1.15,
+        "growthBonus": 0.25,
+        "goldMult": 1.4
+      }
+    },
+    {
+      "id": "no_ult",
+      "name": "절초 금지",
+      "desc": "절초를 쓸 수 없는 대신 기본 무공 재사용 대기가 18% 짧아진다.",
+      "modifiers": {
+        "disableUltimate": true,
+        "cooldownAdd": -0.18,
+        "goldMult": 1.25
+      }
+    },
+    {
+      "id": "swift_night",
+      "name": "질풍의 밤",
+      "desc": "제자와 적 모두 이동 속도가 25% 빨라지고 투사체 속도가 25% 증가한다.",
+      "modifiers": {
+        "moveSpeedBonus": 0.25,
+        "enemySpeedMult": 1.25,
+        "projSpeedBonus": 0.25,
+        "goldMult": 1.2
+      }
+    },
+    {
+      "id": "no_passive",
+      "name": "순수 무공",
+      "desc": "심법을 고를 수 없지만 시작 레벨이 3으로 오르고 최대 체력 +40.",
+      "modifiers": {
+        "maxPassiveSlots": 0,
+        "startLevelAdd": 2,
+        "maxHpAdd": 40,
+        "goldMult": 1.35
+      }
+    },
+    {
+      "id": "elite_hunt",
+      "name": "수하 습격",
+      "desc": "정예가 두 배로 몰려오지만 정예 처치 시 추가 은자와 경험 구슬을 떨어뜨린다.",
+      "modifiers": {
+        "eliteCountMult": 2,
+        "eliteGoldMult": 1.5,
+        "goldMult": 1.4
+      }
+    },
+    {
+      "id": "iron_will",
+      "name": "무회복 결전",
+      "desc": "체력 재생과 만두 회복이 절반으로 줄어들지만 방어력 +3, 피해 +20%.",
+      "modifiers": {
+        "healMult": 0.5,
+        "armorAdd": 3,
+        "mightBonus": 0.2,
+        "goldMult": 1.3
+      }
+    },
+    {
+      "id": "blind_evolution",
+      "name": "고수 속전",
+      "desc": "적 체력이 25% 늘고 재사용 대기가 15% 줄어든다. 마두 2국면이 상시 열린다.",
+      "modifiers": {
+        "enemyHpMult": 1.25,
+        "cooldownAdd": -0.15,
+        "bossPhase2": true,
+        "goldMult": 1.45
+      }
+    }
+  ],
+  "xpCurve": {
+    "base": 17,
+    "linear": 25,
+    "powCoef": 2.65,
+    "powExp": 2.06
+  },
+  "ultGauge": {
+    "maxGauge": 100,
+    "perSecond": 0.65,
+    "perNormalKill": 0.38,
+    "perEliteKill": 8,
+    "minIntervalSec": 66
+  },
+  "levelUpWeights": {
+    "upgradePoolChance": 0.6,
+    "evolutionPairPassiveWeight": 3,
+    "evolutionPairMaxedWeaponWeight": 3.5,
+    "evolutionPairWeaponWeight": 2,
+    "reserveLastPassiveSlotForEvo": true
+  },
+  "densityCurve": {
+    "5": 5,
+    "15": 12,
+    "30": 22,
+    "60": 45,
+    "180": 110,
+    "300": 160,
+    "480": 240,
+    "600": 300
+  },
+  "masteryProgress": {
+    "killScore": 0.08,
+    "surviveSecScore": 0.45,
+    "clearBonus": 200,
+    "masterBonus": 350,
+    "lethalBonus": 600
+  },
+  "masteryRanks": [
+    {
+      "id": "rank1",
+      "name": "삼류",
+      "reqScore": 0,
+      "targetRuns": 0
+    },
+    {
+      "id": "rank2",
+      "name": "이류",
+      "reqScore": 5000,
+      "targetRuns": 5
+    },
+    {
+      "id": "rank3",
+      "name": "일류",
+      "reqScore": 15000,
+      "targetRuns": 15
+    },
+    {
+      "id": "rank4",
+      "name": "절정",
+      "reqScore": 30000,
+      "targetRuns": 30
+    },
+    {
+      "id": "rank5",
+      "name": "초절정",
+      "reqScore": 60000,
+      "targetRuns": 60
+    },
+    {
+      "id": "rank6",
+      "name": "화경",
+      "reqScore": 100000,
+      "targetRuns": 100
+    },
+    {
+      "id": "rank7",
+      "name": "현경",
+      "reqScore": 160000,
+      "targetRuns": 160
+    }
+  ],
+  "dropRates": {
+    "goldChance": 0.036,
+    "dumplingChance": 0.0016,
+    "magnetChance": 0.028,
+    "firecrackerChance": 0.009,
+    "redOrbChance": 0.06,
+    "earlyDumplingMult": 1,
+    "earlyDumplingSec": 180,
+    "dumplingHealPercent": 0.25
+  }
+}

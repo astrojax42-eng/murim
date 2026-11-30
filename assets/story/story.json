@@ -1,0 +1,38 @@
+{
+  "title": {
+    "file": "title.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 321.2,
+    "source": "story_title_a.png"
+  },
+  "ch01_1": {
+    "file": "ch01_1.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 486.3,
+    "source": "story_ch01_1_a.png"
+  },
+  "ch01_2": {
+    "file": "ch01_2.webp",
+    "size": [
+      756,
+      1344
+    ],
+    "kb": 255.2,
+    "source": "story_ch01_2_a.png"
+  },
+  "ch01_3": {
+    "file": "ch01_3.webp",
+    "size": [
+      1080,
+      1920
+    ],
+    "kb": 451.0,
+    "source": "story_ch01_3_a.png"
+  }
+}

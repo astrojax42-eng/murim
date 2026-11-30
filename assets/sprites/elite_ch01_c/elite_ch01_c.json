@@ -1,0 +1,117 @@
+{
+  "id": "elite_ch01_c",
+  "image": "elite_ch01_c.webp",
+  "atlasSize": [
+    908,
+    1824
+  ],
+  "cell": [
+    448,
+    360
+  ],
+  "anchor": [
+    0.5,
+    0.95
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 320,
+  "recommendedHeightRatio": 1.48,
+  "recommendedHeightMeters": 2.0,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            448,
+            360
+          ],
+          [
+            456,
+            4,
+            448,
+            360
+          ],
+          [
+            4,
+            368,
+            448,
+            360
+          ],
+          [
+            456,
+            368,
+            448,
+            360
+          ],
+          [
+            4,
+            732,
+            448,
+            360
+          ],
+          [
+            456,
+            732,
+            448,
+            360
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            1096,
+            448,
+            360
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            456,
+            1096,
+            448,
+            360
+          ],
+          [
+            4,
+            1460,
+            448,
+            360
+          ],
+          [
+            456,
+            1460,
+            448,
+            360
+          ]
+        ]
+      }
+    }
+  },
+  "derivedFrom": "assassin",
+  "eliteTint": true,
+  "tier": "elite",
+  "priority": "ch01"
+}

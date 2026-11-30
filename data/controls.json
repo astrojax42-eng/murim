@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "imeSafe": true,
+  "focusIndependent": true,
+  "note": "모든 키보드 입력은 event.code 기준으로 처리되어 한글 입력(IME) 상태와 캔버스 포커스 여부에 관계없이 즉시 동작합니다.",
+  "actions": {
+    "move": {
+      "label": "이동",
+      "keyboardCodes": ["KeyW", "KeyA", "KeyS", "KeyD", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"],
+      "keyboardDisplay": "WASD / 방향키",
+      "mouse": "화면 누른 채 끌기(가상 조이스틱)",
+      "touch": "화면 아무 곳이나 누른 채 끌기",
+      "gamepad": "왼쪽 스틱 / 십자키"
+    },
+    "dash": {
+      "label": "경공 (회피)",
+      "keyboardCodes": ["Space", "ShiftLeft", "ShiftRight"],
+      "keyboardDisplay": "Space / Shift",
+      "mouse": "가운데 단추 (휠 클릭)",
+      "touch": "우측 하단 경공 단추",
+      "gamepad": "A 단추 (버튼 0)"
+    },
+    "ultimate": {
+      "label": "절초 (필살기)",
+      "keyboardCodes": ["KeyE", "KeyQ", "Enter", "NumpadEnter"],
+      "keyboardDisplay": "E / Q / Enter",
+      "mouse": "오른쪽 단추 (우클릭)",
+      "touch": "우측 하단 절초 단추",
+      "gamepad": "X 또는 Y 단추 (버튼 2 · 3)"
+    },
+    "pause": {
+      "label": "일시정지 / 재개",
+      "keyboardCodes": ["Escape", "KeyP"],
+      "keyboardDisplay": "Esc / P",
+      "mouse": "우측 상단 일시정지 단추",
+      "touch": "우측 상단 일시정지 단추",
+      "gamepad": "Start 단추 (버튼 9)"
+    },
+    "levelUpPick": {
+      "label": "레벨업 무공 빠른 선택",
+      "keyboardCodes": ["Digit1", "Digit2", "Digit3", "Digit4"],
+      "keyboardDisplay": "1 · 2 · 3 · 4",
+      "mouse": "카드 클릭",
+      "touch": "카드 터치",
+      "gamepad": "카드 터치/클릭"
+    },
+    "reroll": {
+      "label": "레벨업 다시 뽑기",
+      "keyboardCodes": ["KeyR"],
+      "keyboardDisplay": "R",
+      "mouse": "다시 뽑기 단추 클릭",
+      "touch": "다시 뽑기 단추 터치",
+      "gamepad": "단추 터치/클릭"
+    }
+  }
+}

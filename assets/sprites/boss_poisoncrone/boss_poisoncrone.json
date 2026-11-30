@@ -1,0 +1,76 @@
+{
+  "id": "boss_poisoncrone",
+  "image": "boss_poisoncrone.webp",
+  "atlasSize": [
+    1486,
+    1140
+  ],
+  "cell": [
+    490,
+    564
+  ],
+  "anchor": [
+    0.5,
+    0.9628
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 512,
+  "recommendedHeightRatio": 2.3,
+  "recommendedHeightMeters": 3.1,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            490,
+            564
+          ],
+          [
+            498,
+            4,
+            490,
+            564
+          ],
+          [
+            992,
+            4,
+            490,
+            564
+          ],
+          [
+            4,
+            572,
+            490,
+            564
+          ],
+          [
+            498,
+            572,
+            490,
+            564
+          ],
+          [
+            992,
+            572,
+            490,
+            564
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "boss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_11_clean_v1"
+}

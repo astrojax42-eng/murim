@@ -1,0 +1,634 @@
+{
+  "id": "ch05",
+  "name": "아미 금정",
+  "order": 5,
+  "sect": "emei",
+  "duration": 720,
+  "bossAt": 720,
+  "bossHpMult": 1,
+  "map": "emeiSummit",
+  "boss": "boss_poisonmatron",
+  "floorColor": "#526258",
+  "gridColor": "#617568",
+  "accentColor": "#c59be8",
+  "unlock": {
+    "type": "clearStage",
+    "stage": "ch04"
+  },
+  "recommendedTraining": {
+    "ratio": 0.45,
+    "totalLevels": 31,
+    "label": "수련 31단계 (중급+)",
+    "masterRatio": 0.75,
+    "lethalRatio": 1
+  },
+  "hazard": {
+    "type": "poisonFog",
+    "name": "독안개",
+    "desc": "주기적으로 바닥에 독안개가 피어오른다. 1초 예고 뒤 독 지대가 4초 유지된다.",
+    "interval": 18,
+    "telegraph": 1,
+    "duration": 4,
+    "radius": 2.5,
+    "dps": 12
+  },
+  "waves": [
+    {
+      "from": 0,
+      "to": 4,
+      "theme": "도입 — 첫 척후 접근",
+      "spawnPattern": "singleSide",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 0.45,
+          "hpMult": 0.21,
+          "cap": 6
+        }
+      ]
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "theme": "도입 — 척후 합류",
+      "spawnPattern": "singleSide",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 0.95,
+          "hpMult": 0.23,
+          "cap": 10
+        }
+      ]
+    },
+    {
+      "from": 6,
+      "to": 15,
+      "theme": "도입 — 척후 무리 집결",
+      "spawnPattern": "singleSide",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 0.92,
+          "hpMult": 0.28,
+          "cap": 18
+        }
+      ]
+    },
+    {
+      "from": 15,
+      "to": 30,
+      "theme": "도입 — 사방 압박 시작",
+      "spawnPattern": "allAround",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 2.02,
+          "hpMult": 0.31,
+          "cap": 34
+        }
+      ]
+    },
+    {
+      "from": 30,
+      "to": 60,
+      "theme": "초반 접전 — 혈랑 합류",
+      "spawnPattern": "allAround",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 3.31,
+          "hpMult": 0.31,
+          "cap": 70
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 1.45,
+          "hpMult": 0.27,
+          "cap": 42
+        }
+      ]
+    },
+    {
+      "from": 60,
+      "to": 90,
+      "theme": "초반 확장 — 장별 전위 합류",
+      "spawnPattern": "allAround",
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 3.95,
+          "hpMult": 0.69,
+          "cap": 62
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.83,
+          "hpMult": 0.57,
+          "cap": 34
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.82,
+          "hpMult": 0.57,
+          "cap": 20
+        }
+      ]
+    },
+    {
+      "from": 90,
+      "to": 180,
+      "theme": "본격 공세 — 대군 집결",
+      "spawnPattern": "allAround",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "charge",
+        "interval": 24,
+        "enemy": "poisoner",
+        "count": 10
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.21,
+          "hpMult": 0.84,
+          "cap": 82
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 2.82,
+          "hpMult": 0.69,
+          "cap": 48
+        },
+        {
+          "enemy": "archer",
+          "perSec": 1.31,
+          "hpMult": 0.69,
+          "cap": 28
+        }
+      ]
+    },
+    {
+      "from": 180,
+      "to": 200,
+      "theme": "3분 정예 출현",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "ring",
+        "interval": 20,
+        "enemy": "poisoner",
+        "count": 12
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 5.82,
+          "hpMult": 4.07,
+          "cap": 94
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 0.73,
+          "hpMult": 3.08,
+          "cap": 71
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 3.81,
+          "hpMult": 3.43,
+          "cap": 94
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.57,
+          "hpMult": 2.98,
+          "cap": 71
+        }
+      ]
+    },
+    {
+      "from": 200,
+      "to": 210,
+      "theme": "3분 정예 후 숨 고르기",
+      "breather": true,
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 4.16,
+          "hpMult": 1.62,
+          "cap": 82
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 2.28,
+          "hpMult": 1.48,
+          "cap": 82
+        }
+      ]
+    },
+    {
+      "from": 210,
+      "to": 300,
+      "theme": "3분 독무 포위 행진",
+      "formationChance": 0.06,
+      "formation": {
+        "type": "ring",
+        "interval": 20,
+        "enemy": "poisoner",
+        "count": 12
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 6.42,
+          "hpMult": 4.36,
+          "cap": 154
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 0.78,
+          "hpMult": 3.29,
+          "cap": 116
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 4.2,
+          "hpMult": 3.69,
+          "cap": 154
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.62,
+          "hpMult": 3.2,
+          "cap": 116
+        }
+      ]
+    },
+    {
+      "from": 300,
+      "to": 360,
+      "theme": "3분 독무 포위 행진 — 파도 고조",
+      "formationChance": 0.06,
+      "formation": {
+        "type": "ring",
+        "interval": 20,
+        "enemy": "poisoner",
+        "count": 12
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 6.72,
+          "hpMult": 4.85,
+          "cap": 184
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 0.82,
+          "hpMult": 3.66,
+          "cap": 138
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 4.39,
+          "hpMult": 4.09,
+          "cap": 184
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.64,
+          "hpMult": 3.56,
+          "cap": 138
+        }
+      ]
+    },
+    {
+      "from": 360,
+      "to": 385,
+      "theme": "6분 정예·수호 사건 교전",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "rangedLine",
+        "interval": 18,
+        "enemy": "archer",
+        "count": 10
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.27,
+          "hpMult": 15.69,
+          "cap": 200
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.11,
+          "hpMult": 11.51,
+          "cap": 150
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 2.87,
+          "hpMult": 13.25,
+          "cap": 200
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.82,
+          "hpMult": 11.16,
+          "cap": 150
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.49,
+          "hpMult": 10.81,
+          "cap": 150
+        }
+      ]
+    },
+    {
+      "from": 385,
+      "to": 395,
+      "theme": "6분 정예 후 숨 고르기",
+      "breather": true,
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 4.95,
+          "hpMult": 5.58,
+          "cap": 165
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 2.77,
+          "hpMult": 4.88,
+          "cap": 165
+        }
+      ]
+    },
+    {
+      "from": 395,
+      "to": 540,
+      "theme": "6분 독안개·원거리 협공",
+      "formationChance": 0.07,
+      "formation": {
+        "type": "rangedLine",
+        "interval": 18,
+        "enemy": "archer",
+        "count": 10
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 9.1,
+          "hpMult": 15.3,
+          "cap": 252
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.18,
+          "hpMult": 11.23,
+          "cap": 189
+        },
+        {
+          "enemy": "jiangshi",
+          "perSec": 3.16,
+          "hpMult": 12.92,
+          "cap": 252
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.87,
+          "hpMult": 10.88,
+          "cap": 189
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.53,
+          "hpMult": 10.54,
+          "cap": 189
+        }
+      ]
+    },
+    {
+      "from": 540,
+      "to": 570,
+      "theme": "9분 쌍정예 공세",
+      "formationChance": 0.05,
+      "formation": {
+        "type": "ring",
+        "interval": 16,
+        "enemy": "poisoner",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8,
+          "hpMult": 17.09,
+          "cap": 248
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.11,
+          "hpMult": 12.47,
+          "cap": 186
+        },
+        {
+          "enemy": "shield",
+          "perSec": 1.09,
+          "hpMult": 12.75,
+          "cap": 186
+        },
+        {
+          "enemy": "assassin",
+          "perSec": 0.9,
+          "hpMult": 11.94,
+          "cap": 186
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.54,
+          "hpMult": 11.12,
+          "cap": 186
+        }
+      ]
+    },
+    {
+      "from": 570,
+      "to": 580,
+      "theme": "9분 쌍정예 후 숨 고르기",
+      "breather": true,
+      "formationChance": 0,
+      "formation": {
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 5.45,
+          "hpMult": 8.14,
+          "cap": 205
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 3.07,
+          "hpMult": 7.21,
+          "cap": 205
+        }
+      ]
+    },
+    {
+      "from": 580,
+      "to": 720,
+      "theme": "9분 금정 만독 총공세",
+      "formationChance": 0.07,
+      "formation": {
+        "type": "ring",
+        "interval": 16,
+        "enemy": "poisoner",
+        "count": 14
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 8.24,
+          "hpMult": 29.55,
+          "cap": 302
+        },
+        {
+          "enemy": "poisoner",
+          "perSec": 1.4,
+          "hpMult": 21.15,
+          "cap": 227
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 4.91,
+          "hpMult": 25.86,
+          "cap": 302
+        },
+        {
+          "enemy": "shield",
+          "perSec": 1.4,
+          "hpMult": 22.16,
+          "cap": 227
+        },
+        {
+          "enemy": "assassin",
+          "perSec": 1.15,
+          "hpMult": 20.48,
+          "cap": 227
+        },
+        {
+          "enemy": "shaman",
+          "perSec": 0.71,
+          "hpMult": 18.81,
+          "cap": 227
+        }
+      ]
+    }
+  ],
+  "elites": [
+    {
+      "at": 180,
+      "enemy": "elite_ch05_a",
+      "count": 1,
+      "hpMult": 1
+    },
+    {
+      "at": 360,
+      "enemy": "elite_ch05_b",
+      "count": 1,
+      "hpMult": 1
+    },
+    {
+      "at": 540,
+      "enemy": "elite_ch05_c",
+      "count": 1,
+      "hpMult": 1
+    },
+    {
+      "at": 552,
+      "enemy": "elite_ch05_c",
+      "count": 1,
+      "hpMult": 0.95
+    }
+  ],
+  "events": [
+    {
+      "at": 240,
+      "type": "ally",
+      "duration": 45,
+      "radius": 2.5,
+      "reward": "ally_companion"
+    },
+    {
+      "at": 480,
+      "type": "beacon",
+      "duration": 38,
+      "hp": 3150,
+      "radius": 1.4,
+      "reward": "chest_and_wipe"
+    }
+  ]
+}

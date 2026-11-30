@@ -1,0 +1,129 @@
+{
+  "id": "elite_ch01_a",
+  "image": "elite_ch01_a.webp",
+  "atlasSize": [
+    1180,
+    1404
+  ],
+  "cell": [
+    388,
+    346
+  ],
+  "anchor": [
+    0.5,
+    0.9711
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "filter": "linear_mipmap",
+  "targetHeightPx": 320,
+  "anims": {
+    "run": {
+      "fps": 12,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            388,
+            346
+          ],
+          [
+            396,
+            4,
+            388,
+            346
+          ],
+          [
+            788,
+            4,
+            388,
+            346
+          ],
+          [
+            4,
+            354,
+            388,
+            346
+          ],
+          [
+            396,
+            354,
+            388,
+            346
+          ],
+          [
+            788,
+            354,
+            388,
+            346
+          ],
+          [
+            4,
+            704,
+            388,
+            346
+          ],
+          [
+            396,
+            704,
+            388,
+            346
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            788,
+            704,
+            388,
+            346
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            1054,
+            388,
+            346
+          ],
+          [
+            396,
+            1054,
+            388,
+            346
+          ],
+          [
+            788,
+            1054,
+            388,
+            346
+          ]
+        ]
+      }
+    }
+  },
+  "recommendedHeightRatio": 1.45,
+  "recommendedHeightMeters": 1.96,
+  "derivedFrom": "grunt",
+  "eliteTint": true,
+  "tier": "elite",
+  "priority": "ch01",
+  "sourceType": "veo_hires_clean_plus_hit_die_strip"
+}

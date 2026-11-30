@@ -1,4 +1,7 @@
 {
+  "features": {
+    "tournament": false
+  },
   "upgrades": [
     {
       "id": "hp",
@@ -1670,5 +1673,6 @@
       "bossDamageBonus": 0.25,
       "offerWeight": 0.12
     }
-  ]
+  ],
+  "build": "20261130-224934-1940c4"
 }

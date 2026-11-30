@@ -313,5 +313,23 @@
     ],
     "kb": 220.5,
     "source": "story_ch06_3_a.png"
+  },
+  "ch07_2": {
+    "file": "ch07_2.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 229.9,
+    "source": "story_ch07_2_a.png"
+  },
+  "ch07_3": {
+    "file": "ch07_3.webp",
+    "size": [
+      900,
+      1600
+    ],
+    "kb": 211.7,
+    "source": "story_ch07_3_a.png"
   }
 }

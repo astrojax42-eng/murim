@@ -296,11 +296,12 @@
     "easy": {
       "id": "easy",
       "name": "입문",
-      "enemyHpMult": 0.66,
-      "enemySpeedMult": 0.88,
-      "spawnMult": 0.84,
+      "enemyHpMult": 0.62,
+      "enemySpeedMult": 0.86,
+      "spawnMult": 0.78,
       "goldMult": 0.8,
-      "bossPhase2": false
+      "bossPhase2": false,
+      "enemyDamageMult": 0.56
     },
     "normal": {
       "id": "normal",
@@ -570,8 +571,8 @@
   ],
   "xpCurve": {
     "base": 155,
-    "linear": 420,
-    "powCoef": 37,
+    "linear": 470,
+    "powCoef": 42,
     "powExp": 2.06
   },
   "ultGauge": {
@@ -810,9 +811,9 @@
     "ultOrbChance": 0.0042
   },
   "combatTiming": {
-    "meleeWindupSec": 0.55,
-    "meleeCooldownSec": 1.2,
-    "playerInvulnSec": 0.44,
+    "meleeWindupSec": 0.43,
+    "meleeCooldownSec": 0.86,
+    "playerInvulnSec": 0.34,
     "minDamageRatio": 0.3,
     "stageDamagePerChapter": 0.1,
     "reapproachWindupSec": 0.35,
@@ -1981,5 +1982,6 @@
   "progression": {
     "levelUpMinIntervalSec": 12,
     "tryEasyAfterDefeats": 2
-  }
+  },
+  "build": "20261202-080936-790da3"
 }

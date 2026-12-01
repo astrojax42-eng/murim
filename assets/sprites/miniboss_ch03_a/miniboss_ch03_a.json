@@ -1,0 +1,76 @@
+{
+  "id": "miniboss_ch03_a",
+  "image": "miniboss_ch03_a.webp",
+  "atlasSize": [
+    1078,
+    732
+  ],
+  "cell": [
+    354,
+    360
+  ],
+  "anchor": [
+    0.5,
+    0.9528
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 320,
+  "recommendedHeightRatio": 1.78,
+  "recommendedHeightMeters": 2.4,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            354,
+            360
+          ],
+          [
+            362,
+            4,
+            354,
+            360
+          ],
+          [
+            720,
+            4,
+            354,
+            360
+          ],
+          [
+            4,
+            368,
+            354,
+            360
+          ],
+          [
+            362,
+            368,
+            354,
+            360
+          ],
+          [
+            720,
+            368,
+            354,
+            360
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "miniboss",
+  "priority": "lazy",
+  "pipelineVersion": "p1_40_miniboss_v1"
+}

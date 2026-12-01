@@ -49,7 +49,7 @@
   "tierSummaryKB": {
     "boot": 660.9,
     "ch01": 770.4,
-    "lazy": 4368.8
+    "lazy": 4477.5
   },
   "stageLazyBundles": {
     "ch01": [
@@ -103,7 +103,7 @@
     "ch04": 193.0
   },
   "totalSprites": 32,
-  "totalKB": 5800.1,
+  "totalKB": 5908.8,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -427,12 +427,12 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1600,
-        1214
+        1924,
+        2488
       ],
       "cell": [
-        224,
-        238
+        316,
+        272
       ],
       "anims": [
         "idle",
@@ -441,11 +441,15 @@
         "attack2",
         "attack3",
         "dash",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 198986,
-      "kb": 194.3
+      "bytes": 310270,
+      "kb": 303.0
     },
     "elite_ch01_a": {
       "image": "elite_ch01_a/elite_ch01_a.webp",

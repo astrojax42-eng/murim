@@ -1,6 +1,6 @@
 {
   "features": {
-    "tournament": true
+    "tournament": false
   },
   "upgrades": [
     {
@@ -31,7 +31,7 @@
         250,
         620,
         890,
-        1390
+        1250
       ],
       "descTemplate": "모든 피해 {perLevel:signedPct}"
     },
@@ -46,7 +46,7 @@
         144,
         430,
         1030,
-        1470
+        1400
       ],
       "descTemplate": "방어력 {perLevel:signed}"
     },
@@ -61,8 +61,8 @@
         100,
         260,
         552,
-        1220,
-        1420
+        1360,
+        1460
       ],
       "descTemplate": "이동 속도 {perLevel:signedMeterPerSec}"
     },
@@ -78,7 +78,7 @@
         224,
         490,
         940,
-        1340
+        1200
       ],
       "descTemplate": "흡수 범위 {perLevel:signedMeter}"
     },
@@ -93,8 +93,8 @@
         104,
         282,
         602,
-        1250,
-        1650
+        1410,
+        1680
       ],
       "descTemplate": "경험 획득 {perLevel:signedPct}"
     },
@@ -110,7 +110,7 @@
         244,
         540,
         992,
-        1410
+        1340
       ],
       "descTemplate": "은자 획득 {perLevel:signedPct}"
     },
@@ -140,7 +140,7 @@
         144,
         384,
         895,
-        1450
+        1380
       ],
       "descTemplate": "재사용 대기 {perLevel:signedPct}"
     },
@@ -186,7 +186,7 @@
         122,
         320,
         704,
-        1380,
+        1420,
         2180
       ],
       "descTemplate": "치명타 확률 {perLevel:signedPct}"
@@ -201,7 +201,7 @@
       "costs": [
         630,
         1145,
-        2000
+        1450
       ],
       "descTemplate": "판당 부활 {perLevel:signed}회"
     },
@@ -213,7 +213,7 @@
       "maxLevel": 1,
       "perLevel": 1,
       "costs": [
-        1360
+        1220
       ],
       "descTemplate": "레벨업 카드 새로고침 횟수 {perLevel:signed}회"
     },
@@ -241,7 +241,7 @@
       "costs": [
         250,
         935,
-        1600
+        1640
       ],
       "descTemplate": "시작 레벨 {perLevel:signed}"
     },
@@ -254,7 +254,7 @@
       "maxLevel": 3,
       "perLevel": 0.1,
       "costs": [
-        1200,
+        1620,
         2100,
         3200
       ]
@@ -1674,5 +1674,5 @@
       "offerWeight": 0.12
     }
   ],
-  "build": "20261201-080930-5c3eb5"
+  "build": "20261201-090636-1d1c13"
 }

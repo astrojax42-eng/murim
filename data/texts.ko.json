@@ -3458,5 +3458,16 @@
   "ult.stageCalligraphy.4": "第四式",
   "ult.stageCalligraphy.5": "第五式",
   "ult.stageCalligraphy.6": "第六式",
-  "ult.stageCalligraphy.7": "第七式"
+  "ult.stageCalligraphy.7": "第七式",
+  "prologue.bloodlord.appear": "어린 제자가 감히 붉은 달 아래 검을 드느냐.",
+  "prologue.bloodlord.bloodmoon": "여기까지다. 혈월의 봉인에 네 무공을 가두마.",
+  "prologue.bloodlord.vanish": "열한 밤을 살아남아 내 앞에 다시 서 보아라.",
+  "night.ch11_n3.intro": "열한 밤을 건너 돌아왔다. 봉인을 깨고 묵언의 숨통을 끊을 차례다.",
+  "boss.enrage.warn": "혈월이 짙어집니다 · {sec}초 뒤 마두의 혈기가 폭주합니다",
+  "boss.enrage.stage1": "혈기 폭주 1단계 · 공격이 거세집니다",
+  "boss.enrage.stage2": "혈기 폭주 2단계 · 가장자리에서 핏빛 장판이 조여 옵니다",
+  "boss.enrage.stage3": "혈기 폭주 극한 · 혈월의 기운이 극에 달했습니다",
+  "boss.enrage.defeatLine": "혈기가 폭주한 마두를 쓰러뜨렸다",
+  "ui.result.fastKillBadge": "기선 제압",
+  "ui.result.fastKillLine": "혈기 폭주 전 마두 처치 · 은자 +15%"
 }

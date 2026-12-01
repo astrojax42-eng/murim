@@ -3,11 +3,11 @@
   "name": "화산 매화림",
   "order": 1,
   "sect": "huashan",
-  "duration": 600,
-  "bossAt": 600,
-  "bossHpMult": 1.24,
+  "duration": 300,
+  "bossAt": 300,
+  "bossHpMult": 1,
   "map": "plumForest",
-  "boss": "boss_blackwind",
+  "boss": "boss_ch01_n1",
   "floorColor": "#566070",
   "gridColor": "#636f82",
   "accentColor": "#e58aa5",
@@ -25,7 +25,7 @@
     {
       "from": 0,
       "to": 5,
-      "theme": "도입 — 첫 척후 접근",
+      "theme": "출현 거리 확보 (안전 5초)",
       "spawnPattern": "singleSide",
       "formationChance": 0,
       "formation": {
@@ -34,19 +34,12 @@
         "enemy": "grunt",
         "count": 0
       },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 4.8,
-          "hpMult": 0.25,
-          "cap": 32
-        }
-      ]
+      "spawns": []
     },
     {
       "from": 5,
-      "to": 15,
-      "theme": "도입 — 척후 무리 집결",
+      "to": 10,
+      "theme": "첫 1타 잡졸 무리 진입",
       "spawnPattern": "singleSide",
       "formationChance": 0,
       "formation": {
@@ -58,16 +51,16 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 9.2,
-          "hpMult": 0.26,
-          "cap": 52
+          "perSec": 16.5,
+          "hpMult": 0.95,
+          "cap": 38
         }
       ]
     },
     {
-      "from": 15,
-      "to": 40,
-      "theme": "도입 — 예고 공격 시작 (느린 화살·돌진 자객)",
+      "from": 10,
+      "to": 20,
+      "theme": "0:10 첫 예고 공격 (붉은 화살)",
       "spawnPattern": "allAround",
       "formationChance": 0,
       "formation": {
@@ -79,673 +72,299 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 13.5,
-          "hpMult": 0.27,
-          "cap": 68
+          "perSec": 18.5,
+          "hpMult": 1,
+          "cap": 48
         },
         {
           "enemy": "archer",
-          "perSec": 0.28,
-          "hpMult": 0.3,
+          "perSec": 1.49,
+          "hpMult": 1,
           "cap": 6
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 0.16,
-          "hpMult": 0.28,
-          "cap": 3
         }
       ]
     },
     {
-      "from": 40,
-      "to": 60,
-      "theme": "첫 포위 — 빈틈 열린 혈랑 포위진",
+      "from": 20,
+      "to": 30,
+      "theme": "0:20 돌진 예고 자객 + 늑대 합류",
       "spawnPattern": "allAround",
-      "formationChance": 0.16,
+      "formationChance": 0,
       "formation": {
-        "type": "surroundGap",
-        "interval": 18,
-        "enemy": "wolf",
-        "count": 14,
-        "gapAngleDeg": 70,
-        "radius": 6.5
+        "type": "none",
+        "interval": 0,
+        "enemy": "grunt",
+        "count": 0
       },
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 14.5,
-          "hpMult": 0.27,
-          "cap": 82
+          "perSec": 18.5,
+          "hpMult": 1,
+          "cap": 52
         },
         {
           "enemy": "wolf",
-          "perSec": 2.2,
-          "hpMult": 0.24,
-          "cap": 32
+          "perSec": 8.8,
+          "hpMult": 1,
+          "cap": 27
         },
         {
           "enemy": "archer",
-          "perSec": 0.56,
-          "hpMult": 0.32,
-          "cap": 12
+          "perSec": 1.65,
+          "hpMult": 1,
+          "cap": 7
         },
         {
           "enemy": "assassin",
-          "perSec": 0.28,
-          "hpMult": 0.3,
-          "cap": 7
+          "perSec": 1.38,
+          "hpMult": 1,
+          "cap": 5
+        }
+      ]
+    },
+    {
+      "from": 30,
+      "to": 60,
+      "theme": "0:30 첫 포위(탈출구 60°) + 0:45 첫 정예",
+      "spawnPattern": "allAround",
+      "formationChance": 1,
+      "formation": {
+        "type": "surroundGap",
+        "interval": 7.5,
+        "enemy": "wolf",
+        "count": 23,
+        "gapAngleDeg": 60,
+        "radius": 6.2
+      },
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 26,
+          "hpMult": 1.05,
+          "cap": 72
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 11.2,
+          "hpMult": 1.05,
+          "cap": 36
+        },
+        {
+          "enemy": "archer",
+          "perSec": 4.09,
+          "hpMult": 1.05,
+          "cap": 18
+        },
+        {
+          "enemy": "assassin",
+          "perSec": 2.94,
+          "hpMult": 1.05,
+          "cap": 13
         }
       ]
     },
     {
       "from": 60,
       "to": 120,
-      "theme": "초반 정예 — 예고 돌진과 협공",
+      "theme": "1:00~2:00 수호 사건 + 다방향 쇄도",
       "spawnPattern": "allAround",
-      "formationChance": 0.14,
+      "formationChance": 1,
       "formation": {
         "type": "surroundGap",
-        "interval": 20,
+        "interval": 6.8,
         "enemy": "wolf",
-        "count": 14,
-        "gapAngleDeg": 70,
-        "radius": 6.5
+        "count": 28,
+        "gapAngleDeg": 60,
+        "radius": 6
       },
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 16,
-          "hpMult": 0.28,
-          "cap": 105
+          "perSec": 44,
+          "hpMult": 1.12,
+          "cap": 110
         },
         {
           "enemy": "wolf",
-          "perSec": 3.4,
-          "hpMult": 0.25,
-          "cap": 44
-        },
-        {
-          "enemy": "jiangshi",
-          "perSec": 0.6,
-          "hpMult": 0.28,
-          "cap": 22
+          "perSec": 18,
+          "hpMult": 1.1,
+          "cap": 52
         },
         {
           "enemy": "archer",
-          "perSec": 0.92,
-          "hpMult": 0.35,
-          "cap": 18
+          "perSec": 4.22,
+          "hpMult": 1.12,
+          "cap": 19
         },
         {
           "enemy": "assassin",
-          "perSec": 0.5,
-          "hpMult": 0.33,
-          "cap": 11
+          "perSec": 3.07,
+          "hpMult": 1.12,
+          "cap": 14
         }
       ]
     },
     {
       "from": 120,
-      "to": 163,
-      "theme": "본격 공세 — 대군 집결",
+      "to": 180,
+      "theme": "2:00 소두목 교전 + 중반 대군 썰기",
       "spawnPattern": "allAround",
-      "formationChance": 0.13,
+      "formationChance": 1,
       "formation": {
         "type": "pack",
-        "interval": 14,
+        "interval": 7,
         "enemy": "grunt",
-        "count": 20,
-        "radius": 6.1
+        "count": 34,
+        "radius": 5.8
       },
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 23,
-          "hpMult": 0.72,
-          "cap": 155
+          "perSec": 72,
+          "hpMult": 1.22,
+          "cap": 150
         },
         {
           "enemy": "wolf",
-          "perSec": 7.5,
-          "hpMult": 0.62,
-          "cap": 88
-        },
-        {
-          "enemy": "jiangshi",
-          "perSec": 2.6,
-          "hpMult": 0.66,
-          "cap": 52
+          "perSec": 28,
+          "hpMult": 1.18,
+          "cap": 68
         },
         {
           "enemy": "archer",
-          "perSec": 0.75,
-          "hpMult": 0.5,
-          "cap": 22
+          "perSec": 4.49,
+          "hpMult": 1.2,
+          "cap": 21
+        },
+        {
+          "enemy": "assassin",
+          "perSec": 3.33,
+          "hpMult": 1.2,
+          "cap": 15
         }
       ]
     },
     {
-      "from": 163,
-      "to": 179,
-      "theme": "3분 정예 출현",
+      "from": 180,
+      "to": 210,
+      "theme": "3:00~3:30 3차 정예 + 밀도 상승",
       "spawnPattern": "allAround",
-      "formationChance": 0.14,
+      "formationChance": 1,
       "formation": {
-        "type": "pack",
-        "interval": 12,
+        "type": "surroundGap",
+        "interval": 5,
         "enemy": "grunt",
-        "count": 22,
-        "radius": 6
+        "count": 40,
+        "gapAngleDeg": 60,
+        "radius": 5.5
       },
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 27,
-          "hpMult": 0.9,
-          "cap": 165
+          "perSec": 96,
+          "hpMult": 1.32,
+          "cap": 190
         },
         {
           "enemy": "wolf",
-          "perSec": 9.5,
-          "hpMult": 0.8,
-          "cap": 95
-        },
-        {
-          "enemy": "jiangshi",
-          "perSec": 3.6,
-          "hpMult": 0.82,
-          "cap": 58
+          "perSec": 38,
+          "hpMult": 1.26,
+          "cap": 84
         },
         {
           "enemy": "archer",
-          "perSec": 0.9,
-          "hpMult": 0.56,
-          "cap": 24
+          "perSec": 4.75,
+          "hpMult": 1.28,
+          "cap": 23
         },
         {
-          "enemy": "bomber",
-          "perSec": 0.38,
-          "hpMult": 0.54,
+          "enemy": "assassin",
+          "perSec": 3.58,
+          "hpMult": 1.28,
           "cap": 16
         }
       ]
     },
     {
-      "from": 179,
-      "to": 187,
-      "theme": "3분 정예 후 숨 고르기",
-      "breather": true,
-      "formationChance": 0,
-      "formation": {
-        "type": "none",
-        "interval": 0,
-        "enemy": "grunt",
-        "count": 0
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 2.25,
-          "hpMult": 0.35,
-          "cap": 70
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 1.23,
-          "hpMult": 0.31,
-          "cap": 70
-        }
-      ]
-    },
-    {
-      "from": 187,
-      "to": 260,
-      "theme": "3분 원거리·강시 협공",
+      "from": 210,
+      "to": 300,
+      "theme": "3:30~5:00 정예 러시 · 대군 포위 (탈출구 60° 유지)",
       "spawnPattern": "allAround",
-      "formationChance": 0.12,
+      "formationChance": 1,
       "formation": {
-        "type": "pack",
-        "interval": 14,
+        "type": "surroundGap",
+        "interval": 3.2,
         "enemy": "grunt",
-        "count": 20,
-        "radius": 6.1
+        "count": 48,
+        "gapAngleDeg": 60,
+        "radius": 5.1
       },
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 24,
-          "hpMult": 1.04,
-          "cap": 175
+          "perSec": 140,
+          "hpMult": 1.42,
+          "cap": 270
         },
         {
           "enemy": "wolf",
-          "perSec": 9.5,
-          "hpMult": 0.92,
-          "cap": 105
-        },
-        {
-          "enemy": "jiangshi",
-          "perSec": 3.8,
-          "hpMult": 0.94,
-          "cap": 68
-        },
-        {
-          "enemy": "archer",
-          "perSec": 1.25,
-          "hpMult": 0.76,
-          "cap": 34
-        },
-        {
-          "enemy": "bomber",
-          "perSec": 0.5,
-          "hpMult": 0.74,
-          "cap": 22
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 0.75,
-          "hpMult": 0.8,
-          "cap": 26
-        }
-      ]
-    },
-    {
-      "from": 260,
-      "to": 309,
-      "theme": "3분 원거리·강시 협공 — 파도 고조",
-      "spawnPattern": "allAround",
-      "formationChance": 0.13,
-      "formation": {
-        "type": "pack",
-        "interval": 13,
-        "enemy": "grunt",
-        "count": 22,
-        "radius": 6
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 27,
-          "hpMult": 1.35,
-          "cap": 185
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 11,
-          "hpMult": 1.2,
+          "perSec": 56,
+          "hpMult": 1.36,
           "cap": 115
         },
         {
-          "enemy": "jiangshi",
-          "perSec": 4.5,
-          "hpMult": 1.18,
-          "cap": 78
-        },
-        {
           "enemy": "archer",
-          "perSec": 1.45,
-          "hpMult": 0.98,
-          "cap": 38
-        },
-        {
-          "enemy": "bomber",
-          "perSec": 0.62,
-          "hpMult": 0.96,
-          "cap": 24
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 0.88,
-          "hpMult": 1,
-          "cap": 28
-        }
-      ]
-    },
-    {
-      "from": 309,
-      "to": 329,
-      "theme": "6분 정예·수호 사건 교전",
-      "spawnPattern": "allAround",
-      "formationChance": 0.15,
-      "formation": {
-        "type": "ring",
-        "interval": 10,
-        "enemy": "wolf",
-        "count": 26,
-        "radius": 6
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 32,
-          "hpMult": 1.85,
-          "cap": 210
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 14,
-          "hpMult": 1.65,
-          "cap": 140
-        },
-        {
-          "enemy": "shield",
-          "perSec": 2.8,
-          "hpMult": 1.6,
-          "cap": 60
-        },
-        {
-          "enemy": "archer",
-          "perSec": 1.8,
-          "hpMult": 1.4,
-          "cap": 44
-        },
-        {
-          "enemy": "bomber",
-          "perSec": 0.95,
+          "perSec": 5.28,
           "hpMult": 1.35,
-          "cap": 30
+          "cap": 25
         },
         {
           "enemy": "assassin",
-          "perSec": 1.1,
-          "hpMult": 1.38,
-          "cap": 32
-        }
-      ]
-    },
-    {
-      "from": 329,
-      "to": 337,
-      "theme": "6분 정예 후 숨 고르기",
-      "breather": true,
-      "formationChance": 0,
-      "formation": {
-        "type": "none",
-        "interval": 0,
-        "enemy": "grunt",
-        "count": 0
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 2.32,
-          "hpMult": 0.45,
-          "cap": 105
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 1.29,
-          "hpMult": 0.39,
-          "cap": 105
-        }
-      ]
-    },
-    {
-      "from": 337,
-      "to": 454,
-      "theme": "6분 포위 대형·화약 돌파",
-      "spawnPattern": "allAround",
-      "formationChance": 0.19,
-      "formation": {
-        "type": "ring",
-        "interval": 8,
-        "enemy": "grunt",
-        "count": 32,
-        "radius": 5.7
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 38,
-          "hpMult": 2.35,
-          "cap": 240
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 17,
-          "hpMult": 2.1,
-          "cap": 160
-        },
-        {
-          "enemy": "shield",
-          "perSec": 3.5,
-          "hpMult": 2.05,
-          "cap": 70
-        },
-        {
-          "enemy": "archer",
-          "perSec": 2.3,
-          "hpMult": 1.75,
-          "cap": 52
-        },
-        {
-          "enemy": "bomber",
-          "perSec": 1.2,
-          "hpMult": 1.65,
-          "cap": 36
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 1.35,
-          "hpMult": 1.7,
-          "cap": 38
-        }
-      ]
-    },
-    {
-      "from": 454,
-      "to": 479,
-      "theme": "9분 쌍정예 공세",
-      "spawnPattern": "allAround",
-      "formationChance": 0.21,
-      "formation": {
-        "type": "ring",
-        "interval": 6,
-        "enemy": "grunt",
-        "count": 36,
-        "radius": 5.4
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 48,
-          "hpMult": 3.25,
-          "cap": 265
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 22,
-          "hpMult": 2.9,
-          "cap": 175
-        },
-        {
-          "enemy": "jiangshi",
-          "perSec": 9,
-          "hpMult": 2.8,
-          "cap": 115
-        },
-        {
-          "enemy": "shield",
-          "perSec": 4.8,
-          "hpMult": 2.75,
-          "cap": 80
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 1.85,
-          "hpMult": 2.45,
-          "cap": 50
-        },
-        {
-          "enemy": "shaman",
-          "perSec": 1.45,
-          "hpMult": 2.3,
-          "cap": 40
-        }
-      ]
-    },
-    {
-      "from": 479,
-      "to": 487,
-      "theme": "9분 쌍정예 후 숨 고르기",
-      "breather": true,
-      "formationChance": 0,
-      "formation": {
-        "type": "none",
-        "interval": 0,
-        "enemy": "grunt",
-        "count": 0
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 1.26,
-          "hpMult": 0.24,
-          "cap": 76
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 0.71,
-          "hpMult": 0.21,
-          "cap": 76
-        }
-      ]
-    },
-    {
-      "from": 487,
-      "to": 600,
-      "theme": "9분 혈천교 총공세",
-      "spawnPattern": "allAround",
-      "formationChance": 0.26,
-      "formation": {
-        "type": "ring",
-        "interval": 4,
-        "enemy": "grunt",
-        "count": 44,
-        "radius": 5
-      },
-      "spawns": [
-        {
-          "enemy": "grunt",
-          "perSec": 65,
-          "hpMult": 4.5,
-          "cap": 295
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 30,
-          "hpMult": 4,
-          "cap": 200
-        },
-        {
-          "enemy": "jiangshi",
-          "perSec": 12,
-          "hpMult": 3.85,
-          "cap": 135
-        },
-        {
-          "enemy": "shield",
-          "perSec": 6.5,
-          "hpMult": 3.85,
-          "cap": 95
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 2.3,
-          "hpMult": 3.3,
-          "cap": 62
-        },
-        {
-          "enemy": "shaman",
-          "perSec": 1.9,
-          "hpMult": 3.15,
-          "cap": 50
+          "perSec": 3.97,
+          "hpMult": 1.35,
+          "cap": 18
         }
       ]
     }
   ],
   "elites": [
     {
-      "at": 60,
+      "at": 45,
       "enemy": "elite_ch01_a",
       "count": 1,
-      "hpMult": 0.9
+      "hpMult": 1
     },
     {
-      "at": 90,
+      "at": 105,
+      "enemy": "elite_ch01_a",
+      "count": 1,
+      "hpMult": 1.1
+    },
+    {
+      "at": 175,
       "enemy": "elite_ch01_b",
       "count": 1,
-      "hpMult": 0.9
+      "hpMult": 1.2
     },
     {
-      "at": 180,
-      "enemy": "miniboss_ch01_a",
-      "count": 1,
-      "hpMult": 1,
-      "isMidBoss": true
+      "at": 210,
+      "enemy": "elite_ch01_c",
+      "count": 2,
+      "hpMult": 1.25
     },
     {
       "at": 255,
       "enemy": "elite_ch01_c",
-      "count": 1,
-      "hpMult": 0.83
-    },
-    {
-      "at": 320,
-      "enemy": "elite_ch01_a",
-      "count": 1,
-      "hpMult": 0.61
-    },
-    {
-      "at": 390,
-      "enemy": "miniboss_ch01_b",
-      "count": 1,
-      "hpMult": 1,
-      "isMidBoss": true
-    },
-    {
-      "at": 425,
-      "enemy": "elite_ch01_a",
       "count": 2,
-      "hpMult": 1.55
-    },
-    {
-      "at": 450,
-      "enemy": "elite_ch01_c",
-      "count": 2,
-      "hpMult": 1.55
-    },
-    {
-      "at": 460,
-      "enemy": "elite_ch01_b",
-      "count": 1,
-      "hpMult": 0.72
-    },
-    {
-      "at": 510,
-      "enemy": "elite_ch01_b",
-      "count": 2,
-      "hpMult": 1.6
-    },
-    {
-      "at": 525,
-      "enemy": "elite_ch01_c",
-      "count": 1,
-      "hpMult": 0.8
-    },
-    {
-      "at": 550,
-      "enemy": "elite_ch01_c",
-      "count": 2,
-      "hpMult": 1.6
+      "hpMult": 1.32
     }
   ],
   "events": [
     {
-      "at": 270,
+      "at": 75,
       "type": "beacon",
-      "duration": 38,
+      "duration": 32,
       "hp": 1050,
       "radius": 1.4,
       "reward": "chest_and_wipe",
@@ -756,17 +375,10 @@
   "damageMult": 1.5,
   "midBosses": [
     {
-      "at": 180,
+      "at": 120,
       "enemy": "miniboss_ch01_a",
       "hpMult": 1,
-      "spawnRateMult": 0.15,
-      "reward": "chest_ult_wipe"
-    },
-    {
-      "at": 390,
-      "enemy": "miniboss_ch01_b",
-      "hpMult": 1.45,
-      "spawnRateMult": 0.15,
+      "spawnRateMult": 0.12,
       "reward": "chest_ult_wipe"
     }
   ],
@@ -779,19 +391,19 @@
     "enrageStartSec": 120
   },
   "bossFight": {
-    "spawnRateMult": 0.15,
-    "maxAdds": 12,
+    "spawnRateMult": 0.08,
+    "maxAdds": 14,
     "noElites": true,
     "wardDamageMult": 0.85,
     "enrageStartSec": 90,
     "bossEnrageStartSec": 180,
     "enrageAtkSpeedPerStep": 0.05,
-    "guaranteedDumplingsDuringBoss": 1,
-    "dumplingOnPhaseChange": 1,
+    "guaranteedDumplingsDuringBoss": 0,
+    "dumplingOnPhaseChange": 0,
     "overtimeEnrageStartSec": 120,
     "bossDamageRatioRange": [
-      0.12,
-      0.15
+      0.14,
+      0.18
     ]
   },
   "firstClearBonusSilver": 650,
@@ -801,8 +413,8 @@
   "freeReviveKnockbackRadius": 6,
   "freeReviveCalligraphyKey": "revive.calligraphy",
   "preBossHeal": {
-    "atSec": 580,
-    "healPercent": 0.4,
+    "atSec": 288,
+    "healPercent": 0.1,
     "labelKey": "bossFight.preBossHeal"
   },
   "sectorSize": 56,
@@ -1262,5 +874,2653 @@
       "solid": false
     }
   ],
-  "silverMult": 0.44
+  "silverMult": 0.095,
+  "night": 1,
+  "storyIntroKey": "night.ch01_n1.intro",
+  "enrageStartSec": 85,
+  "nights": [
+    {
+      "id": "ch01_n1",
+      "name": "제1밤",
+      "order": 1,
+      "sect": "huashan",
+      "duration": 300,
+      "bossAt": 300,
+      "bossHpMult": 1,
+      "map": "plumForest",
+      "boss": "boss_ch01_n1",
+      "floorColor": "#566070",
+      "gridColor": "#636f82",
+      "accentColor": "#e58aa5",
+      "unlock": {
+        "type": "default"
+      },
+      "recommendedTraining": {
+        "ratio": 0,
+        "totalLevels": 0,
+        "label": "수련 0단계 (입문)",
+        "masterRatio": 0.5,
+        "lethalRatio": 0.85
+      },
+      "waves": [
+        {
+          "from": 0,
+          "to": 5,
+          "theme": "출현 거리 확보 (안전 5초)",
+          "spawnPattern": "singleSide",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": []
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "theme": "첫 1타 잡졸 무리 진입",
+          "spawnPattern": "singleSide",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 16.5,
+              "hpMult": 0.95,
+              "cap": 38
+            }
+          ]
+        },
+        {
+          "from": 10,
+          "to": 20,
+          "theme": "0:10 첫 예고 공격 (붉은 화살)",
+          "spawnPattern": "allAround",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 18.5,
+              "hpMult": 1,
+              "cap": 48
+            },
+            {
+              "enemy": "archer",
+              "perSec": 1.49,
+              "hpMult": 1,
+              "cap": 6
+            }
+          ]
+        },
+        {
+          "from": 20,
+          "to": 30,
+          "theme": "0:20 돌진 예고 자객 + 늑대 합류",
+          "spawnPattern": "allAround",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 18.5,
+              "hpMult": 1,
+              "cap": 52
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 8.8,
+              "hpMult": 1,
+              "cap": 27
+            },
+            {
+              "enemy": "archer",
+              "perSec": 1.65,
+              "hpMult": 1,
+              "cap": 7
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 1.38,
+              "hpMult": 1,
+              "cap": 5
+            }
+          ]
+        },
+        {
+          "from": 30,
+          "to": 60,
+          "theme": "0:30 첫 포위(탈출구 60°) + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 7.5,
+            "enemy": "wolf",
+            "count": 23,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 26,
+              "hpMult": 1.05,
+              "cap": 72
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 11.2,
+              "hpMult": 1.05,
+              "cap": 36
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.09,
+              "hpMult": 1.05,
+              "cap": 18
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 2.94,
+              "hpMult": 1.05,
+              "cap": 13
+            }
+          ]
+        },
+        {
+          "from": 60,
+          "to": 120,
+          "theme": "1:00~2:00 수호 사건 + 다방향 쇄도",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 6.8,
+            "enemy": "wolf",
+            "count": 28,
+            "gapAngleDeg": 60,
+            "radius": 6
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 44,
+              "hpMult": 1.12,
+              "cap": 110
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 18,
+              "hpMult": 1.1,
+              "cap": 52
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.22,
+              "hpMult": 1.12,
+              "cap": 19
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.07,
+              "hpMult": 1.12,
+              "cap": 14
+            }
+          ]
+        },
+        {
+          "from": 120,
+          "to": 180,
+          "theme": "2:00 소두목 교전 + 중반 대군 썰기",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "pack",
+            "interval": 7,
+            "enemy": "grunt",
+            "count": 34,
+            "radius": 5.8
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 72,
+              "hpMult": 1.22,
+              "cap": 150
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 28,
+              "hpMult": 1.18,
+              "cap": 68
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.49,
+              "hpMult": 1.2,
+              "cap": 21
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.33,
+              "hpMult": 1.2,
+              "cap": 15
+            }
+          ]
+        },
+        {
+          "from": 180,
+          "to": 210,
+          "theme": "3:00~3:30 3차 정예 + 밀도 상승",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 5,
+            "enemy": "grunt",
+            "count": 40,
+            "gapAngleDeg": 60,
+            "radius": 5.5
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 96,
+              "hpMult": 1.32,
+              "cap": 190
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 38,
+              "hpMult": 1.26,
+              "cap": 84
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.75,
+              "hpMult": 1.28,
+              "cap": 23
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.58,
+              "hpMult": 1.28,
+              "cap": 16
+            }
+          ]
+        },
+        {
+          "from": 210,
+          "to": 300,
+          "theme": "3:30~5:00 정예 러시 · 대군 포위 (탈출구 60° 유지)",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 3.2,
+            "enemy": "grunt",
+            "count": 48,
+            "gapAngleDeg": 60,
+            "radius": 5.1
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 140,
+              "hpMult": 1.42,
+              "cap": 270
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 56,
+              "hpMult": 1.36,
+              "cap": 115
+            },
+            {
+              "enemy": "archer",
+              "perSec": 5.28,
+              "hpMult": 1.35,
+              "cap": 25
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.97,
+              "hpMult": 1.35,
+              "cap": 18
+            }
+          ]
+        }
+      ],
+      "elites": [
+        {
+          "at": 45,
+          "enemy": "elite_ch01_a",
+          "count": 1,
+          "hpMult": 1
+        },
+        {
+          "at": 105,
+          "enemy": "elite_ch01_a",
+          "count": 1,
+          "hpMult": 1.1
+        },
+        {
+          "at": 175,
+          "enemy": "elite_ch01_b",
+          "count": 1,
+          "hpMult": 1.2
+        },
+        {
+          "at": 210,
+          "enemy": "elite_ch01_c",
+          "count": 2,
+          "hpMult": 1.25
+        },
+        {
+          "at": 255,
+          "enemy": "elite_ch01_c",
+          "count": 2,
+          "hpMult": 1.32
+        }
+      ],
+      "events": [
+        {
+          "at": 75,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1050,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        }
+      ],
+      "damageMult": 1.5,
+      "midBosses": [
+        {
+          "at": 120,
+          "enemy": "miniboss_ch01_a",
+          "hpMult": 1,
+          "spawnRateMult": 0.12,
+          "reward": "chest_ult_wipe"
+        }
+      ],
+      "winCondition": "boss",
+      "overtime": {
+        "rewardMult": 0.5,
+        "fullMoonAt": 240,
+        "enrageStepSec": 10,
+        "enrageAtkSpeedPerStep": 0.06,
+        "enrageStartSec": 120
+      },
+      "bossFight": {
+        "spawnRateMult": 0.08,
+        "maxAdds": 14,
+        "noElites": true,
+        "wardDamageMult": 0.85,
+        "enrageStartSec": 90,
+        "bossEnrageStartSec": 180,
+        "enrageAtkSpeedPerStep": 0.05,
+        "guaranteedDumplingsDuringBoss": 0,
+        "dumplingOnPhaseChange": 0,
+        "overtimeEnrageStartSec": 120,
+        "bossDamageRatioRange": [
+          0.14,
+          0.18
+        ]
+      },
+      "firstClearBonusSilver": 650,
+      "repeatClearSilverMult": 0.6,
+      "freeRevivals": 0,
+      "freeReviveHpPercent": 0.48,
+      "freeReviveKnockbackRadius": 6,
+      "freeReviveCalligraphyKey": "revive.calligraphy",
+      "preBossHeal": {
+        "atSec": 288,
+        "healPercent": 0.1,
+        "labelKey": "bossFight.preBossHeal"
+      },
+      "sectorSize": 56,
+      "props": [
+        {
+          "id": "ch01_gate_0_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -1.95,
+          "z": -9.8,
+          "rotationY": 0,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.38
+          }
+        },
+        {
+          "id": "ch01_gate_0_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 1.95,
+          "z": -9.8,
+          "rotationY": 0,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.38
+          }
+        },
+        {
+          "id": "ch01_gate_1_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -2.05,
+          "z": -19.2,
+          "rotationY": 0,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_gate_1_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 2.05,
+          "z": -19.2,
+          "rotationY": 0,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_gate_2_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -16.5,
+          "z": -0.33,
+          "rotationY": 1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_2_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -16.5,
+          "z": -4.07,
+          "rotationY": 1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_3_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 17.2,
+          "z": 0.73,
+          "rotationY": -1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_3_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 17.2,
+          "z": 4.47,
+          "rotationY": -1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_wall_0",
+          "kind": "wall",
+          "category": "wall",
+          "x": -6.8,
+          "z": -9.8,
+          "scale": 1.02,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.24,
+            "d": 0.92,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_1",
+          "kind": "wall",
+          "category": "wall",
+          "x": 6.8,
+          "z": -9.8,
+          "scale": 1.02,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.24,
+            "d": 0.92,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_2",
+          "kind": "wall",
+          "category": "wall",
+          "x": -7,
+          "z": -19.2,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.29,
+            "d": 0.94,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_3",
+          "kind": "wall",
+          "category": "wall",
+          "x": 7,
+          "z": -19.2,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.29,
+            "d": 0.94,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_0",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -5.2,
+          "z": -4.2,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.6
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_1",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 5.2,
+          "z": -4,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.59
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_2",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -5.4,
+          "z": 5.4,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.59
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_3",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 5.4,
+          "z": 5.4,
+          "scale": 1.06,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.61
+          }
+        },
+        {
+          "id": "ch01_rock_4",
+          "kind": "rock",
+          "category": "rock",
+          "x": -11.4,
+          "z": -2.6,
+          "scale": 1.08,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.71
+          }
+        },
+        {
+          "id": "ch01_rock_5",
+          "kind": "rock",
+          "category": "rock",
+          "x": 11.6,
+          "z": 4.5,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.73
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_6",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -12.6,
+          "z": -14.2,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_7",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 13,
+          "z": -14.6,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_8",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": -7.8,
+          "z": 13.2,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_9",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": 7.6,
+          "z": 13.4,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_10",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -15.2,
+          "z": 11.8,
+          "scale": 1.14,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.65
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_11",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 15.8,
+          "z": 10.6,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_rock_12",
+          "kind": "rock",
+          "category": "rock",
+          "x": -4.8,
+          "z": 17.8,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.69
+          }
+        },
+        {
+          "id": "ch01_rock_13",
+          "kind": "rock",
+          "category": "rock",
+          "x": 4.8,
+          "z": 17.8,
+          "scale": 1.08,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.71
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_14",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": -20.2,
+          "z": 19.5,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_15",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": 20,
+          "z": 18.8,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_16",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -22.5,
+          "z": -11.2,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_17",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 22.8,
+          "z": -10.5,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_lantern_18",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": -11.2,
+          "z": 6.2,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_lantern_19",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": 11.4,
+          "z": -6.8,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_lantern_20",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": 0,
+          "z": 14.5,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_rack_21",
+          "kind": "rack",
+          "category": "decor",
+          "x": 3.55,
+          "z": -0.2,
+          "scale": 1,
+          "solid": false
+        }
+      ],
+      "silverMult": 0.095,
+      "night": 1,
+      "storyIntroKey": "night.ch01_n1.intro",
+      "enrageStartSec": 85
+    },
+    {
+      "id": "ch01_n2",
+      "name": "제2밤",
+      "order": 1,
+      "sect": "huashan",
+      "duration": 300,
+      "bossAt": 300,
+      "bossHpMult": 1,
+      "map": "plumForest",
+      "boss": "boss_ch01_n2",
+      "floorColor": "#566070",
+      "gridColor": "#636f82",
+      "accentColor": "#e58aa5",
+      "unlock": {
+        "type": "default"
+      },
+      "recommendedTraining": {
+        "ratio": 0,
+        "totalLevels": 0,
+        "label": "수련 0단계 (입문)",
+        "masterRatio": 0.5,
+        "lethalRatio": 0.85
+      },
+      "waves": [
+        {
+          "from": 0,
+          "to": 5,
+          "theme": "출현 거리 확보 (안전 5초)",
+          "spawnPattern": "singleSide",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": []
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "theme": "첫 1타 잡졸 무리 진입",
+          "spawnPattern": "singleSide",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 17.16,
+              "hpMult": 0.98,
+              "cap": 38
+            }
+          ]
+        },
+        {
+          "from": 10,
+          "to": 20,
+          "theme": "0:10 첫 예고 공격 (붉은 화살)",
+          "spawnPattern": "allAround",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 19.24,
+              "hpMult": 1.03,
+              "cap": 48
+            },
+            {
+              "enemy": "archer",
+              "perSec": 1.55,
+              "hpMult": 1.03,
+              "cap": 6
+            }
+          ]
+        },
+        {
+          "from": 20,
+          "to": 30,
+          "theme": "0:20 돌진 예고 자객 + 늑대 합류",
+          "spawnPattern": "allAround",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 19.24,
+              "hpMult": 1.03,
+              "cap": 52
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 9.15,
+              "hpMult": 1.03,
+              "cap": 27
+            },
+            {
+              "enemy": "archer",
+              "perSec": 1.72,
+              "hpMult": 1.03,
+              "cap": 7
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 1.43,
+              "hpMult": 1.03,
+              "cap": 5
+            }
+          ]
+        },
+        {
+          "from": 30,
+          "to": 60,
+          "theme": "0:30 첫 포위(탈출구 60°) + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 7.5,
+            "enemy": "wolf",
+            "count": 23,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 27.04,
+              "hpMult": 1.08,
+              "cap": 72
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 11.65,
+              "hpMult": 1.08,
+              "cap": 36
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.25,
+              "hpMult": 1.08,
+              "cap": 18
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.06,
+              "hpMult": 1.08,
+              "cap": 13
+            }
+          ]
+        },
+        {
+          "from": 60,
+          "to": 120,
+          "theme": "1:00~2:00 수호 사건 + 다방향 쇄도",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 6.8,
+            "enemy": "assassin",
+            "count": 16,
+            "gapAngleDeg": 60,
+            "radius": 6
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 45.76,
+              "hpMult": 1.15,
+              "cap": 110
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 18.72,
+              "hpMult": 1.13,
+              "cap": 52
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.4,
+              "hpMult": 1.15,
+              "cap": 19
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.2,
+              "hpMult": 1.15,
+              "cap": 14
+            }
+          ]
+        },
+        {
+          "from": 120,
+          "to": 180,
+          "theme": "2:00 소두목 교전 + 중반 대군 썰기",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "pack",
+            "interval": 7,
+            "enemy": "grunt",
+            "count": 34,
+            "radius": 5.8
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 74.88,
+              "hpMult": 1.26,
+              "cap": 150
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 29.12,
+              "hpMult": 1.22,
+              "cap": 68
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.67,
+              "hpMult": 1.24,
+              "cap": 21
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.46,
+              "hpMult": 1.24,
+              "cap": 15
+            }
+          ]
+        },
+        {
+          "from": 180,
+          "to": 210,
+          "theme": "3:00~3:30 3차 정예 + 밀도 상승",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 5,
+            "enemy": "grunt",
+            "count": 40,
+            "gapAngleDeg": 60,
+            "radius": 5.5
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 99.84,
+              "hpMult": 1.36,
+              "cap": 190
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 39.52,
+              "hpMult": 1.3,
+              "cap": 84
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.94,
+              "hpMult": 1.32,
+              "cap": 23
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.72,
+              "hpMult": 1.32,
+              "cap": 16
+            }
+          ]
+        },
+        {
+          "from": 210,
+          "to": 300,
+          "theme": "3:30~5:00 정예 러시 · 대군 포위 (탈출구 60° 유지)",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 3.2,
+            "enemy": "grunt",
+            "count": 48,
+            "gapAngleDeg": 60,
+            "radius": 5.1
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 145.6,
+              "hpMult": 1.46,
+              "cap": 270
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 58.24,
+              "hpMult": 1.4,
+              "cap": 115
+            },
+            {
+              "enemy": "archer",
+              "perSec": 5.49,
+              "hpMult": 1.39,
+              "cap": 25
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 4.12,
+              "hpMult": 1.39,
+              "cap": 18
+            }
+          ]
+        }
+      ],
+      "elites": [
+        {
+          "at": 45,
+          "enemy": "elite_ch01_a",
+          "count": 1,
+          "hpMult": 1
+        },
+        {
+          "at": 105,
+          "enemy": "elite_ch01_b",
+          "count": 1,
+          "hpMult": 1.1
+        },
+        {
+          "at": 175,
+          "enemy": "elite_ch01_b",
+          "count": 1,
+          "hpMult": 1.2
+        },
+        {
+          "at": 210,
+          "enemy": "elite_ch01_c",
+          "count": 2,
+          "hpMult": 1.25
+        },
+        {
+          "at": 255,
+          "enemy": "elite_ch01_c",
+          "count": 2,
+          "hpMult": 1.32
+        }
+      ],
+      "events": [
+        {
+          "at": 75,
+          "type": "ally",
+          "duration": 35,
+          "hp": 1050,
+          "radius": 2.4,
+          "reward": "ally_companion",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
+        }
+      ],
+      "damageMult": 1.5,
+      "midBosses": [
+        {
+          "at": 120,
+          "enemy": "miniboss_ch01_a",
+          "hpMult": 1,
+          "spawnRateMult": 0.12,
+          "reward": "chest_ult_wipe"
+        }
+      ],
+      "winCondition": "boss",
+      "overtime": {
+        "rewardMult": 0.5,
+        "fullMoonAt": 240,
+        "enrageStepSec": 10,
+        "enrageAtkSpeedPerStep": 0.06,
+        "enrageStartSec": 120
+      },
+      "bossFight": {
+        "spawnRateMult": 0.08,
+        "maxAdds": 14,
+        "noElites": true,
+        "wardDamageMult": 0.85,
+        "enrageStartSec": 90,
+        "bossEnrageStartSec": 180,
+        "enrageAtkSpeedPerStep": 0.05,
+        "guaranteedDumplingsDuringBoss": 0,
+        "dumplingOnPhaseChange": 0,
+        "overtimeEnrageStartSec": 120,
+        "bossDamageRatioRange": [
+          0.14,
+          0.18
+        ]
+      },
+      "firstClearBonusSilver": 650,
+      "repeatClearSilverMult": 0.6,
+      "freeRevivals": 0,
+      "freeReviveHpPercent": 0.48,
+      "freeReviveKnockbackRadius": 6,
+      "freeReviveCalligraphyKey": "revive.calligraphy",
+      "preBossHeal": {
+        "atSec": 288,
+        "healPercent": 0.1,
+        "labelKey": "bossFight.preBossHeal"
+      },
+      "sectorSize": 56,
+      "props": [
+        {
+          "id": "ch01_gate_0_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -1.95,
+          "z": -9.8,
+          "rotationY": 0,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.38
+          }
+        },
+        {
+          "id": "ch01_gate_0_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 1.95,
+          "z": -9.8,
+          "rotationY": 0,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.38
+          }
+        },
+        {
+          "id": "ch01_gate_1_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -2.05,
+          "z": -19.2,
+          "rotationY": 0,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_gate_1_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 2.05,
+          "z": -19.2,
+          "rotationY": 0,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_gate_2_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -16.5,
+          "z": -0.33,
+          "rotationY": 1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_2_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -16.5,
+          "z": -4.07,
+          "rotationY": 1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_3_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 17.2,
+          "z": 0.73,
+          "rotationY": -1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_3_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 17.2,
+          "z": 4.47,
+          "rotationY": -1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_wall_0",
+          "kind": "wall",
+          "category": "wall",
+          "x": -6.8,
+          "z": -9.8,
+          "scale": 1.02,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.24,
+            "d": 0.92,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_1",
+          "kind": "wall",
+          "category": "wall",
+          "x": 6.8,
+          "z": -9.8,
+          "scale": 1.02,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.24,
+            "d": 0.92,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_2",
+          "kind": "wall",
+          "category": "wall",
+          "x": -7,
+          "z": -19.2,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.29,
+            "d": 0.94,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_3",
+          "kind": "wall",
+          "category": "wall",
+          "x": 7,
+          "z": -19.2,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.29,
+            "d": 0.94,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_0",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -5.2,
+          "z": -4.2,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.6
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_1",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 5.2,
+          "z": -4,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.59
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_2",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -5.4,
+          "z": 5.4,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.59
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_3",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 5.4,
+          "z": 5.4,
+          "scale": 1.06,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.61
+          }
+        },
+        {
+          "id": "ch01_rock_4",
+          "kind": "rock",
+          "category": "rock",
+          "x": -11.4,
+          "z": -2.6,
+          "scale": 1.08,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.71
+          }
+        },
+        {
+          "id": "ch01_rock_5",
+          "kind": "rock",
+          "category": "rock",
+          "x": 11.6,
+          "z": 4.5,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.73
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_6",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -12.6,
+          "z": -14.2,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_7",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 13,
+          "z": -14.6,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_8",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": -7.8,
+          "z": 13.2,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_9",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": 7.6,
+          "z": 13.4,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_10",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -15.2,
+          "z": 11.8,
+          "scale": 1.14,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.65
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_11",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 15.8,
+          "z": 10.6,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_rock_12",
+          "kind": "rock",
+          "category": "rock",
+          "x": -4.8,
+          "z": 17.8,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.69
+          }
+        },
+        {
+          "id": "ch01_rock_13",
+          "kind": "rock",
+          "category": "rock",
+          "x": 4.8,
+          "z": 17.8,
+          "scale": 1.08,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.71
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_14",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": -20.2,
+          "z": 19.5,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_15",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": 20,
+          "z": 18.8,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_16",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -22.5,
+          "z": -11.2,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_17",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 22.8,
+          "z": -10.5,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_lantern_18",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": -11.2,
+          "z": 6.2,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_lantern_19",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": 11.4,
+          "z": -6.8,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_lantern_20",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": 0,
+          "z": 14.5,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_rack_21",
+          "kind": "rack",
+          "category": "decor",
+          "x": 3.55,
+          "z": -0.2,
+          "scale": 1,
+          "solid": false
+        }
+      ],
+      "silverMult": 0.088,
+      "night": 2,
+      "storyIntroKey": "night.ch01_n2.intro",
+      "enrageStartSec": 85
+    },
+    {
+      "id": "ch01_n3",
+      "name": "제3밤",
+      "order": 1,
+      "sect": "huashan",
+      "duration": 300,
+      "bossAt": 300,
+      "bossHpMult": 1,
+      "map": "plumForest",
+      "boss": "boss_blackwind",
+      "floorColor": "#566070",
+      "gridColor": "#636f82",
+      "accentColor": "#e58aa5",
+      "unlock": {
+        "type": "default"
+      },
+      "recommendedTraining": {
+        "ratio": 0,
+        "totalLevels": 0,
+        "label": "수련 0단계 (입문)",
+        "masterRatio": 0.5,
+        "lethalRatio": 0.85
+      },
+      "waves": [
+        {
+          "from": 0,
+          "to": 5,
+          "theme": "출현 거리 확보 (안전 5초)",
+          "spawnPattern": "singleSide",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": []
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "theme": "첫 1타 잡졸 무리 진입",
+          "spawnPattern": "singleSide",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 17.66,
+              "hpMult": 1.01,
+              "cap": 38
+            }
+          ]
+        },
+        {
+          "from": 10,
+          "to": 20,
+          "theme": "0:10 첫 예고 공격 (붉은 화살)",
+          "spawnPattern": "allAround",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 19.8,
+              "hpMult": 1.06,
+              "cap": 48
+            },
+            {
+              "enemy": "archer",
+              "perSec": 1.59,
+              "hpMult": 1.06,
+              "cap": 6
+            }
+          ]
+        },
+        {
+          "from": 20,
+          "to": 30,
+          "theme": "0:20 돌진 예고 자객 + 늑대 합류",
+          "spawnPattern": "allAround",
+          "formationChance": 0,
+          "formation": {
+            "type": "none",
+            "interval": 0,
+            "enemy": "grunt",
+            "count": 0
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 19.8,
+              "hpMult": 1.06,
+              "cap": 52
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 9.42,
+              "hpMult": 1.06,
+              "cap": 27
+            },
+            {
+              "enemy": "archer",
+              "perSec": 1.77,
+              "hpMult": 1.06,
+              "cap": 7
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 1.48,
+              "hpMult": 1.06,
+              "cap": 5
+            }
+          ]
+        },
+        {
+          "from": 30,
+          "to": 60,
+          "theme": "0:30 첫 포위(탈출구 60°) + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 7.5,
+            "enemy": "wolf",
+            "count": 23,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 27.82,
+              "hpMult": 1.11,
+              "cap": 72
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 11.98,
+              "hpMult": 1.11,
+              "cap": 36
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.38,
+              "hpMult": 1.11,
+              "cap": 18
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.15,
+              "hpMult": 1.11,
+              "cap": 13
+            }
+          ]
+        },
+        {
+          "from": 60,
+          "to": 120,
+          "theme": "1:00~2:00 수호 사건 + 다방향 쇄도",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 6.8,
+            "enemy": "wolf",
+            "count": 28,
+            "gapAngleDeg": 60,
+            "radius": 6
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 47.08,
+              "hpMult": 1.19,
+              "cap": 110
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 19.26,
+              "hpMult": 1.17,
+              "cap": 52
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.51,
+              "hpMult": 1.19,
+              "cap": 19
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.29,
+              "hpMult": 1.19,
+              "cap": 14
+            }
+          ]
+        },
+        {
+          "from": 120,
+          "to": 180,
+          "theme": "2:00 소두목 교전 + 중반 대군 썰기",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "pack",
+            "interval": 7,
+            "enemy": "grunt",
+            "count": 34,
+            "radius": 5.8
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 77.04,
+              "hpMult": 1.29,
+              "cap": 150
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 29.96,
+              "hpMult": 1.25,
+              "cap": 68
+            },
+            {
+              "enemy": "archer",
+              "perSec": 4.8,
+              "hpMult": 1.27,
+              "cap": 21
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.56,
+              "hpMult": 1.27,
+              "cap": 15
+            }
+          ]
+        },
+        {
+          "from": 180,
+          "to": 210,
+          "theme": "3:00~3:30 3차 정예 + 밀도 상승",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 5,
+            "enemy": "grunt",
+            "count": 40,
+            "gapAngleDeg": 60,
+            "radius": 5.5
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 102.72,
+              "hpMult": 1.4,
+              "cap": 190
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 40.66,
+              "hpMult": 1.34,
+              "cap": 84
+            },
+            {
+              "enemy": "archer",
+              "perSec": 5.08,
+              "hpMult": 1.36,
+              "cap": 23
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 3.84,
+              "hpMult": 1.36,
+              "cap": 16
+            }
+          ]
+        },
+        {
+          "from": 210,
+          "to": 300,
+          "theme": "3:30~5:00 정예 러시 · 대군 포위 (탈출구 60° 유지)",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 3.2,
+            "enemy": "grunt",
+            "count": 48,
+            "gapAngleDeg": 60,
+            "radius": 5.1
+          },
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 149.8,
+              "hpMult": 1.51,
+              "cap": 270
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 59.92,
+              "hpMult": 1.44,
+              "cap": 115
+            },
+            {
+              "enemy": "archer",
+              "perSec": 5.65,
+              "hpMult": 1.43,
+              "cap": 25
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 4.25,
+              "hpMult": 1.43,
+              "cap": 18
+            }
+          ]
+        }
+      ],
+      "elites": [
+        {
+          "at": 45,
+          "enemy": "elite_ch01_a",
+          "count": 1,
+          "hpMult": 1
+        },
+        {
+          "at": 105,
+          "enemy": "elite_ch01_b",
+          "count": 1,
+          "hpMult": 1.1
+        },
+        {
+          "at": 175,
+          "enemy": "elite_ch01_b",
+          "count": 1,
+          "hpMult": 1.2
+        },
+        {
+          "at": 210,
+          "enemy": "elite_ch01_c",
+          "count": 2,
+          "hpMult": 1.25
+        },
+        {
+          "at": 255,
+          "enemy": "elite_ch01_c",
+          "count": 2,
+          "hpMult": 1.4
+        }
+      ],
+      "events": [
+        {
+          "at": 75,
+          "type": "plaque",
+          "duration": 32,
+          "hp": 1050,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        }
+      ],
+      "damageMult": 1.5,
+      "midBosses": [
+        {
+          "at": 120,
+          "enemy": "miniboss_ch01_b",
+          "hpMult": 1,
+          "spawnRateMult": 0.12,
+          "reward": "chest_ult_wipe"
+        }
+      ],
+      "winCondition": "boss",
+      "overtime": {
+        "rewardMult": 0.5,
+        "fullMoonAt": 240,
+        "enrageStepSec": 10,
+        "enrageAtkSpeedPerStep": 0.06,
+        "enrageStartSec": 120
+      },
+      "bossFight": {
+        "spawnRateMult": 0.08,
+        "maxAdds": 14,
+        "noElites": true,
+        "wardDamageMult": 0.85,
+        "enrageStartSec": 90,
+        "bossEnrageStartSec": 180,
+        "enrageAtkSpeedPerStep": 0.05,
+        "guaranteedDumplingsDuringBoss": 0,
+        "dumplingOnPhaseChange": 0,
+        "overtimeEnrageStartSec": 120,
+        "bossDamageRatioRange": [
+          0.14,
+          0.18
+        ]
+      },
+      "firstClearBonusSilver": 650,
+      "repeatClearSilverMult": 0.6,
+      "freeRevivals": 0,
+      "freeReviveHpPercent": 0.48,
+      "freeReviveKnockbackRadius": 6,
+      "freeReviveCalligraphyKey": "revive.calligraphy",
+      "preBossHeal": {
+        "atSec": 288,
+        "healPercent": 0.1,
+        "labelKey": "bossFight.preBossHeal"
+      },
+      "sectorSize": 56,
+      "props": [
+        {
+          "id": "ch01_gate_0_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -1.95,
+          "z": -9.8,
+          "rotationY": 0,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.38
+          }
+        },
+        {
+          "id": "ch01_gate_0_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 1.95,
+          "z": -9.8,
+          "rotationY": 0,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.38
+          }
+        },
+        {
+          "id": "ch01_gate_1_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -2.05,
+          "z": -19.2,
+          "rotationY": 0,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_gate_1_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 2.05,
+          "z": -19.2,
+          "rotationY": 0,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_gate_2_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -16.5,
+          "z": -0.33,
+          "rotationY": 1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_2_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": -16.5,
+          "z": -4.07,
+          "rotationY": 1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_3_L",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 17.2,
+          "z": 0.73,
+          "rotationY": -1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_gate_3_R",
+          "kind": "gate_pillar",
+          "category": "building",
+          "x": 17.2,
+          "z": 4.47,
+          "rotationY": -1.57,
+          "scale": 0.96,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.36
+          }
+        },
+        {
+          "id": "ch01_wall_0",
+          "kind": "wall",
+          "category": "wall",
+          "x": -6.8,
+          "z": -9.8,
+          "scale": 1.02,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.24,
+            "d": 0.92,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_1",
+          "kind": "wall",
+          "category": "wall",
+          "x": 6.8,
+          "z": -9.8,
+          "scale": 1.02,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.24,
+            "d": 0.92,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_2",
+          "kind": "wall",
+          "category": "wall",
+          "x": -7,
+          "z": -19.2,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.29,
+            "d": 0.94,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_wall_3",
+          "kind": "wall",
+          "category": "wall",
+          "x": 7,
+          "z": -19.2,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "box",
+            "w": 2.29,
+            "d": 0.94,
+            "cornerRadius": 0.35
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_0",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -5.2,
+          "z": -4.2,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.6
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_1",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 5.2,
+          "z": -4,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.59
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_2",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -5.4,
+          "z": 5.4,
+          "scale": 1.04,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.59
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_3",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 5.4,
+          "z": 5.4,
+          "scale": 1.06,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.61
+          }
+        },
+        {
+          "id": "ch01_rock_4",
+          "kind": "rock",
+          "category": "rock",
+          "x": -11.4,
+          "z": -2.6,
+          "scale": 1.08,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.71
+          }
+        },
+        {
+          "id": "ch01_rock_5",
+          "kind": "rock",
+          "category": "rock",
+          "x": 11.6,
+          "z": 4.5,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.73
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_6",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -12.6,
+          "z": -14.2,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_7",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 13,
+          "z": -14.6,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_8",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": -7.8,
+          "z": 13.2,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_9",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": 7.6,
+          "z": 13.4,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_10",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -15.2,
+          "z": 11.8,
+          "scale": 1.14,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.65
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_11",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 15.8,
+          "z": 10.6,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_rock_12",
+          "kind": "rock",
+          "category": "rock",
+          "x": -4.8,
+          "z": 17.8,
+          "scale": 1.05,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.69
+          }
+        },
+        {
+          "id": "ch01_rock_13",
+          "kind": "rock",
+          "category": "rock",
+          "x": 4.8,
+          "z": 17.8,
+          "scale": 1.08,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.71
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_14",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": -20.2,
+          "z": 19.5,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_15",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": 20,
+          "z": 18.8,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_a_16",
+          "kind": "plum_tree_a",
+          "category": "tree",
+          "x": -22.5,
+          "z": -11.2,
+          "scale": 1.1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.63
+          }
+        },
+        {
+          "id": "ch01_plum_tree_b_17",
+          "kind": "plum_tree_b",
+          "category": "tree",
+          "x": 22.8,
+          "z": -10.5,
+          "scale": 1.12,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.64
+          }
+        },
+        {
+          "id": "ch01_lantern_18",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": -11.2,
+          "z": 6.2,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_lantern_19",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": 11.4,
+          "z": -6.8,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_lantern_20",
+          "kind": "lantern",
+          "category": "lantern_cluster",
+          "x": 0,
+          "z": 14.5,
+          "scale": 1,
+          "solid": true,
+          "collider": {
+            "shape": "circle",
+            "r": 0.4
+          }
+        },
+        {
+          "id": "ch01_rack_21",
+          "kind": "rack",
+          "category": "decor",
+          "x": 3.55,
+          "z": -0.2,
+          "scale": 1,
+          "solid": false
+        }
+      ],
+      "silverMult": 0.105,
+      "night": 3,
+      "storyIntroKey": "night.ch01_n3.intro",
+      "enrageStartSec": 100
+    }
+  ]
 }

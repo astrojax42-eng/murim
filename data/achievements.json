@@ -18,47 +18,47 @@
     "id": "ach_survive_3m",
     "category": "survival",
     "name": "달이 기울기 전에",
-    "desc": "첫 소두목이 나타나는 밤의 문턱 — 한 판에서 3분을 버텨라.",
+    "desc": "첫 고비를 넘어 밤에 적응하다 — 한 판에서 1분 30초를 버텨라.",
     "condition": {
       "type": "surviveSec",
-      "target": 180
+      "target": 90
     },
     "reward": {
       "type": "gold",
       "amount": 80
     },
-    "storyLine": "첫 소두목이 나타나는 밤의 문턱"
+    "storyLine": "첫 고비를 넘어 밤에 적응하다"
   },
   {
     "id": "ach_survive_6m",
     "category": "survival",
     "name": "자시의 고비",
-    "desc": "어둠이 가장 깊어지는 한밤중 — 한 판에서 6분을 버텨라.",
+    "desc": "소두목을 넘어 밤의 허리를 건너다 — 한 판에서 3분을 버텨라.",
     "condition": {
       "type": "surviveSec",
-      "target": 360
+      "target": 180
     },
     "reward": {
       "type": "unlockSkill",
       "id": "lionRoar",
       "amount": 100
     },
-    "storyLine": "어둠이 가장 깊어지는 한밤중"
+    "storyLine": "소두목을 넘어 밤의 허리를 건너다"
   },
   {
     "id": "ach_survive_9m",
     "category": "survival",
     "name": "축시의 혈전",
-    "desc": "새벽을 코앞에 둔 마지막 숨 고르기 — 한 판에서 9분을 버텨라.",
+    "desc": "마두 출현 직전의 맹공을 견디다 — 한 판에서 4분 30초를 버텨라.",
     "condition": {
       "type": "surviveSec",
-      "target": 540
+      "target": 270
     },
     "reward": {
       "type": "gold",
       "amount": 140
     },
-    "storyLine": "새벽을 코앞에 둔 마지막 숨 고르기"
+    "storyLine": "마두 출현 직전의 맹공을 견디다"
   },
   {
     "id": "ach_first_clear",
@@ -109,10 +109,10 @@
     "id": "ach_kills_run_500",
     "category": "combat",
     "name": "칼끝에 맺힌 서리",
-    "desc": "수백의 어둠을 홀로 가르다 — 한 판에서 적 500마리를 처치하라.",
+    "desc": "수백의 어둠을 홀로 가르다 — 한 판에서 적 400마리를 처치하라.",
     "condition": {
       "type": "runKills",
-      "target": 500
+      "target": 400
     },
     "reward": {
       "type": "unlockSkill",
@@ -125,10 +125,10 @@
     "id": "ach_kills_run_2000",
     "category": "combat",
     "name": "천인참",
-    "desc": "천의 그림자를 넘어 새벽으로 — 한 판에서 적 2,000마리를 처치하라.",
+    "desc": "천의 그림자를 넘어 새벽으로 — 한 판에서 적 1,200마리를 처치하라.",
     "condition": {
       "type": "runKills",
-      "target": 2000
+      "target": 1200
     },
     "reward": {
       "type": "gold",
@@ -140,10 +140,10 @@
     "id": "ach_kills_run_5000",
     "category": "combat",
     "name": "만마 일소",
-    "desc": "밤의 물결을 단칼에 잠재우다 — 한 판에서 적 5,000마리를 처치하라.",
+    "desc": "밤의 물결을 단칼에 잠재우다 — 한 판에서 적 2,500마리를 처치하라.",
     "condition": {
       "type": "runKills",
-      "target": 5000
+      "target": 2500
     },
     "reward": {
       "type": "gold",
@@ -214,11 +214,11 @@
   {
     "id": "ach_boss_fast",
     "category": "combat",
-    "name": "속전속결",
-    "desc": "마두에게 숨 쉴 틈을 주지 마라 — 마두 등장 후 60초 안에 처치하라.",
+    "name": "기선 제압",
+    "desc": "마두에게 숨 쉴 틈을 주지 마라 — 마두 등장 후 45초 안에 처치하라.",
     "condition": {
       "type": "bossKillUnderSec",
-      "target": 60
+      "target": 45
     },
     "reward": {
       "type": "gold",
@@ -628,33 +628,33 @@
   {
     "id": "ach_evolve_3_run",
     "category": "build",
-    "name": "삼대 오의",
-    "desc": "세 갈래 절학이 한 밤에 피어나다 — 한 판에서 오의 3개 이상 각성하라 (영구 새로고침 +1회).",
+    "name": "오의 개안",
+    "desc": "절학의 문을 열어 밤을 밝히다 — 한 판에서 오의 1개 이상 각성하라 (영구 새로고침 +1회).",
     "condition": {
       "type": "runEvolutions",
-      "target": 3
+      "target": 1
     },
     "reward": {
       "type": "gold",
       "amount": 250,
       "bonusRerolls": 1
     },
-    "storyLine": "세 갈래 절학이 한 밤에 피어나다"
+    "storyLine": "절학의 문을 열어 밤을 밝히다"
   },
   {
     "id": "ach_evolve_5_run",
     "category": "build",
     "name": "절정 무학",
-    "desc": "다섯 오의로 밤하늘을 수놓다 — 한 판에서 오의 5개 이상 각성하라.",
+    "desc": "두 갈래 오의로 밤하늘을 수놓다 — 한 판에서 오의 2개 이상 각성하라.",
     "condition": {
       "type": "runEvolutions",
-      "target": 5
+      "target": 2
     },
     "reward": {
       "type": "gold",
       "amount": 450
     },
-    "storyLine": "다섯 오의로 밤하늘을 수놓다"
+    "storyLine": "두 갈래 오의로 밤하늘을 수놓다"
   },
   {
     "id": "ach_evolve_all22",
@@ -675,10 +675,10 @@
     "id": "ach_level_30",
     "category": "build",
     "name": "기해 충만",
-    "desc": "단전에 맑은 기운이 차오르다 — 한 판에서 레벨 30에 도달하라.",
+    "desc": "단전에 맑은 기운이 차오르다 — 한 판에서 레벨 10에 도달하라.",
     "condition": {
       "type": "runLevel",
-      "target": 30
+      "target": 10
     },
     "reward": {
       "type": "gold",
@@ -690,10 +690,10 @@
     "id": "ach_level_50",
     "category": "build",
     "name": "화경 입문",
-    "desc": "움직임 하나가 곧 무공이 되다 — 한 판에서 레벨 50에 도달하라.",
+    "desc": "움직임 하나가 곧 무공이 되다 — 한 판에서 레벨 14에 도달하라.",
     "condition": {
       "type": "runLevel",
-      "target": 50
+      "target": 14
     },
     "reward": {
       "type": "gold",
@@ -705,16 +705,16 @@
     "id": "ach_full_slots",
     "category": "build",
     "name": "육합 무장",
-    "desc": "열두 비급을 빈틈없이 갖추다 — 한 판에서 공격 스킬 6칸과 보조 스킬 6칸을 모두 채워라.",
+    "desc": "여섯 비급을 빈틈없이 갖추다 — 한 판에서 무공과 심법 6칸을 모두 채워라.",
     "condition": {
       "type": "fullSlots",
-      "target": 12
+      "target": 6
     },
     "reward": {
       "type": "gold",
       "amount": 160
     },
-    "storyLine": "열두 비급을 빈틈없이 갖추다"
+    "storyLine": "여섯 비급을 빈틈없이 갖추다"
   },
   {
     "id": "ach_event_beacon",

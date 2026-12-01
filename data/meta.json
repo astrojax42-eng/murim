@@ -7,7 +7,10 @@
     "prologue": true,
     "accountReset": false,
     "dailyRewards": false,
-    "sectIdentity": false
+    "sectIdentity": false,
+    "nights": true,
+    "cardRework": true,
+    "bossEnrage": true
   },
   "upgrades": [
     {
@@ -566,16 +569,16 @@
     }
   ],
   "xpCurve": {
-    "base": 17,
-    "linear": 25,
-    "powCoef": 2.65,
+    "base": 155,
+    "linear": 420,
+    "powCoef": 37,
     "powExp": 2.06
   },
   "ultGauge": {
     "maxGauge": 100,
-    "perSecond": 0.55,
-    "perNormalKill": 0.06,
-    "perEliteKill": 8,
+    "perSecond": 0.22,
+    "perNormalKill": 0.007,
+    "perEliteKill": 3.2,
     "minIntervalSec": 32,
     "threeBar": {
       "maxBars": 3,
@@ -589,15 +592,15 @@
         15,
         20
       ],
-      "minBarIntervalSec": 12,
-      "perSecond": 1.3,
-      "perNormalKill": 0.17,
-      "perEliteKill": 12,
-      "perCombo25": 3,
-      "perNearMiss": 7,
-      "perDamageTaken": 0.4,
+      "minBarIntervalSec": 16,
+      "perSecond": 0.4,
+      "perNormalKill": 0.01,
+      "perEliteKill": 3.8,
+      "perCombo25": 0.6,
+      "perNearMiss": 1.8,
+      "perDamageTaken": 0.28,
       "perBossOpenHit": 0.4,
-      "ultOrbGauge": 16.67,
+      "ultOrbGauge": 9,
       "stageGapSec": 0.25,
       "stage1InvulnSec": 0.25,
       "stage2InvulnSec": 0.6,
@@ -612,8 +615,8 @@
         25,
         35
       ],
-      "bossPerSecond": 1.65,
-      "bossPerNormalKill": 0.18,
+      "bossPerSecond": 0.9,
+      "bossPerNormalKill": 0.02,
       "perBossHit": 0.08
     },
     "ultBarSlots": {
@@ -798,10 +801,10 @@
     "redOrbChance": 0.06,
     "earlyDumplingMult": 1,
     "earlyDumplingSec": 180,
-    "dumplingHealPercent": 0.2,
-    "dumplingLowHpThreshold": 0.4,
-    "dumplingLowHpMult": 2.2,
-    "dumplingPitySec": 85,
+    "dumplingHealPercent": 0.16,
+    "dumplingLowHpThreshold": 0.35,
+    "dumplingLowHpMult": 1.5,
+    "dumplingPitySec": 110,
     "dumplingLifetimeSec": 0,
     "dumplingOffscreenIndicator": true,
     "ultOrbChance": 0.0042
@@ -809,7 +812,7 @@
   "combatTiming": {
     "meleeWindupSec": 0.55,
     "meleeCooldownSec": 1.2,
-    "playerInvulnSec": 0.5,
+    "playerInvulnSec": 0.44,
     "minDamageRatio": 0.3,
     "stageDamagePerChapter": 0.1,
     "reapproachWindupSec": 0.35,
@@ -832,7 +835,7 @@
     "growth": 0,
     "ultGaugeGain": 0,
     "purebloodOwnSectOnly": true,
-    "soloMaxWeaponLevel": 8,
+    "soloMaxWeaponLevel": 4,
     "note": "혼자 출전하면 내 문파 스킬 5종만 나오며 최고 성급이 8성까지 열립니다.",
     "soloLevel78BonusPerLevel": 0.05
   },
@@ -866,7 +869,7 @@
     "lungeDist": 0.6,
     "lungeDurationSec": 0.12,
     "earlyLungeDist": 0.42,
-    "archerLeadFactor": 0.45
+    "archerLeadFactor": 0.64
   },
   "rerollsPerRun": 1,
   "rerollConfig": {
@@ -1266,13 +1269,115 @@
         0.07
       ],
       "dumplingOnPhaseChange": 0,
-      "preBossHealAtSec": 580,
-      "preBossHealPercent": 0.08,
+      "preBossHealAtSec": 288,
+      "preBossHealPercent": 0.1,
       "freeRevivals": 0,
       "freeReviveHpPercent": 0.3,
       "overtimeEnrageStartSec": 120,
-      "spawnRateMult": 0.06,
-      "maxAdds": 16
+      "spawnRateMult": 0.08,
+      "maxAdds": 14
+    },
+    "enrage": {
+      "disableLegacyGradualStacks": true,
+      "warnBeforeSec": 30,
+      "easyStartBonusSec": 30,
+      "midBossWarnSec": 45,
+      "midBossEnrageSec": 60,
+      "fastKillReward": {
+        "silverBonusPct": 0.15,
+        "labelKey": "ui.result.fastKillBadge",
+        "descKey": "ui.result.fastKillLine"
+      },
+      "stageStartSec": {
+        "ch01": 100,
+        "ch01_n1": 85,
+        "ch01_n2": 85,
+        "ch01_n3": 100,
+        "ch02_n1": 85,
+        "ch02_n2": 85,
+        "ch02_n3": 95,
+        "ch02": 95,
+        "ch03_n1": 85,
+        "ch03_n2": 85,
+        "ch03_n3": 100,
+        "ch03": 100,
+        "ch04_n1": 80,
+        "ch04_n2": 80,
+        "ch04_n3": 95,
+        "ch04": 95,
+        "ch05_n1": 80,
+        "ch05_n2": 80,
+        "ch05_n3": 95,
+        "ch05": 95,
+        "ch06_n1": 80,
+        "ch06_n2": 80,
+        "ch06_n3": 95,
+        "ch06": 95,
+        "ch07_n1": 85,
+        "ch07_n2": 85,
+        "ch07_n3": 100,
+        "ch07": 100,
+        "ch08_n1": 85,
+        "ch08_n2": 85,
+        "ch08_n3": 100,
+        "ch08": 100,
+        "ch09_n1": 85,
+        "ch09_n2": 85,
+        "ch09_n3": 100,
+        "ch09": 100,
+        "ch10_n1": 90,
+        "ch10_n2": 90,
+        "ch10_n3": 105,
+        "ch10": 105,
+        "ch11_n1": 90,
+        "ch11_n2": 90,
+        "ch11_n3": 115,
+        "ch11": 115
+      },
+      "tiers": [
+        {
+          "tier": 1,
+          "offsetSec": 0,
+          "attackSpeedBonus": 0.4,
+          "moveSpeedBonus": 0.25,
+          "patternCooldownMult": 0.65,
+          "addSpawnMult": 2,
+          "damageBonus": 0.35,
+          "aoeRadiusBonus": 0,
+          "bossDamageTakenMult": 1,
+          "edgeShrinkPerSec": 0,
+          "edgeMinRadius": 14,
+          "edgeZoneHpPctPerSec": 0
+        },
+        {
+          "tier": 2,
+          "offsetSec": 35,
+          "attackSpeedBonus": 0.4,
+          "moveSpeedBonus": 0.25,
+          "patternCooldownMult": 0.65,
+          "addSpawnMult": 2,
+          "damageBonus": 0.6,
+          "aoeRadiusBonus": 0.3,
+          "bossDamageTakenMult": 1,
+          "edgeShrinkPerSec": 0.16,
+          "edgeMinRadius": 5.5,
+          "edgeZoneHpPctPerSec": 0.05
+        },
+        {
+          "tier": 3,
+          "offsetSec": 70,
+          "attackSpeedBonus": 0.6,
+          "moveSpeedBonus": 0.35,
+          "patternCooldownMult": 0.55,
+          "addSpawnMult": 2,
+          "damageBonus": 1.5,
+          "aoeRadiusBonus": 0.45,
+          "bossDamageTakenMult": 1,
+          "edgeShrinkPerSec": 0.22,
+          "edgeMinRadius": 5,
+          "edgeZoneHpPctPerSec": 0.1
+        }
+      ]
     }
   },
   "overtime": {
@@ -1330,9 +1435,9 @@
     }
   },
   "healPaths": {
-    "levelUpHealPercent": 0.02,
-    "eliteKillHealPercent": 0.04,
-    "midBossKillHealPercent": 0.15,
+    "levelUpHealPercent": 0.06,
+    "eliteKillHealPercent": 0.02,
+    "midBossKillHealPercent": 0.08,
     "xpBurstHeal": false,
     "note": "체력 회복은 위기 만두·레벨업(2%)·정예(4%)·소두목(15%)·조식 수련으로 절제해 긴장감을 유지한다."
   },
@@ -1350,12 +1455,12 @@
     "vsMinionAppliesTo": "normal",
     "comboWindowSec": 2,
     "unstoppableMilestones": [
-      10,
       25,
       50,
-      100
+      100,
+      200
     ],
-    "unstoppableDurationSec": 3,
+    "unstoppableDurationSec": 2,
     "unstoppableAreaBonus": 0.15,
     "unstoppableMoveSpeedBonus": 0.1,
     "unstoppableMagnetRadius": 8.5,
@@ -1873,5 +1978,9 @@
       "avoidRepeatPrevRule": true
     }
   },
-  "build": "20261202-001828-b1a250"
+  "progression": {
+    "levelUpMinIntervalSec": 12,
+    "tryEasyAfterDefeats": 2
+  },
+  "build": "20261202-015206-8cd07a"
 }

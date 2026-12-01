@@ -241,6 +241,14 @@
     "wudang": "wudang.webp",
     "wudang_face": "wudang_face.webp",
     "zhongnan": "zhongnan.webp",
-    "zhongnan_face": "zhongnan_face.webp"
+    "zhongnan_face": "zhongnan_face.webp",
+    "boss_ch01_n1": "miniboss_ch01_a_face.webp",
+    "boss_ch01_n1_face": "miniboss_ch01_a_face.webp",
+    "boss_ch01_n2": "miniboss_ch01_b_face.webp",
+    "boss_ch01_n2_face": "miniboss_ch01_b_face.webp",
+    "boss_ch02_n1": "miniboss_ch02_a_face.webp",
+    "boss_ch02_n1_face": "miniboss_ch02_a_face.webp",
+    "boss_ch02_n2": "miniboss_ch02_b_face.webp",
+    "boss_ch02_n2_face": "miniboss_ch02_b_face.webp"
   }
 }

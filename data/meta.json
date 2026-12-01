@@ -1981,6 +1981,5 @@
   "progression": {
     "levelUpMinIntervalSec": 12,
     "tryEasyAfterDefeats": 2
-  },
-  "build": "20261202-015206-8cd07a"
+  }
 }

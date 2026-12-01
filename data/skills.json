@@ -123,7 +123,7 @@
     "behavior": "nova",
     "maxLevel": 6,
     "base": {
-      "damage": 56,
+      "damage": 67,
       "cooldown": 0.79,
       "radius": 3.95,
       "knockback": 1.08,
@@ -2474,18 +2474,18 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 48,
-      "cooldown": 1.24,
+      "damage": 57,
+      "cooldown": 1.08,
       "radius": 2.94,
       "knockback": 1.32,
       "waves": 3,
-      "explodeDamage": 12,
+      "explodeDamage": 14,
       "explodeRadius": 1.25,
       "stunDuration": 0.18,
       "color": "#ffd059",
       "bossDamageMult": 1.35,
       "hitstop": 0.055,
-      "vsBossMult": 1.12
+      "vsBossMult": 1.34
     },
     "descTemplate": "{base.waves}겹 충격파로 휩쓸고 가장자리에서 연쇄 금빛 폭발이 일어납니다.",
     "sect": "shaolin",
@@ -2543,7 +2543,7 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 122,
+      "damage": 102,
       "cooldown": 0.34,
       "count": 4,
       "radius": 1.75,
@@ -4362,7 +4362,7 @@
     "behavior": "strike",
     "maxLevel": 6,
     "base": {
-      "damage": 48,
+      "damage": 57,
       "cooldown": 2.6,
       "count": 1,
       "radius": 2.1,

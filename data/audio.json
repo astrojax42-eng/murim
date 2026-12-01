@@ -435,9 +435,9 @@
       "cooldownMs": 110
     },
     "arhatStaff": {
-      "cast": "sfx_swing_blunt",
-      "hit": "sfx_hit_blunt",
-      "volume": 0.6,
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_hit_fist",
+      "volume": 0.62,
       "perFrameLimit": 1,
       "cooldownMs": 120
     },
@@ -736,9 +736,9 @@
       "cooldownMs": 105
     },
     "dharma18": {
-      "cast": "sfx_swing_blunt",
-      "hit": "sfx_hit_blunt",
-      "volume": 0.64,
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_hit_fist",
+      "volume": 0.66,
       "perFrameLimit": 1,
       "cooldownMs": 120
     },
@@ -894,7 +894,7 @@
     },
     "goldenPalm": {
       "cast": "sfx_ultimate_cast",
-      "hit": "sfx_hit_blunt",
+      "hit": "sfx_palm_blast",
       "volume": 0.64,
       "perFrameLimit": 1,
       "cooldownMs": 220

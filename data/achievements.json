@@ -463,7 +463,7 @@
     "id": "ach_sect_shaolin",
     "category": "sect",
     "name": "소림의 금종",
-    "desc": "혜강의 나한봉으로 산문을 지키다 — 소림사 혜강으로 1회 승리하라.",
+    "desc": "혜강의 나한권으로 산문을 지키다 — 소림사 혜강으로 1회 승리하라.",
     "condition": {
       "type": "clearChar",
       "char": "shaolin"
@@ -472,7 +472,7 @@
       "type": "gold",
       "amount": 160
     },
-    "storyLine": "혜강의 나한봉으로 산문을 지키다"
+    "storyLine": "혜강의 나한권으로 산문을 지키다"
   },
   {
     "id": "ach_sect_gaibang",

@@ -570,7 +570,7 @@
       "perCombo25": 3,
       "perNearMiss": 7,
       "perDamageTaken": 0.4,
-      "perBossOpenHit": 0.85,
+      "perBossOpenHit": 0.4,
       "ultOrbGauge": 16.67,
       "stageGapSec": 0.25,
       "stage1InvulnSec": 0.25,
@@ -586,12 +586,12 @@
         25,
         35
       ],
-      "bossPerSecond": 2.45,
+      "bossPerSecond": 1.65,
       "bossPerNormalKill": 0.18,
-      "perBossHit": 0.35
+      "perBossHit": 0.08
     },
-    "perBossHit": 0.18,
-    "perBossDamage100": 0.35
+    "perBossHit": 0.08,
+    "perBossDamage100": 0.05
   },
   "levelUpWeights": {
     "upgradePoolChance": 0.6,
@@ -1090,8 +1090,8 @@
     }
   ],
   "bossFight": {
-    "spawnRateMult": 0.15,
-    "maxAdds": 12,
+    "spawnRateMult": 0.08,
+    "maxAdds": 6,
     "noElites": true,
     "clearMobsOnSpawn": true,
     "mobsPassiveNoLunge": true,
@@ -1674,5 +1674,5 @@
       "offerWeight": 0.12
     }
   ],
-  "build": "20261201-094337-dfef20"
+  "build": "20261201-105141-4ba31e"
 }

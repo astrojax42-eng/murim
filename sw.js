@@ -1,5 +1,5 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261201-094337-dfef20";
+const BUILD_VERSION = "20261201-105141-4ba31e";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 const CORE_SHELL = [

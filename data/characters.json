@@ -111,10 +111,10 @@
     "id": "shaolin",
     "name": "혜강",
     "sect": "소림사",
-    "title": "무승",
+    "title": "무승 · 권장",
     "gender": "m",
-    "weaponName": "봉",
-    "playstyle": "360도 휩쓸기·밀쳐내기·단단함",
+    "weaponName": "권장",
+    "playstyle": "묵직한 일권·금빛 충격파·철벽",
     "difficulty": 1,
     "color": "#e09a42",
     "secondaryColor": "#8d4c1c",
@@ -194,7 +194,7 @@
       "rank7": {
         "rank": "현경",
         "name": "달마 환생",
-        "desc": "나한봉 범위 +15%, 정예·마두 피해 +12% (현경 칭호)",
+        "desc": "나한권 범위 +15%, 정예·마두 피해 +12% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
           "areaAdd": 0.15,

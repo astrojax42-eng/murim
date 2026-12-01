@@ -49,7 +49,7 @@
   "tierSummaryKB": {
     "boot": 660.9,
     "ch01": 770.4,
-    "lazy": 3829.4
+    "lazy": 4368.8
   },
   "stageLazyBundles": {
     "ch01": [
@@ -103,7 +103,7 @@
     "ch04": 193.0
   },
   "totalSprites": 32,
-  "totalKB": 5260.7,
+  "totalKB": 5800.1,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -527,12 +527,12 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1714,
-        1656
+        2032,
+        2434
       ],
       "cell": [
-        338,
-        232
+        334,
+        266
       ],
       "anims": [
         "idle",
@@ -541,11 +541,15 @@
         "attack2",
         "attack3",
         "dash",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 226832,
-      "kb": 221.5
+      "bytes": 363824,
+      "kb": 355.3
     },
     "gaibang": {
       "image": "gaibang/gaibang.webp",
@@ -725,12 +729,12 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1614,
-        1204
+        1880,
+        1988
       ],
       "cell": [
-        226,
-        236
+        264,
+        244
       ],
       "anims": [
         "idle",
@@ -739,11 +743,15 @@
         "attack2",
         "attack3",
         "dash",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 244360,
-      "kb": 238.6
+      "bytes": 406802,
+      "kb": 397.3
     },
     "shaman": {
       "image": "shaman/shaman.webp",
@@ -858,12 +866,12 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1424,
-        1572
+        1964,
+        1956
       ],
       "cell": [
-        280,
-        220
+        276,
+        240
       ],
       "anims": [
         "idle",
@@ -872,11 +880,15 @@
         "attack2",
         "attack3",
         "dash",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 229980,
-      "kb": 224.6
+      "bytes": 373460,
+      "kb": 364.7
     },
     "zhongnan": {
       "image": "zhongnan/zhongnan.webp",
@@ -886,12 +898,12 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1544,
-        1184
+        1740,
+        1876
       ],
       "cell": [
-        216,
-        232
+        244,
+        230
       ],
       "anims": [
         "idle",
@@ -900,11 +912,15 @@
         "attack2",
         "attack3",
         "dash",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 190710,
-      "kb": 186.2
+      "bytes": 300142,
+      "kb": 293.1
     }
   }
 }

@@ -3451,5 +3451,12 @@
   "sect.diancang.identityLine": "먼 강적을 일직선으로 꿰는 사일검",
   "sect.diancang.identityLineV2": "한 줄로 꿰뚫는 사일검",
   "sect.kunlun.identityLine": "달릴수록 날카로워지는 번개 검",
-  "sect.kunlun.identityLineV2": "얼리고 순보로 쪼개는 빙뢰검"
+  "sect.kunlun.identityLineV2": "얼리고 순보로 쪼개는 빙뢰검",
+  "ult.stageCalligraphy.1": "第一式",
+  "ult.stageCalligraphy.2": "第二式",
+  "ult.stageCalligraphy.3": "第三式",
+  "ult.stageCalligraphy.4": "第四式",
+  "ult.stageCalligraphy.5": "第五式",
+  "ult.stageCalligraphy.6": "第六式",
+  "ult.stageCalligraphy.7": "第七式"
 }

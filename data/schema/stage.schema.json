@@ -379,29 +379,95 @@
       "minItems": 10,
       "items": {
         "type": "object",
-        "required": ["id", "kind", "x", "z", "solid"],
+        "required": [
+          "id",
+          "kind",
+          "x",
+          "z",
+          "solid"
+        ],
         "properties": {
-          "id": { "type": "string", "minLength": 1 },
-          "kind": { "type": "string", "minLength": 1 },
-          "category": { "type": "string" },
-          "x": { "type": "number" },
-          "z": { "type": "number" },
-          "rotationY": { "type": "number" },
-          "scale": { "type": "number", "minimum": 0.2, "maximum": 3.0 },
-          "solid": { "type": "boolean" },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "z": {
+            "type": "number"
+          },
+          "rotationY": {
+            "type": "number"
+          },
+          "scale": {
+            "type": "number",
+            "minimum": 0.2,
+            "maximum": 3
+          },
+          "solid": {
+            "type": "boolean"
+          },
           "collider": {
             "type": "object",
-            "required": ["shape"],
+            "required": [
+              "shape"
+            ],
             "properties": {
-              "shape": { "type": "string", "enum": ["circle", "box"] },
-              "r": { "type": "number", "minimum": 0.2, "maximum": 4.0 },
-              "w": { "type": "number", "minimum": 0.4, "maximum": 8.0 },
-              "d": { "type": "number", "minimum": 0.4, "maximum": 8.0 },
-              "cornerRadius": { "type": "number", "minimum": 0, "maximum": 1.5 }
+              "shape": {
+                "type": "string",
+                "enum": [
+                  "circle",
+                  "box"
+                ]
+              },
+              "r": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 4
+              },
+              "w": {
+                "type": "number",
+                "minimum": 0.4,
+                "maximum": 8
+              },
+              "d": {
+                "type": "number",
+                "minimum": 0.4,
+                "maximum": 8
+              },
+              "cornerRadius": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.5
+              }
             }
           }
         }
       }
+    },
+    "silverMult": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 5
+    },
+    "freeRevivals": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "preBossHeal": {
+      "type": "object"
+    },
+    "bossFight": {
+      "type": "object"
     }
   }
 }

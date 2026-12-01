@@ -1,0 +1,166 @@
+{
+  "sect": "huashan",
+  "version": 1,
+  "blend": "additive",
+  "totalKb": 500.2,
+  "effects": {
+    "bloom": {
+      "image": "bloom.webp",
+      "frames": 4,
+      "cell": [
+        320,
+        306
+      ],
+      "sheetSize": [
+        1280,
+        306
+      ],
+      "fps": 10,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sizeMeters": 6.4,
+      "blend": "additive",
+      "placement": "ground_decal",
+      "kb": 126.2
+    },
+    "crescent": {
+      "image": "crescent.webp",
+      "frames": 4,
+      "cell": [
+        320,
+        298
+      ],
+      "sheetSize": [
+        1280,
+        298
+      ],
+      "fps": 14,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sizeMeters": 3.4,
+      "blend": "additive",
+      "placement": "arc_slash",
+      "kb": 68.7
+    },
+    "petalstorm": {
+      "image": "petalstorm.webp",
+      "frames": 4,
+      "cell": [
+        320,
+        316
+      ],
+      "sheetSize": [
+        1280,
+        316
+      ],
+      "fps": 12,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sizeMeters": 5.2,
+      "blend": "additive",
+      "placement": "ground_decal",
+      "kb": 128.8
+    },
+    "pillar": {
+      "image": "pillar.webp",
+      "frames": 4,
+      "cell": [
+        174,
+        320
+      ],
+      "sheetSize": [
+        696,
+        320
+      ],
+      "fps": 12,
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "sizeMeters": 7.2,
+      "blend": "additive",
+      "placement": "vertical_billboard",
+      "kb": 92.5
+    },
+    "thrusts": {
+      "image": "thrusts.webp",
+      "frames": 4,
+      "cell": [
+        320,
+        306
+      ],
+      "sheetSize": [
+        1280,
+        306
+      ],
+      "fps": 16,
+      "anchor": [
+        0.15,
+        0.5
+      ],
+      "sizeMeters": 4.0,
+      "blend": "additive",
+      "placement": "directional_cone",
+      "kb": 84.0
+    }
+  },
+  "forms": {
+    "1": {
+      "name": "매화 일섬",
+      "vfx": [
+        "crescent"
+      ],
+      "mode": "forward_slash"
+    },
+    "2": {
+      "name": "낙화 선풍",
+      "vfx": [
+        "petalstorm"
+      ],
+      "mode": "whirl_around"
+    },
+    "3": {
+      "name": "만천화우",
+      "vfx": [
+        "petalstorm"
+      ],
+      "mode": "wide_petalstorm"
+    },
+    "4": {
+      "name": "홍매 검원",
+      "vfx": [
+        "crescent"
+      ],
+      "mode": "radial_spin"
+    },
+    "5": {
+      "name": "자하 연검",
+      "vfx": [
+        "thrusts"
+      ],
+      "mode": "multi_thrust"
+    },
+    "6": {
+      "name": "십이매화섬",
+      "vfx": [
+        "thrusts",
+        "crescent"
+      ],
+      "mode": "thrust_then_slash"
+    },
+    "7": {
+      "name": "화산만개",
+      "vfx": [
+        "bloom",
+        "pillar"
+      ],
+      "mode": "ground_bloom_plus_pillar"
+    }
+  }
+}

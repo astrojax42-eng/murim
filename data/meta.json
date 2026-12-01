@@ -3,7 +3,9 @@
     "tournament": false,
     "elixir": false,
     "seclusion": false,
-    "hub": false
+    "hub": false,
+    "prologue": false,
+    "accountReset": false
   },
   "upgrades": [
     {
@@ -276,6 +278,15 @@
     }
   ],
   "difficulties": {
+    "easy": {
+      "id": "easy",
+      "name": "입문",
+      "enemyHpMult": 0.66,
+      "enemySpeedMult": 0.88,
+      "spawnMult": 0.84,
+      "goldMult": 0.8,
+      "bossPhase2": false
+    },
     "normal": {
       "id": "normal",
       "name": "보통",
@@ -308,7 +319,7 @@
     "beacon": {
       "id": "beacon",
       "name": "봉화대 지키기",
-      "desc": "봉화대를 38초 동안 지켜라\n보상 · 상자와 주변 적 일소",
+      "desc": "봉화대를 38초 동안 지켜라\n보상 · 상자와 회복 터",
       "duration": 38,
       "hp": 1050,
       "radius": 1.4,
@@ -1130,7 +1141,7 @@
       "bossEnrageStartSec": 180,
       "enrageAtkSpeedPerStep": 0.05,
       "enrageMaxStacks": 6,
-      "guaranteedDumplingsDuringBoss": 1,
+      "guaranteedDumplingsDuringBoss": 0,
       "bossDamageRatioRange": [
         0.1,
         0.12
@@ -1139,12 +1150,14 @@
         0.06,
         0.07
       ],
-      "dumplingOnPhaseChange": 1,
+      "dumplingOnPhaseChange": 0,
       "preBossHealAtSec": 580,
-      "preBossHealPercent": 0.4,
-      "freeRevivals": 1,
+      "preBossHealPercent": 0.08,
+      "freeRevivals": 0,
       "freeReviveHpPercent": 0.3,
-      "overtimeEnrageStartSec": 120
+      "overtimeEnrageStartSec": 120,
+      "spawnRateMult": 0.06,
+      "maxAdds": 16
     }
   },
   "overtime": {
@@ -1677,5 +1690,10 @@
       "offerWeight": 0.12
     }
   ],
-  "build": "20261201-134234-e4a4b4"
+  "beaconHealZone": {
+    "radius": 3.5,
+    "healPctPerSec": 0.02,
+    "durationSec": 25
+  },
+  "build": "20261201-162128-3e49a4"
 }

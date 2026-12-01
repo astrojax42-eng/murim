@@ -47,7 +47,7 @@
     ]
   },
   "tierSummaryKB": {
-    "boot": 526.5,
+    "boot": 660.9,
     "ch01": 770.4,
     "lazy": 3598.7
   },
@@ -103,7 +103,7 @@
     "ch04": 193.0
   },
   "totalSprites": 32,
-  "totalKB": 4895.6,
+  "totalKB": 5030.1,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -609,11 +609,11 @@
       "targetHeightPx": 192,
       "atlasSize": [
         2176,
-        2146
+        2884
       ],
       "cell": [
         358,
-        234
+        236
       ],
       "anims": [
         "idle",
@@ -623,11 +623,15 @@
         "attack3",
         "dash",
         "die",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 359408,
-      "kb": 351.0
+      "bytes": 497058,
+      "kb": 485.4
     },
     "jiangshi": {
       "image": "jiangshi/jiangshi.webp",

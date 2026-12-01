@@ -85,10 +85,12 @@
     "goldAmount": 6,
     "attackRange": 5,
     "attackCooldown": 2.1,
-    "telegraphTime": 0.7,
-    "projectileSpeed": 7.4,
+    "telegraphTime": 0.8,
+    "projectileSpeed": 4.6,
     "projectileCount": 1,
-    "knockbackResistance": 0.1
+    "knockbackResistance": 0.1,
+    "projectileRadius": 0.28,
+    "projectileColor": "#ff4b3e"
   },
   "bomber": {
     "id": "bomber",
@@ -143,7 +145,7 @@
     "damage": 12,
     "radius": 0.3,
     "xp": 12,
-    "ai": "assassin",
+    "ai": "telegraphCharge",
     "sprite": "assassin",
     "weight": 0.75,
     "armor": 0,
@@ -154,10 +156,15 @@
     "goldChance": 0.1,
     "goldAmount": 8,
     "attackRange": 4.6,
-    "attackCooldown": 1.2,
+    "attackCooldown": 2.6,
     "telegraphTime": 0.55,
     "knockbackResistance": 0.05,
-    "meleeWindup": 0.55
+    "meleeWindup": 0.55,
+    "chargeTelegraphSec": 0.78,
+    "chargeSpeed": 9,
+    "chargeDuration": 0.36,
+    "chargeRange": 5.4,
+    "chargeWidth": 0.65
   },
   "shaman": {
     "id": "shaman",

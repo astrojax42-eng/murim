@@ -2,12 +2,12 @@
   "id": "boss_mountainbear",
   "image": "boss_mountainbear.webp",
   "atlasSize": [
-    1432,
-    1120
+    1078,
+    844
   ],
   "cell": [
-    472,
-    554
+    354,
+    416
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.65,
   "recommendedHeightMeters": 3.58,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            472,
-            554
+            354,
+            416
           ],
           [
-            480,
+            362,
             4,
-            472,
-            554
+            354,
+            416
           ],
           [
-            956,
+            720,
             4,
-            472,
-            554
+            354,
+            416
           ],
           [
             4,
-            562,
-            472,
-            554
+            424,
+            354,
+            416
           ],
           [
-            480,
-            562,
-            472,
-            554
+            362,
+            424,
+            354,
+            416
           ],
           [
-            956,
-            562,
-            472,
-            554
+            720,
+            424,
+            354,
+            416
           ]
         ]
       }

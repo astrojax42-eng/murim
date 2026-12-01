@@ -2,12 +2,12 @@
   "id": "boss_leftenvoy",
   "image": "boss_leftenvoy.webp",
   "atlasSize": [
-    1416,
-    1684
+    1594,
+    846
   ],
   "cell": [
-    702,
-    556
+    526,
+    417
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.45,
   "recommendedHeightMeters": 3.31,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            702,
-            556
+            526,
+            417
           ],
           [
-            710,
+            534,
             4,
-            702,
-            556
+            526,
+            417
           ],
           [
+            1064,
             4,
-            564,
-            702,
-            556
-          ],
-          [
-            710,
-            564,
-            702,
-            556
+            526,
+            417
           ],
           [
             4,
-            1124,
-            702,
-            556
+            425,
+            526,
+            417
           ],
           [
-            710,
-            1124,
-            702,
-            556
+            534,
+            425,
+            526,
+            417
+          ],
+          [
+            1064,
+            425,
+            526,
+            417
           ]
         ]
       }

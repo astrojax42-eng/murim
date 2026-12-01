@@ -2,12 +2,12 @@
   "id": "boss_ironrakshasa",
   "image": "boss_ironrakshasa.webp",
   "atlasSize": [
-    1252,
-    1116
+    943,
+    840
   ],
   "cell": [
-    412,
-    552
+    309,
+    414
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.6,
   "recommendedHeightMeters": 3.51,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            412,
-            552
+            309,
+            414
           ],
           [
-            420,
+            317,
             4,
-            412,
-            552
+            309,
+            414
           ],
           [
-            836,
+            630,
             4,
-            412,
-            552
+            309,
+            414
           ],
           [
             4,
-            560,
-            412,
-            552
+            422,
+            309,
+            414
           ],
           [
-            420,
-            560,
-            412,
-            552
+            317,
+            422,
+            309,
+            414
           ],
           [
-            836,
-            560,
-            412,
-            552
+            630,
+            422,
+            309,
+            414
           ]
         ]
       }

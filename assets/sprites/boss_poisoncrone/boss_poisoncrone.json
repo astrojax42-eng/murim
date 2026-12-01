@@ -2,12 +2,12 @@
   "id": "boss_poisoncrone",
   "image": "boss_poisoncrone.webp",
   "atlasSize": [
-    1486,
-    1140
+    1120,
+    858
   ],
   "cell": [
-    490,
-    564
+    368,
+    423
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.3,
   "recommendedHeightMeters": 3.1,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            490,
-            564
+            368,
+            423
           ],
           [
-            498,
+            376,
             4,
-            490,
-            564
+            368,
+            423
           ],
           [
-            992,
+            748,
             4,
-            490,
-            564
+            368,
+            423
           ],
           [
             4,
-            572,
-            490,
-            564
+            431,
+            368,
+            423
           ],
           [
-            498,
-            572,
-            490,
-            564
+            376,
+            431,
+            368,
+            423
           ],
           [
-            992,
-            572,
-            490,
-            564
+            748,
+            431,
+            368,
+            423
           ]
         ]
       }

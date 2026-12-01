@@ -2,12 +2,12 @@
   "id": "boss_thousandface",
   "image": "boss_thousandface.webp",
   "atlasSize": [
-    1528,
-    1132
+    1150,
+    852
   ],
   "cell": [
-    504,
-    560
+    378,
+    420
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.4,
   "recommendedHeightMeters": 3.24,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            504,
-            560
+            378,
+            420
           ],
           [
-            512,
+            386,
             4,
-            504,
-            560
+            378,
+            420
           ],
           [
-            1020,
+            768,
             4,
-            504,
-            560
+            378,
+            420
           ],
           [
             4,
-            568,
-            504,
-            560
+            428,
+            378,
+            420
           ],
           [
-            512,
-            568,
-            504,
-            560
+            386,
+            428,
+            378,
+            420
           ],
           [
-            1020,
-            568,
-            504,
-            560
+            768,
+            428,
+            378,
+            420
           ]
         ]
       }

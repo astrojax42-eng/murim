@@ -2,12 +2,12 @@
   "id": "boss_ghostarcher",
   "image": "boss_ghostarcher.webp",
   "atlasSize": [
-    1354,
-    1132
+    1018,
+    852
   ],
   "cell": [
-    446,
-    560
+    334,
+    420
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.4,
   "recommendedHeightMeters": 3.24,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            446,
-            560
+            334,
+            420
           ],
           [
-            454,
+            342,
             4,
-            446,
-            560
+            334,
+            420
           ],
           [
-            904,
+            680,
             4,
-            446,
-            560
+            334,
+            420
           ],
           [
             4,
-            568,
-            446,
-            560
+            428,
+            334,
+            420
           ],
           [
-            454,
-            568,
-            446,
-            560
+            342,
+            428,
+            334,
+            420
           ],
           [
-            904,
-            568,
-            446,
-            560
+            680,
+            428,
+            334,
+            420
           ]
         ]
       }

@@ -119,9 +119,9 @@
     "color": "#e09a42",
     "secondaryColor": "#8d4c1c",
     "stats": {
-      "maxHp": 108,
+      "maxHp": 102,
       "moveSpeed": 3.1,
-      "damageTakenMult": 0.82,
+      "damageTakenMult": 0.93,
       "pickup": 2.1
     },
     "startSkill": "arhatStaff",
@@ -335,12 +335,12 @@
     "color": "#e8eef5",
     "secondaryColor": "#2c4875",
     "stats": {
-      "maxHp": 75,
-      "moveSpeed": 3.18,
+      "maxHp": 77,
+      "moveSpeed": 3.24,
       "cooldown": 0.92,
       "duration": 1.15,
       "pickup": 2.1,
-      "damageTakenMult": 1.16
+      "damageTakenMult": 1.22
     },
     "startSkill": "taijiSword",
     "sectSkill": "yinYangField",

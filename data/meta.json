@@ -1,6 +1,9 @@
 {
   "features": {
-    "tournament": false
+    "tournament": false,
+    "elixir": false,
+    "seclusion": false,
+    "hub": false
   },
   "upgrades": [
     {
@@ -862,7 +865,7 @@
     }
   ],
   "damageFormula": {
-    "oneLine": "최종 위력 = 기본 위력 × (1 + 보너스 합) × 치명타 × 적 약화",
+    "oneLine": "최종 위력 = 스킬 기본값 × (배수 + 보너스) × 치명타 × 적 약화",
     "mode": "additive",
     "additiveBonusCap": 3,
     "vulnBonusCap": 0.5,
@@ -874,7 +877,7 @@
     "additiveSources": [
       "수련장 공격 증가 (+%)",
       "심법 피해 증가 (+%)",
-      "내 문파 스킬 (+50%)",
+      "내 문파 스킬 (1.5배)",
       "독행·동행 보너스 (+%)",
       "절기 공명 (+10~15%)",
       "연계 마무리 (+40%)",
@@ -1188,7 +1191,7 @@
       "evolutionReady": "오의 각성 직전",
       "evolutionOneStep": "오의까지 한 걸음",
       "needAttackWeapon": "공격 무공이 모자라다",
-      "ownSectAffinity": "내 문파 스킬 위력 150%",
+      "ownSectAffinity": "내 문파 스킬 1.5배",
       "resonanceMatch": "공명이 맺힌다",
       "lowHpDefense": "체력이 위태롭다",
       "bossSoonSingleTarget": "마두가 가깝다",
@@ -1673,6 +1676,5 @@
       "bossDamageBonus": 0.25,
       "offerWeight": 0.12
     }
-  ],
-  "build": "20261201-113348-ccb4fe"
+  ]
 }

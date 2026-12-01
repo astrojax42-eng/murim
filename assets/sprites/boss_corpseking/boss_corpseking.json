@@ -2,12 +2,12 @@
   "id": "boss_corpseking",
   "image": "boss_corpseking.webp",
   "atlasSize": [
-    1414,
-    1140
+    1066,
+    858
   ],
   "cell": [
-    466,
-    564
+    350,
+    423
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.5,
   "recommendedHeightMeters": 3.38,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            466,
-            564
+            350,
+            423
           ],
           [
-            474,
+            358,
             4,
-            466,
-            564
+            350,
+            423
           ],
           [
-            944,
+            712,
             4,
-            466,
-            564
+            350,
+            423
           ],
           [
             4,
-            572,
-            466,
-            564
+            431,
+            350,
+            423
           ],
           [
-            474,
-            572,
-            466,
-            564
+            358,
+            431,
+            350,
+            423
           ],
           [
-            944,
-            572,
-            466,
-            564
+            712,
+            431,
+            350,
+            423
           ]
         ]
       }

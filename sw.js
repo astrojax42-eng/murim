@@ -1,7 +1,11 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261201-113348-ccb4fe";
+const BUILD_VERSION = "20261201-132412-3c1c57";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
+// E1_115: In-flight dedupe + per-session revalidation throttle for story/ending images (0 duplicate requests on Fast 3G!)
+const IN_FLIGHT_STORY = new Map();
+const STORY_REVALIDATED_AT = new Map();
+const STORY_REVALIDATE_TTL_MS = 10 * 60 * 1000;
 const CORE_SHELL = [
   './',
   './index.html',
@@ -135,7 +139,52 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 3) Fixed-name assets (sprites, portraits, story, icons, env, audio): Stale-While-Revalidate + ?v= query busting
+  // 2b) E1_115: Story & Ending illustrations (assets/story/chNN_end, ending_n, chNN_1~3, title)
+  //     NEVER prefetched during SW install (keeps initial boot light). Once fetched, served instantly from
+  //     cache (stale-while-revalidate with 10m throttle & in-flight deduplication -> 0 duplicate fetches on Fast 3G!).
+  const isStoryAsset = /^assets\/story\/.+\.(webp|png|jpg|jpeg)$/i.test(relPath);
+  if (isStoryAsset) {
+    const canonKey = canonicalUrl(url.href);
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async (cache) => {
+        const cached = (await cache.match(canonKey)) || (await cache.match(req, { ignoreSearch: true }));
+        const fetchDeduped = () => {
+          let p = IN_FLIGHT_STORY.get(canonKey);
+          if (!p) {
+            p = fetch(req)
+              .then((res) => {
+                if (res && res.ok) {
+                  cache.put(canonKey, res.clone()).catch(() => {});
+                  STORY_REVALIDATED_AT.set(canonKey, Date.now());
+                }
+                return res;
+              })
+              .catch(() => null)
+              .finally(() => {
+                IN_FLIGHT_STORY.delete(canonKey);
+              });
+            IN_FLIGHT_STORY.set(canonKey, p);
+          }
+          return p;
+        };
+
+        if (cached) {
+          const lastRev = STORY_REVALIDATED_AT.get(canonKey) || 0;
+          if (Date.now() - lastRev > STORY_REVALIDATE_TTL_MS) {
+            event.waitUntil(fetchDeduped());
+          }
+          return cached;
+        }
+
+        const fresh = await fetchDeduped();
+        if (fresh) return fresh.clone();
+        return new Response('', { status: 503, statusText: 'Offline' });
+      })
+    );
+    return;
+  }
+
+  // 3) Fixed-name assets (sprites, portraits, icons, env, audio): Stale-While-Revalidate + ?v= query busting
   event.respondWith(
     caches.open(CACHE_NAME).then(async (cache) => {
       const exactCached = await cache.match(req.url);

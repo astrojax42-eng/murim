@@ -2,12 +2,12 @@
   "id": "boss_cultlord",
   "image": "boss_cultlord.webp",
   "atlasSize": [
-    1234,
-    1108
+    928,
+    834
   ],
   "cell": [
-    406,
-    548
+    304,
+    411
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.7,
   "recommendedHeightMeters": 3.65,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            406,
-            548
+            304,
+            411
           ],
           [
-            414,
+            312,
             4,
-            406,
-            548
+            304,
+            411
           ],
           [
-            824,
+            620,
             4,
-            406,
-            548
+            304,
+            411
           ],
           [
             4,
-            556,
-            406,
-            548
+            419,
+            304,
+            411
           ],
           [
-            414,
-            556,
-            406,
-            548
+            312,
+            419,
+            304,
+            411
           ],
           [
-            824,
-            556,
-            406,
-            548
+            620,
+            419,
+            304,
+            411
           ]
         ]
       }

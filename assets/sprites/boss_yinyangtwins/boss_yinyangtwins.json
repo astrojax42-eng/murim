@@ -2,12 +2,12 @@
   "id": "boss_yinyangtwins",
   "image": "boss_yinyangtwins.webp",
   "atlasSize": [
-    1672,
-    1128
+    1258,
+    848
   ],
   "cell": [
-    552,
-    558
+    414,
+    418
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.4,
   "recommendedHeightMeters": 3.24,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            552,
-            558
+            414,
+            418
           ],
           [
-            560,
+            422,
             4,
-            552,
-            558
+            414,
+            418
           ],
           [
-            1116,
+            840,
             4,
-            552,
-            558
+            414,
+            418
           ],
           [
             4,
-            566,
-            552,
-            558
+            426,
+            414,
+            418
           ],
           [
-            560,
-            566,
-            552,
-            558
+            422,
+            426,
+            414,
+            418
           ],
           [
-            1116,
-            566,
-            552,
-            558
+            840,
+            426,
+            414,
+            418
           ]
         ]
       }

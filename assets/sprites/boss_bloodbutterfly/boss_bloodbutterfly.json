@@ -2,12 +2,12 @@
   "id": "boss_bloodbutterfly",
   "image": "boss_bloodbutterfly.webp",
   "atlasSize": [
-    1216,
-    1702
+    1372,
+    856
   ],
   "cell": [
-    602,
-    562
+    452,
+    422
   ],
   "anchor": [
     0.5,
@@ -21,7 +21,7 @@
   },
   "sourceType": "gemini_strip",
   "filter": "linear_mipmap",
-  "targetHeightPx": 512,
+  "targetHeightPx": 384,
   "recommendedHeightRatio": 2.35,
   "recommendedHeightMeters": 3.17,
   "anims": {
@@ -33,38 +33,38 @@
           [
             4,
             4,
-            602,
-            562
+            452,
+            422
           ],
           [
-            610,
+            460,
             4,
-            602,
-            562
+            452,
+            422
           ],
           [
+            916,
             4,
-            570,
-            602,
-            562
-          ],
-          [
-            610,
-            570,
-            602,
-            562
+            452,
+            422
           ],
           [
             4,
-            1136,
-            602,
-            562
+            430,
+            452,
+            422
           ],
           [
-            610,
-            1136,
-            602,
-            562
+            460,
+            430,
+            452,
+            422
+          ],
+          [
+            916,
+            430,
+            452,
+            422
           ]
         ]
       }

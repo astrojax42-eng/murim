@@ -2,20 +2,32 @@
   "title": {
     "file": "title.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 321.2,
-    "source": "story_title_a.png"
+    "kb": 92.3,
+    "source": "story_title_a.png",
+    "mobileFile": "title_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.1
   },
   "ch01_1": {
     "file": "ch01_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 486.3,
-    "source": "story_ch01_1_a.png"
+    "kb": 89.6,
+    "source": "story_ch01_1_a.png",
+    "mobileFile": "ch01_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 68.3
   },
   "ch01_2": {
     "file": "ch01_2.webp",
@@ -23,17 +35,29 @@
       756,
       1344
     ],
-    "kb": 255.2,
-    "source": "story_ch01_2_a.png"
+    "kb": 91.2,
+    "source": "story_ch01_2_a.png",
+    "mobileFile": "ch01_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.6
   },
   "ch01_3": {
     "file": "ch01_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 451.0,
-    "source": "story_ch01_3_a.png"
+    "kb": 91.9,
+    "source": "story_ch01_3_a.png",
+    "mobileFile": "ch01_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.3
   },
   "ch01_thumb": {
     "file": "ch01_thumb.webp",
@@ -41,17 +65,23 @@
       360,
       200
     ],
-    "kb": 22.0,
+    "kb": 14.7,
     "source": "ch01_1.webp"
   },
   "ch02_1": {
     "file": "ch02_1.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 218.0,
-    "source": "story_ch02_1_a.png"
+    "kb": 90.6,
+    "source": "story_ch02_1_a.png",
+    "mobileFile": "ch02_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.0
   },
   "ch02_thumb": {
     "file": "ch02_thumb.webp",
@@ -59,17 +89,23 @@
       360,
       200
     ],
-    "kb": 20.7,
+    "kb": 14.4,
     "source": "story_ch02_1_a.png"
   },
   "ch03_1": {
     "file": "ch03_1.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 225.5,
-    "source": "story_ch03_1_a.png"
+    "kb": 86.9,
+    "source": "story_ch03_1_a.png",
+    "mobileFile": "ch03_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.0
   },
   "ch03_thumb": {
     "file": "ch03_thumb.webp",
@@ -77,17 +113,23 @@
       360,
       200
     ],
-    "kb": 20.8,
+    "kb": 14.9,
     "source": "story_ch03_1_a.png"
   },
   "ch04_1": {
     "file": "ch04_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 221.4,
-    "source": "story_ch04_1_a.png"
+    "kb": 88.6,
+    "source": "story_ch04_1_a.png",
+    "mobileFile": "ch04_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.2
   },
   "ch04_thumb": {
     "file": "ch04_thumb.webp",
@@ -95,17 +137,23 @@
       360,
       200
     ],
-    "kb": 20.5,
+    "kb": 14.9,
     "source": "story_ch04_1_a.png"
   },
   "ch05_1": {
     "file": "ch05_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 241.7,
-    "source": "story_ch05_1_a.png"
+    "kb": 91.2,
+    "source": "story_ch05_1_a.png",
+    "mobileFile": "ch05_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.5
   },
   "ch05_thumb": {
     "file": "ch05_thumb.webp",
@@ -113,17 +161,23 @@
       360,
       200
     ],
-    "kb": 20.8,
+    "kb": 14.9,
     "source": "story_ch05_1_a.png"
   },
   "ch06_1": {
     "file": "ch06_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 245.4,
-    "source": "story_ch06_1_a.png"
+    "kb": 90.6,
+    "source": "story_ch06_1_a.png",
+    "mobileFile": "ch06_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.9
   },
   "ch06_thumb": {
     "file": "ch06_thumb.webp",
@@ -131,17 +185,23 @@
       360,
       200
     ],
-    "kb": 21.1,
+    "kb": 14.6,
     "source": "story_ch06_1_a.png"
   },
   "ch07_1": {
     "file": "ch07_1.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 212.6,
-    "source": "story_ch07_1_a.png"
+    "kb": 90.9,
+    "source": "story_ch07_1_a.png",
+    "mobileFile": "ch07_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.5
   },
   "ch07_thumb": {
     "file": "ch07_thumb.webp",
@@ -149,17 +209,23 @@
       360,
       200
     ],
-    "kb": 21.3,
+    "kb": 14.7,
     "source": "story_ch07_1_a.png"
   },
   "ch08_1": {
     "file": "ch08_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 239.0,
-    "source": "story_ch08_1_a.png"
+    "kb": 82.8,
+    "source": "story_ch08_1_a.png",
+    "mobileFile": "ch08_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.4
   },
   "ch08_thumb": {
     "file": "ch08_thumb.webp",
@@ -167,17 +233,23 @@
       360,
       200
     ],
-    "kb": 16.1,
+    "kb": 12.4,
     "source": "story_ch08_1_a.png"
   },
   "ch09_1": {
     "file": "ch09_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 228.9,
-    "source": "story_ch09_1_a.png"
+    "kb": 88.7,
+    "source": "story_ch09_1_a.png",
+    "mobileFile": "ch09_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.7
   },
   "ch09_thumb": {
     "file": "ch09_thumb.webp",
@@ -185,17 +257,23 @@
       360,
       200
     ],
-    "kb": 21.6,
+    "kb": 14.5,
     "source": "story_ch09_1_a.png"
   },
   "ch10_1": {
     "file": "ch10_1.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 221.3,
-    "source": "story_ch10_1_a.png"
+    "kb": 88.2,
+    "source": "story_ch10_1_a.png",
+    "mobileFile": "ch10_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.8
   },
   "ch10_thumb": {
     "file": "ch10_thumb.webp",
@@ -203,17 +281,23 @@
       360,
       200
     ],
-    "kb": 22.1,
+    "kb": 14.9,
     "source": "story_ch10_1_a.png"
   },
   "ch11_1": {
     "file": "ch11_1.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 232.6,
-    "source": "story_ch11_1_a.png"
+    "kb": 89.1,
+    "source": "story_ch11_1_a.png",
+    "mobileFile": "ch11_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.8
   },
   "ch11_thumb": {
     "file": "ch11_thumb.webp",
@@ -221,322 +305,532 @@
       360,
       200
     ],
-    "kb": 20.5,
+    "kb": 14.8,
     "source": "story_ch11_1_a.png"
   },
   "ch02_2": {
     "file": "ch02_2.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 246.1,
-    "source": "story_ch02_2_a.png"
+    "kb": 89.7,
+    "source": "story_ch02_2_a.png",
+    "mobileFile": "ch02_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.5
   },
   "ch02_3": {
     "file": "ch02_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 236.2,
-    "source": "story_ch02_3_a.png"
+    "kb": 91.1,
+    "source": "story_ch02_3_a.png",
+    "mobileFile": "ch02_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.6
   },
   "ch03_2": {
     "file": "ch03_2.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 241.5,
-    "source": "story_ch03_2_a.png"
+    "kb": 97.2,
+    "source": "story_ch03_2_a.png",
+    "mobileFile": "ch03_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 74.7
   },
   "ch03_3": {
     "file": "ch03_3.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 243.6,
-    "source": "story_ch03_3_a.png"
+    "kb": 91.4,
+    "source": "story_ch03_3_a.png",
+    "mobileFile": "ch03_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.0
   },
   "ch04_2": {
     "file": "ch04_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 248.0,
-    "source": "story_ch04_2_a.png"
+    "kb": 79.2,
+    "source": "story_ch04_2_a.png",
+    "mobileFile": "ch04_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 67.5
   },
   "ch04_3": {
     "file": "ch04_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 223.8,
-    "source": "story_ch04_3_a.png"
+    "kb": 90.5,
+    "source": "story_ch04_3_a.png",
+    "mobileFile": "ch04_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.2
   },
   "ch05_2": {
     "file": "ch05_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 248.8,
-    "source": "story_ch05_2_a.png"
+    "kb": 89.9,
+    "source": "story_ch05_2_a.png",
+    "mobileFile": "ch05_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.4
   },
   "ch05_3": {
     "file": "ch05_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 248.7,
-    "source": "story_ch05_3_a.png"
+    "kb": 84.5,
+    "source": "story_ch05_3_a.png",
+    "mobileFile": "ch05_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.7
   },
   "ch06_2": {
     "file": "ch06_2.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 239.9,
-    "source": "story_ch06_2_a.png"
+    "kb": 90.9,
+    "source": "story_ch06_2_a.png",
+    "mobileFile": "ch06_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.0
   },
   "ch06_3": {
     "file": "ch06_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 220.5,
-    "source": "story_ch06_3_a.png"
+    "kb": 90.8,
+    "source": "story_ch06_3_a.png",
+    "mobileFile": "ch06_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.9
   },
   "ch07_2": {
     "file": "ch07_2.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 229.9,
-    "source": "story_ch07_2_a.png"
+    "kb": 89.2,
+    "source": "story_ch07_2_a.png",
+    "mobileFile": "ch07_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.5
   },
   "ch07_3": {
     "file": "ch07_3.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 211.7,
-    "source": "story_ch07_3_a.png"
+    "kb": 89.5,
+    "source": "story_ch07_3_a.png",
+    "mobileFile": "ch07_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.9
   },
   "ch08_2": {
     "file": "ch08_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 229.1,
-    "source": "story_ch08_2_a.png"
+    "kb": 83.7,
+    "source": "story_ch08_2_a.png",
+    "mobileFile": "ch08_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.1
   },
   "ch08_3": {
     "file": "ch08_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 208.2,
-    "source": "story_ch08_3_a.png"
+    "kb": 79.8,
+    "source": "story_ch08_3_a.png",
+    "mobileFile": "ch08_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 67.9
   },
   "ch09_2": {
     "file": "ch09_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 229.9,
-    "source": "story_ch09_2_a.png"
+    "kb": 81.2,
+    "source": "story_ch09_2_a.png",
+    "mobileFile": "ch09_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.0
   },
   "ch09_3": {
     "file": "ch09_3.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 206.4,
-    "source": "story_ch09_3_a.png"
+    "kb": 91.1,
+    "source": "story_ch09_3_a.png",
+    "mobileFile": "ch09_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.9
   },
   "ch10_2": {
     "file": "ch10_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 227.7,
-    "source": "story_ch10_2_a.png"
+    "kb": 88.2,
+    "source": "story_ch10_2_a.png",
+    "mobileFile": "ch10_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.4
   },
   "ch10_3": {
     "file": "ch10_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 249.0,
-    "source": "story_ch10_3_a.png"
+    "kb": 90.5,
+    "source": "story_ch10_3_a.png",
+    "mobileFile": "ch10_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.6
   },
   "ch11_2": {
     "file": "ch11_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 207.9,
-    "source": "story_ch11_2_a.png"
+    "kb": 78.5,
+    "source": "story_ch11_2_a.png",
+    "mobileFile": "ch11_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 67.3
   },
   "ch11_3": {
     "file": "ch11_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 215.5,
-    "source": "story_ch11_3_a.png"
+    "kb": 75.4,
+    "source": "story_ch11_3_a.png",
+    "mobileFile": "ch11_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 65.1
   },
   "ch01_end": {
     "file": "ch01_end.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 233.1,
-    "source": "story_ch01_end_a.png"
+    "kb": 89.8,
+    "source": "story_ch01_end_a.png",
+    "mobileFile": "ch01_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 71.5
   },
   "ch02_end": {
     "file": "ch02_end.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 233.9,
-    "source": "story_ch02_end_a.png"
+    "kb": 90.5,
+    "source": "story_ch02_end_a.png",
+    "mobileFile": "ch02_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.8
   },
   "ch03_end": {
     "file": "ch03_end.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 245.3,
-    "source": "story_ch03_end_a.png"
+    "kb": 91.6,
+    "source": "story_ch03_end_a.png",
+    "mobileFile": "ch03_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 69.2
   },
   "ch04_end": {
     "file": "ch04_end.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 219.3,
-    "source": "story_ch04_end_a.png"
+    "kb": 69.5,
+    "source": "story_ch04_end_a.png",
+    "mobileFile": "ch04_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 58.8
   },
   "ch05_end": {
     "file": "ch05_end.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 242.1,
-    "source": "story_ch05_end_a.png"
+    "kb": 90.2,
+    "source": "story_ch05_end_a.png",
+    "mobileFile": "ch05_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 73.6
   },
   "ch06_end": {
     "file": "ch06_end.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 242.1,
-    "source": "story_ch06_end_a.png"
+    "kb": 89.6,
+    "source": "story_ch06_end_a.png",
+    "mobileFile": "ch06_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 68.6
   },
   "ch07_end": {
     "file": "ch07_end.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 249.9,
-    "source": "story_ch07_end_a.png"
+    "kb": 88.5,
+    "source": "story_ch07_end_a.png",
+    "mobileFile": "ch07_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.5
   },
   "ch08_end": {
     "file": "ch08_end.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 227.8,
-    "source": "story_ch08_end_a.png"
+    "kb": 74.2,
+    "source": "story_ch08_end_a.png",
+    "mobileFile": "ch08_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 63.7
   },
   "ch09_end": {
     "file": "ch09_end.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 198.2,
-    "source": "story_ch09_end_a.png"
+    "kb": 69.4,
+    "source": "story_ch09_end_a.png",
+    "mobileFile": "ch09_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 59.3
   },
   "ch10_end": {
     "file": "ch10_end.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 243.0,
-    "source": "story_ch10_end_a.png"
+    "kb": 82.6,
+    "source": "story_ch10_end_a.png",
+    "mobileFile": "ch10_end_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.8
   },
   "ending_1": {
     "file": "ending_1.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 226.0,
-    "source": "story_ending_1_a.png"
+    "kb": 92.0,
+    "source": "story_ending_1_a.png",
+    "mobileFile": "ending_1_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.6
   },
   "ending_2": {
     "file": "ending_2.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 185.2,
-    "source": "story_ending_2_a.png"
+    "kb": 58.6,
+    "source": "story_ending_2_a.png",
+    "mobileFile": "ending_2_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 49.4
   },
   "ending_3": {
     "file": "ending_3.webp",
     "size": [
-      1080,
-      1920
+      810,
+      1440
     ],
-    "kb": 218.2,
-    "source": "story_ending_3_a.png"
+    "kb": 72.8,
+    "source": "story_ending_3_a.png",
+    "mobileFile": "ending_3_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 62.3
   },
   "ending_4": {
     "file": "ending_4.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 240.9,
-    "source": "story_ending_4_a.png"
+    "kb": 91.1,
+    "source": "story_ending_4_a.png",
+    "mobileFile": "ending_4_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 70.8
   },
   "ending_5": {
     "file": "ending_5.webp",
     "size": [
-      900,
-      1600
+      810,
+      1440
     ],
-    "kb": 230.2,
-    "source": "story_ending_5_a.png"
+    "kb": 89.5,
+    "source": "story_ending_5_a.png",
+    "mobileFile": "ending_5_m.webp",
+    "mobileSize": [
+      720,
+      1280
+    ],
+    "mobileKb": 72.3
   }
 }

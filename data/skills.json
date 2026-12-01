@@ -56,7 +56,7 @@
     },
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "이십사수 매화검",
-    "evolveDisplay": "오의 짝: 쾌검결 → 이십사수 매화검",
+    "evolveDisplay": "매화검 6성 + 쾌검결 → 오의 이십사수 매화검",
     "descTemplate": "바라보는 쪽 부채꼴({base.arc}도)을 빠르게 베어 매화흔 출혈을 남깁니다.",
     "sect": "huashan",
     "ownSectBonus": 0.5,
@@ -161,7 +161,7 @@
     },
     "evolvePartnerName": "중검결",
     "evolveIntoName": "달마 십팔수",
-    "evolveDisplay": "오의 짝: 중검결 → 달마 십팔수",
+    "evolveDisplay": "나한권 6성 + 중검결 → 오의 달마 십팔수",
     "descTemplate": "묵직한 일권과 금빛 충격파({base.radius:m})로 주변 적을 강하게 밀쳐냅니다.",
     "sect": "shaolin",
     "ownSectBonus": 0.5,
@@ -270,7 +270,7 @@
     },
     "evolvePartnerName": "천기결",
     "evolveIntoName": "취팔선",
-    "evolveDisplay": "오의 짝: 천기결 → 취팔선",
+    "evolveDisplay": "취타봉 6성 + 천기결 → 오의 취팔선",
     "descTemplate": "봉 {base.comboEvery:minus1}연타 뒤 {base.comboEvery}타마다 술병 투척.\n적중 위치에 {base.comboZoneDuration:sec} 불 장판 생성",
     "sect": "gaibang",
     "ownSectBonus": 0.5,
@@ -380,7 +380,7 @@
     },
     "evolvePartnerName": "운기조식",
     "evolveIntoName": "태극혜검",
-    "evolveDisplay": "오의 짝: 운기조식 → 태극혜검",
+    "evolveDisplay": "태극검 6성 + 운기조식 → 오의 태극혜검",
     "descTemplate": "검기 {base.count}개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다.",
     "sect": "wudang",
     "ownSectBonus": 0.5,
@@ -491,7 +491,7 @@
     },
     "evolvePartnerName": "연환결",
     "evolveIntoName": "천수 금정자",
-    "evolveDisplay": "오의 짝: 연환결 → 천수 금정자",
+    "evolveDisplay": "금정자 6성 + 연환결 → 오의 천수 금정자",
     "descTemplate": "금정자 {base.count}발을 날려 주변 적으로 {base.bounces}번 튕깁니다.",
     "sect": "emei",
     "ownSectBonus": 0.5,
@@ -598,7 +598,7 @@
     },
     "evolvePartnerName": "장생결",
     "evolveIntoName": "북두 칠성진",
-    "evolveDisplay": "오의 짝: 장생결 → 북두 칠성진",
+    "evolveDisplay": "검진 6성 + 장생결 → 오의 북두 칠성진",
     "descTemplate": "발밑에 검을 꽂아 검진({base.radius:m}) 전개.\n{base.duration:sec} 동안 영역 내 적 지속 피해",
     "sect": "zhongnan",
     "ownSectBonus": 0.5,
@@ -707,7 +707,7 @@
     },
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "대선풍",
-    "evolveDisplay": "오의 짝: 흡성결 → 대선풍",
+    "evolveDisplay": "청풍인 6성 + 흡성결 → 오의 대선풍",
     "descTemplate": "바람 칼날 {base.count}장이 조준 방향으로 {base.range:m} 나갔다가 돌아오며 관통합니다.",
     "sect": "qingcheng",
     "ownSectBonus": 0.5,
@@ -817,7 +817,7 @@
     },
     "evolvePartnerName": "내공심법",
     "evolveIntoName": "구일 관천",
-    "evolveDisplay": "오의 짝: 내공심법 → 구일 관천",
+    "evolveDisplay": "사일검 6성 + 내공심법 → 오의 구일 관천",
     "descTemplate": "화면 끝까지 관통하는 일직선 찌르기를 날립니다.",
     "sect": "diancang",
     "ownSectBonus": 0.5,
@@ -929,7 +929,7 @@
     },
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "칠상 파천",
-    "evolveDisplay": "오의 짝: 철포삼 → 칠상 파천",
+    "evolveDisplay": "파심권 6성 + 철포삼 → 오의 칠상 파천",
     "descTemplate": "빠른 근접 권격으로 적을 연타.\n{base.comboEvery}타마다 체력 {base.hpCost} 소모 · {base.explodeRadius:m} 폭발",
     "sect": "kongtong",
     "ownSectBonus": 0.5,
@@ -1041,7 +1041,7 @@
     },
     "evolvePartnerName": "경신법",
     "evolveIntoName": "뇌룡 구천",
-    "evolveDisplay": "오의 짝: 경신법 → 뇌룡 구천",
+    "evolveDisplay": "섬전참 6성 + 경신법 → 오의 뇌룡 구천",
     "descTemplate": "이동 방향으로 번개 직선 베기 {base.count}줄기를 날립니다. 달릴수록 강해집니다.",
     "sect": "kunlun",
     "ownSectBonus": 0.5,
@@ -1598,7 +1598,7 @@
     },
     "evolvePartnerName": "연환결",
     "evolveIntoName": "만천비도",
-    "evolveDisplay": "오의 짝: 연환결 → 만천비도",
+    "evolveDisplay": "비도 6성 + 연환결 → 오의 만천비도",
     "descTemplate": "가장 가까운 적에게 비도 {base.count}자루를 던져 {base.pierce}명까지 관통합니다.",
     "sect": null,
     "role": "attack"
@@ -1648,7 +1648,7 @@
     },
     "evolvePartnerName": "중검결",
     "evolveIntoName": "벽력장",
-    "evolveDisplay": "오의 짝: 중검결 → 벽력장",
+    "evolveDisplay": "장풍 6성 + 중검결 → 오의 벽력장",
     "descTemplate": "바라보는 쪽으로 넓은 파동({base.range:m})을 날려 적을 밀쳐냅니다.",
     "sect": null,
     "role": "attack"
@@ -1698,7 +1698,7 @@
     },
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "금강불괴",
-    "evolveDisplay": "오의 짝: 철포삼 → 금강불괴",
+    "evolveDisplay": "호신강기 6성 + 철포삼 → 오의 금강불괴",
     "descTemplate": "몸 주위 {base.radius:m}에 기운 고리를 둘러 닿는 적에게 지속 피해를 줍니다.",
     "sect": null,
     "role": "utility"
@@ -1750,7 +1750,7 @@
     },
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "어검 만리",
-    "evolveDisplay": "오의 짝: 쾌검결 → 어검 만리",
+    "evolveDisplay": "어검 6성 + 쾌검결 → 오의 어검 만리",
     "descTemplate": "검기 {base.count}자루가 몸 주위 궤도를 돌며 닿는 적을 벱니다.",
     "sect": null,
     "role": "attack"
@@ -1800,7 +1800,7 @@
     },
     "evolvePartnerName": "내공심법",
     "evolveIntoName": "구천 응뢰",
-    "evolveDisplay": "오의 짝: 내공심법 → 구천 응뢰",
+    "evolveDisplay": "낙뢰부 6성 + 내공심법 → 오의 구천 응뢰",
     "descTemplate": "무작위 적 머리 위로 번개 {base.count}줄기를 내려칩니다.",
     "sect": null,
     "role": "attack"
@@ -1851,7 +1851,7 @@
     },
     "evolvePartnerName": "장생결",
     "evolveIntoName": "업화",
-    "evolveDisplay": "오의 짝: 장생결 → 업화",
+    "evolveDisplay": "화탄 6성 + 장생결 → 오의 업화",
     "descTemplate": "적에게 화탄을 던져 {base.duration:sec} 동안 타오르는 불 장판을 만듭니다.",
     "sect": null,
     "role": "attack"
@@ -1907,7 +1907,7 @@
     },
     "evolvePartnerName": "천기결",
     "evolveIntoName": "천라지망",
-    "evolveDisplay": "오의 짝: 천기결 → 천라지망",
+    "evolveDisplay": "철련자 6성 + 천기결 → 오의 천라지망",
     "descTemplate": "적 사이를 {base.bounces}번 튕겨 다니는 암기 {base.count}발을 던집니다.",
     "sect": null,
     "role": "attack"
@@ -1967,7 +1967,7 @@
     },
     "evolvePartnerName": "운기조식",
     "evolveIntoName": "빙하 만장",
-    "evolveDisplay": "오의 짝: 운기조식 → 빙하 만장",
+    "evolveDisplay": "빙백장 6성 + 운기조식 → 오의 빙하 만장",
     "descTemplate": "부채꼴 냉기를 뿜어 둔화시키고 {onHit[0].triggerStacks}번 맞으면 빙결시킵니다.",
     "sect": null,
     "role": "utility"
@@ -2033,7 +2033,7 @@
     },
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "만독 장기",
-    "evolveDisplay": "오의 짝: 흡성결 → 만독 장기",
+    "evolveDisplay": "독무 6성 + 흡성결 → 오의 만독 장기",
     "descTemplate": "자신을 따라오는 독 구름이 {base.duration:sec} 동안 적에게 중첩 독을 겁니다.",
     "sect": null,
     "role": "attack"
@@ -2088,7 +2088,7 @@
     },
     "evolvePartnerName": "경신법",
     "evolveIntoName": "천룡후",
-    "evolveDisplay": "오의 짝: 경신법 → 천룡후",
+    "evolveDisplay": "사자후 6성 + 경신법 → 오의 천룡후",
     "descTemplate": "넓은 충격파({base.radius:m})로 적을 기절.\n{base.stunDuration:sec} 기절 · {onHit.0.duration:sec} 피해 +{onHit.0.value:pct}",
     "onHit": [
       {
@@ -2147,7 +2147,7 @@
     },
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "백보신권",
-    "evolveDisplay": "오의 짝: 쾌검결 → 백보신권",
+    "evolveDisplay": "권풍 6성 + 쾌검결 → 오의 백보신권",
     "descTemplate": "바라보는 쪽으로 일직선 관통 주먹 기운({base.length:m})을 날립니다.",
     "sect": null,
     "role": "attack"
@@ -2203,7 +2203,7 @@
     },
     "evolvePartnerName": "경신법",
     "evolveIntoName": "분광 착영",
-    "evolveDisplay": "오의 짝: 경신법 → 분광 착영",
+    "evolveDisplay": "잔영 6성 + 경신법 → 오의 분광 착영",
     "descTemplate": "지나온 자리에 {base.duration:sec} 동안 분신이 남아 다가온 적을 베어냅니다.",
     "sect": null,
     "role": "utility"
@@ -2222,7 +2222,7 @@
       "sunPiercer",
       "thunderTalisman"
     ],
-    "evolveDisplay": "오의 짝: 사일검 · 낙뢰부",
+    "evolveDisplay": "오의 재료: 사일검 · 낙뢰부",
     "descTemplate": "모든 무공 피해가 {perLevel.might:pct} 오릅니다.",
     "sect": null
   },
@@ -2241,7 +2241,7 @@
       "lionRoar",
       "afterimage"
     ],
-    "evolveDisplay": "오의 짝: 섬전참 · 사자후 · 잔영",
+    "evolveDisplay": "오의 재료: 섬전참 · 사자후 · 잔영",
     "descTemplate": "이동 속도가 {perLevel.moveSpeed:pctBase:3.2} 오릅니다.",
     "sect": null
   },
@@ -2260,7 +2260,7 @@
       "guardAura",
       "counterMirror"
     ],
-    "evolveDisplay": "오의 짝: 파심권 · 호신강기 · 반격호경",
+    "evolveDisplay": "오의 재료: 파심권 · 호신강기 · 반격호경",
     "descTemplate": "방어력이 {perLevel.armor} 오릅니다.",
     "sect": null
   },
@@ -2279,7 +2279,7 @@
       "frostPalm",
       "spiritWisp"
     ],
-    "evolveDisplay": "오의 짝: 태극검 · 빙백장 · 기령등",
+    "evolveDisplay": "오의 재료: 태극검 · 빙백장 · 기령등",
     "descTemplate": "초당 체력 재생이 {perLevel.regen} 오릅니다.",
     "sect": null,
     "ultSynergy": {
@@ -2303,7 +2303,7 @@
       "poisonMist",
       "vortexFan"
     ],
-    "evolveDisplay": "오의 짝: 청풍인 · 독무 · 선풍선",
+    "evolveDisplay": "오의 재료: 청풍인 · 독무 · 선풍선",
     "descTemplate": "구슬 흡수 범위가 {perLevel.pickup:pctBase:1.2} 넓어집니다.",
     "sect": null
   },
@@ -2323,7 +2323,7 @@
       "fistGale",
       "moonChakram"
     ],
-    "evolveDisplay": "오의 짝: 매화검 · 어검 · 권풍 · 월륜표",
+    "evolveDisplay": "오의 재료: 매화검 · 어검 · 권풍 · 월륜표",
     "descTemplate": "무공 재사용 대기가 {perLevel.cooldown:absPct} 짧아집니다.",
     "sect": null
   },
@@ -2342,7 +2342,7 @@
       "palmWind",
       "earthCleave"
     ],
-    "evolveDisplay": "오의 짝: 나한권 · 장풍 · 지열검기",
+    "evolveDisplay": "오의 재료: 나한권 · 장풍 · 지열검기",
     "descTemplate": "무공 범위가 {perLevel.area:pct} 넓어집니다.",
     "sect": null
   },
@@ -2374,7 +2374,7 @@
       "goldenNeedle",
       "flyingDagger"
     ],
-    "evolveDisplay": "오의 짝: 금정자 · 비도",
+    "evolveDisplay": "오의 재료: 금정자 · 비도",
     "descTemplate": "{levels:amountLevels}에 투사체 {levels:firstAmount} 증가.\n그 외 성급은 투사체 속도 {levels:firstProjSpeedPct}",
     "sect": null
   },
@@ -2394,7 +2394,7 @@
       "fireBomb",
       "caltropTrap"
     ],
-    "evolveDisplay": "오의 짝: 검진 · 화탄 · 철질려",
+    "evolveDisplay": "오의 재료: 검진 · 화탄 · 철질려",
     "descTemplate": "최대 체력이 {perLevel.maxHp}, 지속 시간이 {perLevel.duration:pct} 오릅니다.",
     "sect": null
   },
@@ -2413,7 +2413,7 @@
       "drunkStaff",
       "chainDart"
     ],
-    "evolveDisplay": "오의 짝: 취타봉 · 철련자",
+    "evolveDisplay": "오의 재료: 취타봉 · 철련자",
     "descTemplate": "행운이 {perLevel.luck:pct}, 경험 획득이 {perLevel.growth:pct} 오릅니다.",
     "sect": null,
     "ultSynergy": {
@@ -5819,7 +5819,7 @@
     },
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "일월쌍륜",
-    "evolveDisplay": "오의 짝: 쾌검결 → 일월쌍륜",
+    "evolveDisplay": "월륜표 6성 + 쾌검결 → 오의 일월쌍륜",
     "descTemplate": "초승달 원반 {base.count}개를 {base.range:m} 투척.\n돌아오며 경로의 적을 두 번 베어냄",
     "desc": "초승달 원반 1개를 5.2m 투척.\n돌아오며 경로의 적을 두 번 베어냄"
   },
@@ -5904,7 +5904,7 @@
     },
     "evolvePartnerName": "장생결",
     "evolveIntoName": "천라함정진",
-    "evolveDisplay": "오의 짝: 장생결 → 천라함정진",
+    "evolveDisplay": "철질려 6성 + 장생결 → 오의 천라함정진",
     "descTemplate": "발밑에 쇠가시 함정({base.radius:m}) 설치.\n{base.duration:sec} 동안 밟은 적 피해·둔화",
     "desc": "발밑에 쇠가시 함정(1.9m) 설치.\n7초 동안 밟은 적 피해·둔화"
   },
@@ -5990,7 +5990,7 @@
     },
     "evolvePartnerName": "정심결",
     "evolveIntoName": "구혼기령",
-    "evolveDisplay": "오의 짝: 정심결 → 구혼기령",
+    "evolveDisplay": "기령등 6성 + 정심결 → 오의 구혼기령",
     "descTemplate": "푸른 기령 {base.count}불꽃이 가까운 적을 찾아 최대 {base.bounces}번 연쇄 타격합니다.",
     "desc": "푸른 기령 2불꽃이 가까운 적을 찾아 최대 4번 연쇄 타격합니다."
   },
@@ -6069,7 +6069,7 @@
     },
     "evolvePartnerName": "중검술",
     "evolveIntoName": "대지분열참",
-    "evolveDisplay": "오의 짝: 중검술 → 대지분열참",
+    "evolveDisplay": "지열검기 6성 + 중검술 → 오의 대지분열참",
     "descTemplate": "땅을 갈라 {base.length:m} 직선 균열 생성.\n경로 위의 모든 적에게 묵직한 피해",
     "desc": "땅을 갈라 7.4m 직선 균열 생성.\n경로 위의 모든 적에게 묵직한 피해"
   },
@@ -6153,7 +6153,7 @@
     },
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "대선풍진",
-    "evolveDisplay": "오의 짝: 흡성결 → 대선풍진",
+    "evolveDisplay": "선풍선 6성 + 흡성결 → 오의 대선풍진",
     "descTemplate": "부채 회오리({base.radius:m})를 {base.duration:sec} 전개.\n주변 적을 한가운데로 끌어모음",
     "desc": "부채 회오리(2.3m)를 2.6초 전개.\n주변 적을 한가운데로 끌어모음"
   },
@@ -6240,7 +6240,7 @@
     },
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "파사신경",
-    "evolveDisplay": "오의 짝: 철포삼 → 파사신경",
+    "evolveDisplay": "반격호경 6성 + 철포삼 → 오의 파사신경",
     "descTemplate": "맑은 방패 고리({base.radius:m})로 적 밀침.\n적중 시 받는 피해 +{onHit.0.value:pct}",
     "desc": "맑은 방패 고리(3.5m)로 적 밀침.\n적중 시 받는 피해 +16%"
   },

@@ -1,5 +1,5 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261201-132412-3c1c57";
+const BUILD_VERSION = "20261201-134234-e4a4b4";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 // E1_115: In-flight dedupe + per-session revalidation throttle for story/ending images (0 duplicate requests on Fast 3G!)
@@ -208,6 +208,25 @@ self.addEventListener('fetch', (event) => {
       const offlineFallback = await cache.match(req, { ignoreSearch: true });
       if (offlineFallback) return offlineFallback;
       return new Response('', { status: 503, statusText: 'Offline' });
+    })
+  );
+});
+
+// E1_120: Clicking a seclusion-complete notification focuses or opens the game on the training screen
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
+      for (const client of clients) {
+        if ('focus' in client) {
+          client.postMessage({ type: 'GUPA_OPEN_TRAINING_SECLUSION' });
+          return client.focus();
+        }
+      }
+      if (self.clients.openWindow) {
+        return self.clients.openWindow('./?screen=training');
+      }
+      return undefined;
     })
   );
 });

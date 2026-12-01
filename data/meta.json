@@ -501,7 +501,7 @@
     {
       "id": "no_passive",
       "name": "순수 무공",
-      "desc": "심법을 고를 수 없지만 시작 레벨이 3으로 오르고 최대 체력 +40.",
+      "desc": "보조 스킬을 고를 수 없지만 시작 레벨이 3으로 오르고 최대 체력 +40.",
       "modifiers": {
         "maxPassiveSlots": 0,
         "startLevelAdd": 2,
@@ -876,7 +876,7 @@
     "maxSingleHitBossHpRatio": 0.08,
     "additiveSources": [
       "수련장 공격 증가 (+%)",
-      "심법 피해 증가 (+%)",
+      "보조 스킬 피해 증가 (+%)",
       "내 문파 스킬 (1.5배)",
       "독행·동행 보너스 (+%)",
       "절기 공명 (+10~15%)",
@@ -1198,7 +1198,7 @@
       "needAoeClear": "광역 무공이 비었다",
       "slotsFullDeepen": "칸이 찼다 — 깊게 파라",
       "starterUpgradeEarly": "주력 무공을 키워라",
-      "evoPairPassive": "오의 짝 보조 스킬"
+      "evoPairPassive": "오의 재료"
     }
   },
   "healPaths": {
@@ -1676,5 +1676,6 @@
       "bossDamageBonus": 0.25,
       "offerWeight": 0.12
     }
-  ]
+  ],
+  "build": "20261201-134234-e4a4b4"
 }

@@ -705,7 +705,7 @@
     "id": "ach_full_slots",
     "category": "build",
     "name": "육합 무장",
-    "desc": "열두 비급을 빈틈없이 갖추다 — 한 판에서 무공 6칸과 심법 6칸을 모두 채워라.",
+    "desc": "열두 비급을 빈틈없이 갖추다 — 한 판에서 공격 스킬 6칸과 보조 스킬 6칸을 모두 채워라.",
     "condition": {
       "type": "fullSlots",
       "target": 12

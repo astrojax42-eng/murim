@@ -49,7 +49,7 @@
   "tierSummaryKB": {
     "boot": 660.9,
     "ch01": 770.4,
-    "lazy": 3598.7
+    "lazy": 3829.4
   },
   "stageLazyBundles": {
     "ch01": [
@@ -103,7 +103,7 @@
     "ch04": 193.0
   },
   "totalSprites": 32,
-  "totalKB": 5030.1,
+  "totalKB": 5260.7,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -555,7 +555,7 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1936,
+        2580,
         2218
       ],
       "cell": [
@@ -570,11 +570,15 @@
         "attack3",
         "dash",
         "die",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 322450,
-      "kb": 314.9
+      "bytes": 441486,
+      "kb": 431.1
     },
     "grunt": {
       "image": "grunt/grunt.webp",
@@ -773,7 +777,7 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1900,
+        2532,
         2074
       ],
       "cell": [
@@ -788,11 +792,15 @@
         "attack3",
         "dash",
         "die",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 300072,
-      "kb": 293.0
+      "bytes": 417242,
+      "kb": 407.5
     },
     "shield": {
       "image": "shield/shield.webp",

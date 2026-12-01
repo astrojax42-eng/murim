@@ -49,7 +49,7 @@
   "tierSummaryKB": {
     "boot": 660.9,
     "ch01": 770.4,
-    "lazy": 4477.5
+    "lazy": 4725.1
   },
   "stageLazyBundles": {
     "ch01": [
@@ -103,7 +103,7 @@
     "ch04": 193.0
   },
   "totalSprites": 32,
-  "totalKB": 5908.8,
+  "totalKB": 6156.5,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -677,39 +677,11 @@
       "stage": null,
       "targetHeightPx": 192,
       "atlasSize": [
-        1544,
-        1164
+        1948,
+        1480
       ],
       "cell": [
-        216,
-        228
-      ],
-      "anims": [
-        "idle",
-        "run",
-        "attack",
-        "attack2",
-        "attack3",
-        "dash",
-        "ult"
-      ],
-      "static": false,
-      "bytes": 178242,
-      "kb": 174.1
-    },
-    "kunlun": {
-      "image": "kunlun/kunlun.webp",
-      "json": "kunlun/kunlun.json",
-      "priority": "lazy",
-      "tier": "hero",
-      "stage": null,
-      "targetHeightPx": 192,
-      "atlasSize": [
-        1764,
-        1726
-      ],
-      "cell": [
-        348,
+        212,
         242
       ],
       "anims": [
@@ -719,11 +691,47 @@
         "attack2",
         "attack3",
         "dash",
-        "ult"
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
       ],
       "static": false,
-      "bytes": 269450,
-      "kb": 263.1
+      "bytes": 278284,
+      "kb": 271.8
+    },
+    "kunlun": {
+      "image": "kunlun/kunlun.webp",
+      "json": "kunlun/kunlun.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "atlasSize": [
+        2092,
+        2200
+      ],
+      "cell": [
+        344,
+        240
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "static": false,
+      "bytes": 423006,
+      "kb": 413.1
     },
     "qingcheng": {
       "image": "qingcheng/qingcheng.webp",

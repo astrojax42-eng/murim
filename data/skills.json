@@ -18,7 +18,8 @@
       "hitstop": 0.03,
       "vsMinionMult": 1.45,
       "vsBossMult": 1.45,
-      "critBonus": 0.06
+      "critBonus": 0.06,
+      "bossDamageMult": 1.22
     },
     "levels": [
       {},
@@ -3617,7 +3618,7 @@
       "comboZoneDuration": 2.4,
       "comboZoneDps": 9,
       "color": "#ff6fa5",
-      "bossDamageMult": 1.04,
+      "bossDamageMult": 1.24,
       "hitstop": 0.035,
       "critBonus": 0.1
     },
@@ -3896,7 +3897,7 @@
     "base": {
       "damage": 148,
       "cooldown": 0.28,
-      "arc": 140,
+      "arc": 158,
       "range": 5.8,
       "knockback": 1.9,
       "hpCost": 0,
@@ -3905,7 +3906,7 @@
       "color": "#ff4d4d",
       "comboEvery": 7,
       "waves": 3,
-      "bossDamageMult": 9.5,
+      "bossDamageMult": 9.8,
       "hitstop": 0.06,
       "vsBossMult": 3.5
     },

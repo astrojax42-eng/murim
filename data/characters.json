@@ -449,11 +449,11 @@
     "color": "#c59be8",
     "secondaryColor": "#d0d7e0",
     "stats": {
-      "maxHp": 104,
+      "maxHp": 98,
       "moveSpeed": 3.16,
       "regen": 0.5,
       "pickup": 2.6,
-      "damageTakenMult": 0.96
+      "damageTakenMult": 1
     },
     "startSkill": "goldenNeedle",
     "sectSkill": "buddhaLight",
@@ -777,11 +777,11 @@
     "color": "#d96236",
     "secondaryColor": "#1e3054",
     "stats": {
-      "maxHp": 98,
+      "maxHp": 110,
       "moveSpeed": 3.26,
       "eliteDamageMult": 1.25,
       "pickup": 2.6,
-      "damageTakenMult": 1
+      "damageTakenMult": 0.88
     },
     "startSkill": "sunPiercer",
     "sectSkill": "weakpointSight",
@@ -887,12 +887,12 @@
     "color": "#9c2c2c",
     "secondaryColor": "#b87333",
     "stats": {
-      "maxHp": 122,
+      "maxHp": 128,
       "moveSpeed": 3.32,
       "might": 1.1,
       "critMult": 1.65,
       "pickup": 2.6,
-      "damageTakenMult": 0.78
+      "damageTakenMult": 0.74
     },
     "startSkill": "heartBreakerFist",
     "sectSkill": "reverseBlood",

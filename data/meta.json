@@ -451,22 +451,22 @@
     "master": {
       "id": "master",
       "name": "고수",
-      "enemyHpMult": 1.05,
+      "enemyHpMult": 1.13,
       "enemySpeedMult": 1.09,
       "spawnMult": 1.12,
       "goldMult": 1.5,
       "bossPhase2": true,
-      "enemyDamageMult": 1.24
+      "enemyDamageMult": 1.3
     },
     "lethal": {
       "id": "lethal",
       "name": "생사",
-      "enemyHpMult": 1.1,
+      "enemyHpMult": 1.18,
       "enemySpeedMult": 1.13,
       "spawnMult": 1.18,
       "goldMult": 2.2,
       "bossPhase2": true,
-      "enemyDamageMult": 1.48
+      "enemyDamageMult": 1.68
     }
   },
   "defenseEvents": {
@@ -986,7 +986,8 @@
     "ultOrbMinIntervalSec": 70,
     "ultOrbGroundCap": 1,
     "xpOrbGroundCap": 24,
-    "xpOrbMergeRadius": 2.4
+    "xpOrbMergeRadius": 2.4,
+    "magnetMaxPerRun": 6
   },
   "combatTiming": {
     "meleeWindupSec": 0.43,
@@ -2503,19 +2504,19 @@
       "vitalHitsRequired": 6,
       "vitalCritMult": 1.3,
       "vitalCritMultWithSect": 1.45,
-      "vitalBossCritMult": 0.55,
+      "vitalBossCritMult": 0.22,
       "vitalShockRadius": 2.4,
       "charStatsOverride": {
-        "maxHp": 98,
+        "maxHp": 110,
         "moveSpeed": 3.26,
         "eliteDamageMult": 1.08,
         "pickup": 2.6,
-        "damageTakenMult": 1
+        "damageTakenMult": 0.88
       },
       "starterSkillOverride": {
         "skillId": "sunPiercer",
-        "damage": 15,
-        "vsBossMult": 0.06
+        "damage": 14.5,
+        "vsBossMult": 0.05
       }
     },
     "zhongnan": {
@@ -2582,5 +2583,5 @@
     "maxHours": 10,
     "allowInstantComplete": false
   },
-  "build": "20261202-234426-3acbfd"
+  "build": "20261203-010616-9f00d3"
 }

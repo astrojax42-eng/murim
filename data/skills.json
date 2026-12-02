@@ -574,8 +574,8 @@
     "behavior": "bounce",
     "maxLevel": 4,
     "base": {
-      "damage": 20.5,
-      "cooldown": 0.52,
+      "damage": 22,
+      "cooldown": 0.48,
       "count": 2,
       "bounces": 5,
       "bounceDecay": 0.88,
@@ -584,28 +584,28 @@
       "knockback": 1.3,
       "color": "#d5b0ff",
       "hitstop": 0.018,
-      "vsMinionMult": 1.56,
+      "vsMinionMult": 1.75,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.28
+      "vsBossMult": 0.22
     },
     "levels": [
       {},
       {
         "bounces": 1,
         "speed": 1,
-        "damage": 28
+        "damage": 36
       },
       {
         "bounces": 1,
         "cooldown": -0.04,
-        "damage": 18
+        "damage": 22
       },
       {
         "count": 1,
         "bounces": 1,
         "cooldown": -0.04,
-        "damage": 14
+        "damage": 16
       }
     ],
     "evolve": {
@@ -991,37 +991,37 @@
     "behavior": "projectile",
     "maxLevel": 4,
     "base": {
-      "damage": 15,
-      "cooldown": 0.76,
+      "damage": 14.5,
+      "cooldown": 0.64,
       "count": 3,
       "pierce": 99,
       "speed": 22,
       "radius": 0.95,
       "knockback": 2.15,
-      "bossDamageMult": 0.45,
+      "bossDamageMult": 0.14,
       "color": "#ff8552",
       "hitstop": 0.052,
-      "vsMinionMult": 1.95,
+      "vsMinionMult": 2.65,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.06
+      "vsBossMult": 0.05
     },
     "levels": [
       {},
       {
         "radius": 0.1,
         "speed": 1.8,
-        "damage": 21
+        "damage": 12
       },
       {
         "radius": 0.12,
         "cooldown": -0.03,
-        "damage": 18
+        "damage": 10
       },
       {
         "count": 1,
         "radius": 0.16,
         "cooldown": -0.03,
-        "damage": 6
+        "damage": 5
       }
     ],
     "evolve": {
@@ -3755,7 +3755,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 135,
+      "damage": 148,
       "cooldown": 0.58,
       "count": 4,
       "bounces": 6,
@@ -3764,12 +3764,12 @@
       "radius": 0.24,
       "color": "#e8c4ff",
       "knockback": 0.65,
-      "bossDamageMult": 0.3,
+      "bossDamageMult": 0.22,
       "hitstop": 0.022,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.28,
-      "vsMinionMult": 1.56
+      "vsBossMult": 0.22,
+      "vsMinionMult": 1.75
     },
     "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",
     "sect": "emei",
@@ -3859,20 +3859,20 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 96,
-      "cooldown": 0.48,
+      "damage": 62,
+      "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
       "speed": 22,
       "radius": 0.6,
       "arc": 52,
       "knockback": 1.25,
-      "bossDamageMult": 0.2,
+      "bossDamageMult": 0.1,
       "color": "#ff9e52",
       "hitstop": 0.055,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.06,
-      "vsMinionMult": 1.95
+      "vsBossMult": 0.05,
+      "vsMinionMult": 2.85
     },
     "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
     "sect": "diancang",
@@ -5039,7 +5039,7 @@
     "behavior": "line",
     "maxLevel": 1,
     "base": {
-      "damage": 260,
+      "damage": 140,
       "length": 17,
       "width": 6,
       "knockback": 2.5,
@@ -7082,7 +7082,7 @@
       "color": "#ff9c6e",
       "hitstop": 0.022,
       "maxHitsPerTarget": 1,
-      "bossDamageMult": 0.22
+      "bossDamageMult": 0.12
     },
     "levels": [
       {},
@@ -7153,7 +7153,7 @@
     "behavior": "strike",
     "maxLevel": 4,
     "base": {
-      "damage": 46,
+      "damage": 30,
       "cooldown": 2.1,
       "count": 1,
       "radius": 1.55,

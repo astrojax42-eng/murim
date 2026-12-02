@@ -387,7 +387,7 @@
   "ui.pause.resume": "이어하기",
   "ui.pause.settings": "설정",
   "ui.pause.abandon": "포기하기",
-  "ui.pause.abandonConfirm": "정말 포기할까요?",
+  "ui.pause.abandonConfirm": "정말 포기?",
   "ui.pause.equippedWeapons": "지닌 스킬",
   "ui.pause.equippedPassives": "보조 스킬",
   "ui.pause.emptySlot": "비어 있음",

@@ -55,7 +55,7 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 993.5,
-    "lazy": 5243.1
+    "lazy": 5241.1
   },
   "stageLazyBundles": {
     "ch01": [
@@ -107,7 +107,7 @@
     "ch06": 125.3,
     "ch11": 144.8,
     "ch08": 146.6,
-    "ch03": 412.1,
+    "ch03": 410.1,
     "ch10": 129.8,
     "ch09": 122.1,
     "ch05": 161.3,
@@ -115,7 +115,7 @@
     "ch04": 193.0
   },
   "totalSprites": 38,
-  "totalKB": 6897.4,
+  "totalKB": 6895.4,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1042,19 +1042,19 @@
       "stage": "ch03",
       "targetHeightPx": 320,
       "atlasSize": [
-        1078,
-        732
+        1428,
+        728
       ],
       "cell": [
-        354,
-        360
+        352,
+        358
       ],
       "anims": [
         "run"
       ],
       "static": false,
-      "bytes": 122880,
-      "kb": 120.0
+      "bytes": 141932,
+      "kb": 138.6
     },
     "miniboss_ch03_b": {
       "image": "miniboss_ch03_b/miniboss_ch03_b.webp",
@@ -1064,19 +1064,19 @@
       "stage": "ch03",
       "targetHeightPx": 320,
       "atlasSize": [
-        884,
+        1032,
         1096
       ],
       "cell": [
-        436,
+        510,
         360
       ],
       "anims": [
         "run"
       ],
       "static": false,
-      "bytes": 155184,
-      "kb": 151.5
+      "bytes": 134014,
+      "kb": 130.9
     }
   }
 }

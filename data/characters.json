@@ -337,13 +337,13 @@
     "color": "#e8eef5",
     "secondaryColor": "#2c4875",
     "stats": {
-      "maxHp": 108,
+      "maxHp": 120,
       "moveSpeed": 3.38,
       "cooldown": 0.92,
       "duration": 1.15,
       "pickup": 2.1,
-      "damageTakenMult": 0.94,
-      "armor": 0,
+      "damageTakenMult": 0.84,
+      "armor": 1,
       "area": 1.14
     },
     "startSkill": "taijiSword",
@@ -889,12 +889,12 @@
     "color": "#9c2c2c",
     "secondaryColor": "#b87333",
     "stats": {
-      "maxHp": 112,
+      "maxHp": 114,
       "moveSpeed": 3.2,
       "lowHpDamageBonus": 0.08,
       "pickup": 2.1,
       "armor": 0,
-      "damageTakenMult": 0.84
+      "damageTakenMult": 0.83
     },
     "startSkill": "heartBreakerFist",
     "sectSkill": "reverseBlood",

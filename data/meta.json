@@ -6,7 +6,7 @@
     "hub": false,
     "prologue": true,
     "accountReset": false,
-    "dailyRewards": false,
+    "dailyRewards": true,
     "loginReward": true,
     "sectIdentity": false,
     "nights": true,
@@ -944,7 +944,24 @@
     "dumplingPitySec": 110,
     "dumplingLifetimeSec": 0,
     "dumplingOffscreenIndicator": true,
-    "ultOrbChance": 0.0042
+    "ultOrbChance": 0.0042,
+    "xpOrb": {
+      "fullDropSec": 20,
+      "curve": [
+        [
+          40,
+          1
+        ],
+        [
+          80,
+          0.5
+        ],
+        [
+          120,
+          0.3
+        ]
+      ]
+    }
   },
   "combatTiming": {
     "meleeWindupSec": 0.43,
@@ -2403,8 +2420,8 @@
       "stackGainIntervalSec": 0.85,
       "stackDecayIntervalSec": 1,
       "maxStacks": 5,
-      "atkSpeedPerStack": 0.075,
-      "moveSpeedPerStack": 0.02,
+      "atkSpeedPerStack": 0.03,
+      "moveSpeedPerStack": 0.01,
       "extraBladeAt3": 1,
       "extraBladeAt5": 2,
       "galeSlashWidth": 2.2,
@@ -2412,16 +2429,16 @@
       "galeSlashWindGain": 2,
       "recallBoomerangOnDash": true,
       "charStatsOverride": {
-        "maxHp": 116,
-        "moveSpeed": 3.46,
-        "projSpeed": 1.05,
-        "pickup": 2.2,
-        "damageTakenMult": 0.89
+        "maxHp": 88,
+        "moveSpeed": 3.24,
+        "projSpeed": 1.02,
+        "pickup": 2.1,
+        "damageTakenMult": 1.08
       },
       "starterSkillOverride": {
         "skillId": "azureWindBlade",
-        "damage": 21.5,
-        "vsBossMult": 1.08
+        "damage": 10.5,
+        "vsBossMult": 0.72
       }
     },
     "diancang": {
@@ -2453,28 +2470,28 @@
     },
     "zhongnan": {
       "ruleId": "arrayFortress",
-      "insideDamageReduction": 0.16,
+      "insideDamageReduction": 0.18,
       "replacesArrayEyeArmor": true,
-      "insideRegenPctPerSec": 0.0025,
+      "insideRegenPctPerSec": 0.0028,
       "arrayEyeBonusRegenPct": 0.001,
       "stillPlantSec": 3,
       "plantOnDash": true,
       "plantDashCooldownSec": 5,
-      "maxFortressArrays": 2,
+      "maxFortressArrays": 3,
       "knockbackImmuneInside": true,
       "charStatsOverride": {
-        "maxHp": 90,
-        "moveSpeed": 3.16,
-        "summonDurationMult": 1.15,
+        "maxHp": 96,
+        "moveSpeed": 3.18,
+        "summonDurationMult": 1.2,
         "pickup": 2.1,
-        "damageTakenMult": 1
+        "damageTakenMult": 0.96
       },
       "starterSkillOverride": {
         "skillId": "swordArray",
-        "damage": 14,
-        "radius": 3.3,
-        "tickInterval": 0.48,
-        "vsBossMult": 0.72
+        "damage": 16,
+        "radius": 3.4,
+        "tickInterval": 0.47,
+        "vsBossMult": 0.9
       }
     },
     "kunlun": {
@@ -2506,5 +2523,5 @@
     }
   },
   "trainingSchemaVersion": 2,
-  "build": "20261202-114607-9c4158"
+  "build": "20261202-131923-815017"
 }

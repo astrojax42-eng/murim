@@ -1983,5 +1983,156 @@
     "levelUpMinIntervalSec": 12,
     "tryEasyAfterDefeats": 2
   },
-  "build": "20261202-093446-f2a426"
+  "groundBlend": {
+    "enabled": true,
+    "shadow": {
+      "heroOpacity": 0.5,
+      "allyOpacity": 0.5,
+      "enemyOpacity": 0.5,
+      "eliteOpacity": 0.55,
+      "bossOpacity": 0.54,
+      "widthRatio": 0.8,
+      "depthRatio": 0.3,
+      "aspectRatio": 0.375,
+      "jumpShrinkFactor": 1.35,
+      "jumpFadeFactor": 1.25,
+      "dashShrink": 0.72,
+      "dashOpacityMult": 0.52,
+      "idleRingOpacity": 0.16
+    },
+    "ambient": {
+      "heroStrength": 0.25,
+      "allyStrength": 0.26,
+      "enemyStrength": 0.28,
+      "bossStrength": 0.24
+    },
+    "footDarken": {
+      "heightRatio": 0.16,
+      "heroStrength": 0.34,
+      "allyStrength": 0.36,
+      "enemyStrength": 0.38,
+      "bossStrength": 0.32
+    },
+    "footstep": {
+      "enabled": true,
+      "intervalSec": 0.14,
+      "lowIntervalSec": 0.28,
+      "countHigh": 3,
+      "countLow": 1,
+      "minSpeed": 0.45
+    },
+    "chapters": {
+      "ch01": {
+        "ambientColor": "#ff9d62",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.34,
+        "bounceColor": "#e6bfa0",
+        "footstepKind": "dustPetal",
+        "footstepColor": "#e8c8a8",
+        "footstepAccent": "#ff9ec2"
+      },
+      "ch02": {
+        "ambientColor": "#ffa65c",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.28,
+        "bounceColor": "#e0be96",
+        "footstepKind": "stone",
+        "footstepColor": "#d8c2a6",
+        "footstepAccent": "#ffd28a"
+      },
+      "ch03": {
+        "ambientColor": "#9ab6ec",
+        "heroAmbientStrength": 0.24,
+        "enemyAmbientStrength": 0.27,
+        "darkFloorLift": 0.26,
+        "bounceColor": "#c2d0ea",
+        "footstepKind": "stone",
+        "footstepColor": "#cac6bc",
+        "footstepAccent": "#f0d894"
+      },
+      "ch04": {
+        "ambientColor": "#6ea8f4",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.44,
+        "bounceColor": "#98ccff",
+        "footstepKind": "water",
+        "footstepColor": "#b4e2ff",
+        "footstepAccent": "#eaf8ff"
+      },
+      "ch05": {
+        "ambientColor": "#ffcf68",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0,
+        "bounceColor": "#ffe29a",
+        "footstepKind": "dust",
+        "footstepColor": "#f4de9e",
+        "footstepAccent": "#fff4cc"
+      },
+      "ch06": {
+        "ambientColor": "#6892dc",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.46,
+        "bounceColor": "#9cb8e8",
+        "footstepKind": "dust",
+        "footstepColor": "#b2bed4",
+        "footstepAccent": "#d4dff2"
+      },
+      "ch07": {
+        "ambientColor": "#72c49e",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.38,
+        "bounceColor": "#96d6b8",
+        "footstepKind": "dustPetal",
+        "footstepColor": "#b2cab8",
+        "footstepAccent": "#86e6aa"
+      },
+      "ch08": {
+        "ambientColor": "#68a6ee",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.44,
+        "bounceColor": "#9cd2ff",
+        "footstepKind": "water",
+        "footstepColor": "#b2e0ff",
+        "footstepAccent": "#ecf8ff"
+      },
+      "ch09": {
+        "ambientColor": "#f29a58",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.18,
+        "bounceColor": "#e8b482",
+        "footstepKind": "stone",
+        "footstepColor": "#e2b288",
+        "footstepAccent": "#f8d4a8"
+      },
+      "ch10": {
+        "ambientColor": "#5896f8",
+        "heroAmbientStrength": 0.26,
+        "enemyAmbientStrength": 0.29,
+        "darkFloorLift": 0.56,
+        "bounceColor": "#8ec4ff",
+        "footstepKind": "snow",
+        "footstepColor": "#f0f7ff",
+        "footstepAccent": "#bce0ff"
+      },
+      "ch11": {
+        "ambientColor": "#ec5e72",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "darkFloorLift": 0.48,
+        "bounceColor": "#e88492",
+        "footstepKind": "stone",
+        "footstepColor": "#b8a0a8",
+        "footstepAccent": "#ff8896"
+      }
+    }
+  },
+  "build": "20261202-102631-e0bad4"
 }

@@ -46,6 +46,8 @@
       "miniboss_ch02_b",
       "miniboss_ch03_a",
       "miniboss_ch03_b",
+      "miniboss_ch04_a",
+      "miniboss_ch04_b",
       "qingcheng",
       "shaolin",
       "wudang",
@@ -55,7 +57,7 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 993.5,
-    "lazy": 5241.1
+    "lazy": 5464.4
   },
   "stageLazyBundles": {
     "ch01": [
@@ -98,7 +100,9 @@
       "miniboss_ch02_b"
     ],
     "ch04": [
-      "boss_yinyangtwins"
+      "boss_yinyangtwins",
+      "miniboss_ch04_a",
+      "miniboss_ch04_b"
     ]
   },
   "stageLazyBundlesKB": {
@@ -107,15 +111,15 @@
     "ch06": 125.3,
     "ch11": 144.8,
     "ch08": 146.6,
-    "ch03": 410.1,
+    "ch03": 379.8,
     "ch10": 129.8,
     "ch09": 122.1,
     "ch05": 161.3,
     "ch02": 411.4,
-    "ch04": 193.0
+    "ch04": 446.6
   },
-  "totalSprites": 38,
-  "totalKB": 6895.4,
+  "totalSprites": 40,
+  "totalKB": 7118.7,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1042,19 +1046,19 @@
       "stage": "ch03",
       "targetHeightPx": 320,
       "atlasSize": [
-        1428,
-        728
+        1394,
+        368
       ],
       "cell": [
-        352,
-        358
+        274,
+        360
       ],
       "anims": [
         "run"
       ],
       "static": false,
-      "bytes": 141932,
-      "kb": 138.6
+      "bytes": 95530,
+      "kb": 93.3
     },
     "miniboss_ch03_b": {
       "image": "miniboss_ch03_b/miniboss_ch03_b.webp",
@@ -1064,19 +1068,63 @@
       "stage": "ch03",
       "targetHeightPx": 320,
       "atlasSize": [
-        1032,
-        1096
+        1000,
+        732
       ],
       "cell": [
-        510,
+        328,
         360
       ],
       "anims": [
         "run"
       ],
       "static": false,
-      "bytes": 134014,
-      "kb": 130.9
+      "bytes": 149358,
+      "kb": 145.9
+    },
+    "miniboss_ch04_a": {
+      "image": "miniboss_ch04_a/miniboss_ch04_a.webp",
+      "json": "miniboss_ch04_a/miniboss_ch04_a.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch04",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        958,
+        732
+      ],
+      "cell": [
+        314,
+        360
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 121050,
+      "kb": 118.2
+    },
+    "miniboss_ch04_b": {
+      "image": "miniboss_ch04_b/miniboss_ch04_b.webp",
+      "json": "miniboss_ch04_b/miniboss_ch04_b.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch04",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        728,
+        1084
+      ],
+      "cell": [
+        358,
+        356
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 138634,
+      "kb": 135.4
     }
   }
 }

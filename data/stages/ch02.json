@@ -17,8 +17,8 @@
   },
   "recommendedTraining": {
     "ratio": 0.15,
-    "totalLevels": 10,
-    "label": "수련 10단계 (기초)",
+    "totalLevels": 31,
+    "label": "수련 31단계 (기초)",
     "masterRatio": 0.55,
     "lethalRatio": 0.9
   },

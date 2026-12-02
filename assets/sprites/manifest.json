@@ -54,6 +54,12 @@
       "miniboss_ch06_b",
       "miniboss_ch07_a",
       "miniboss_ch07_b",
+      "miniboss_ch08_a",
+      "miniboss_ch08_b",
+      "miniboss_ch09_a",
+      "miniboss_ch09_b",
+      "miniboss_ch10_a",
+      "miniboss_ch10_b",
       "qingcheng",
       "shaolin",
       "wudang",
@@ -63,7 +69,7 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 993.5,
-    "lazy": 6312.3
+    "lazy": 7134.9
   },
   "stageLazyBundles": {
     "ch01": [
@@ -88,7 +94,9 @@
       "boss_cultlord"
     ],
     "ch08": [
-      "boss_ghostarcher"
+      "boss_ghostarcher",
+      "miniboss_ch08_a",
+      "miniboss_ch08_b"
     ],
     "ch03": [
       "boss_ironrakshasa",
@@ -96,10 +104,14 @@
       "miniboss_ch03_b"
     ],
     "ch10": [
-      "boss_leftenvoy"
+      "boss_leftenvoy",
+      "miniboss_ch10_a",
+      "miniboss_ch10_b"
     ],
     "ch09": [
-      "boss_mountainbear"
+      "boss_mountainbear",
+      "miniboss_ch09_a",
+      "miniboss_ch09_b"
     ],
     "ch05": [
       "boss_poisoncrone",
@@ -122,16 +134,16 @@
     "ch07": 410.9,
     "ch06": 389.2,
     "ch11": 144.8,
-    "ch08": 146.6,
+    "ch08": 424.6,
     "ch03": 379.8,
-    "ch10": 129.8,
-    "ch09": 122.1,
+    "ch10": 393.3,
+    "ch09": 403.2,
     "ch05": 494.2,
     "ch02": 411.4,
     "ch04": 446.6
   },
-  "totalSprites": 46,
-  "totalKB": 7966.6,
+  "totalSprites": 52,
+  "totalKB": 8789.2,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1269,6 +1281,138 @@
       "static": false,
       "bytes": 137788,
       "kb": 134.6
+    },
+    "miniboss_ch08_a": {
+      "image": "miniboss_ch08_a/miniboss_ch08_a.webp",
+      "json": "miniboss_ch08_a/miniboss_ch08_a.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch08",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        892,
+        716
+      ],
+      "cell": [
+        292,
+        352
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 132064,
+      "kb": 129.0
+    },
+    "miniboss_ch08_b": {
+      "image": "miniboss_ch08_b/miniboss_ch08_b.webp",
+      "json": "miniboss_ch08_b/miniboss_ch08_b.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch08",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        1090,
+        732
+      ],
+      "cell": [
+        358,
+        360
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 152576,
+      "kb": 149.0
+    },
+    "miniboss_ch09_a": {
+      "image": "miniboss_ch09_a/miniboss_ch09_a.webp",
+      "json": "miniboss_ch09_a/miniboss_ch09_a.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch09",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        1060,
+        732
+      ],
+      "cell": [
+        348,
+        360
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 142268,
+      "kb": 138.9
+    },
+    "miniboss_ch09_b": {
+      "image": "miniboss_ch09_b/miniboss_ch09_b.webp",
+      "json": "miniboss_ch09_b/miniboss_ch09_b.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch09",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        952,
+        732
+      ],
+      "cell": [
+        312,
+        360
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 145614,
+      "kb": 142.2
+    },
+    "miniboss_ch10_a": {
+      "image": "miniboss_ch10_a/miniboss_ch10_a.webp",
+      "json": "miniboss_ch10_a/miniboss_ch10_a.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch10",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        1012,
+        1096
+      ],
+      "cell": [
+        500,
+        360
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 163614,
+      "kb": 159.8
+    },
+    "miniboss_ch10_b": {
+      "image": "miniboss_ch10_b/miniboss_ch10_b.webp",
+      "json": "miniboss_ch10_b/miniboss_ch10_b.json",
+      "priority": "lazy",
+      "tier": "miniboss",
+      "stage": "ch10",
+      "targetHeightPx": 320,
+      "atlasSize": [
+        876,
+        732
+      ],
+      "cell": [
+        432,
+        360
+      ],
+      "anims": [
+        "run"
+      ],
+      "static": false,
+      "bytes": 106224,
+      "kb": 103.7
     }
   }
 }

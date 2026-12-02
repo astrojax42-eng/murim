@@ -17,8 +17,8 @@
   },
   "recommendedTraining": {
     "ratio": 0.72,
-    "totalLevels": 50,
-    "label": "수련 50단계 (고수)",
+    "totalLevels": 150,
+    "label": "수련 150단계 (고수)",
     "masterRatio": 0.9,
     "lethalRatio": 1
   },

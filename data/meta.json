@@ -8,7 +8,7 @@
     "accountReset": false,
     "dailyRewards": true,
     "loginReward": true,
-    "sectIdentity": false,
+    "sectIdentity": true,
     "nights": true,
     "cardRework": true,
     "bossEnrage": true
@@ -2429,11 +2429,11 @@
       "galeSlashWindGain": 2,
       "recallBoomerangOnDash": true,
       "charStatsOverride": {
-        "maxHp": 88,
-        "moveSpeed": 3.24,
+        "maxHp": 78,
+        "moveSpeed": 3.16,
         "projSpeed": 1.02,
         "pickup": 2.1,
-        "damageTakenMult": 1.08
+        "damageTakenMult": 1.18
       },
       "starterSkillOverride": {
         "skillId": "azureWindBlade",
@@ -2444,15 +2444,15 @@
     "diancang": {
       "ruleId": "pierceChainVitalMark",
       "pierceBonusPerHit": 0.08,
-      "pierceBonusCap": 2,
+      "pierceBonusCap": 0.35,
       "burstMinPierces": 10,
       "burstIcdSec": 0.7,
       "burstWidth": 2.2,
-      "burstDamageMult": 1.2,
+      "burstDamageMult": 0.85,
       "vitalHitsRequired": 4,
       "vitalCritMult": 1.55,
       "vitalCritMultWithSect": 1.75,
-      "vitalBossCritMult": 1.35,
+      "vitalBossCritMult": 1.1,
       "vitalShockRadius": 2.4,
       "charStatsOverride": {
         "maxHp": 120,
@@ -2464,15 +2464,15 @@
       },
       "starterSkillOverride": {
         "skillId": "sunPiercer",
-        "damage": 26,
+        "damage": 14,
         "vsBossMult": 0.4
       }
     },
     "zhongnan": {
       "ruleId": "arrayFortress",
-      "insideDamageReduction": 0.18,
+      "insideDamageReduction": 0.22,
       "replacesArrayEyeArmor": true,
-      "insideRegenPctPerSec": 0.0028,
+      "insideRegenPctPerSec": 0.0015,
       "arrayEyeBonusRegenPct": 0.001,
       "stillPlantSec": 3,
       "plantOnDash": true,
@@ -2480,17 +2480,17 @@
       "maxFortressArrays": 3,
       "knockbackImmuneInside": true,
       "charStatsOverride": {
-        "maxHp": 96,
-        "moveSpeed": 3.18,
+        "maxHp": 80,
+        "moveSpeed": 3.16,
         "summonDurationMult": 1.2,
         "pickup": 2.1,
-        "damageTakenMult": 0.96
+        "damageTakenMult": 1.1
       },
       "starterSkillOverride": {
         "skillId": "swordArray",
-        "damage": 16,
+        "damage": 22,
         "radius": 3.4,
-        "tickInterval": 0.47,
+        "tickInterval": 0.42,
         "vsBossMult": 0.9
       }
     },
@@ -2504,7 +2504,7 @@
       "bossFrostbiteSlow": 0.25,
       "shatterRadius": 2.6,
       "shatterDamageMult": 1.35,
-      "shatterBossMult": 0.35,
+      "shatterBossMult": 0.22,
       "shatterBossIcdSec": 1.8,
       "dashShatterRadius": 2.2,
       "charStatsOverride": {
@@ -2523,5 +2523,5 @@
     }
   },
   "trainingSchemaVersion": 2,
-  "build": "20261202-131923-815017"
+  "build": "20261202-140212-d0d509"
 }

@@ -38,7 +38,7 @@
       "rank2": {
         "rank": "이류",
         "name": "쾌검 가속",
-        "desc": "치명타 적중 시 0.3초 공격 가속",
+        "desc": "치명타 적중 시 0.3초 공격 대기 25% 단축",
         "effect": {
           "type": "onCritHaste",
           "duration": 0.3,
@@ -157,7 +157,7 @@
       "rank3": {
         "rank": "일류",
         "name": "충격 연쇄",
-        "desc": "밀쳐낸 적이 벽이나 다른 적에 부딪치면 추가 피해",
+        "desc": "밀쳐낸 적이 벽이나 다른 적에 부딪치면 추가 피해 12",
         "effect": {
           "type": "knockbackCollisionDamage",
           "damage": 12
@@ -276,7 +276,7 @@
       "rank4": {
         "rank": "절정",
         "name": "복주머니",
-        "desc": "비급 상자 선택지 +1",
+        "desc": "비급 상자당 강화 +1회",
         "effect": {
           "type": "chestExtraChoice",
           "add": 1
@@ -295,7 +295,7 @@
       "rank6": {
         "rank": "화경",
         "name": "매명전",
-        "desc": "죽을 피해를 한 번 은자 100냥으로 대신 낸다",
+        "desc": "이번 판 은자 100냥을 써서 1회 생존 (체력 30%)",
         "effect": {
           "type": "silverCheatDeath",
           "cost": 100
@@ -367,7 +367,7 @@
       "rank2": {
         "rank": "이류",
         "name": "청정 조식",
-        "desc": "태극 장판 안에서 체력 재생",
+        "desc": "태극 장판 안에서 초당 체력 1.5 회복",
         "effect": {
           "type": "zoneRegen",
           "regen": 1.5
@@ -477,7 +477,7 @@
       "rank2": {
         "rank": "이류",
         "name": "연쇄 예리함",
-        "desc": "튄 횟수만큼 치명타 확률 증가",
+        "desc": "튄 횟수마다 치명타 확률 +5%",
         "effect": {
           "type": "bounceCritAdd",
           "perBounce": 0.05
@@ -495,7 +495,7 @@
       "rank4": {
         "rank": "절정",
         "name": "자비의 파동",
-        "desc": "회복할 때 주변 적에게 피해",
+        "desc": "회복할 때 주변 2.2m 적에게 피해 15",
         "effect": {
           "type": "onHealNova",
           "radius": 2.2,
@@ -515,7 +515,7 @@
       "rank6": {
         "rank": "화경",
         "name": "금정 원광",
-        "desc": "절초 재사용 대기 25% 감소",
+        "desc": "절초 필요 기운 25% 감소",
         "effect": {
           "type": "ultimateCostMult",
           "mult": 0.75
@@ -596,7 +596,7 @@
       "rank3": {
         "rank": "일류",
         "name": "낙검 진동",
-        "desc": "검을 꽂을 때 충격파 발생",
+        "desc": "검을 꽂을 때 반경 1.8m 충격파 (피해 18)",
         "effect": {
           "type": "summonImpactNova",
           "radius": 1.8,
@@ -606,7 +606,7 @@
       "rank4": {
         "rank": "절정",
         "name": "진중 양기",
-        "desc": "검진 안에서 체력 재생",
+        "desc": "검진 안에서 초당 체력 1.2 회복",
         "effect": {
           "type": "zoneRegen",
           "regen": 1.2
@@ -734,7 +734,7 @@
       "rank6": {
         "rank": "화경",
         "name": "선풍 보법",
-        "desc": "경공이 지나간 자리에 회오리 생성",
+        "desc": "경공이 지나간 자리에 2초 회오리 생성",
         "effect": {
           "type": "dashSpawnZone",
           "duration": 2
@@ -814,7 +814,7 @@
       "rank3": {
         "rank": "일류",
         "name": "연속 저격",
-        "desc": "처치 시 다음 찌르기 즉시 발동",
+        "desc": "처치 시 다음 찌르기 즉시 발동 (재발동 0.4초)",
         "effect": {
           "type": "killResetCooldown",
           "skill": "sunPiercer",
@@ -844,7 +844,7 @@
       "rank6": {
         "rank": "화경",
         "name": "쌍일 낙조",
-        "desc": "절초 2회 충전",
+        "desc": "최대 절초 칸 +1",
         "effect": {
           "type": "ultimateMaxCharges",
           "charges": 2
@@ -964,7 +964,7 @@
       "rank7": {
         "rank": "현경",
         "name": "파천 권성",
-        "desc": "방어력 +2, 저체력 흡혈 +1.5% (현경 칭호)",
+        "desc": "방어력 +2, 체력 50% 미만 흡혈 +1.5% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
           "armorAdd": 2,
@@ -1064,7 +1064,7 @@
       "rank6": {
         "rank": "화경",
         "name": "질풍 강기",
-        "desc": "이동 속도의 일부가 공격 피해로 전환",
+        "desc": "기본 이동 속도(3.0) 초과분의 50%만큼 공격 피해 증가",
         "effect": {
           "type": "speedToMightRatio",
           "ratio": 0.5

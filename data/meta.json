@@ -709,9 +709,9 @@
   ],
   "xpCurve": {
     "base": 155,
-    "linear": 470,
-    "powCoef": 42,
-    "powExp": 2.06
+    "linear": 355,
+    "powCoef": 32,
+    "powExp": 2.04
   },
   "ultGauge": {
     "maxGauge": 100,
@@ -935,7 +935,7 @@
   "dropRates": {
     "goldChance": 0.036,
     "dumplingChance": 0.002,
-    "magnetChance": 0.024,
+    "magnetChance": 0.016,
     "firecrackerChance": 0,
     "redOrbChance": 0.06,
     "earlyDumplingMult": 1,
@@ -945,50 +945,48 @@
     "dumplingLowHpMult": 1.5,
     "dumplingPitySec": 110,
     "dumplingLifetimeSec": 60,
-    "dumplingGroundCap": 4,
+    "dumplingGroundCap": 3,
     "dumplingOffscreenIndicator": true,
     "magnetGroundCap": 3,
     "magnetLifetimeSec": 30,
-    "goldGroundCap": 12,
+    "goldGroundCap": 6,
     "goldLifetimeSec": 45,
     "pickupFadeSec": 5,
     "ultOrbChance": 0.003,
     "goldOrb": {
       "curve": [
         [
-          4,
+          2,
           1
         ],
         [
-          8,
-          0.5
+          4,
+          0.4
         ],
         [
-          11,
-          0.25
+          5,
+          0.2
         ]
       ]
     },
     "xpOrb": {
-      "fullDropSec": 20,
+      "fullDropSec": 12,
       "curve": [
         [
-          30,
-          0.5
+          10,
+          0.14
         ],
         [
-          65,
-          0.35
-        ],
-        [
-          100,
-          0.25
+          24,
+          0.1
         ]
       ]
     },
-    "magnetMinIntervalSec": 36,
+    "magnetMinIntervalSec": 50,
     "ultOrbMinIntervalSec": 70,
-    "ultOrbGroundCap": 1
+    "ultOrbGroundCap": 1,
+    "xpOrbGroundCap": 24,
+    "xpOrbMergeRadius": 2.4
   },
   "combatTiming": {
     "meleeWindupSec": 0.43,
@@ -1478,41 +1476,41 @@
         "ch02_n2": 50,
         "ch02_n3": 50,
         "ch02": 60,
-        "ch03_n1": 52,
-        "ch03_n2": 52,
-        "ch03_n3": 56,
+        "ch03_n1": 50,
+        "ch03_n2": 50,
+        "ch03_n3": 52,
         "ch03": 60,
-        "ch04_n1": 52,
-        "ch04_n2": 52,
-        "ch04_n3": 56,
+        "ch04_n1": 50,
+        "ch04_n2": 50,
+        "ch04_n3": 52,
         "ch04": 60,
-        "ch05_n1": 52,
-        "ch05_n2": 52,
-        "ch05_n3": 56,
+        "ch05_n1": 50,
+        "ch05_n2": 50,
+        "ch05_n3": 52,
         "ch05": 62,
-        "ch06_n1": 52,
-        "ch06_n2": 52,
-        "ch06_n3": 56,
+        "ch06_n1": 50,
+        "ch06_n2": 50,
+        "ch06_n3": 52,
         "ch06": 60,
-        "ch07_n1": 52,
-        "ch07_n2": 52,
-        "ch07_n3": 56,
+        "ch07_n1": 50,
+        "ch07_n2": 50,
+        "ch07_n3": 52,
         "ch07": 60,
-        "ch08_n1": 52,
-        "ch08_n2": 52,
-        "ch08_n3": 56,
+        "ch08_n1": 50,
+        "ch08_n2": 50,
+        "ch08_n3": 52,
         "ch08": 62,
-        "ch09_n1": 52,
-        "ch09_n2": 52,
-        "ch09_n3": 56,
+        "ch09_n1": 50,
+        "ch09_n2": 50,
+        "ch09_n3": 52,
         "ch09": 60,
-        "ch10_n1": 52,
-        "ch10_n2": 52,
-        "ch10_n3": 56,
+        "ch10_n1": 50,
+        "ch10_n2": 50,
+        "ch10_n3": 52,
         "ch10": 60,
-        "ch11_n1": 52,
-        "ch11_n2": 52,
-        "ch11_n3": 56,
+        "ch11_n1": 50,
+        "ch11_n2": 50,
+        "ch11_n3": 52,
         "ch11": 64
       },
       "tiers": [
@@ -2485,12 +2483,12 @@
         "maxHp": 92,
         "moveSpeed": 3.48,
         "projSpeed": 1.16,
-        "pickup": 2.1,
+        "pickup": 2.6,
         "damageTakenMult": 1.04
       },
       "starterSkillOverride": {
         "skillId": "azureWindBlade",
-        "damage": 22,
+        "damage": 20.5,
         "vsBossMult": 0.6
       }
     },
@@ -2511,13 +2509,13 @@
         "maxHp": 98,
         "moveSpeed": 3.26,
         "eliteDamageMult": 1.08,
-        "pickup": 2.1,
+        "pickup": 2.6,
         "damageTakenMult": 1
       },
       "starterSkillOverride": {
         "skillId": "sunPiercer",
         "damage": 15,
-        "vsBossMult": 0.08
+        "vsBossMult": 0.06
       }
     },
     "zhongnan": {
@@ -2535,7 +2533,7 @@
         "maxHp": 102,
         "moveSpeed": 3.12,
         "summonDurationMult": 1.35,
-        "pickup": 2.1,
+        "pickup": 2.6,
         "damageTakenMult": 0.96
       },
       "starterSkillOverride": {
@@ -2560,11 +2558,11 @@
       "shatterBossIcdSec": 1.8,
       "dashShatterRadius": 2.2,
       "charStatsOverride": {
-        "maxHp": 108,
+        "maxHp": 98,
         "moveSpeed": 3.48,
         "stillDamagePenalty": 0.2,
-        "pickup": 2.1,
-        "damageTakenMult": 0.94
+        "pickup": 2.6,
+        "damageTakenMult": 1
       },
       "starterSkillOverride": {
         "skillId": "lightningSlash",
@@ -2584,5 +2582,5 @@
     "maxHours": 10,
     "allowInstantComplete": false
   },
-  "build": "20261202-222020-f4d3c3"
+  "build": "20261202-234426-3acbfd"
 }

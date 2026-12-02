@@ -172,9 +172,9 @@
       "formationChance": 1,
       "formation": {
         "type": "surroundGap",
-        "interval": 6.39,
+        "interval": 9.8,
         "enemy": "wolf",
-        "count": 30,
+        "count": 16,
         "gapAngleDeg": 60,
         "radius": 6
       },
@@ -182,25 +182,25 @@
         {
           "enemy": "grunt",
           "perSec": 29.29,
-          "hpMult": 3.2,
+          "hpMult": 3.33,
           "cap": 85
         },
         {
           "enemy": "wolf",
           "perSec": 11.98,
-          "hpMult": 3.36,
+          "hpMult": 3.49,
           "cap": 54
         },
         {
           "enemy": "archer",
           "perSec": 2.19,
-          "hpMult": 3.2,
+          "hpMult": 3.33,
           "cap": 14
         },
         {
           "enemy": "assassin",
           "perSec": 1.6,
-          "hpMult": 2.72,
+          "hpMult": 2.83,
           "cap": 10
         }
       ]
@@ -222,25 +222,25 @@
         {
           "enemy": "grunt",
           "perSec": 47.92,
-          "hpMult": 4,
+          "hpMult": 4.16,
           "cap": 85
         },
         {
           "enemy": "wolf",
           "perSec": 18.64,
-          "hpMult": 4.2,
+          "hpMult": 4.37,
           "cap": 71
         },
         {
           "enemy": "archer",
           "perSec": 2.33,
-          "hpMult": 4,
+          "hpMult": 4.16,
           "cap": 14
         },
         {
           "enemy": "assassin",
           "perSec": 1.73,
-          "hpMult": 3.4,
+          "hpMult": 3.54,
           "cap": 12
         }
       ]
@@ -263,25 +263,25 @@
         {
           "enemy": "grunt",
           "perSec": 65.77,
-          "hpMult": 4.65,
+          "hpMult": 4.84,
           "cap": 110
         },
         {
           "enemy": "wolf",
           "perSec": 26.03,
-          "hpMult": 4.88,
+          "hpMult": 5.08,
           "cap": 99
         },
         {
           "enemy": "archer",
           "perSec": 2.73,
-          "hpMult": 4.65,
+          "hpMult": 4.84,
           "cap": 14
         },
         {
           "enemy": "assassin",
           "perSec": 2.05,
-          "hpMult": 3.95,
+          "hpMult": 4.11,
           "cap": 14
         }
       ]
@@ -304,25 +304,25 @@
         {
           "enemy": "grunt",
           "perSec": 95.92,
-          "hpMult": 5.2,
+          "hpMult": 5.41,
           "cap": 110
         },
         {
           "enemy": "wolf",
           "perSec": 38.37,
-          "hpMult": 5.46,
+          "hpMult": 5.68,
           "cap": 110
         },
         {
           "enemy": "archer",
           "perSec": 3.04,
-          "hpMult": 5.2,
+          "hpMult": 5.41,
           "cap": 14
         },
         {
           "enemy": "assassin",
           "perSec": 2.28,
-          "hpMult": 4.42,
+          "hpMult": 4.6,
           "cap": 14
         }
       ]
@@ -1083,9 +1083,9 @@
           "formationChance": 1,
           "formation": {
             "type": "surroundGap",
-            "interval": 6.39,
+            "interval": 9.8,
             "enemy": "wolf",
-            "count": 30,
+            "count": 16,
             "gapAngleDeg": 60,
             "radius": 6
           },
@@ -1093,25 +1093,25 @@
             {
               "enemy": "grunt",
               "perSec": 29.29,
-              "hpMult": 3.2,
+              "hpMult": 3.33,
               "cap": 85
             },
             {
               "enemy": "wolf",
               "perSec": 11.98,
-              "hpMult": 3.36,
+              "hpMult": 3.49,
               "cap": 54
             },
             {
               "enemy": "archer",
               "perSec": 2.19,
-              "hpMult": 3.2,
+              "hpMult": 3.33,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 1.6,
-              "hpMult": 2.72,
+              "hpMult": 2.83,
               "cap": 10
             }
           ]
@@ -1133,25 +1133,25 @@
             {
               "enemy": "grunt",
               "perSec": 47.92,
-              "hpMult": 4,
+              "hpMult": 4.16,
               "cap": 85
             },
             {
               "enemy": "wolf",
               "perSec": 18.64,
-              "hpMult": 4.2,
+              "hpMult": 4.37,
               "cap": 71
             },
             {
               "enemy": "archer",
               "perSec": 2.33,
-              "hpMult": 4,
+              "hpMult": 4.16,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 1.73,
-              "hpMult": 3.4,
+              "hpMult": 3.54,
               "cap": 12
             }
           ]
@@ -1174,25 +1174,25 @@
             {
               "enemy": "grunt",
               "perSec": 65.77,
-              "hpMult": 4.65,
+              "hpMult": 4.84,
               "cap": 110
             },
             {
               "enemy": "wolf",
               "perSec": 26.03,
-              "hpMult": 4.88,
+              "hpMult": 5.08,
               "cap": 99
             },
             {
               "enemy": "archer",
               "perSec": 2.73,
-              "hpMult": 4.65,
+              "hpMult": 4.84,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 2.05,
-              "hpMult": 3.95,
+              "hpMult": 4.11,
               "cap": 14
             }
           ]
@@ -1215,25 +1215,25 @@
             {
               "enemy": "grunt",
               "perSec": 95.92,
-              "hpMult": 5.2,
+              "hpMult": 5.41,
               "cap": 110
             },
             {
               "enemy": "wolf",
               "perSec": 38.37,
-              "hpMult": 5.46,
+              "hpMult": 5.68,
               "cap": 110
             },
             {
               "enemy": "archer",
               "perSec": 3.04,
-              "hpMult": 5.2,
+              "hpMult": 5.41,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 2.28,
-              "hpMult": 4.42,
+              "hpMult": 4.6,
               "cap": 14
             }
           ]
@@ -1994,9 +1994,9 @@
           "formationChance": 1,
           "formation": {
             "type": "surroundGap",
-            "interval": 6.39,
+            "interval": 9.8,
             "enemy": "assassin",
-            "count": 17,
+            "count": 16,
             "gapAngleDeg": 60,
             "radius": 6
           },
@@ -2004,25 +2004,25 @@
             {
               "enemy": "grunt",
               "perSec": 30.46,
-              "hpMult": 3.62,
+              "hpMult": 3.76,
               "cap": 85
             },
             {
               "enemy": "wolf",
               "perSec": 12.46,
-              "hpMult": 3.8,
+              "hpMult": 3.95,
               "cap": 54
             },
             {
               "enemy": "archer",
               "perSec": 2.29,
-              "hpMult": 3.62,
+              "hpMult": 3.76,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 1.66,
-              "hpMult": 3.08,
+              "hpMult": 3.2,
               "cap": 10
             }
           ]
@@ -2044,25 +2044,25 @@
             {
               "enemy": "grunt",
               "perSec": 49.84,
-              "hpMult": 4.52,
+              "hpMult": 4.7,
               "cap": 85
             },
             {
               "enemy": "wolf",
               "perSec": 19.38,
-              "hpMult": 4.75,
+              "hpMult": 4.94,
               "cap": 71
             },
             {
               "enemy": "archer",
               "perSec": 2.43,
-              "hpMult": 4.52,
+              "hpMult": 4.7,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 1.8,
-              "hpMult": 3.84,
+              "hpMult": 3.99,
               "cap": 12
             }
           ]
@@ -2085,25 +2085,25 @@
             {
               "enemy": "grunt",
               "perSec": 68.4,
-              "hpMult": 5.25,
+              "hpMult": 5.46,
               "cap": 110
             },
             {
               "enemy": "wolf",
               "perSec": 27.08,
-              "hpMult": 5.51,
+              "hpMult": 5.73,
               "cap": 99
             },
             {
               "enemy": "archer",
               "perSec": 2.84,
-              "hpMult": 5.25,
+              "hpMult": 5.46,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 2.14,
-              "hpMult": 4.46,
+              "hpMult": 4.64,
               "cap": 14
             }
           ]
@@ -2126,25 +2126,25 @@
             {
               "enemy": "grunt",
               "perSec": 99.75,
-              "hpMult": 5.88,
+              "hpMult": 6.12,
               "cap": 110
             },
             {
               "enemy": "wolf",
               "perSec": 39.91,
-              "hpMult": 6.17,
+              "hpMult": 6.42,
               "cap": 110
             },
             {
               "enemy": "archer",
               "perSec": 3.16,
-              "hpMult": 5.88,
+              "hpMult": 6.12,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 2.37,
-              "hpMult": 5,
+              "hpMult": 5.2,
               "cap": 14
             }
           ]
@@ -2905,9 +2905,9 @@
           "formationChance": 1,
           "formation": {
             "type": "surroundGap",
-            "interval": 6.39,
+            "interval": 9.8,
             "enemy": "wolf",
-            "count": 30,
+            "count": 16,
             "gapAngleDeg": 60,
             "radius": 6
           },
@@ -2915,25 +2915,25 @@
             {
               "enemy": "grunt",
               "perSec": 31.33,
-              "hpMult": 3.82,
+              "hpMult": 3.97,
               "cap": 85
             },
             {
               "enemy": "wolf",
               "perSec": 12.82,
-              "hpMult": 4.01,
+              "hpMult": 4.17,
               "cap": 54
             },
             {
               "enemy": "archer",
               "perSec": 2.35,
-              "hpMult": 3.82,
+              "hpMult": 3.97,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 1.71,
-              "hpMult": 3.25,
+              "hpMult": 3.38,
               "cap": 10
             }
           ]
@@ -2955,25 +2955,25 @@
             {
               "enemy": "grunt",
               "perSec": 51.28,
-              "hpMult": 4.78,
+              "hpMult": 4.97,
               "cap": 85
             },
             {
               "enemy": "wolf",
               "perSec": 19.94,
-              "hpMult": 5.02,
+              "hpMult": 5.22,
               "cap": 71
             },
             {
               "enemy": "archer",
               "perSec": 2.5,
-              "hpMult": 4.78,
+              "hpMult": 4.97,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 1.85,
-              "hpMult": 4.06,
+              "hpMult": 4.22,
               "cap": 12
             }
           ]
@@ -2996,25 +2996,25 @@
             {
               "enemy": "grunt",
               "perSec": 70.38,
-              "hpMult": 5.56,
+              "hpMult": 5.78,
               "cap": 110
             },
             {
               "enemy": "wolf",
               "perSec": 27.86,
-              "hpMult": 5.84,
+              "hpMult": 6.07,
               "cap": 99
             },
             {
               "enemy": "archer",
               "perSec": 2.92,
-              "hpMult": 5.56,
+              "hpMult": 5.78,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 2.21,
-              "hpMult": 4.73,
+              "hpMult": 4.92,
               "cap": 14
             }
           ]
@@ -3037,25 +3037,25 @@
             {
               "enemy": "grunt",
               "perSec": 102.63,
-              "hpMult": 6.21,
+              "hpMult": 6.46,
               "cap": 110
             },
             {
               "enemy": "wolf",
               "perSec": 41.06,
-              "hpMult": 6.52,
+              "hpMult": 6.78,
               "cap": 110
             },
             {
               "enemy": "archer",
               "perSec": 3.25,
-              "hpMult": 6.21,
+              "hpMult": 6.46,
               "cap": 14
             },
             {
               "enemy": "assassin",
               "perSec": 2.44,
-              "hpMult": 5.28,
+              "hpMult": 5.49,
               "cap": 14
             }
           ]

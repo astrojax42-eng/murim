@@ -14,7 +14,7 @@
       "maxHp": 102,
       "moveSpeed": 3.2,
       "critChance": 0.17,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 0.96
     },
     "startSkill": "plumSword",
@@ -124,7 +124,7 @@
       "moveSpeed": 3,
       "damageTakenMult": 0.8,
       "armor": 1,
-      "pickup": 2.1
+      "pickup": 2.6
     },
     "startSkill": "arhatStaff",
     "sectSkill": "goldenBell",
@@ -234,7 +234,7 @@
       "moveSpeed": 3.12,
       "luck": 1.14,
       "greed": 1.2,
-      "pickup": 2.45,
+      "pickup": 3,
       "damageTakenMult": 0.94
     },
     "startSkill": "drunkStaff",
@@ -342,7 +342,7 @@
       "moveSpeed": 3.1,
       "duration": 1.22,
       "area": 1.15,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 0.98
     },
     "startSkill": "taijiSword",
@@ -452,7 +452,7 @@
       "maxHp": 104,
       "moveSpeed": 3.16,
       "regen": 0.5,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 0.96
     },
     "startSkill": "goldenNeedle",
@@ -561,7 +561,7 @@
       "maxHp": 102,
       "moveSpeed": 3.12,
       "summonDurationMult": 1.35,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 0.96
     },
     "startSkill": "swordArray",
@@ -671,7 +671,7 @@
       "maxHp": 92,
       "moveSpeed": 3.48,
       "projSpeed": 1.16,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 1.04
     },
     "startSkill": "azureWindBlade",
@@ -780,7 +780,7 @@
       "maxHp": 98,
       "moveSpeed": 3.26,
       "eliteDamageMult": 1.25,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 1
     },
     "startSkill": "sunPiercer",
@@ -887,12 +887,12 @@
     "color": "#9c2c2c",
     "secondaryColor": "#b87333",
     "stats": {
-      "maxHp": 104,
-      "moveSpeed": 3.3,
+      "maxHp": 122,
+      "moveSpeed": 3.32,
       "might": 1.1,
       "critMult": 1.65,
-      "pickup": 2.1,
-      "damageTakenMult": 0.86
+      "pickup": 2.6,
+      "damageTakenMult": 0.78
     },
     "startSkill": "heartBreakerFist",
     "sectSkill": "reverseBlood",
@@ -1001,7 +1001,7 @@
       "maxHp": 108,
       "moveSpeed": 3.48,
       "stillDamagePenalty": 0.2,
-      "pickup": 2.1,
+      "pickup": 2.6,
       "damageTakenMult": 0.94
     },
     "startSkill": "lightningSlash",

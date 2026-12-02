@@ -7,6 +7,7 @@
     "prologue": true,
     "accountReset": false,
     "dailyRewards": false,
+    "loginReward": false,
     "sectIdentity": false,
     "nights": true,
     "cardRework": true,
@@ -301,7 +302,7 @@
       "spawnMult": 0.78,
       "goldMult": 0.8,
       "bossPhase2": false,
-      "enemyDamageMult": 0.56
+      "enemyDamageMult": 0.5
     },
     "normal": {
       "id": "normal",
@@ -337,11 +338,11 @@
       "name": "봉화대 지키기",
       "desc": "봉화대를 38초 동안 지켜라\n보상 · 상자와 회복 터",
       "duration": 38,
-      "hp": 1050,
+      "hp": 1700,
       "radius": 1.4,
       "spawnDistance": 7.2,
       "guardRadius": 3.8,
-      "guardDamageMult": 0.7,
+      "guardDamageMult": 0.55,
       "rewardType": "chest_and_wipe",
       "wipeRadius": 12
     },
@@ -796,13 +797,13 @@
   ],
   "dropRates": {
     "goldChance": 0.036,
-    "dumplingChance": 0.002,
+    "dumplingChance": 0.0028,
     "magnetChance": 0.016,
     "firecrackerChance": 0,
     "redOrbChance": 0.06,
     "earlyDumplingMult": 1,
     "earlyDumplingSec": 180,
-    "dumplingHealPercent": 0.16,
+    "dumplingHealPercent": 0.2,
     "dumplingLowHpThreshold": 0.35,
     "dumplingLowHpMult": 1.5,
     "dumplingPitySec": 110,
@@ -1913,22 +1914,22 @@
   ],
   "beaconHealZone": {
     "radius": 3.5,
-    "healPctPerSec": 0.02,
+    "healPctPerSec": 0.026,
     "durationSec": 25
   },
   "daily": {
     "firstWinSilverByStage": {
-      "ch01": 700,
-      "ch02": 900,
-      "ch03": 1200,
-      "ch04": 1700,
-      "ch05": 2300,
-      "ch06": 3100,
-      "ch07": 3700,
-      "ch08": 4400,
-      "ch09": 5000,
-      "ch10": 5500,
-      "ch11": 7200
+      "ch01": 400,
+      "ch02": 500,
+      "ch03": 650,
+      "ch04": 1050,
+      "ch05": 1500,
+      "ch06": 1750,
+      "ch07": 2100,
+      "ch08": 3000,
+      "ch09": 3550,
+      "ch10": 3900,
+      "ch11": 5500
     },
     "preD174FallbackSilverByStage": {
       "ch01": 700,
@@ -1985,12 +1986,15 @@
   },
   "groundBlend": {
     "enabled": true,
+    "floorToneEnabled": true,
     "shadow": {
-      "heroOpacity": 0.5,
-      "allyOpacity": 0.5,
-      "enemyOpacity": 0.5,
-      "eliteOpacity": 0.55,
-      "bossOpacity": 0.54,
+      "heroOpacity": 0.65,
+      "allyOpacity": 0.62,
+      "enemyOpacity": 0.62,
+      "eliteOpacity": 0.68,
+      "bossOpacity": 0.66,
+      "edgeStart": 0.44,
+      "edgeEnd": 0.88,
       "widthRatio": 0.8,
       "depthRatio": 0.3,
       "aspectRatio": 0.375,
@@ -2026,113 +2030,345 @@
         "ambientColor": "#ff9d62",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.65,
         "darkFloorLift": 0.34,
         "bounceColor": "#e6bfa0",
         "footstepKind": "dustPetal",
         "footstepColor": "#e8c8a8",
-        "footstepAccent": "#ff9ec2"
+        "footstepAccent": "#ff9ec2",
+        "floorTone": {
+          "brightness": 1,
+          "saturation": 1,
+          "contrast": 1,
+          "tint": "#ffffff",
+          "tintStrength": 0,
+          "targetLuminance": 96
+        }
       },
       "ch02": {
         "ambientColor": "#ffa65c",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.65,
         "darkFloorLift": 0.28,
         "bounceColor": "#e0be96",
         "footstepKind": "stone",
         "footstepColor": "#d8c2a6",
-        "footstepAccent": "#ffd28a"
+        "footstepAccent": "#ffd28a",
+        "floorTone": {
+          "brightness": 1.24,
+          "saturation": 0.82,
+          "contrast": 1.04,
+          "tint": "#9e866a",
+          "tintStrength": 0.1,
+          "targetLuminance": 80
+        }
       },
       "ch03": {
-        "ambientColor": "#9ab6ec",
+        "ambientColor": "#b8a07c",
         "heroAmbientStrength": 0.24,
         "enemyAmbientStrength": 0.27,
+        "shadowOpacity": 0.65,
         "darkFloorLift": 0.26,
         "bounceColor": "#c2d0ea",
         "footstepKind": "stone",
         "footstepColor": "#cac6bc",
-        "footstepAccent": "#f0d894"
+        "footstepAccent": "#f0d894",
+        "floorTone": {
+          "brightness": 0.61,
+          "saturation": 0.56,
+          "contrast": 1.12,
+          "tint": "#a88e6c",
+          "tintStrength": 0.22,
+          "targetLuminance": 108
+        }
       },
       "ch04": {
         "ambientColor": "#6ea8f4",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.55,
         "darkFloorLift": 0.44,
         "bounceColor": "#98ccff",
         "footstepKind": "water",
         "footstepColor": "#b4e2ff",
-        "footstepAccent": "#eaf8ff"
+        "footstepAccent": "#eaf8ff",
+        "floorTone": {
+          "brightness": 1.32,
+          "saturation": 0.52,
+          "contrast": 1.04,
+          "tint": "#6f8c96",
+          "tintStrength": 0.16,
+          "targetLuminance": 80
+        }
       },
       "ch05": {
-        "ambientColor": "#ffcf68",
+        "ambientColor": "#d8a462",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
-        "darkFloorLift": 0,
-        "bounceColor": "#ffe29a",
+        "shadowOpacity": 0.65,
+        "darkFloorLift": 0.08,
+        "bounceColor": "#d8b480",
         "footstepKind": "dust",
-        "footstepColor": "#f4de9e",
-        "footstepAccent": "#fff4cc"
+        "footstepColor": "#d8be8e",
+        "footstepAccent": "#f2dfb8",
+        "floorTone": {
+          "brightness": 0.63,
+          "saturation": 0.45,
+          "contrast": 1.14,
+          "tint": "#a67848",
+          "tintStrength": 0.28,
+          "targetLuminance": 108
+        }
       },
       "ch06": {
         "ambientColor": "#6892dc",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.54,
         "darkFloorLift": 0.46,
         "bounceColor": "#9cb8e8",
         "footstepKind": "dust",
         "footstepColor": "#b2bed4",
-        "footstepAccent": "#d4dff2"
+        "footstepAccent": "#d4dff2",
+        "floorTone": {
+          "brightness": 1.94,
+          "saturation": 0.5,
+          "contrast": 1.02,
+          "tint": "#6d838e",
+          "tintStrength": 0.16,
+          "targetLuminance": 78
+        }
       },
       "ch07": {
         "ambientColor": "#72c49e",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.56,
         "darkFloorLift": 0.38,
         "bounceColor": "#96d6b8",
         "footstepKind": "dustPetal",
         "footstepColor": "#b2cab8",
-        "footstepAccent": "#86e6aa"
+        "footstepAccent": "#86e6aa",
+        "floorTone": {
+          "brightness": 1.16,
+          "saturation": 0.84,
+          "contrast": 1.04,
+          "tint": "#7b9376",
+          "tintStrength": 0.08,
+          "targetLuminance": 80
+        }
       },
       "ch08": {
         "ambientColor": "#68a6ee",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.55,
         "darkFloorLift": 0.44,
         "bounceColor": "#9cd2ff",
         "footstepKind": "water",
         "footstepColor": "#b2e0ff",
-        "footstepAccent": "#ecf8ff"
+        "footstepAccent": "#ecf8ff",
+        "floorTone": {
+          "brightness": 1.38,
+          "saturation": 0.54,
+          "contrast": 1.04,
+          "tint": "#7187a0",
+          "tintStrength": 0.16,
+          "targetLuminance": 78
+        }
       },
       "ch09": {
-        "ambientColor": "#f29a58",
+        "ambientColor": "#d99262",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.65,
         "darkFloorLift": 0.18,
-        "bounceColor": "#e8b482",
+        "bounceColor": "#d8aa80",
         "footstepKind": "stone",
-        "footstepColor": "#e2b288",
-        "footstepAccent": "#f8d4a8"
+        "footstepColor": "#d2a884",
+        "footstepAccent": "#ecd0ae",
+        "floorTone": {
+          "brightness": 0.88,
+          "saturation": 0.36,
+          "contrast": 1.08,
+          "tint": "#9e7558",
+          "tintStrength": 0.22,
+          "targetLuminance": 96
+        }
       },
       "ch10": {
-        "ambientColor": "#5896f8",
-        "heroAmbientStrength": 0.26,
-        "enemyAmbientStrength": 0.29,
-        "darkFloorLift": 0.56,
-        "bounceColor": "#8ec4ff",
-        "footstepKind": "snow",
-        "footstepColor": "#f0f7ff",
-        "footstepAccent": "#bce0ff"
-      },
-      "ch11": {
-        "ambientColor": "#ec5e72",
+        "ambientColor": "#7c96b8",
         "heroAmbientStrength": 0.25,
         "enemyAmbientStrength": 0.28,
-        "darkFloorLift": 0.48,
-        "bounceColor": "#e88492",
+        "shadowOpacity": 0.56,
+        "darkFloorLift": 0.42,
+        "bounceColor": "#9ab2ce",
+        "footstepKind": "snow",
+        "footstepColor": "#e2ecf6",
+        "footstepAccent": "#b4cadf",
+        "floorTone": {
+          "brightness": 1.88,
+          "saturation": 0.34,
+          "contrast": 1.04,
+          "tint": "#7a8c9e",
+          "tintStrength": 0.28,
+          "targetLuminance": 78
+        }
+      },
+      "ch11": {
+        "ambientColor": "#d96c7c",
+        "heroAmbientStrength": 0.25,
+        "enemyAmbientStrength": 0.28,
+        "shadowOpacity": 0.55,
+        "darkFloorLift": 0.44,
+        "bounceColor": "#cf8692",
         "footstepKind": "stone",
         "footstepColor": "#b8a0a8",
-        "footstepAccent": "#ff8896"
+        "footstepAccent": "#f08896",
+        "floorTone": {
+          "brightness": 3.05,
+          "saturation": 0.56,
+          "contrast": 0.9,
+          "tint": "#7e6b7c",
+          "tintStrength": 0.18,
+          "targetLuminance": 74
+        }
       }
     }
   },
-  "build": "20261202-102631-e0bad4"
+  "loginReward": {
+    "mode": "cumulative",
+    "resetTimezone": "Asia/Seoul",
+    "resetHourKst": 0,
+    "days": [
+      500,
+      1000,
+      2000,
+      3000,
+      5000
+    ],
+    "repeatAfterDay": 5,
+    "repeatDailySilver": 1000,
+    "repeatWeeklyEveryDays": 7,
+    "repeatWeeklySilver": 3000,
+    "repeatWeeklyMode": "replace",
+    "repeat": {
+      "dailySilver": 1000,
+      "everyDays": 7,
+      "bonusEveryDays": 7,
+      "bonusSilver": 3000,
+      "mode": "replace"
+    }
+  },
+  "sectIdentityRules": {
+    "enabledByFeature": "sectIdentity",
+    "qingcheng": {
+      "ruleId": "windMomentum",
+      "stackGainIntervalSec": 0.85,
+      "stackDecayIntervalSec": 1,
+      "maxStacks": 5,
+      "atkSpeedPerStack": 0.075,
+      "moveSpeedPerStack": 0.02,
+      "extraBladeAt3": 1,
+      "extraBladeAt5": 2,
+      "galeSlashWidth": 2.2,
+      "galeSlashDamageMult": 1.65,
+      "galeSlashWindGain": 2,
+      "recallBoomerangOnDash": true,
+      "charStatsOverride": {
+        "maxHp": 116,
+        "moveSpeed": 3.46,
+        "projSpeed": 1.05,
+        "pickup": 2.2,
+        "damageTakenMult": 0.89
+      },
+      "starterSkillOverride": {
+        "skillId": "azureWindBlade",
+        "damage": 21.5,
+        "vsBossMult": 1.08
+      }
+    },
+    "diancang": {
+      "ruleId": "pierceChainVitalMark",
+      "pierceBonusPerHit": 0.08,
+      "pierceBonusCap": 2,
+      "burstMinPierces": 10,
+      "burstIcdSec": 0.7,
+      "burstWidth": 2.2,
+      "burstDamageMult": 1.2,
+      "vitalHitsRequired": 4,
+      "vitalCritMult": 1.55,
+      "vitalCritMultWithSect": 1.75,
+      "vitalBossCritMult": 1.35,
+      "vitalShockRadius": 2.4,
+      "charStatsOverride": {
+        "maxHp": 120,
+        "moveSpeed": 3.4,
+        "eliteDamageMult": 1.05,
+        "pickup": 2.1,
+        "damageTakenMult": 0.84,
+        "armor": 0
+      },
+      "starterSkillOverride": {
+        "skillId": "sunPiercer",
+        "damage": 26,
+        "vsBossMult": 0.4
+      }
+    },
+    "zhongnan": {
+      "ruleId": "arrayFortress",
+      "insideDamageReduction": 0.16,
+      "replacesArrayEyeArmor": true,
+      "insideRegenPctPerSec": 0.0025,
+      "arrayEyeBonusRegenPct": 0.001,
+      "stillPlantSec": 3,
+      "plantOnDash": true,
+      "plantDashCooldownSec": 5,
+      "maxFortressArrays": 2,
+      "knockbackImmuneInside": true,
+      "charStatsOverride": {
+        "maxHp": 90,
+        "moveSpeed": 3.16,
+        "summonDurationMult": 1.15,
+        "pickup": 2.1,
+        "damageTakenMult": 1
+      },
+      "starterSkillOverride": {
+        "skillId": "swordArray",
+        "damage": 14,
+        "radius": 3.3,
+        "tickInterval": 0.48,
+        "vsBossMult": 0.72
+      }
+    },
+    "kunlun": {
+      "ruleId": "frostShatter",
+      "baseDashCharges": 2,
+      "chillStacksToFreeze": 2,
+      "freezeNormalSec": 1.2,
+      "freezeEliteSec": 0.6,
+      "bossFrostbiteSec": 2,
+      "bossFrostbiteSlow": 0.25,
+      "shatterRadius": 2.6,
+      "shatterDamageMult": 1.35,
+      "shatterBossMult": 0.35,
+      "shatterBossIcdSec": 1.8,
+      "dashShatterRadius": 2.2,
+      "charStatsOverride": {
+        "maxHp": 122,
+        "moveSpeed": 3.46,
+        "stillDamagePenalty": 0.2,
+        "pickup": 2.1,
+        "damageTakenMult": 0.84,
+        "armor": 0
+      },
+      "starterSkillOverride": {
+        "skillId": "lightningSlash",
+        "damage": 32,
+        "vsBossMult": 0.44
+      }
+    }
+  },
+  "build": "20261202-111428-37ed76"
 }

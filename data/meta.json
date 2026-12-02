@@ -17,15 +17,15 @@
     {
       "id": "hp",
       "name": "최대 체력",
-      "desc": "최대 체력 +4.5",
+      "desc": "최대 체력 +9",
       "stat": "maxHp",
       "maxLevel": 20,
-      "perLevel": 4.5,
+      "perLevel": 9,
       "costs": [
+        45,
         60,
         80,
-        100,
-        130,
+        105,
         170,
         200,
         300,
@@ -48,15 +48,15 @@
     {
       "id": "might",
       "name": "공격력",
-      "desc": "모든 피해 +1.8%",
+      "desc": "모든 피해 +6.5%",
       "stat": "might",
       "maxLevel": 18,
-      "perLevel": 0.018,
+      "perLevel": 0.065,
       "costs": [
-        70,
-        90,
-        120,
-        160,
+        45,
+        65,
+        85,
+        110,
         200,
         300,
         350,
@@ -77,15 +77,15 @@
     {
       "id": "armor",
       "name": "방어력",
-      "desc": "방어력 +0.25",
+      "desc": "방어력 +0.55",
       "stat": "armor",
       "maxLevel": 16,
-      "perLevel": 0.25,
+      "perLevel": 0.55,
       "costs": [
-        80,
-        110,
-        140,
-        190,
+        50,
+        70,
+        95,
+        125,
         250,
         350,
         450,
@@ -107,12 +107,12 @@
       "desc": "이동 속도 +0.04m/초",
       "stat": "moveSpeed",
       "maxLevel": 15,
-      "perLevel": 0.04,
+      "perLevel": 0.045,
       "costs": [
         70,
-        90,
-        120,
-        160,
+        95,
+        125,
+        155,
         200,
         300,
         400,
@@ -130,15 +130,15 @@
     {
       "id": "pickup",
       "name": "구슬 획득 범위",
-      "desc": "흡수 범위 +0.05m",
+      "desc": "흡수 범위 +0.08m",
       "stat": "pickup",
       "maxLevel": 15,
-      "perLevel": 0.05,
+      "perLevel": 0.08,
       "costs": [
-        50,
-        70,
-        90,
-        120,
+        75,
+        95,
+        115,
+        135,
         160,
         200,
         300,
@@ -156,15 +156,15 @@
     {
       "id": "growth",
       "name": "경험치 획득",
-      "desc": "경험 획득 +2.5%",
+      "desc": "경험 획득 +3.5%",
       "stat": "growth",
       "maxLevel": 15,
-      "perLevel": 0.025,
+      "perLevel": 0.035,
       "costs": [
-        70,
-        90,
-        120,
-        160,
+        75,
+        105,
+        135,
+        165,
         200,
         300,
         400,
@@ -182,15 +182,15 @@
     {
       "id": "greed",
       "name": "은자 획득",
-      "desc": "은자 획득 +4%",
+      "desc": "은자 획득 +5%",
       "stat": "greed",
       "maxLevel": 15,
-      "perLevel": 0.04,
+      "perLevel": 0.05,
       "costs": [
-        60,
         80,
-        100,
-        140,
+        105,
+        130,
+        155,
         180,
         250,
         300,
@@ -208,15 +208,15 @@
     {
       "id": "regen",
       "name": "체력 재생",
-      "desc": "초당 체력 재생 +0.01",
+      "desc": "초당 체력 재생 +0.04",
       "stat": "regen",
       "maxLevel": 16,
-      "perLevel": 0.01,
+      "perLevel": 0.04,
       "costs": [
-        70,
-        90,
-        120,
-        160,
+        80,
+        105,
+        135,
+        165,
         200,
         250,
         350,
@@ -235,15 +235,15 @@
     {
       "id": "cooldown",
       "name": "재사용 단축",
-      "desc": "재사용 대기 -1%",
+      "desc": "재사용 대기 -2%",
       "stat": "cooldown",
       "maxLevel": 15,
-      "perLevel": -0.01,
+      "perLevel": -0.02,
       "costs": [
-        90,
-        120,
-        160,
-        200,
+        55,
+        75,
+        100,
+        130,
         300,
         400,
         550,
@@ -261,15 +261,15 @@
     {
       "id": "area",
       "name": "스킬 범위",
-      "desc": "무공 범위 +2%",
+      "desc": "무공 범위 +2.5%",
       "stat": "area",
       "maxLevel": 15,
-      "perLevel": 0.02,
+      "perLevel": 0.025,
       "costs": [
-        80,
-        110,
-        150,
-        200,
+        75,
+        100,
+        135,
+        175,
         250,
         350,
         500,
@@ -287,15 +287,15 @@
     {
       "id": "projSpeed",
       "name": "투사체 속도",
-      "desc": "투사체 속도 +3%",
+      "desc": "투사체 속도 +3.5%",
       "stat": "projSpeed",
       "maxLevel": 12,
-      "perLevel": 0.03,
+      "perLevel": 0.035,
       "costs": [
-        70,
-        100,
-        130,
-        180,
+        85,
+        115,
+        150,
+        195,
         250,
         350,
         500,
@@ -310,15 +310,15 @@
     {
       "id": "crit",
       "name": "치명타 확률",
-      "desc": "치명타 확률 +1.2%",
+      "desc": "치명타 확률 +1.8%",
       "stat": "critChance",
       "maxLevel": 16,
-      "perLevel": 0.012,
+      "perLevel": 0.018,
       "costs": [
-        90,
-        120,
-        160,
-        200,
+        60,
+        80,
+        105,
+        135,
         300,
         400,
         550,
@@ -942,9 +942,31 @@
     "dumplingLowHpThreshold": 0.35,
     "dumplingLowHpMult": 1.5,
     "dumplingPitySec": 110,
-    "dumplingLifetimeSec": 0,
+    "dumplingLifetimeSec": 60,
+    "dumplingGroundCap": 6,
     "dumplingOffscreenIndicator": true,
+    "magnetGroundCap": 3,
+    "magnetLifetimeSec": 30,
+    "goldGroundCap": 20,
+    "goldLifetimeSec": 45,
+    "pickupFadeSec": 5,
     "ultOrbChance": 0.0042,
+    "goldOrb": {
+      "curve": [
+        [
+          10,
+          1
+        ],
+        [
+          18,
+          0.6
+        ],
+        [
+          19,
+          0.35
+        ]
+      ]
+    },
     "xpOrb": {
       "fullDropSec": 20,
       "curve": [
@@ -961,7 +983,8 @@
           0.3
         ]
       ]
-    }
+    },
+    "magnetMinIntervalSec": 50
   },
   "combatTiming": {
     "meleeWindupSec": 0.43,
@@ -1424,7 +1447,7 @@
       ],
       "dumplingOnPhaseChange": 0,
       "preBossHealAtSec": 288,
-      "preBossHealPercent": 0.1,
+      "preBossHealPercent": 0,
       "freeRevivals": 0,
       "freeReviveHpPercent": 0.3,
       "overtimeEnrageStartSec": 120,
@@ -1443,7 +1466,7 @@
         "descKey": "ui.result.fastKillLine"
       },
       "stageStartSec": {
-        "ch01": 100,
+        "ch01": 85,
         "ch01_n1": 85,
         "ch01_n2": 85,
         "ch01_n3": 100,
@@ -1499,13 +1522,13 @@
           "damageBonus": 0.35,
           "aoeRadiusBonus": 0,
           "bossDamageTakenMult": 1,
-          "edgeShrinkPerSec": 0,
-          "edgeMinRadius": 14,
-          "edgeZoneHpPctPerSec": 0
+          "edgeShrinkPerSec": 0.14,
+          "edgeMinRadius": 6.5,
+          "edgeZoneHpPctPerSec": 0.04
         },
         {
           "tier": 2,
-          "offsetSec": 35,
+          "offsetSec": 18,
           "attackSpeedBonus": 0.4,
           "moveSpeedBonus": 0.25,
           "patternCooldownMult": 0.65,
@@ -1515,11 +1538,11 @@
           "bossDamageTakenMult": 1,
           "edgeShrinkPerSec": 0.16,
           "edgeMinRadius": 5.5,
-          "edgeZoneHpPctPerSec": 0.05
+          "edgeZoneHpPctPerSec": 0.1
         },
         {
           "tier": 3,
-          "offsetSec": 70,
+          "offsetSec": 36,
           "attackSpeedBonus": 0.6,
           "moveSpeedBonus": 0.35,
           "patternCooldownMult": 0.55,
@@ -1529,7 +1552,7 @@
           "bossDamageTakenMult": 1,
           "edgeShrinkPerSec": 0.22,
           "edgeMinRadius": 5,
-          "edgeZoneHpPctPerSec": 0.1
+          "edgeZoneHpPctPerSec": 0.2
         }
       ]
     }
@@ -1590,7 +1613,7 @@
   },
   "healPaths": {
     "levelUpHealPercent": 0.06,
-    "eliteKillHealPercent": 0.02,
+    "eliteKillHealPercent": 0.025,
     "midBossKillHealPercent": 0.08,
     "xpBurstHeal": false,
     "note": "체력 회복은 위기 만두·레벨업(2%)·정예(4%)·소두목(15%)·조식 수련으로 절제해 긴장감을 유지한다."
@@ -1674,21 +1697,46 @@
     "boomerangMaxHitsPerTarget": 2
   },
   "characterStatBudget": {
-    "targetPoints": 100,
+    "targetPoints": 122,
     "tolerancePct": 5,
+    "baseline": {
+      "maxHp": 100,
+      "damageTakenMult": 1,
+      "armor": 0,
+      "moveSpeed": 3.2,
+      "pickup": 2.1,
+      "critChance": 0.05,
+      "critMult": 1.5,
+      "might": 1,
+      "cooldown": 1,
+      "duration": 1,
+      "area": 1,
+      "luck": 1,
+      "greed": 1,
+      "regen": 0,
+      "summonDurationMult": 1,
+      "projSpeed": 1,
+      "eliteDamageMult": 1,
+      "stillDamagePenalty": 0
+    },
     "weights": {
-      "hpPerPoint": 1,
-      "moveSpeedPer01": 8,
-      "critChancePerPct": 0.8,
-      "damageTakenReductionPerPct": 2,
-      "durationPerPct": 0.8,
-      "cooldownReductionPerPct": 1.8,
-      "healReceivedPerPct": 0.8,
-      "lowHpDamageBonusPerPct": 1,
-      "summonDurationPerPct": 0.45,
-      "projSpeedPerPct": 0.6,
-      "eliteDamagePerPct": 0.55,
-      "stillPenaltyPerPct": -0.6
+      "eHpPerPoint": 0.5,
+      "armorEhpEquiv": 15,
+      "moveSpeedPer1": 75,
+      "cooldownReductionPer1": 180,
+      "durationPer1": 70,
+      "areaPer1": 90,
+      "critChancePer1": 150,
+      "critMultPer1": 30,
+      "mightPer1": 180,
+      "eliteDamagePer1": 75,
+      "greedPer1": 55,
+      "luckPer1": 50,
+      "pickupPer1": 12,
+      "regenPer1": 30,
+      "summonDurationPer1": 65,
+      "projSpeedPer1": 40,
+      "stillPenaltyPer1": -50
     }
   },
   "visualCalm": {
@@ -2429,15 +2477,15 @@
       "galeSlashWindGain": 2,
       "recallBoomerangOnDash": true,
       "charStatsOverride": {
-        "maxHp": 78,
-        "moveSpeed": 3.16,
-        "projSpeed": 1.02,
+        "maxHp": 92,
+        "moveSpeed": 3.48,
+        "projSpeed": 1.16,
         "pickup": 2.1,
-        "damageTakenMult": 1.18
+        "damageTakenMult": 1.04
       },
       "starterSkillOverride": {
         "skillId": "azureWindBlade",
-        "damage": 10.5,
+        "damage": 14,
         "vsBossMult": 0.72
       }
     },
@@ -2455,22 +2503,21 @@
       "vitalBossCritMult": 1.1,
       "vitalShockRadius": 2.4,
       "charStatsOverride": {
-        "maxHp": 120,
-        "moveSpeed": 3.4,
-        "eliteDamageMult": 1.05,
+        "maxHp": 98,
+        "moveSpeed": 3.26,
+        "eliteDamageMult": 1.25,
         "pickup": 2.1,
-        "damageTakenMult": 0.84,
-        "armor": 0
+        "damageTakenMult": 1
       },
       "starterSkillOverride": {
         "skillId": "sunPiercer",
-        "damage": 14,
+        "damage": 16.8,
         "vsBossMult": 0.4
       }
     },
     "zhongnan": {
       "ruleId": "arrayFortress",
-      "insideDamageReduction": 0.22,
+      "insideDamageReduction": 0.12,
       "replacesArrayEyeArmor": true,
       "insideRegenPctPerSec": 0.0015,
       "arrayEyeBonusRegenPct": 0.001,
@@ -2480,15 +2527,15 @@
       "maxFortressArrays": 3,
       "knockbackImmuneInside": true,
       "charStatsOverride": {
-        "maxHp": 80,
-        "moveSpeed": 3.16,
-        "summonDurationMult": 1.2,
+        "maxHp": 102,
+        "moveSpeed": 3.12,
+        "summonDurationMult": 1.35,
         "pickup": 2.1,
-        "damageTakenMult": 1.1
+        "damageTakenMult": 0.96
       },
       "starterSkillOverride": {
         "skillId": "swordArray",
-        "damage": 22,
+        "damage": 18.2,
         "radius": 3.4,
         "tickInterval": 0.42,
         "vsBossMult": 0.9
@@ -2508,20 +2555,19 @@
       "shatterBossIcdSec": 1.8,
       "dashShatterRadius": 2.2,
       "charStatsOverride": {
-        "maxHp": 122,
-        "moveSpeed": 3.46,
+        "maxHp": 108,
+        "moveSpeed": 3.48,
         "stillDamagePenalty": 0.2,
         "pickup": 2.1,
-        "damageTakenMult": 0.84,
-        "armor": 0
+        "damageTakenMult": 0.94
       },
       "starterSkillOverride": {
         "skillId": "lightningSlash",
-        "damage": 32,
+        "damage": 27.2,
         "vsBossMult": 0.44
       }
     }
   },
   "trainingSchemaVersion": 2,
-  "build": "20261202-140212-d0d509"
+  "build": "20261202-165418-60a518"
 }

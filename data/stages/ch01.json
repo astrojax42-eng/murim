@@ -2729,7 +2729,7 @@
       "silverMult": 0.088,
       "night": 2,
       "storyIntroKey": "night.ch01_n2.intro",
-      "enrageStartSec": 85
+      "enrageStartSec": 60
     },
     {
       "id": "ch01_n3",
@@ -3640,7 +3640,7 @@
       "silverMult": 0.105,
       "night": 3,
       "storyIntroKey": "night.ch01_n3.intro",
-      "enrageStartSec": 100
+      "enrageStartSec": 56
     }
   ]
 }

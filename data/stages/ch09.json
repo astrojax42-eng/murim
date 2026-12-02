@@ -16,11 +16,11 @@
     "stage": "ch08"
   },
   "recommendedTraining": {
-    "ratio": 0.8,
+    "ratio": 0.798,
     "totalLevels": 166,
-    "label": "수련 166단계 (절정)",
-    "masterRatio": 0.95,
-    "lethalRatio": 1
+    "label": "수련 166단계 (화경)",
+    "masterRatio": 0.856,
+    "lethalRatio": 0.904
   },
   "hazard": {
     "type": "rockfall",
@@ -360,34 +360,64 @@
   ],
   "elites": [
     {
-      "at": 60,
+      "at": 52,
       "enemy": "elite_ch09_a",
       "count": 1,
-      "hpMult": 1.89
+      "hpMult": 0.92
     },
     {
-      "at": 110,
+      "at": 74,
       "enemy": "elite_ch09_a",
       "count": 1,
-      "hpMult": 2.11
+      "hpMult": 1.16
     },
     {
-      "at": 165,
+      "at": 96,
+      "enemy": "elite_ch09_a",
+      "count": 1,
+      "hpMult": 1.44
+    },
+    {
+      "at": 118,
       "enemy": "elite_ch09_b",
       "count": 1,
-      "hpMult": 2.36
+      "hpMult": 1.4
     },
     {
-      "at": 210,
-      "enemy": "elite_ch09_c",
+      "at": 140,
+      "enemy": "elite_ch09_b",
       "count": 2,
-      "hpMult": 2.49
+      "hpMult": 1.72
     },
     {
-      "at": 255,
+      "at": 164,
+      "enemy": "elite_ch09_b",
+      "count": 2,
+      "hpMult": 2.1
+    },
+    {
+      "at": 188,
       "enemy": "elite_ch09_c",
       "count": 2,
-      "hpMult": 2.68
+      "hpMult": 2
+    },
+    {
+      "at": 212,
+      "enemy": "elite_ch09_c",
+      "count": 2,
+      "hpMult": 2.42
+    },
+    {
+      "at": 236,
+      "enemy": "elite_ch09_c",
+      "count": 2,
+      "hpMult": 2.85
+    },
+    {
+      "at": 260,
+      "enemy": "elite_ch09_c",
+      "count": 2,
+      "hpMult": 3.3
     }
   ],
   "events": [
@@ -788,7 +818,7 @@
   "freeRevivals": 0,
   "preBossHeal": {
     "atSec": 288,
-    "healPercent": 0.12,
+    "healPercent": 0,
     "labelKey": "bossFight.preBossHeal"
   },
   "bossFight": {
@@ -809,12 +839,12 @@
       "bossAt": 300,
       "boss": "boss_ch09_n1",
       "bossHpMult": 1,
-      "silverMult": 0.78,
-      "enrageStartSec": 85,
+      "silverMult": 0.755,
+      "enrageStartSec": 56,
       "freeRevivals": 0,
       "preBossHeal": {
         "atSec": 288,
-        "healPercent": 0.12,
+        "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
       "bossFight": {
@@ -1152,34 +1182,64 @@
       ],
       "elites": [
         {
-          "at": 60,
+          "at": 52,
           "enemy": "elite_ch09_a",
           "count": 1,
-          "hpMult": 1.89
+          "hpMult": 0.92
         },
         {
-          "at": 110,
+          "at": 74,
           "enemy": "elite_ch09_a",
           "count": 1,
-          "hpMult": 2.11
+          "hpMult": 1.16
         },
         {
-          "at": 165,
+          "at": 96,
+          "enemy": "elite_ch09_a",
+          "count": 1,
+          "hpMult": 1.44
+        },
+        {
+          "at": 118,
           "enemy": "elite_ch09_b",
           "count": 1,
-          "hpMult": 2.36
+          "hpMult": 1.4
         },
         {
-          "at": 210,
-          "enemy": "elite_ch09_c",
+          "at": 140,
+          "enemy": "elite_ch09_b",
           "count": 2,
-          "hpMult": 2.49
+          "hpMult": 1.72
         },
         {
-          "at": 255,
+          "at": 164,
+          "enemy": "elite_ch09_b",
+          "count": 2,
+          "hpMult": 2.1
+        },
+        {
+          "at": 188,
           "enemy": "elite_ch09_c",
           "count": 2,
-          "hpMult": 2.68
+          "hpMult": 2
+        },
+        {
+          "at": 212,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 2.42
+        },
+        {
+          "at": 236,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 2.85
+        },
+        {
+          "at": 260,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 3.3
         }
       ],
       "midBosses": [
@@ -1202,7 +1262,15 @@
           "spawnDistance": 7.2,
           "guardRadius": 3.6
         }
-      ]
+      ],
+      "recommendedTraining": {
+        "ratio": 0.798,
+        "totalLevels": 166,
+        "label": "수련 166단계 (화경)",
+        "masterRatio": 0.856,
+        "lethalRatio": 0.904
+      },
+      "firstClearBonusSilver": 3837
     },
     {
       "night": 2,
@@ -1213,12 +1281,12 @@
       "bossAt": 300,
       "boss": "boss_ch09_n2",
       "bossHpMult": 1,
-      "silverMult": 0.58,
-      "enrageStartSec": 85,
+      "silverMult": 0.858,
+      "enrageStartSec": 56,
       "freeRevivals": 0,
       "preBossHeal": {
         "atSec": 288,
-        "healPercent": 0.12,
+        "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
       "bossFight": {
@@ -1556,34 +1624,64 @@
       ],
       "elites": [
         {
-          "at": 60,
+          "at": 52,
           "enemy": "elite_ch09_a",
           "count": 1,
-          "hpMult": 2.04
+          "hpMult": 0.95
         },
         {
-          "at": 110,
+          "at": 74,
+          "enemy": "elite_ch09_a",
+          "count": 1,
+          "hpMult": 1.19
+        },
+        {
+          "at": 96,
+          "enemy": "elite_ch09_a",
+          "count": 1,
+          "hpMult": 1.48
+        },
+        {
+          "at": 118,
           "enemy": "elite_ch09_b",
           "count": 1,
-          "hpMult": 2.28
+          "hpMult": 1.44
         },
         {
-          "at": 165,
+          "at": 140,
           "enemy": "elite_ch09_b",
-          "count": 1,
-          "hpMult": 2.55
+          "count": 2,
+          "hpMult": 1.77
         },
         {
-          "at": 210,
-          "enemy": "elite_ch09_c",
-          "count": 3,
-          "hpMult": 2.69
+          "at": 164,
+          "enemy": "elite_ch09_b",
+          "count": 2,
+          "hpMult": 2.16
         },
         {
-          "at": 255,
+          "at": 188,
           "enemy": "elite_ch09_c",
-          "count": 3,
-          "hpMult": 2.9
+          "count": 2,
+          "hpMult": 2.06
+        },
+        {
+          "at": 212,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 2.49
+        },
+        {
+          "at": 236,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 2.94
+        },
+        {
+          "at": 260,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 3.4
         }
       ],
       "midBosses": [
@@ -1606,7 +1704,15 @@
           "spawnDistance": 7.2,
           "guardRadius": 3.6
         }
-      ]
+      ],
+      "recommendedTraining": {
+        "ratio": 0.827,
+        "totalLevels": 172,
+        "label": "수련 172단계 (화경)",
+        "masterRatio": 0.88,
+        "lethalRatio": 0.923
+      },
+      "firstClearBonusSilver": 4487
     },
     {
       "night": 3,
@@ -1617,12 +1723,12 @@
       "bossAt": 300,
       "boss": "boss_mountainbear",
       "bossHpMult": 1,
-      "silverMult": 0.88,
-      "enrageStartSec": 100,
+      "silverMult": 0.834,
+      "enrageStartSec": 60,
       "freeRevivals": 0,
       "preBossHeal": {
         "atSec": 288,
-        "healPercent": 0.12,
+        "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
       "bossFight": {
@@ -1960,34 +2066,64 @@
       ],
       "elites": [
         {
-          "at": 60,
+          "at": 52,
           "enemy": "elite_ch09_a",
           "count": 1,
-          "hpMult": 2.17
+          "hpMult": 0.98
         },
         {
-          "at": 110,
+          "at": 74,
+          "enemy": "elite_ch09_a",
+          "count": 1,
+          "hpMult": 1.24
+        },
+        {
+          "at": 96,
+          "enemy": "elite_ch09_a",
+          "count": 1,
+          "hpMult": 1.54
+        },
+        {
+          "at": 118,
           "enemy": "elite_ch09_b",
           "count": 1,
-          "hpMult": 2.43
+          "hpMult": 1.5
         },
         {
-          "at": 165,
+          "at": 140,
           "enemy": "elite_ch09_b",
-          "count": 1,
-          "hpMult": 2.71
+          "count": 2,
+          "hpMult": 1.84
         },
         {
-          "at": 210,
-          "enemy": "elite_ch09_c",
-          "count": 3,
-          "hpMult": 2.87
+          "at": 164,
+          "enemy": "elite_ch09_b",
+          "count": 2,
+          "hpMult": 2.25
         },
         {
-          "at": 255,
+          "at": 188,
           "enemy": "elite_ch09_c",
-          "count": 3,
-          "hpMult": 3.08
+          "count": 2,
+          "hpMult": 2.14
+        },
+        {
+          "at": 212,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 2.59
+        },
+        {
+          "at": 236,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 3.05
+        },
+        {
+          "at": 260,
+          "enemy": "elite_ch09_c",
+          "count": 2,
+          "hpMult": 3.53
         }
       ],
       "midBosses": [
@@ -2010,7 +2146,16 @@
           "spawnDistance": 7.2,
           "guardRadius": 3.8
         }
-      ]
+      ],
+      "recommendedTraining": {
+        "ratio": 0.856,
+        "totalLevels": 178,
+        "label": "수련 178단계 (화경)",
+        "masterRatio": 0.904,
+        "lethalRatio": 0.942
+      },
+      "firstClearBonusSilver": 4361
     }
-  ]
+  ],
+  "enrageStartSec": 56
 }

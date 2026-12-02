@@ -9,7 +9,7 @@
     "behavior": "fan",
     "maxLevel": 4,
     "base": {
-      "damage": 39.3,
+      "damage": 40.2,
       "cooldown": 0.61,
       "arc": 236,
       "range": 4.05,
@@ -17,26 +17,27 @@
       "color": "#f29cb8",
       "hitstop": 0.03,
       "vsMinionMult": 1.45,
-      "vsBossMult": 1.15
+      "vsBossMult": 1.28,
+      "critBonus": 0.06
     },
     "levels": [
       {},
       {
-        "arc": 22,
-        "range": 0.38,
-        "knockback": 0.65,
-        "damage": 12.8
+        "arc": 23,
+        "range": 0.4,
+        "knockback": 0.68,
+        "damage": 13.8
       },
       {
-        "range": 0.38,
+        "range": 0.4,
         "cooldown": -0.05,
-        "damage": 17.2
+        "damage": 18.5
       },
       {
-        "arc": 22,
-        "range": 0.42,
+        "arc": 24,
+        "range": 0.44,
         "cooldown": -0.06,
-        "damage": 21
+        "damage": 22.8
       }
     ],
     "onHit": [
@@ -114,32 +115,32 @@
       {
         "level": 1,
         "powerValue": 100,
-        "powerLabel": "위력 39.3",
-        "changeLine": "매화검 습득 · 1성 위력 39.3",
+        "powerLabel": "위력 40.2",
+        "changeLine": "매화검 습득 · 1성 위력 40.2 · 치명 +6%",
         "isEvoMaterial": true,
         "evoHint": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검"
       },
       {
         "level": 2,
         "powerValue": 160,
-        "powerLabel": "위력 48.6",
-        "changeLine": "위력 39.3 → 48.6 · 각도 236→244도 · 사거리 4.1→4.2m",
+        "powerLabel": "위력 54.0",
+        "changeLine": "위력 40.2 → 54.0 · 각도 236→259도 · 사거리 4.1→4.5m",
         "isEvoMaterial": true,
         "evoHint": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검"
       },
       {
         "level": 3,
         "powerValue": 260,
-        "powerLabel": "위력 62.8",
-        "changeLine": "위력 48.6 → 62.8 · 사거리 4.2→4.5m · 연참 가속",
+        "powerLabel": "위력 72.5",
+        "changeLine": "위력 54.0 → 72.5 · 사거리 4.5→4.9m · 연참 가속",
         "isEvoMaterial": true,
         "evoHint": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검"
       },
       {
         "level": 4,
         "powerValue": 420,
-        "powerLabel": "위력 81.4",
-        "changeLine": "위력 62.8 → 81.4 · 대범위 244→260도 · 사거리 4.5→4.7m",
+        "powerLabel": "위력 95.3",
+        "changeLine": "위력 72.5 → 95.3 · 대범위 259→283도 · 사거리 4.9→5.3m",
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 쾌검결과 오의 각성 가능"
       }
@@ -150,14 +151,14 @@
     "kind": "weapon",
     "owner": "shaolin",
     "name": "나한권",
-    "desc": "묵직한 일권과 금빛 충격파(3.95m)로 주변 적을 강하게 밀쳐냅니다.",
+    "desc": "묵직한 일권과 금빛 충격파(4.05m)로 주변 적을 강하게 밀쳐냅니다.",
     "icon": "arhatStaff",
     "behavior": "nova",
     "maxLevel": 4,
     "base": {
-      "damage": 55,
-      "cooldown": 0.8,
-      "radius": 3.95,
+      "damage": 62,
+      "cooldown": 0.74,
+      "radius": 4.05,
       "knockback": 1.1,
       "color": "#f0ae4a",
       "hitstop": 0.05,
@@ -291,7 +292,7 @@
     "maxLevel": 4,
     "base": {
       "damage": 56,
-      "cooldown": 0.78,
+      "cooldown": 0.82,
       "range": 3.95,
       "arc": 202,
       "knockback": 1.45,
@@ -434,12 +435,12 @@
     "behavior": "orbit",
     "maxLevel": 4,
     "base": {
-      "damage": 74,
+      "damage": 64,
       "cooldown": 0.2,
       "count": 6,
-      "radius": 1.65,
-      "speed": 8,
-      "knockback": 2.8,
+      "radius": 1.59,
+      "speed": 8.4,
+      "knockback": 3.2,
       "color": "#cfe2ff",
       "hitstop": 0.024,
       "vsMinionMult": 2.25,
@@ -573,8 +574,8 @@
     "behavior": "bounce",
     "maxLevel": 4,
     "base": {
-      "damage": 34,
-      "cooldown": 0.52,
+      "damage": 31,
+      "cooldown": 0.55,
       "count": 2,
       "bounces": 5,
       "bounceDecay": 0.88,
@@ -988,7 +989,7 @@
     "behavior": "projectile",
     "maxLevel": 4,
     "base": {
-      "damage": 17.8,
+      "damage": 14.8,
       "cooldown": 0.43,
       "count": 3,
       "pierce": 99,
@@ -1127,10 +1128,10 @@
     "behavior": "fan",
     "maxLevel": 4,
     "base": {
-      "damage": 62,
-      "cooldown": 0.48,
+      "damage": 65,
+      "cooldown": 0.46,
       "arc": 290,
-      "range": 4.5,
+      "range": 4.6,
       "knockback": 2.4,
       "comboEvery": 7,
       "hpCost": 0,
@@ -1275,7 +1276,7 @@
     "maxLevel": 4,
     "base": {
       "damage": 39,
-      "cooldown": 0.48,
+      "cooldown": 0.52,
       "count": 2,
       "pierce": 99,
       "speed": 18,
@@ -1409,14 +1410,14 @@
     "kind": "sect",
     "owner": "huashan",
     "name": "낙화",
-    "desc": "매화흔 중첩 적이 쓰러지면 폭발.\n주변 1.25m 범위에 꽃잎 피해",
+    "desc": "매화흔 중첩 적이 쓰러지면 폭발.\n주변 1.45m 범위에 꽃잎 피해",
     "icon": "fallingPetals",
     "unlockLevel": 4,
     "trigger": "onBleedKill",
     "maxLevel": 3,
     "base": {
-      "radius": 1.25,
-      "damage": 1.2,
+      "radius": 1.45,
+      "damage": 4.5,
       "minStacks": 2,
       "partialDamageMult": 0.5,
       "color": "#ff8fb8"
@@ -1424,12 +1425,12 @@
     "levels": [
       {},
       {
-        "damage": 3.5,
-        "radius": 0.117
+        "damage": 4.5,
+        "radius": 0.16
       },
       {
-        "damage": 5.5,
-        "radius": 0.183
+        "damage": 7,
+        "radius": 0.24
       }
     ],
     "descTemplate": "매화흔 중첩 적이 쓰러지면 폭발.\n주변 {base.radius:m} 범위에 꽃잎 피해",
@@ -1588,37 +1589,37 @@
     "kind": "sect",
     "owner": "wudang",
     "name": "양의진",
-    "desc": "8.8초마다 태극 장판(0.9초) 전개.\n적 둔화 30% · 투사체 반사",
+    "desc": "6.2초마다 태극 장판(1.85초) 전개.\n적 둔화 40% · 투사체 반사",
     "icon": "yinYangField",
     "unlockLevel": 4,
     "trigger": "periodicZone",
     "behavior": "zone",
     "maxLevel": 3,
     "base": {
-      "damage": 4,
-      "cooldown": 8.8,
-      "duration": 0.9,
-      "radius": 2.1,
+      "damage": 12.5,
+      "cooldown": 6.2,
+      "duration": 1.85,
+      "radius": 2.55,
       "tickInterval": 0.5,
-      "slowFactor": 0.3,
+      "slowFactor": 0.4,
       "reflectProjectiles": true,
       "color": "#b8d0ff"
     },
     "levels": [
       {},
       {
-        "duration": 0.179,
-        "damage": 2.333,
-        "radius": 0.272,
-        "cooldown": -0.373,
-        "slowFactor": 0.031
+        "duration": 0.35,
+        "damage": 5,
+        "radius": 0.32,
+        "cooldown": -0.42,
+        "slowFactor": 0.045
       },
       {
-        "duration": 0.281,
-        "damage": 3.667,
-        "radius": 0.428,
-        "cooldown": -0.587,
-        "slowFactor": 0.049
+        "duration": 0.5,
+        "damage": 8,
+        "radius": 0.42,
+        "cooldown": -0.62,
+        "slowFactor": 0.055
       }
     ],
     "onHit": [
@@ -3602,18 +3603,19 @@
     "fromPassive": "swiftBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 178,
-      "cooldown": 0.58,
+      "damage": 194,
+      "cooldown": 0.56,
       "arc": 360,
-      "range": 3.65,
-      "knockback": 1.35,
+      "range": 3.85,
+      "knockback": 1.4,
       "comboEvery": 2,
       "comboZoneRadius": 2.35,
       "comboZoneDuration": 2.4,
-      "comboZoneDps": 24,
+      "comboZoneDps": 28,
       "color": "#ff6fa5",
-      "bossDamageMult": 1.05,
-      "hitstop": 0.035
+      "bossDamageMult": 1.15,
+      "hitstop": 0.035,
+      "critBonus": 0.1
     },
     "onHit": [
       {
@@ -3644,8 +3646,8 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 104,
-      "cooldown": 1.04,
+      "damage": 122,
+      "cooldown": 0.96,
       "radius": 3.1,
       "knockback": 1.32,
       "waves": 3,
@@ -3678,7 +3680,7 @@
     "fromPassive": "fate",
     "maxLevel": 1,
     "base": {
-      "damage": 212,
+      "damage": 204,
       "cooldown": 0.66,
       "range": 2.95,
       "arc": 134,
@@ -3713,7 +3715,7 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 278,
+      "damage": 248,
       "cooldown": 0.34,
       "count": 4,
       "radius": 1.85,
@@ -3749,7 +3751,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 108,
+      "damage": 100,
       "cooldown": 0.58,
       "count": 4,
       "bounces": 6,
@@ -3853,7 +3855,7 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 64,
+      "damage": 54,
       "cooldown": 0.48,
       "count": 4,
       "pierce": 99,
@@ -3888,7 +3890,7 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 248,
+      "damage": 264,
       "cooldown": 0.48,
       "arc": 140,
       "range": 5,
@@ -3899,7 +3901,7 @@
       "color": "#ff4d4d",
       "comboEvery": 7,
       "waves": 3,
-      "bossDamageMult": 2.4,
+      "bossDamageMult": 2.55,
       "hitstop": 0.06,
       "vsBossMult": 1.05
     },
@@ -3924,7 +3926,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 114,
+      "damage": 88,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -5134,7 +5136,7 @@
     "kind": "ultimate",
     "owner": "kongtong",
     "name": "혈기 폭주",
-    "desc": "4초간 체력 소모 없이 광폭화.\n공격 속도 +40% · 흡혈 4%",
+    "desc": "4초간 체력 소모 없이 광폭화.\n공격 속도 +40% · 흡혈 5%",
     "icon": "bloodFrenzy",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5145,7 +5147,7 @@
       "radius": 9.5,
       "duration": 4,
       "attackSpeedBonus": 0.4,
-      "lifesteal": 0.04,
+      "lifesteal": 0.05,
       "knockback": 2.6,
       "color": "#ff4040",
       "bossDamageMult": 4.6,
@@ -5360,15 +5362,16 @@
     "behavior": "line",
     "maxLevel": 4,
     "base": {
-      "damage": 34,
-      "cooldown": 1.45,
-      "length": 8.5,
-      "width": 0.85,
+      "damage": 39,
+      "cooldown": 1.35,
+      "length": 8.8,
+      "width": 0.92,
       "count": 1,
       "knockback": 0.5,
-      "bossDamageMult": 1.35,
+      "bossDamageMult": 1.45,
       "color": "#ff8fb8",
-      "hitstop": 0.036
+      "hitstop": 0.036,
+      "critBonus": 0.07
     },
     "onHit": [
       {
@@ -5397,7 +5400,7 @@
       }
     ],
     "descTemplate": "강적에게 직선 검기({base.length:m})를 찌름.\n출혈 · 정예·마두 피해 {base.bossDamageMult:bonusPct}",
-    "desc": "강적에게 직선 검기(8.5m)를 찌름.\n출혈 · 정예·마두 피해 +35%",
+    "desc": "강적에게 직선 검기(8.8m)를 찌름.\n출혈 · 정예·마두 피해 +45%",
     "levelSteps": [
       {
         "level": 1,
@@ -5447,18 +5450,18 @@
     "behavior": "orbit",
     "maxLevel": 4,
     "base": {
-      "damage": 18,
+      "damage": 21,
       "cooldown": 0.42,
       "count": 3,
       "radius": 1.9,
-      "speed": 3.6,
-      "knockback": 0.65,
-      "critBonus": 0.06,
+      "speed": 3.75,
+      "knockback": 0.72,
+      "critBonus": 0.09,
       "color": "#f7b2ca",
       "hitstop": 0.02,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.58
+      "vsBossMult": 0.68
     },
     "levels": [
       {},
@@ -5530,12 +5533,12 @@
     "behavior": "trail",
     "maxLevel": 4,
     "base": {
-      "damage": 14,
-      "cooldown": 1.15,
-      "radius": 1.65,
-      "duration": 2.2,
+      "damage": 17,
+      "cooldown": 1.08,
+      "radius": 1.72,
+      "duration": 2.3,
       "maxActive": 4,
-      "knockback": 0.35,
+      "knockback": 0.42,
       "color": "#ffa8c7",
       "hitstop": 0.018
     },
@@ -5566,7 +5569,7 @@
       }
     ],
     "descTemplate": "이동 경로에 꽃잎 검기 {base.duration:sec} 잔류.\n뒤쫓는 적을 베고 이동 속도 둔화",
-    "desc": "이동 경로에 꽃잎 검기 2.2초 잔류.\n뒤쫓는 적을 베고 이동 속도 둔화",
+    "desc": "이동 경로에 꽃잎 검기 2.3초 잔류.\n뒤쫓는 적을 베고 이동 속도 둔화",
     "levelSteps": [
       {
         "level": 1,
@@ -6263,8 +6266,8 @@
     "behavior": "summon",
     "maxLevel": 4,
     "base": {
-      "damage": 7,
-      "cooldown": 2.8,
+      "damage": 12.5,
+      "cooldown": 2.4,
       "radius": 2.35,
       "duration": 6,
       "maxActive": 2,

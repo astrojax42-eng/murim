@@ -438,7 +438,7 @@
       "damage": 24.5,
       "cooldown": 0.24,
       "count": 6,
-      "radius": 1.59,
+      "radius": 1.62,
       "speed": 8.4,
       "knockback": 3.2,
       "color": "#cfe2ff",
@@ -852,7 +852,7 @@
     "behavior": "boomerang",
     "maxLevel": 4,
     "base": {
-      "damage": 18,
+      "damage": 22,
       "cooldown": 0.54,
       "count": 3,
       "range": 5.5,
@@ -870,7 +870,7 @@
       {
         "range": 0.36,
         "speed": 1.2,
-        "damage": 24
+        "damage": 22
       },
       {
         "range": 0.44,
@@ -881,7 +881,7 @@
         "count": 1,
         "range": 0.4,
         "cooldown": -0.03,
-        "damage": 0
+        "damage": 10
       }
     ],
     "evolve": {
@@ -1003,7 +1003,7 @@
       "hitstop": 0.052,
       "vsMinionMult": 1.95,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.14
+      "vsBossMult": 0.08
     },
     "levels": [
       {},
@@ -1134,17 +1134,17 @@
       "damage": 17.8,
       "cooldown": 0.42,
       "arc": 290,
-      "range": 4.6,
+      "range": 5.6,
       "knockback": 2.4,
       "comboEvery": 7,
       "hpCost": 0,
       "explodeRadius": 3.85,
       "explodeDamage": 42,
       "color": "#d64545",
-      "bossDamageMult": 5.5,
+      "bossDamageMult": 6.2,
       "hitstop": 0.055,
       "vsMinionMult": 1.65,
-      "vsBossMult": 7
+      "vsBossMult": 7.5
     },
     "levels": [
       {},
@@ -1278,7 +1278,7 @@
     "behavior": "projectile",
     "maxLevel": 4,
     "base": {
-      "damage": 10.5,
+      "damage": 14,
       "cooldown": 0.57,
       "count": 2,
       "pierce": 99,
@@ -1298,7 +1298,7 @@
       {
         "radius": 0.1,
         "speed": 1.8,
-        "damage": 13.5
+        "damage": 16
       },
       {
         "radius": 0.12,
@@ -1309,7 +1309,7 @@
         "count": 1,
         "radius": 0.16,
         "cooldown": -0.06,
-        "damage": 8
+        "damage": 10
       }
     ],
     "evolve": {
@@ -3728,7 +3728,7 @@
       "knockback": 0.72,
       "homing": true,
       "color": "#a8d4ff",
-      "bossDamageMult": 0.48,
+      "bossDamageMult": 0.65,
       "hitstop": 0.028,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
@@ -3825,7 +3825,7 @@
     "fromPassive": "absorb",
     "maxLevel": 1,
     "base": {
-      "damage": 130,
+      "damage": 142,
       "cooldown": 0.48,
       "count": 4,
       "range": 5,
@@ -3871,7 +3871,7 @@
       "color": "#ff9e52",
       "hitstop": 0.055,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.12,
+      "vsBossMult": 0.08,
       "vsMinionMult": 1.95
     },
     "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
@@ -3897,7 +3897,7 @@
       "damage": 148,
       "cooldown": 0.28,
       "arc": 140,
-      "range": 5,
+      "range": 5.8,
       "knockback": 1.9,
       "hpCost": 0,
       "explodeRadius": 3.6,
@@ -3905,9 +3905,9 @@
       "color": "#ff4d4d",
       "comboEvery": 7,
       "waves": 3,
-      "bossDamageMult": 5.5,
+      "bossDamageMult": 6.2,
       "hitstop": 0.06,
-      "vsBossMult": 2
+      "vsBossMult": 2.4
     },
     "descTemplate": "{base.comboEvery}타마다 체력 {base.hpCost}을 소모해 폭발이 연쇄로 {base.waves}번 터집니다.",
     "sect": "kongtong",
@@ -3930,7 +3930,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 84,
+      "damage": 92,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -4619,7 +4619,7 @@
       "invulnDuration": 0.8,
       "followPlayer": false,
       "color": "#b8d4ff",
-      "bossDamageMult": 1.4
+      "bossDamageMult": 2.1
     },
     "descTemplate": "거대 태극({base.radius:m})을 {base.duration:sec} 전개.\n화면의 적을 중심으로 흡인 타격",
     "sect": "wudang",
@@ -5039,7 +5039,7 @@
     "behavior": "line",
     "maxLevel": 1,
     "base": {
-      "damage": 720,
+      "damage": 320,
       "length": 17,
       "width": 6,
       "knockback": 2.5,
@@ -5140,7 +5140,7 @@
     "kind": "ultimate",
     "owner": "kongtong",
     "name": "혈기 폭주",
-    "desc": "4초간 체력 소모 없이 광폭화.\n공격 속도 +40% · 흡혈 5%",
+    "desc": "8초간 체력 소모 없이 광폭화.\n공격 속도 +40% · 흡혈 5%",
     "icon": "bloodFrenzy",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5149,7 +5149,7 @@
     "base": {
       "damage": 370,
       "radius": 9.5,
-      "duration": 4,
+      "duration": 8,
       "attackSpeedBonus": 0.4,
       "lifesteal": 0.05,
       "knockback": 2.6,
@@ -6113,7 +6113,7 @@
       "knockback": 1.4,
       "color": "#bcd6ff",
       "hitstop": 0.028,
-      "bossDamageMult": 0.2
+      "bossDamageMult": 0.36
     },
     "onHit": [
       {
@@ -6197,7 +6197,7 @@
       "width": 1.6,
       "count": 2,
       "knockback": 0.4,
-      "bossDamageMult": 0.2,
+      "bossDamageMult": 0.36,
       "color": "#dceaff",
       "hitstop": 0.036
     },
@@ -7081,7 +7081,8 @@
       "knockback": 0.35,
       "color": "#ff9c6e",
       "hitstop": 0.022,
-      "maxHitsPerTarget": 1
+      "maxHitsPerTarget": 1,
+      "bossDamageMult": 0.35
     },
     "levels": [
       {},
@@ -7318,7 +7319,8 @@
       "radius": 3.5,
       "knockback": 1.3,
       "color": "#e65555",
-      "hitstop": 0.042
+      "hitstop": 0.042,
+      "bossDamageMult": 2.6
     },
     "levels": [
       {},
@@ -7480,7 +7482,8 @@
       "radius": 2.1,
       "knockback": 0.75,
       "color": "#d94848",
-      "hitstop": 0.022
+      "hitstop": 0.022,
+      "bossDamageMult": 2.4
     },
     "levels": [
       {},

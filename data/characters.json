@@ -888,11 +888,11 @@
     "secondaryColor": "#b87333",
     "stats": {
       "maxHp": 104,
-      "moveSpeed": 3.16,
+      "moveSpeed": 3.3,
       "might": 1.1,
       "critMult": 1.65,
       "pickup": 2.1,
-      "damageTakenMult": 0.98
+      "damageTakenMult": 0.86
     },
     "startSkill": "heartBreakerFist",
     "sectSkill": "reverseBlood",

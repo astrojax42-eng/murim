@@ -49,8 +49,11 @@
       "grunt_ch04",
       "grunt_ch05",
       "grunt_ch06",
+      "grunt_ch07",
       "grunt_ch08",
+      "grunt_ch09",
       "grunt_ch10",
+      "grunt_ch11",
       "hawk",
       "illusionist",
       "kongtong",
@@ -87,7 +90,7 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 1057.4,
-    "lazy": 8585.7
+    "lazy": 8812.8
   },
   "stageLazyBundles": {
     "ch01": [
@@ -104,6 +107,7 @@
     "ch07": [
       "boss_bloodbutterfly",
       "dancer",
+      "grunt_ch07",
       "miniboss_ch07_a",
       "miniboss_ch07_b",
       "netter",
@@ -119,6 +123,7 @@
     "ch11": [
       "boss_cultlord",
       "drummer",
+      "grunt_ch11",
       "miniboss_ch11_a",
       "miniboss_ch11_b",
       "spearman"
@@ -154,6 +159,7 @@
       "boss_mountainbear",
       "charger",
       "drummer",
+      "grunt_ch09",
       "miniboss_ch09_a",
       "miniboss_ch09_b"
     ],
@@ -184,19 +190,19 @@
   },
   "stageLazyBundlesKB": {
     "ch01": 955.1,
-    "ch07": 704.7,
+    "ch07": 786.0,
     "ch06": 597.8,
-    "ch11": 565.3,
+    "ch11": 635.4,
     "ch08": 723.4,
     "ch03": 663.9,
     "ch10": 684.2,
-    "ch09": 547.5,
+    "ch09": 613.9,
     "ch05": 690.5,
     "ch02": 706.8,
-    "ch04": 646.0
+    "ch04": 655.3
   },
-  "totalSprites": 70,
-  "totalKB": 10303.9,
+  "totalSprites": 73,
+  "totalKB": 10531.0,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1877,12 +1883,12 @@
       "tier": "enemy",
       "targetHeightPx": 160,
       "atlasSize": [
-        388,
-        924
+        520,
+        934
       ],
       "cell": [
-        188,
-        180
+        254,
+        182
       ],
       "anims": [
         "run",
@@ -1890,9 +1896,81 @@
         "die"
       ],
       "static": false,
-      "bytes": 56920,
-      "kb": 55.6,
+      "bytes": 66464,
+      "kb": 64.9,
       "stage": "ch04"
+    },
+    "grunt_ch07": {
+      "image": "grunt_ch07/grunt_ch07.webp",
+      "json": "grunt_ch07/grunt_ch07.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        632,
+        934
+      ],
+      "cell": [
+        310,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 83288,
+      "kb": 81.3,
+      "stage": "ch07"
+    },
+    "grunt_ch09": {
+      "image": "grunt_ch09/grunt_ch09.webp",
+      "json": "grunt_ch09/grunt_ch09.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        432,
+        934
+      ],
+      "cell": [
+        210,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 68002,
+      "kb": 66.4,
+      "stage": "ch09"
+    },
+    "grunt_ch11": {
+      "image": "grunt_ch11/grunt_ch11.webp",
+      "json": "grunt_ch11/grunt_ch11.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        492,
+        904
+      ],
+      "cell": [
+        240,
+        176
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 71748,
+      "kb": 70.1,
+      "stage": "ch11"
     }
   }
 }

@@ -570,32 +570,32 @@
     "kind": "weapon",
     "owner": "emei",
     "name": "금정자",
-    "desc": "금정자 2발을 날려 주변 적으로 5번 튕깁니다.",
+    "desc": "금정자 3발을 날려 주변 적으로 5번 튕깁니다.",
     "icon": "goldenNeedle",
     "behavior": "bounce",
     "maxLevel": 4,
     "base": {
-      "damage": 19.5,
-      "cooldown": 0.5,
-      "count": 2,
+      "damage": 22.5,
+      "cooldown": 0.46,
+      "count": 3,
       "bounces": 5,
       "bounceDecay": 0.88,
       "speed": 11.2,
       "radius": 0.26,
-      "knockback": 0.34,
+      "knockback": 0.44,
       "color": "#d5b0ff",
       "hitstop": 0.018,
-      "vsMinionMult": 1.62,
+      "vsMinionMult": 1.65,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.16
+      "vsBossMult": 0.07
     },
     "levels": [
       {},
       {
         "bounces": 1,
         "speed": 1,
-        "damage": 36
+        "damage": 18
       },
       {
         "bounces": 1,
@@ -603,7 +603,6 @@
         "damage": 22
       },
       {
-        "count": 1,
         "bounces": 1,
         "cooldown": -0.04,
         "damage": 16
@@ -1132,20 +1131,20 @@
     "behavior": "fan",
     "maxLevel": 4,
     "base": {
-      "damage": 33.5,
+      "damage": 36.5,
       "cooldown": 0.41,
       "arc": 200,
-      "range": 2.7,
+      "range": 2.75,
       "knockback": 0.2,
       "comboEvery": 5,
       "hpCost": 0,
       "explodeRadius": 2.1,
-      "explodeDamage": 94,
+      "explodeDamage": 110,
       "color": "#d64545",
       "bossDamageMult": 9.5,
       "hitstop": 0.055,
-      "vsMinionMult": 1.5,
-      "vsBossMult": 6.5,
+      "vsMinionMult": 1.56,
+      "vsBossMult": 7.2,
       "critBonus": 0.14
     },
     "levels": [
@@ -1281,19 +1280,19 @@
     "maxLevel": 4,
     "base": {
       "damage": 38,
-      "cooldown": 0.52,
+      "cooldown": 0.5,
       "count": 2,
       "pierce": 99,
       "speed": 18,
       "radius": 1.28,
-      "knockback": 0.52,
+      "knockback": 0.5,
       "color": "#74d8ff",
       "arc": 132,
       "bossDamageMult": 1.05,
       "hitstop": 0.035,
       "vsMinionMult": 2.4,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 4.6
+      "vsBossMult": 2.6
     },
     "levels": [
       {},
@@ -3758,7 +3757,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 160,
+      "damage": 205,
       "cooldown": 0.58,
       "count": 4,
       "bounces": 6,
@@ -3771,7 +3770,7 @@
       "hitstop": 0.022,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.22,
+      "vsBossMult": 0.09,
       "vsMinionMult": 1.75
     },
     "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",
@@ -3897,7 +3896,7 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 365,
+      "damage": 445,
       "cooldown": 0.34,
       "arc": 160,
       "range": 3.8,
@@ -3933,7 +3932,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 260,
+      "damage": 270,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -3942,10 +3941,10 @@
       "arc": 26,
       "knockback": 0.8,
       "color": "#94e8ff",
-      "bossDamageMult": 0.56,
+      "bossDamageMult": 0.9,
       "hitstop": 0.042,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.34,
+      "vsBossMult": 0.85,
       "vsMinionMult": 1.75
     },
     "descTemplate": "용 모양 번개 {base.count}줄기가 직선으로 뻗어 나가 적을 꿰뚫습니다.",

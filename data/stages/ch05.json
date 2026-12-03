@@ -5,7 +5,7 @@
   "sect": "emei",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 1,
+  "bossHpMult": 1.11,
   "map": "emeiSummit",
   "boss": "boss_poisonmatron",
   "floorColor": "#526258",
@@ -449,7 +449,7 @@
       "guardRadius": 3.8
     }
   ],
-  "damageMult": 2.26,
+  "damageMult": 2.66,
   "midBosses": [
     {
       "at": 120,
@@ -857,7 +857,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch05_n1",
-      "bossHpMult": 1,
+      "bossHpMult": 1.11,
       "silverMult": 0.299,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1320,7 +1320,7 @@
         "lethalRatio": 0.567
       },
       "firstClearBonusSilver": 786,
-      "damageMult": 2.26
+      "damageMult": 2.66
     },
     {
       "night": 2,
@@ -1330,7 +1330,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch05_n2",
-      "bossHpMult": 1,
+      "bossHpMult": 1.11,
       "silverMult": 0.343,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1793,7 +1793,7 @@
         "lethalRatio": 0.596
       },
       "firstClearBonusSilver": 902,
-      "damageMult": 2.32
+      "damageMult": 2.73
     },
     {
       "night": 3,
@@ -1803,7 +1803,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_poisonmatron",
-      "bossHpMult": 1,
+      "bossHpMult": 1.11,
       "silverMult": 0.386,
       "enrageStartSec": 52,
       "freeRevivals": 0,
@@ -2266,7 +2266,7 @@
         "lethalRatio": 0.625
       },
       "firstClearBonusSilver": 1048,
-      "damageMult": 2.38
+      "damageMult": 2.8
     }
   ],
   "enrageStartSec": 50

@@ -11,7 +11,8 @@
     "sectIdentity": true,
     "nights": true,
     "cardRework": true,
-    "bossEnrage": true
+    "bossEnrage": true,
+    "newEnemies": false
   },
   "upgrades": [
     {
@@ -260,7 +261,7 @@
     },
     {
       "id": "area",
-      "name": "스킬 범위",
+      "name": "무공 범위",
       "desc": "무공 범위 +2.5%",
       "stat": "area",
       "maxLevel": 15,
@@ -2582,5 +2583,74 @@
     "ratePerLevel": 15,
     "maxHours": 10,
     "allowInstantComplete": false
-  }
+  },
+  "newEnemiesPlan": {
+    "flag": "features.newEnemies",
+    "batch": 1,
+    "entries": {
+      "spearman": {
+        "chapters": [
+          "ch01",
+          "ch03",
+          "ch08",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0.14,
+          "mid2": 0.18,
+          "late": 0.16
+        },
+        "cap": 18,
+        "hpNorm": 1
+      },
+      "drummer": {
+        "chapters": [
+          "ch03",
+          "ch09",
+          "ch10",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0,
+          "mid2": 0.1,
+          "late": 0.1
+        },
+        "cap": 10,
+        "hpNorm": 1
+      },
+      "netter": {
+        "chapters": [
+          "ch02",
+          "ch07",
+          "ch08"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0.12,
+          "mid2": 0.14,
+          "late": 0.12
+        },
+        "cap": 12,
+        "hpNorm": 1
+      },
+      "swarm_bug": {
+        "chapters": [
+          "ch05",
+          "ch06",
+          "ch07"
+        ],
+        "bands": {
+          "early": 0.16,
+          "mid1": 0.18,
+          "mid2": 0.16,
+          "late": 0.14
+        },
+        "cap": 32,
+        "hpNorm": 1
+      }
+    }
+  },
+  "build": "20261203-132017-909efd"
 }

@@ -5,7 +5,7 @@
   "sect": "wudang",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 1,
+  "bossHpMult": 1.08,
   "map": "wudangPond",
   "boss": "boss_yinyangtwins",
   "floorColor": "#4c5b6e",
@@ -439,7 +439,7 @@
       "guardRadius": 3.8
     }
   ],
-  "damageMult": 2.12,
+  "damageMult": 2.48,
   "midBosses": [
     {
       "at": 120,
@@ -843,7 +843,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch04_n1",
-      "bossHpMult": 1,
+      "bossHpMult": 1.08,
       "silverMult": 0.201,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1294,7 +1294,7 @@
         "lethalRatio": 0.481
       },
       "firstClearBonusSilver": 493,
-      "damageMult": 2.12
+      "damageMult": 2.48
     },
     {
       "night": 2,
@@ -1304,7 +1304,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch04_n2",
-      "bossHpMult": 1,
+      "bossHpMult": 1.08,
       "silverMult": 0.236,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1755,7 +1755,7 @@
         "lethalRatio": 0.51
       },
       "firstClearBonusSilver": 598,
-      "damageMult": 2.18
+      "damageMult": 2.55
     },
     {
       "night": 3,
@@ -1765,7 +1765,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_yinyangtwins",
-      "bossHpMult": 1,
+      "bossHpMult": 1.08,
       "silverMult": 0.261,
       "enrageStartSec": 52,
       "freeRevivals": 0,
@@ -2216,7 +2216,7 @@
         "lethalRatio": 0.538
       },
       "firstClearBonusSilver": 660,
-      "damageMult": 2.25
+      "damageMult": 2.62
     }
   ],
   "enrageStartSec": 50

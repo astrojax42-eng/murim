@@ -58,7 +58,10 @@
           "poisoner",
           "elite",
           "boss",
-          "telegraphCharge"
+          "telegraphCharge",
+          "lungeThrust",
+          "drummer",
+          "netter"
         ]
       },
       "sprite": {

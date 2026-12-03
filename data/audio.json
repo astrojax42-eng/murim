@@ -10,7 +10,7 @@
     "defaultMaxPerId": 2,
     "polyphonyExponent": 0.56,
     "limiterThresholdDb": -3.5,
-    "sfxCompThresholdDb": -6.0
+    "sfxCompThresholdDb": -6
   },
   "bgm": {
     "bgm_title": {
@@ -956,6 +956,311 @@
       "volume": 0.64,
       "perFrameLimit": 1,
       "cooldownMs": 180
+    },
+    "huashan_piercePetal": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "huashan_blossomRing": {
+      "cast": null,
+      "hit": "sfx_metal_graze",
+      "volume": 0.42,
+      "perFrameLimit": 1,
+      "cooldownMs": 150
+    },
+    "huashan_petalStep": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.34,
+      "perFrameLimit": 1,
+      "cooldownMs": 260,
+      "isDot": true
+    },
+    "shaolin_vajraSlam": {
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_hit_fist",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 150
+    },
+    "shaolin_prayerBeads": {
+      "cast": null,
+      "hit": "sfx_hit_blunt",
+      "volume": 0.44,
+      "perFrameLimit": 1,
+      "cooldownMs": 145
+    },
+    "shaolin_chantWave": {
+      "cast": "sfx_lion_roar",
+      "hit": "sfx_qi_hum",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 220
+    },
+    "gaibang_fireGourd": {
+      "cast": "sfx_fire_explode",
+      "hit": "sfx_hit_fire",
+      "volume": 0.48,
+      "perFrameLimit": 1,
+      "cooldownMs": 280,
+      "isDot": true
+    },
+    "gaibang_dogFang": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "gaibang_drunkStep": {
+      "cast": "sfx_swing_blunt",
+      "hit": "sfx_hit_blunt",
+      "volume": 0.34,
+      "perFrameLimit": 1,
+      "cooldownMs": 420,
+      "isDot": true
+    },
+    "wudang_cloudPalm": {
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_qi_hum",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 140
+    },
+    "wudang_poleBeam": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_metal_graze",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "wudang_stillLotus": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_metal_graze",
+      "volume": 0.42,
+      "perFrameLimit": 1,
+      "cooldownMs": 220
+    },
+    "emei_lotusRain": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.48,
+      "perFrameLimit": 1,
+      "cooldownMs": 125
+    },
+    "emei_mercyLance": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_throw",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "emei_bellAura": {
+      "cast": "sfx_qi_hum",
+      "hit": null,
+      "volume": 0.28,
+      "perFrameLimit": 1,
+      "cooldownMs": 650,
+      "isDot": true
+    },
+    "zhongnan_starFall": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_metal_graze",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 135
+    },
+    "zhongnan_wireNet": {
+      "cast": "sfx_metal_graze",
+      "hit": "sfx_metal_graze",
+      "volume": 0.32,
+      "perFrameLimit": 1,
+      "cooldownMs": 360,
+      "isDot": true
+    },
+    "zhongnan_guardPillar": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_metal_graze",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 220
+    },
+    "qingcheng_bambooSlice": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "qingcheng_galeNeedle": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_hit_throw",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "qingcheng_mistStep": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.32,
+      "perFrameLimit": 1,
+      "cooldownMs": 320,
+      "isDot": true
+    },
+    "diancang_fanRays": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "diancang_markSnipe": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_crit",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 140
+    },
+    "diancang_mirrorWard": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_metal_graze",
+      "volume": 0.48,
+      "perFrameLimit": 1,
+      "cooldownMs": 200
+    },
+    "kongtong_quakeStomp": {
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_hit_fist",
+      "volume": 0.6,
+      "perFrameLimit": 1,
+      "cooldownMs": 160
+    },
+    "kongtong_ironUpper": {
+      "cast": "sfx_hit_fist",
+      "hit": "sfx_hit_fist",
+      "volume": 0.58,
+      "perFrameLimit": 1,
+      "cooldownMs": 115
+    },
+    "kongtong_gritShell": {
+      "cast": "sfx_qi_hum",
+      "hit": null,
+      "volume": 0.28,
+      "perFrameLimit": 1,
+      "cooldownMs": 650,
+      "isDot": true
+    },
+    "kunlun_frostWave": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_hit_ice",
+      "volume": 0.52,
+      "perFrameLimit": 1,
+      "cooldownMs": 125
+    },
+    "kunlun_iceSpear": {
+      "cast": "sfx_hit_ice",
+      "hit": "sfx_hit_ice",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "kunlun_snowOrbit": {
+      "cast": null,
+      "hit": "sfx_hit_ice",
+      "volume": 0.42,
+      "perFrameLimit": 1,
+      "cooldownMs": 145
+    },
+    "moonChakram": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_blade",
+      "volume": 0.48,
+      "perFrameLimit": 1,
+      "cooldownMs": 110
+    },
+    "eclipseRing": {
+      "cast": "sfx_swing_throw",
+      "hit": "sfx_hit_blade",
+      "volume": 0.54,
+      "perFrameLimit": 1,
+      "cooldownMs": 105
+    },
+    "caltropTrap": {
+      "cast": "sfx_metal_graze",
+      "hit": "sfx_hit_throw",
+      "volume": 0.34,
+      "perFrameLimit": 1,
+      "cooldownMs": 340,
+      "isDot": true
+    },
+    "ironMineField": {
+      "cast": "sfx_fire_explode",
+      "hit": "sfx_hit_fire",
+      "volume": 0.44,
+      "perFrameLimit": 1,
+      "cooldownMs": 280,
+      "isDot": true
+    },
+    "spiritWisp": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_hit_fire",
+      "volume": 0.44,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "nineLampSpirit": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_hit_fire",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 120
+    },
+    "earthCleave": {
+      "cast": "sfx_swing_blade",
+      "hit": "sfx_hit_blade",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 125
+    },
+    "canyonRift": {
+      "cast": "sfx_palm_blast",
+      "hit": "sfx_hit_blade",
+      "volume": 0.62,
+      "perFrameLimit": 1,
+      "cooldownMs": 130
+    },
+    "vortexFan": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.34,
+      "perFrameLimit": 1,
+      "cooldownMs": 360,
+      "isDot": true
+    },
+    "typhoonVortex": {
+      "cast": "sfx_wind_blade",
+      "hit": "sfx_wind_blade",
+      "volume": 0.4,
+      "perFrameLimit": 1,
+      "cooldownMs": 320,
+      "isDot": true
+    },
+    "counterMirror": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_metal_graze",
+      "volume": 0.5,
+      "perFrameLimit": 1,
+      "cooldownMs": 180
+    },
+    "heavenlyMirror": {
+      "cast": "sfx_qi_hum",
+      "hit": "sfx_metal_graze",
+      "volume": 0.56,
+      "perFrameLimit": 1,
+      "cooldownMs": 170
     }
   }
 }

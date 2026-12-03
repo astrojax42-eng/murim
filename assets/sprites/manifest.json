@@ -69,9 +69,11 @@
       "miniboss_ch10_b",
       "miniboss_ch11_a",
       "miniboss_ch11_b",
+      "netter",
       "qingcheng",
       "shaolin",
       "spearman",
+      "swarm_bug",
       "wudang",
       "zhongnan"
     ]
@@ -79,7 +81,7 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 1057.4,
-    "lazy": 7957.8
+    "lazy": 8155.7
   },
   "stageLazyBundles": {
     "ch01": [
@@ -94,13 +96,16 @@
     "ch07": [
       "boss_bloodbutterfly",
       "miniboss_ch07_a",
-      "miniboss_ch07_b"
+      "miniboss_ch07_b",
+      "netter",
+      "swarm_bug"
     ],
     "ch06": [
       "boss_corpseking",
       "grunt_ch06",
       "miniboss_ch06_a",
-      "miniboss_ch06_b"
+      "miniboss_ch06_b",
+      "swarm_bug"
     ],
     "ch11": [
       "boss_cultlord",
@@ -114,6 +119,7 @@
       "grunt_ch08",
       "miniboss_ch08_a",
       "miniboss_ch08_b",
+      "netter",
       "spearman"
     ],
     "ch03": [
@@ -141,12 +147,14 @@
       "boss_poisoncrone",
       "grunt_ch05",
       "miniboss_ch05_a",
-      "miniboss_ch05_b"
+      "miniboss_ch05_b",
+      "swarm_bug"
     ],
     "ch02": [
       "boss_thousandface",
       "miniboss_ch02_a",
-      "miniboss_ch02_b"
+      "miniboss_ch02_b",
+      "netter"
     ],
     "ch04": [
       "boss_yinyangtwins",
@@ -155,20 +163,20 @@
     ]
   },
   "stageLazyBundlesKB": {
-    "ch01": 801.8,
-    "ch07": 410.9,
-    "ch06": 470.3,
-    "ch11": 568.3,
-    "ch08": 564.1,
-    "ch03": 586.7,
+    "ch01": 802.7,
+    "ch07": 607.9,
+    "ch06": 581.1,
+    "ch11": 569.2,
+    "ch08": 651.2,
+    "ch03": 587.6,
     "ch10": 552.2,
     "ch09": 471.2,
-    "ch05": 563.0,
-    "ch02": 411.4,
+    "ch05": 673.8,
+    "ch02": 497.6,
     "ch04": 446.6
   },
-  "totalSprites": 62,
-  "totalKB": 9676.0,
+  "totalSprites": 64,
+  "totalKB": 9873.9,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1646,8 +1654,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 61320,
-      "kb": 59.9,
+      "bytes": 62276,
+      "kb": 60.8,
       "stage": "ch01"
     },
     "drummer": {
@@ -1673,6 +1681,54 @@
       "bytes": 69616,
       "kb": 68.0,
       "stage": "ch03"
+    },
+    "netter": {
+      "image": "netter/netter.webp",
+      "json": "netter/netter.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        404,
+        934
+      ],
+      "cell": [
+        196,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 88222,
+      "kb": 86.2,
+      "stage": "ch02"
+    },
+    "swarm_bug": {
+      "image": "swarm_bug/swarm_bug.webp",
+      "json": "swarm_bug/swarm_bug.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        692,
+        914
+      ],
+      "cell": [
+        340,
+        178
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 113484,
+      "kb": 110.8,
+      "stage": "ch05"
     }
   }
 }

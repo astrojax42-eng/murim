@@ -1,0 +1,116 @@
+{
+  "id": "netter",
+  "image": "netter.webp",
+  "atlasSize": [
+    404,
+    934
+  ],
+  "cell": [
+    196,
+    182
+  ],
+  "anchor": [
+    0.5,
+    0.9396
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.86,
+  "recommendedHeightMeters": 1.12,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            196,
+            182
+          ],
+          [
+            204,
+            4,
+            196,
+            182
+          ],
+          [
+            4,
+            190,
+            196,
+            182
+          ],
+          [
+            204,
+            190,
+            196,
+            182
+          ],
+          [
+            4,
+            376,
+            196,
+            182
+          ],
+          [
+            204,
+            376,
+            196,
+            182
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            562,
+            196,
+            182
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            204,
+            562,
+            196,
+            182
+          ],
+          [
+            4,
+            748,
+            196,
+            182
+          ],
+          [
+            204,
+            748,
+            196,
+            182
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "pipelineVersion": "p1_37_mob_v1"
+}

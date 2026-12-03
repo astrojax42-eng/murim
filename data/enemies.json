@@ -916,7 +916,7 @@
     "goldAmount": 150,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.25,
-    "introLine": "붉은 달 아래, 화산의 산문은 오늘 밤 무너진다.",
+    "introLine": "매화가 지기 전에 화산의 이름부터 지워 주마.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.2,
@@ -1266,7 +1266,7 @@
     "goldAmount": 250,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.25,
-    "introLine": "장경각의 비급은 모두 혈천교의 것이다. 비켜서라.",
+    "introLine": "너희가 숨긴 장경각의 한 장 때문에 이 밤이 왔다. 비켜서라.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.32,
@@ -2993,7 +2993,7 @@
     "goldAmount": 290,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.24,
-    "introLine": "옛 능의 모든 시신이 일어나 종남의 검진을 덮으리라.",
+    "introLine": "백 년 동안 묻어 둔 자들이 오늘 밤 다시 일어선다.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.32,
@@ -3187,7 +3187,7 @@
     "goldAmount": 320,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.28,
-    "introLine": "배신자의 이름이 궁금하냐? 죽기 전에 들려주마.",
+    "introLine": "청성 대숲의 안개 속에서 붉은 날개에 갇혀 보거라.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.38,
@@ -3384,7 +3384,7 @@
     "goldAmount": 350,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.25,
-    "introLine": "창산 호숫가에서 내 화살비를 피한 자는 단 한 명도 없다.",
+    "introLine": "창산 호수의 물결 위로 내 화살비를 피할 곳은 없다.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.35,
@@ -3570,7 +3570,7 @@
     "goldAmount": 380,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.26,
-    "introLine": "공동의 황토 협곡째 내 주먹으로 무너뜨려 주마.",
+    "introLine": "내 주먹 앞에서는 협곡의 바위도 모래처럼 흩어진다.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.34,
@@ -3763,7 +3763,7 @@
     "goldAmount": 420,
     "enrageHpRatio": 0.5,
     "enrageSpeedMult": 1.28,
-    "introLine": "봉인지로 가는 길은 여기서 끊긴다. 설산에 묻혀라.",
+    "introLine": "교주께 닿고 싶다면 이 얼음 고개에서 내 검부터 넘어라.",
     "phase2": {
       "triggerHpRatio": 0.35,
       "speedMult": 1.38,
@@ -3959,7 +3959,7 @@
     "goldAmount": 600,
     "enrageHpRatio": 0.65,
     "enrageSpeedMult": 1.25,
-    "introLine": "열한 밤을 건너 정말 돌아왔구나. 그날 갇힌 일곱 초식이 이제 내 목에 닿는지 보겠다.",
+    "introLine": "열한 밤을 건너 정말 돌아왔구나. 그날 갇힌 일곱 초식이 내 목에 닿는지 보겠다.",
     "phase2": {
       "triggerHpRatio": 0.65,
       "speedMult": 1.25,
@@ -4223,7 +4223,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 90,
-    "introLine": "매화림의 첫 피는 내가 거두겠다.",
+    "introLine": "매화림의 첫 피는 내가 거두겠다. 덤벼 보아라.",
     "patterns": [
       {
         "id": "mb1a_cone",
@@ -4326,7 +4326,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 155,
-    "introLine": "도객님께 닿기 전에 내 칼부터 넘어라.",
+    "introLine": "도객님께 닿기 전에 내 철도부터 넘어 서라.",
     "patterns": [
       {
         "id": "mb1b_fan",
@@ -4431,7 +4431,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 100,
-    "introLine": "골목 그림자마다 내 칼날이 숨어 있다.",
+    "introLine": "골목 그림자마다 내 칼날이 숨어 있다. 피할 곳은 없다.",
     "patterns": [
       {
         "id": "miniboss_ch02_a_p1",
@@ -4520,7 +4520,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "저잣거리째 불바다로 만들어 주마.",
+    "introLine": "저잣거리째 폭뢰 불바다로 만들어 주마.",
     "patterns": [
       {
         "id": "miniboss_ch02_b_p1",
@@ -4610,7 +4610,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 110,
-    "introLine": "계율을 버린 주먹이 얼마나 무거운지 알아라.",
+    "introLine": "계율을 버린 주먹이 얼마나 무거운지 맛보아라.",
     "patterns": [
       {
         "id": "miniboss_ch03_a_p1",
@@ -4700,7 +4700,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 185,
-    "introLine": "무쇠 빗장 앞에서 발버둥 쳐 보거라.",
+    "introLine": "무쇠 빗장 앞에서 어디 한 번 발버둥 쳐 보거라.",
     "patterns": [
       {
         "id": "miniboss_ch03_b_p1",
@@ -4790,7 +4790,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 120,
-    "introLine": "해검지의 물이 차갑게 얼어붙을 것이다.",
+    "introLine": "해검지의 맑은 물이 내 음기에 차갑게 얼어붙으리라.",
     "patterns": [
       {
         "id": "miniboss_ch04_a_p1",
@@ -4881,7 +4881,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 200,
-    "introLine": "불길로 무당의 검을 녹여 주마.",
+    "introLine": "뜨거운 불길로 태극의 균형째 녹여 버려 주마.",
     "patterns": [
       {
         "id": "miniboss_ch04_b_p1",
@@ -4970,7 +4970,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 130,
-    "introLine": "숨 한 번 들이마시면 끝이다.",
+    "introLine": "우물에 푼 독안개다. 숨 한 번 들이마시면 끝이다.",
     "patterns": [
       {
         "id": "miniboss_ch05_a_p1",
@@ -5060,7 +5060,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 215,
-    "introLine": "금정 전체가 내 독항아리가 되리라.",
+    "introLine": "금정 전체가 내 독항아리가 되는 꼴을 지켜보라.",
     "patterns": [
       {
         "id": "miniboss_ch05_b_p1",
@@ -5150,7 +5150,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 140,
-    "introLine": "돌관 뚜껑이 열렸다. 잠들 차례다.",
+    "introLine": "돌관 뚜껑이 열렸다. 이제 네가 잠들 차례다.",
     "patterns": [
       {
         "id": "miniboss_ch06_a_p1",
@@ -5240,7 +5240,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 230,
-    "introLine": "부적 한 장이면 수백이 다시 일어선다.",
+    "introLine": "부적 한 장이면 쓰러진 수백이 다시 일어선다.",
     "patterns": [
       {
         "id": "miniboss_ch06_b_p1",
@@ -5330,7 +5330,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 150,
-    "introLine": "청성의 검법 따위 이미 다 꿰뚫고 있다.",
+    "introLine": "내응의 칼끝이 어디서 날아드는지 끝내 못 읽으리라.",
     "patterns": [
       {
         "id": "miniboss_ch07_a_p1",
@@ -5420,7 +5420,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 245,
-    "introLine": "부인의 길 앞에 붉은 가루를 뿌려 주마.",
+    "introLine": "부인의 길 앞에 붉은 가루를 뿌려 자취를 지워 주마.",
     "patterns": [
       {
         "id": "miniboss_ch07_b_p1",
@@ -5509,7 +5509,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 160,
-    "introLine": "물결 위에서 숨을 곳은 없다.",
+    "introLine": "물결 위에서 숨을 곳은 없다. 화살을 받아라.",
     "patterns": [
       {
         "id": "miniboss_ch08_a_p1",
@@ -5600,7 +5600,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 260,
-    "introLine": "쇠화살 비가 다리를 끊어 놓으리라.",
+    "introLine": "쇠화살 비가 창산호 다리를 통째로 끊어 놓으리라.",
     "patterns": [
       {
         "id": "miniboss_ch08_b_p1",
@@ -5689,7 +5689,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "협곡 바위처럼 단단한 주먹을 받아라.",
+    "introLine": "협곡 바위처럼 단단한 쇠주먹을 정면으로 받아라.",
     "patterns": [
       {
         "id": "miniboss_ch09_a_p1",
@@ -5779,7 +5779,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 275,
-    "introLine": "땅이 갈라지는 소리를 들어라.",
+    "introLine": "땅이 갈라지는 소리를 들어라. 협곡이 무너진다.",
     "patterns": [
       {
         "id": "miniboss_ch09_b_p1",
@@ -5869,7 +5869,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 180,
-    "introLine": "서릿발 같은 마검에 베여 얼어붙어라.",
+    "introLine": "서릿발 같은 마검에 베여 설원에 얼어붙어라.",
     "patterns": [
       {
         "id": "miniboss_ch10_a_p1",
@@ -5958,7 +5958,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 290,
-    "introLine": "눈보라 속에서 길을 잃어라.",
+    "introLine": "거센 눈보라 속에서 대열도 잃고 길도 잃어라.",
     "patterns": [
       {
         "id": "miniboss_ch10_b_p1",
@@ -6047,7 +6047,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 190,
-    "introLine": "제단의 붉은 빛에 감히 발을 들이느냐.",
+    "introLine": "백 년 전 너희 선대가 세운 제단에 감히 발을 들이느냐.",
     "patterns": [
       {
         "id": "miniboss_ch11_a_p1",
@@ -6136,7 +6136,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 305,
-    "introLine": "교주 앞은 내 목숨으로 막는다.",
+    "introLine": "열두 살 소년이 백 년을 버텼다. 교주 앞은 내 목숨으로 막는다.",
     "patterns": [
       {
         "id": "miniboss_ch11_b_p1",
@@ -6225,7 +6225,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 90,
-    "introLine": "매화림 어귀는 이미 피로 물들었다. 여기서 끝내 주마.",
+    "introLine": "매화림의 첫 피는 내가 거두겠다. 덤벼 보아라.",
     "patterns": [
       {
         "id": "boss_ch01_n1_cone",
@@ -6335,7 +6335,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 155,
-    "introLine": "사형을 구하겠다고? 네 목부터 두고 가라.",
+    "introLine": "도객님께 닿기 전에 내 철도부터 넘어 서라.",
     "patterns": [
       {
         "id": "boss_ch01_n2_cone",
@@ -6445,7 +6445,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 100,
-    "introLine": "낙양 밤 저잣거리의 밤은 여기서 끝난다.",
+    "introLine": "골목 그림자마다 내 칼날이 숨어 있다. 피할 곳은 없다.",
     "patterns": [
       {
         "id": "miniboss_ch02_a_p1",
@@ -6540,7 +6540,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "저잣거리째 폭뢰 불바다로 만들어 주마.",
     "patterns": [
       {
         "id": "miniboss_ch02_b_p1",
@@ -6636,7 +6636,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 110,
-    "introLine": "숭산 소림 산문의 밤은 여기서 끝난다.",
+    "introLine": "계율을 버린 주먹이 얼마나 무거운지 맛보아라.",
     "patterns": [
       {
         "id": "miniboss_ch03_a_p1",
@@ -6732,7 +6732,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 185,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "무쇠 빗장 앞에서 어디 한 번 발버둥 쳐 보거라.",
     "patterns": [
       {
         "id": "miniboss_ch03_b_p1",
@@ -6828,7 +6828,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 120,
-    "introLine": "무당 해검지의 밤은 여기서 끝난다.",
+    "introLine": "해검지의 맑은 물이 내 음기에 차갑게 얼어붙으리라.",
     "patterns": [
       {
         "id": "miniboss_ch04_a_p1",
@@ -6925,7 +6925,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 200,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "뜨거운 불길로 태극의 균형째 녹여 버려 주마.",
     "patterns": [
       {
         "id": "miniboss_ch04_b_p1",
@@ -7020,7 +7020,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 130,
-    "introLine": "아미 금정의 밤은 여기서 끝난다.",
+    "introLine": "우물에 푼 독안개다. 숨 한 번 들이마시면 끝이다.",
     "patterns": [
       {
         "id": "miniboss_ch05_a_p1",
@@ -7116,7 +7116,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 215,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "금정 전체가 내 독항아리가 되는 꼴을 지켜보라.",
     "patterns": [
       {
         "id": "miniboss_ch05_b_p1",
@@ -7212,7 +7212,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 140,
-    "introLine": "종남 옛 능 숲의 밤은 여기서 끝난다.",
+    "introLine": "돌관 뚜껑이 열렸다. 이제 네가 잠들 차례다.",
     "patterns": [
       {
         "id": "miniboss_ch06_a_p1",
@@ -7326,7 +7326,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 230,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "부적 한 장이면 쓰러진 수백이 다시 일어선다.",
     "patterns": [
       {
         "id": "miniboss_ch06_b_p1",
@@ -7440,7 +7440,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 150,
-    "introLine": "청성 대숲의 밤은 여기서 끝난다.",
+    "introLine": "내응의 칼끝이 어디서 날아드는지 끝내 못 읽으리라.",
     "patterns": [
       {
         "id": "miniboss_ch07_a_p1",
@@ -7554,7 +7554,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 245,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "부인의 길 앞에 붉은 가루를 뿌려 자취를 지워 주마.",
     "patterns": [
       {
         "id": "miniboss_ch07_b_p1",
@@ -7658,7 +7658,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 160,
-    "introLine": "점창 창산 호숫가의 밤은 여기서 끝난다.",
+    "introLine": "물결 위에서 숨을 곳은 없다. 화살을 받아라.",
     "patterns": [
       {
         "id": "miniboss_ch08_a_p1",
@@ -7755,7 +7755,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 260,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "쇠화살 비가 창산호 다리를 통째로 끊어 놓으리라.",
     "patterns": [
       {
         "id": "miniboss_ch08_b_p1",
@@ -7850,7 +7850,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "공동 황토 협곡의 밤은 여기서 끝난다.",
+    "introLine": "협곡 바위처럼 단단한 쇠주먹을 정면으로 받아라.",
     "patterns": [
       {
         "id": "miniboss_ch09_a_p1",
@@ -7955,7 +7955,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 275,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "땅이 갈라지는 소리를 들어라. 협곡이 무너진다.",
     "patterns": [
       {
         "id": "miniboss_ch09_b_p1",
@@ -8060,7 +8060,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 180,
-    "introLine": "곤륜 설산의 밤은 여기서 끝난다.",
+    "introLine": "서릿발 같은 마검에 베여 설원에 얼어붙어라.",
     "patterns": [
       {
         "id": "miniboss_ch10_a_p1",
@@ -8173,7 +8173,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 290,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "거센 눈보라 속에서 대열도 잃고 길도 잃어라.",
     "patterns": [
       {
         "id": "miniboss_ch10_b_p1",
@@ -8286,7 +8286,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 190,
-    "introLine": "혈월 봉인지의 밤은 여기서 끝난다.",
+    "introLine": "백 년 전 너희 선대가 세운 제단에 감히 발을 들이느냐.",
     "patterns": [
       {
         "id": "miniboss_ch11_a_p1",
@@ -8399,7 +8399,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 305,
-    "introLine": "두 번째 밤을 넘길 수 있을 것 같으냐.",
+    "introLine": "열두 살 소년이 백 년을 버텼다. 교주 앞은 내 목숨으로 막는다.",
     "patterns": [
       {
         "id": "miniboss_ch11_b_p1",
@@ -8478,6 +8478,129 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "혈천 친위총장: \"제법 버티는군. 이제부터가 진짜다.\""
+    }
+  },
+  "spearman": {
+    "id": "spearman",
+    "name": "혈창병",
+    "hp": 76,
+    "speed": 1.72,
+    "damage": 16,
+    "radius": 0.34,
+    "xp": 4,
+    "ai": "lungeThrust",
+    "sprite": "spearman",
+    "weight": 1.4,
+    "armor": 0,
+    "tier": "normal",
+    "minStage": 1,
+    "color": "#c9434b",
+    "shape": "triangle",
+    "xpOrb": "blue",
+    "goldChance": 0.06,
+    "goldAmount": 6,
+    "knockbackResistance": 0.25,
+    "attackCooldown": 1.7,
+    "lungeTelegraphSec": 0.65,
+    "lungeRange": 3.1,
+    "lungeWidth": 0.58,
+    "lungeRecoverySec": 0.7,
+    "variant": {
+      "weaponOverlay": "spear",
+      "weaponColor": "#e6eef8"
+    }
+  },
+  "drummer": {
+    "id": "drummer",
+    "name": "전고수",
+    "hp": 88,
+    "speed": 1.42,
+    "damage": 10,
+    "radius": 0.36,
+    "xp": 4,
+    "ai": "drummer",
+    "sprite": "drummer",
+    "weight": 1.2,
+    "armor": 0,
+    "tier": "normal",
+    "minStage": 3,
+    "color": "#d48b3c",
+    "shape": "hex",
+    "xpOrb": "red",
+    "goldChance": 0.1,
+    "goldAmount": 9,
+    "knockbackResistance": 0.2,
+    "attackRange": 5.5,
+    "attackCooldown": 3.6,
+    "telegraphTime": 0.55,
+    "buffRadius": 4.2,
+    "buffSpeedMult": 1.25,
+    "buffDuration": 3,
+    "buffCooldownMult": 0.85,
+    "variant": {
+      "weaponOverlay": "drum",
+      "weaponColor": "#e6a84b"
+    }
+  },
+  "netter": {
+    "id": "netter",
+    "name": "투망수",
+    "hp": 76,
+    "speed": 1.85,
+    "damage": 11,
+    "radius": 0.32,
+    "xp": 4,
+    "ai": "netter",
+    "sprite": "archer",
+    "weight": 0.95,
+    "armor": 0,
+    "tier": "normal",
+    "minStage": 2,
+    "color": "#5b738f",
+    "shape": "diamond",
+    "xpOrb": "blue",
+    "goldChance": 0.08,
+    "goldAmount": 7,
+    "knockbackResistance": 0.1,
+    "attackRange": 6.2,
+    "attackCooldown": 3.2,
+    "netTelegraphSec": 0.6,
+    "netRadius": 1.7,
+    "netDuration": 2.5,
+    "netSlowFactor": 0.35,
+    "variant": {
+      "clothTint": "#4f5e73",
+      "clothBlend": 0.85,
+      "weaponOverlay": "net",
+      "weaponColor": "#c8d4e3"
+    }
+  },
+  "swarm_bug": {
+    "id": "swarm_bug",
+    "name": "독충 떼",
+    "hp": 34,
+    "speed": 2.38,
+    "damage": 7.5,
+    "radius": 0.22,
+    "xp": 1,
+    "ai": "chase",
+    "sprite": "wolf",
+    "weight": 0.35,
+    "armor": 0,
+    "tier": "normal",
+    "minStage": 5,
+    "color": "#6ca346",
+    "shape": "circle",
+    "xpOrb": "blue",
+    "goldChance": 0.02,
+    "goldAmount": 3,
+    "knockbackResistance": 0,
+    "attackCooldown": 0.86,
+    "meleeWindup": 0.35,
+    "variant": {
+      "clothTint": "#5e8f48",
+      "clothBlend": 0.85,
+      "scaleMult": 0.68
     }
   }
 }

@@ -1,0 +1,116 @@
+{
+  "id": "swarm_bug",
+  "image": "swarm_bug.webp",
+  "atlasSize": [
+    692,
+    914
+  ],
+  "cell": [
+    340,
+    178
+  ],
+  "anchor": [
+    0.5,
+    0.9382
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.58,
+  "recommendedHeightMeters": 0.78,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            340,
+            178
+          ],
+          [
+            348,
+            4,
+            340,
+            178
+          ],
+          [
+            4,
+            186,
+            340,
+            178
+          ],
+          [
+            348,
+            186,
+            340,
+            178
+          ],
+          [
+            4,
+            368,
+            340,
+            178
+          ],
+          [
+            348,
+            368,
+            340,
+            178
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            550,
+            340,
+            178
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            348,
+            550,
+            340,
+            178
+          ],
+          [
+            4,
+            732,
+            340,
+            178
+          ],
+          [
+            348,
+            732,
+            340,
+            178
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "pipelineVersion": "p1_37_mob_v1"
+}

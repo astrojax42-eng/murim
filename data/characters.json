@@ -449,9 +449,9 @@
     "color": "#c59be8",
     "secondaryColor": "#d0d7e0",
     "stats": {
-      "maxHp": 104,
+      "maxHp": 106,
       "moveSpeed": 3.18,
-      "regen": 0.6,
+      "regen": 0.45,
       "damageTakenMult": 0.96,
       "pickup": 2.6
     },

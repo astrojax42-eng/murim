@@ -573,7 +573,7 @@
     "name": "철퇴 파문승",
     "hp": 1254,
     "speed": 1.63,
-    "damage": 27,
+    "damage": 31,
     "radius": 0.68,
     "xp": 72,
     "ai": "elite",
@@ -593,7 +593,7 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 30,
+        "damage": 33,
         "radius": 3
       },
       {
@@ -602,7 +602,7 @@
         "type": "chargeSlash",
         "cooldown": 3,
         "telegraph": 0.8,
-        "damage": 30,
+        "damage": 33,
         "range": 5.6,
         "width": 1.5,
         "speed": 11.5
@@ -615,7 +615,7 @@
         "telegraph": 0.78,
         "radius": 1.65,
         "count": 2,
-        "damage": 30
+        "damage": 33
       }
     ],
     "knockbackResistance": 0.97,
@@ -628,7 +628,7 @@
     "name": "혈종 구리강시",
     "hp": 1654,
     "speed": 1.5,
-    "damage": 28,
+    "damage": 32,
     "radius": 0.72,
     "xp": 88,
     "ai": "elite",
@@ -648,7 +648,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.9,
-        "damage": 31,
+        "damage": 35,
         "radius": 4.2,
         "innerSafeRadius": 1.7
       },
@@ -658,7 +658,7 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.8,
-        "damage": 31,
+        "damage": 35,
         "radius": 2.9
       },
       {
@@ -670,7 +670,7 @@
         "radius": 2.9,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 31
+        "damage": 35
       }
     ],
     "knockbackResistance": 0.97,
@@ -683,7 +683,7 @@
     "name": "적혈 도끼장수",
     "hp": 2108,
     "speed": 1.91,
-    "damage": 29,
+    "damage": 32,
     "radius": 0.72,
     "xp": 104,
     "ai": "elite",
@@ -703,7 +703,7 @@
         "type": "chargeSlash",
         "cooldown": 3.04,
         "telegraph": 0.85,
-        "damage": 34,
+        "damage": 39,
         "range": 6.4,
         "width": 1.45,
         "speed": 13.5
@@ -714,7 +714,7 @@
         "type": "bladeFan",
         "cooldown": 3.09,
         "telegraph": 0.8,
-        "damage": 34,
+        "damage": 39,
         "count": 3,
         "spreadDeg": 64,
         "speed": 7.8
@@ -727,7 +727,7 @@
         "telegraph": 0.78,
         "radius": 2.4,
         "range": 6,
-        "damage": 34
+        "damage": 39
       }
     ],
     "knockbackResistance": 0.97,
@@ -4600,7 +4600,7 @@
     "title": "산문 파괴 선봉",
     "hp": 11683,
     "speed": 2.69,
-    "damage": 38,
+    "damage": 41,
     "radius": 0.72,
     "xp": 63,
     "ai": "elite",
@@ -4624,7 +4624,7 @@
       {
         "id": "miniboss_ch03_a_p1",
         "type": "slam",
-        "damage": 39,
+        "damage": 42,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
@@ -4633,7 +4633,7 @@
       {
         "id": "miniboss_ch03_a_p2",
         "type": "nova",
-        "damage": 39,
+        "damage": 42,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
@@ -4642,7 +4642,7 @@
       {
         "id": "miniboss_ch03_a_p3",
         "type": "chargeSlash",
-        "damage": 39,
+        "damage": 42,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
@@ -4654,7 +4654,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 39,
+        "damage": 42,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
@@ -6627,7 +6627,7 @@
     "title": "산문 파괴 선봉",
     "hp": 188000,
     "speed": 3.18,
-    "damage": 63,
+    "damage": 71,
     "radius": 0.72,
     "xp": 152,
     "ai": "elite",
@@ -6650,7 +6650,7 @@
       {
         "id": "miniboss_ch03_a_p1",
         "type": "slam",
-        "damage": 62,
+        "damage": 70,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6659,7 +6659,7 @@
       {
         "id": "miniboss_ch03_a_p2",
         "type": "nova",
-        "damage": 62,
+        "damage": 70,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6668,7 +6668,7 @@
       {
         "id": "miniboss_ch03_a_p3",
         "type": "chargeSlash",
-        "damage": 62,
+        "damage": 70,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6680,7 +6680,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 62,
+        "damage": 70,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -7011,7 +7011,7 @@
     "title": "금정 독안개 살포장",
     "hp": 228000,
     "speed": 2.92,
-    "damage": 44,
+    "damage": 46,
     "radius": 0.72,
     "xp": 180,
     "ai": "elite",
@@ -7034,7 +7034,7 @@
       {
         "id": "miniboss_ch05_a_p1",
         "type": "poisonPool",
-        "damage": 38,
+        "damage": 40,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7043,7 +7043,7 @@
       {
         "id": "miniboss_ch05_a_p2",
         "type": "bladeFan",
-        "damage": 38,
+        "damage": 40,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7052,7 +7052,7 @@
       {
         "id": "miniboss_ch05_a_p3",
         "type": "spiralOrb",
-        "damage": 38,
+        "damage": 40,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7064,7 +7064,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 38,
+        "damage": 40,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7841,7 +7841,7 @@
     "title": "협곡 선봉 파괴자",
     "hp": 324000,
     "speed": 3.45,
-    "damage": 130,
+    "damage": 127,
     "radius": 0.72,
     "xp": 236,
     "ai": "elite",
@@ -7864,7 +7864,7 @@
       {
         "id": "miniboss_ch09_a_p1",
         "type": "slam",
-        "damage": 130,
+        "damage": 127,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
@@ -7873,7 +7873,7 @@
       {
         "id": "miniboss_ch09_a_p2",
         "type": "meteorBarrage",
-        "damage": 130,
+        "damage": 127,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
@@ -7882,7 +7882,7 @@
       {
         "id": "miniboss_ch09_a_p3",
         "type": "chargeSlash",
-        "damage": 130,
+        "damage": 127,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
@@ -7894,7 +7894,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 130,
+        "damage": 127,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
@@ -7905,7 +7905,7 @@
       {
         "id": "boss_ch09_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 130,
+        "damage": 127,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
@@ -8277,7 +8277,7 @@
     "title": "봉인 제단 첫 번째 문지기",
     "hp": 425000,
     "speed": 3.68,
-    "damage": 335,
+    "damage": 353,
     "radius": 0.72,
     "xp": 264,
     "ai": "elite",
@@ -8300,7 +8300,7 @@
       {
         "id": "miniboss_ch11_a_p1",
         "type": "pillarWave",
-        "damage": 321,
+        "damage": 338,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8309,7 +8309,7 @@
       {
         "id": "miniboss_ch11_a_p2",
         "type": "crossBeam",
-        "damage": 321,
+        "damage": 338,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58
@@ -8317,7 +8317,7 @@
       {
         "id": "miniboss_ch11_a_p3",
         "type": "nova",
-        "damage": 321,
+        "damage": 338,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8329,7 +8329,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 321,
+        "damage": 338,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8340,7 +8340,7 @@
       {
         "id": "boss_ch11_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 321,
+        "damage": 338,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8349,7 +8349,7 @@
       {
         "id": "boss_ch11_n1_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 321,
+        "damage": 338,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,

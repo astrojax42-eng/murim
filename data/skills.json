@@ -9,15 +9,15 @@
     "behavior": "fan",
     "maxLevel": 4,
     "base": {
-      "damage": 17.8,
-      "cooldown": 0.5,
+      "damage": 18.4,
+      "cooldown": 0.46,
       "arc": 220,
       "range": 3.95,
-      "knockback": 0.54,
+      "knockback": 0.46,
       "color": "#f29cb8",
       "hitstop": 0.03,
-      "vsMinionMult": 1.62,
-      "vsBossMult": 2.05,
+      "vsMinionMult": 1.65,
+      "vsBossMult": 1.72,
       "critBonus": 0.06,
       "bossDamageMult": 1.22
     },
@@ -27,7 +27,7 @@
         "arc": 23,
         "range": 0.4,
         "knockback": 0.22,
-        "damage": 20
+        "damage": 21
       },
       {
         "range": 0.4,
@@ -157,14 +157,14 @@
     "behavior": "nova",
     "maxLevel": 4,
     "base": {
-      "damage": 39.5,
+      "damage": 42,
       "cooldown": 0.56,
       "radius": 3.55,
       "knockback": 0.44,
       "color": "#f0ae4a",
       "hitstop": 0.05,
-      "vsMinionMult": 2.3,
-      "vsBossMult": 5,
+      "vsMinionMult": 2.4,
+      "vsBossMult": 4.6,
       "bossDamageMult": 1.25
     },
     "levels": [
@@ -436,18 +436,18 @@
     "behavior": "orbit",
     "maxLevel": 4,
     "base": {
-      "damage": 41,
+      "damage": 46,
       "cooldown": 0.24,
       "count": 6,
-      "radius": 1.85,
+      "radius": 1.55,
       "speed": 8.4,
       "knockback": 0.28,
       "color": "#cfe2ff",
       "hitstop": 0.024,
-      "vsMinionMult": 3,
-      "targetHitIntervalSec": 0.27,
-      "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.56
+      "vsMinionMult": 3.3,
+      "targetHitIntervalSec": 0.2,
+      "maxHitsPerSecPerTarget": 4.8,
+      "vsBossMult": 0.65
     },
     "levels": [
       {},
@@ -575,8 +575,8 @@
     "behavior": "bounce",
     "maxLevel": 4,
     "base": {
-      "damage": 21,
-      "cooldown": 0.48,
+      "damage": 19.5,
+      "cooldown": 0.5,
       "count": 2,
       "bounces": 5,
       "bounceDecay": 0.88,
@@ -585,10 +585,10 @@
       "knockback": 0.34,
       "color": "#d5b0ff",
       "hitstop": 0.018,
-      "vsMinionMult": 1.6,
+      "vsMinionMult": 1.62,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.24
+      "vsBossMult": 0.16
     },
     "levels": [
       {},
@@ -715,7 +715,7 @@
     "behavior": "summon",
     "maxLevel": 4,
     "base": {
-      "damage": 27,
+      "damage": 24.5,
       "cooldown": 2.2,
       "radius": 3,
       "duration": 8,
@@ -725,7 +725,7 @@
       "knockback": 0.58,
       "hitstop": 0.035,
       "vsMinionMult": 1.65,
-      "vsBossMult": 1.6
+      "vsBossMult": 1.38
     },
     "levels": [
       {},
@@ -992,7 +992,7 @@
     "behavior": "projectile",
     "maxLevel": 4,
     "base": {
-      "damage": 31,
+      "damage": 33.5,
       "cooldown": 0.48,
       "count": 3,
       "pierce": 99,
@@ -1002,9 +1002,9 @@
       "bossDamageMult": 0.14,
       "color": "#ff8552",
       "hitstop": 0.052,
-      "vsMinionMult": 3.3,
+      "vsMinionMult": 3.35,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.16
+      "vsBossMult": 0.2
     },
     "levels": [
       {},
@@ -1132,20 +1132,20 @@
     "behavior": "fan",
     "maxLevel": 4,
     "base": {
-      "damage": 31.5,
-      "cooldown": 0.46,
-      "arc": 185,
-      "range": 2.85,
-      "knockback": 0.24,
+      "damage": 33.5,
+      "cooldown": 0.41,
+      "arc": 200,
+      "range": 2.7,
+      "knockback": 0.2,
       "comboEvery": 5,
       "hpCost": 0,
       "explodeRadius": 2.1,
-      "explodeDamage": 84,
+      "explodeDamage": 94,
       "color": "#d64545",
       "bossDamageMult": 9.5,
       "hitstop": 0.055,
-      "vsMinionMult": 1.55,
-      "vsBossMult": 5.4,
+      "vsMinionMult": 1.5,
+      "vsBossMult": 6.5,
       "critBonus": 0.14
     },
     "levels": [
@@ -1280,20 +1280,20 @@
     "behavior": "projectile",
     "maxLevel": 4,
     "base": {
-      "damage": 31,
-      "cooldown": 0.57,
+      "damage": 38,
+      "cooldown": 0.52,
       "count": 2,
       "pierce": 99,
       "speed": 18,
       "radius": 1.28,
-      "knockback": 0.58,
+      "knockback": 0.52,
       "color": "#74d8ff",
       "arc": 132,
       "bossDamageMult": 1.05,
       "hitstop": 0.035,
-      "vsMinionMult": 2.25,
+      "vsMinionMult": 2.4,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 1.9
+      "vsBossMult": 4.6
     },
     "levels": [
       {},
@@ -3609,7 +3609,7 @@
     "fromPassive": "swiftBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 72,
+      "damage": 81,
       "cooldown": 0.21,
       "arc": 360,
       "range": 3.85,
@@ -3622,7 +3622,7 @@
       "bossDamageMult": 1.24,
       "hitstop": 0.035,
       "critBonus": 0.1,
-      "vsBossMult": 1.85
+      "vsBossMult": 1.75
     },
     "onHit": [
       {
@@ -3653,7 +3653,7 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 177,
+      "damage": 189,
       "cooldown": 0.85,
       "radius": 3.1,
       "knockback": 0.72,
@@ -3722,7 +3722,7 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 299,
+      "damage": 336,
       "cooldown": 0.38,
       "count": 4,
       "radius": 1.85,
@@ -3794,7 +3794,7 @@
     "fromPassive": "longevity",
     "maxLevel": 1,
     "base": {
-      "damage": 166,
+      "damage": 150,
       "cooldown": 1.8,
       "radius": 2.05,
       "duration": 12.5,
@@ -3862,7 +3862,7 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 195,
+      "damage": 211,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -3897,8 +3897,8 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 335,
-      "cooldown": 0.35,
+      "damage": 365,
+      "cooldown": 0.34,
       "arc": 160,
       "range": 3.8,
       "knockback": 0.55,
@@ -3933,7 +3933,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 193,
+      "damage": 260,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,

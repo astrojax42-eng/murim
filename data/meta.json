@@ -12,7 +12,7 @@
     "nights": true,
     "cardRework": true,
     "bossEnrage": true,
-    "newEnemies": false
+    "newEnemies": true
   },
   "upgrades": [
     {
@@ -2652,5 +2652,6 @@
         "packSize": 10
       }
     }
-  }
+  },
+  "build": "20261203-162019-8221e5"
 }

@@ -23,6 +23,7 @@
       "elite_ch01_c",
       "miniboss_ch01_a",
       "miniboss_ch01_b",
+      "poisoner",
       "shaman",
       "shield"
     ],
@@ -38,8 +39,14 @@
       "boss_thousandface",
       "boss_yinyangtwins",
       "diancang",
+      "drummer",
       "emei",
       "gaibang",
+      "grunt_ch03",
+      "grunt_ch05",
+      "grunt_ch06",
+      "grunt_ch08",
+      "grunt_ch10",
       "kongtong",
       "kunlun",
       "miniboss_ch02_a",
@@ -64,14 +71,15 @@
       "miniboss_ch11_b",
       "qingcheng",
       "shaolin",
+      "spearman",
       "wudang",
       "zhongnan"
     ]
   },
   "tierSummaryKB": {
     "boot": 660.8,
-    "ch01": 993.5,
-    "lazy": 7430.5
+    "ch01": 1057.4,
+    "lazy": 7957.8
   },
   "stageLazyBundles": {
     "ch01": [
@@ -80,7 +88,8 @@
       "elite_ch01_b",
       "elite_ch01_c",
       "miniboss_ch01_a",
-      "miniboss_ch01_b"
+      "miniboss_ch01_b",
+      "spearman"
     ],
     "ch07": [
       "boss_bloodbutterfly",
@@ -89,36 +98,48 @@
     ],
     "ch06": [
       "boss_corpseking",
+      "grunt_ch06",
       "miniboss_ch06_a",
       "miniboss_ch06_b"
     ],
     "ch11": [
       "boss_cultlord",
+      "drummer",
       "miniboss_ch11_a",
-      "miniboss_ch11_b"
+      "miniboss_ch11_b",
+      "spearman"
     ],
     "ch08": [
       "boss_ghostarcher",
+      "grunt_ch08",
       "miniboss_ch08_a",
-      "miniboss_ch08_b"
+      "miniboss_ch08_b",
+      "spearman"
     ],
     "ch03": [
       "boss_ironrakshasa",
+      "drummer",
+      "grunt_ch03",
       "miniboss_ch03_a",
-      "miniboss_ch03_b"
+      "miniboss_ch03_b",
+      "spearman"
     ],
     "ch10": [
       "boss_leftenvoy",
+      "drummer",
+      "grunt_ch10",
       "miniboss_ch10_a",
       "miniboss_ch10_b"
     ],
     "ch09": [
       "boss_mountainbear",
+      "drummer",
       "miniboss_ch09_a",
       "miniboss_ch09_b"
     ],
     "ch05": [
       "boss_poisoncrone",
+      "grunt_ch05",
       "miniboss_ch05_a",
       "miniboss_ch05_b"
     ],
@@ -134,20 +155,20 @@
     ]
   },
   "stageLazyBundlesKB": {
-    "ch01": 741.9,
+    "ch01": 801.8,
     "ch07": 410.9,
-    "ch06": 389.2,
-    "ch11": 440.4,
-    "ch08": 424.6,
-    "ch03": 379.8,
-    "ch10": 393.3,
-    "ch09": 403.2,
-    "ch05": 494.2,
+    "ch06": 470.3,
+    "ch11": 568.3,
+    "ch08": 564.1,
+    "ch03": 586.7,
+    "ch10": 552.2,
+    "ch09": 471.2,
+    "ch05": 563.0,
     "ch02": 411.4,
     "ch04": 446.6
   },
-  "totalSprites": 54,
-  "totalKB": 9084.8,
+  "totalSprites": 62,
+  "totalKB": 9676.0,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1461,6 +1482,197 @@
       "static": false,
       "bytes": 159800,
       "kb": 156.1
+    },
+    "poisoner": {
+      "image": "poisoner/poisoner.webp",
+      "json": "poisoner/poisoner.json",
+      "priority": "ch01",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        380,
+        934
+      ],
+      "cell": [
+        184,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 65434,
+      "kb": 63.9
+    },
+    "grunt_ch03": {
+      "image": "grunt_ch03/grunt_ch03.webp",
+      "json": "grunt_ch03/grunt_ch03.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        568,
+        934
+      ],
+      "cell": [
+        278,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 80922,
+      "kb": 79.0,
+      "stage": "ch03"
+    },
+    "grunt_ch05": {
+      "image": "grunt_ch05/grunt_ch05.webp",
+      "json": "grunt_ch05/grunt_ch05.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        904,
+        372
+      ],
+      "cell": [
+        176,
+        180
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 70444,
+      "kb": 68.8,
+      "stage": "ch05"
+    },
+    "grunt_ch06": {
+      "image": "grunt_ch06/grunt_ch06.webp",
+      "json": "grunt_ch06/grunt_ch06.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        448,
+        934
+      ],
+      "cell": [
+        218,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 83024,
+      "kb": 81.1,
+      "stage": "ch06"
+    },
+    "grunt_ch08": {
+      "image": "grunt_ch08/grunt_ch08.webp",
+      "json": "grunt_ch08/grunt_ch08.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        560,
+        934
+      ],
+      "cell": [
+        274,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 81550,
+      "kb": 79.6,
+      "stage": "ch08"
+    },
+    "grunt_ch10": {
+      "image": "grunt_ch10/grunt_ch10.webp",
+      "json": "grunt_ch10/grunt_ch10.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        452,
+        924
+      ],
+      "cell": [
+        220,
+        180
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 93100,
+      "kb": 90.9,
+      "stage": "ch10"
+    },
+    "spearman": {
+      "image": "spearman/spearman.webp",
+      "json": "spearman/spearman.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        592,
+        934
+      ],
+      "cell": [
+        290,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 61320,
+      "kb": 59.9,
+      "stage": "ch01"
+    },
+    "drummer": {
+      "image": "drummer/drummer.webp",
+      "json": "drummer/drummer.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        444,
+        934
+      ],
+      "cell": [
+        216,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 69616,
+      "kb": 68.0,
+      "stage": "ch03"
     }
   }
 }

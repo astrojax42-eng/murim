@@ -1,0 +1,116 @@
+{
+  "id": "grunt_ch06",
+  "image": "grunt_ch06.webp",
+  "atlasSize": [
+    448,
+    934
+  ],
+  "cell": [
+    218,
+    182
+  ],
+  "anchor": [
+    0.5,
+    0.9396
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.84,
+  "recommendedHeightMeters": 1.13,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            218,
+            182
+          ],
+          [
+            226,
+            4,
+            218,
+            182
+          ],
+          [
+            4,
+            190,
+            218,
+            182
+          ],
+          [
+            226,
+            190,
+            218,
+            182
+          ],
+          [
+            4,
+            376,
+            218,
+            182
+          ],
+          [
+            226,
+            376,
+            218,
+            182
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            562,
+            218,
+            182
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            226,
+            562,
+            218,
+            182
+          ],
+          [
+            4,
+            748,
+            218,
+            182
+          ],
+          [
+            226,
+            748,
+            218,
+            182
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "pipelineVersion": "p1_37_mob_v1"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "spearman",
+  "image": "spearman.webp",
+  "atlasSize": [
+    592,
+    934
+  ],
+  "cell": [
+    290,
+    182
+  ],
+  "anchor": [
+    0.5,
+    0.9396
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.9,
+  "recommendedHeightMeters": 1.2,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            290,
+            182
+          ],
+          [
+            298,
+            4,
+            290,
+            182
+          ],
+          [
+            4,
+            190,
+            290,
+            182
+          ],
+          [
+            298,
+            190,
+            290,
+            182
+          ],
+          [
+            4,
+            376,
+            290,
+            182
+          ],
+          [
+            298,
+            376,
+            290,
+            182
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            562,
+            290,
+            182
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            298,
+            562,
+            290,
+            182
+          ],
+          [
+            4,
+            748,
+            290,
+            182
+          ],
+          [
+            298,
+            748,
+            290,
+            182
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "pipelineVersion": "p1_37_mob_v1"
+}

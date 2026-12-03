@@ -2582,6 +2582,5 @@
     "ratePerLevel": 15,
     "maxHours": 10,
     "allowInstantComplete": false
-  },
-  "build": "20261203-084715-f0325a"
+  }
 }

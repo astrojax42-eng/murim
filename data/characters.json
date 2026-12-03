@@ -120,10 +120,10 @@
     "color": "#e09a42",
     "secondaryColor": "#8d4c1c",
     "stats": {
-      "maxHp": 114,
-      "moveSpeed": 3.04,
-      "damageTakenMult": 0.92,
-      "armor": 0.6,
+      "maxHp": 112,
+      "moveSpeed": 3.06,
+      "damageTakenMult": 0.95,
+      "armor": 0.35,
       "pickup": 2.6
     },
     "startSkill": "arhatStaff",
@@ -451,8 +451,8 @@
     "stats": {
       "maxHp": 106,
       "moveSpeed": 3.18,
-      "regen": 0.45,
-      "damageTakenMult": 0.96,
+      "regen": 0.38,
+      "damageTakenMult": 0.968,
       "pickup": 2.6
     },
     "startSkill": "goldenNeedle",

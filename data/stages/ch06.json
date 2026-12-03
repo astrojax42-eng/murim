@@ -5,7 +5,7 @@
   "sect": "zhongnan",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 0.7,
+  "bossHpMult": 0.72,
   "map": "zhongnanTombs",
   "boss": "boss_corpseking",
   "floorColor": "#4c5c59",
@@ -46,9 +46,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 1.24,
-          "hpMult": 0.38,
-          "cap": 74
+          "perSec": 0.95,
+          "hpMult": 0.43,
+          "cap": 82
         },
         {
           "enemy": "archer",
@@ -99,9 +99,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 1.55,
-          "hpMult": 0.4,
-          "cap": 76
+          "perSec": 1.19,
+          "hpMult": 0.46,
+          "cap": 84
         },
         {
           "enemy": "archer",
@@ -152,9 +152,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 1.55,
-          "hpMult": 0.65,
-          "cap": 78
+          "perSec": 1.19,
+          "hpMult": 0.75,
+          "cap": 86
         },
         {
           "enemy": "archer",
@@ -205,9 +205,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 1.55,
-          "hpMult": 0.89,
-          "cap": 80
+          "perSec": 1.19,
+          "hpMult": 1.03,
+          "cap": 88
         },
         {
           "enemy": "archer",
@@ -257,16 +257,16 @@
       },
       "spawns": [
         {
+          "enemy": "shaman",
+          "perSec": 2.6,
+          "hpMult": 1.68,
+          "cap": 104
+        },
+        {
           "enemy": "jiangshi",
           "perSec": 20.35,
           "hpMult": 1.25,
           "cap": 72
-        },
-        {
-          "enemy": "shaman",
-          "perSec": 12.85,
-          "hpMult": 1.15,
-          "cap": 16
         },
         {
           "enemy": "poisoner",
@@ -927,7 +927,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch06_n1",
-      "bossHpMult": 0.7,
+      "bossHpMult": 0.72,
       "silverMult": 0.436,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -960,9 +960,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.24,
-              "hpMult": 0.38,
-              "cap": 74
+              "perSec": 0.95,
+              "hpMult": 0.43,
+              "cap": 82
             },
             {
               "enemy": "archer",
@@ -1013,9 +1013,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.4,
-              "cap": 76
+              "perSec": 1.19,
+              "hpMult": 0.46,
+              "cap": 84
             },
             {
               "enemy": "archer",
@@ -1066,9 +1066,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.65,
-              "cap": 78
+              "perSec": 1.19,
+              "hpMult": 0.75,
+              "cap": 86
             },
             {
               "enemy": "archer",
@@ -1119,9 +1119,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.89,
-              "cap": 80
+              "perSec": 1.19,
+              "hpMult": 1.03,
+              "cap": 88
             },
             {
               "enemy": "archer",
@@ -1171,16 +1171,16 @@
           },
           "spawns": [
             {
+              "enemy": "shaman",
+              "perSec": 2.6,
+              "hpMult": 1.68,
+              "cap": 104
+            },
+            {
               "enemy": "jiangshi",
               "perSec": 20.35,
               "hpMult": 1.25,
               "cap": 72
-            },
-            {
-              "enemy": "shaman",
-              "perSec": 12.85,
-              "hpMult": 1.15,
-              "cap": 16
             },
             {
               "enemy": "poisoner",
@@ -1481,9 +1481,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.24,
-              "hpMult": 0.38,
-              "cap": 74
+              "perSec": 0.95,
+              "hpMult": 0.43,
+              "cap": 82
             },
             {
               "enemy": "archer",
@@ -1534,9 +1534,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.4,
-              "cap": 76
+              "perSec": 1.19,
+              "hpMult": 0.46,
+              "cap": 84
             },
             {
               "enemy": "archer",
@@ -1587,9 +1587,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.65,
-              "cap": 78
+              "perSec": 1.19,
+              "hpMult": 0.75,
+              "cap": 86
             },
             {
               "enemy": "archer",
@@ -1640,9 +1640,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.89,
-              "cap": 80
+              "perSec": 1.19,
+              "hpMult": 1.03,
+              "cap": 88
             },
             {
               "enemy": "archer",
@@ -1692,16 +1692,16 @@
           },
           "spawns": [
             {
+              "enemy": "shaman",
+              "perSec": 2.6,
+              "hpMult": 1.68,
+              "cap": 104
+            },
+            {
               "enemy": "jiangshi",
               "perSec": 21.14,
               "hpMult": 1.25,
               "cap": 72
-            },
-            {
-              "enemy": "shaman",
-              "perSec": 13.35,
-              "hpMult": 1.15,
-              "cap": 16
             },
             {
               "enemy": "poisoner",
@@ -2002,9 +2002,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.24,
-              "hpMult": 0.39,
-              "cap": 74
+              "perSec": 0.95,
+              "hpMult": 0.45,
+              "cap": 82
             },
             {
               "enemy": "archer",
@@ -2055,9 +2055,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.41,
-              "cap": 76
+              "perSec": 1.19,
+              "hpMult": 0.48,
+              "cap": 84
             },
             {
               "enemy": "archer",
@@ -2108,9 +2108,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.67,
-              "cap": 78
+              "perSec": 1.19,
+              "hpMult": 0.78,
+              "cap": 86
             },
             {
               "enemy": "archer",
@@ -2161,9 +2161,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 1.55,
-              "hpMult": 0.92,
-              "cap": 80
+              "perSec": 1.19,
+              "hpMult": 1.06,
+              "cap": 88
             },
             {
               "enemy": "archer",
@@ -2213,16 +2213,16 @@
           },
           "spawns": [
             {
+              "enemy": "shaman",
+              "perSec": 2.6,
+              "hpMult": 1.74,
+              "cap": 104
+            },
+            {
               "enemy": "jiangshi",
               "perSec": 21.91,
               "hpMult": 1.31,
               "cap": 72
-            },
-            {
-              "enemy": "shaman",
-              "perSec": 13.84,
-              "hpMult": 1.2,
-              "cap": 16
             },
             {
               "enemy": "poisoner",

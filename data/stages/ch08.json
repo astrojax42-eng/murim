@@ -48,9 +48,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 2.07,
-          "hpMult": 0.59,
-          "cap": 74
+          "perSec": 2,
+          "hpMult": 0.69,
+          "cap": 82
         },
         {
           "enemy": "archer",
@@ -95,9 +95,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 2.59,
-          "hpMult": 0.63,
-          "cap": 76
+          "perSec": 2.5,
+          "hpMult": 0.73,
+          "cap": 84
         },
         {
           "enemy": "archer",
@@ -142,9 +142,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 2.59,
-          "hpMult": 0.68,
-          "cap": 78
+          "perSec": 2.5,
+          "hpMult": 0.79,
+          "cap": 86
         },
         {
           "enemy": "archer",
@@ -195,9 +195,9 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 2.59,
-          "hpMult": 0.93,
-          "cap": 80
+          "perSec": 2.5,
+          "hpMult": 1.08,
+          "cap": 88
         },
         {
           "enemy": "archer",
@@ -942,9 +942,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.07,
-              "hpMult": 0.59,
-              "cap": 74
+              "perSec": 2,
+              "hpMult": 0.69,
+              "cap": 82
             },
             {
               "enemy": "archer",
@@ -989,9 +989,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.63,
-              "cap": 76
+              "perSec": 2.5,
+              "hpMult": 0.73,
+              "cap": 84
             },
             {
               "enemy": "archer",
@@ -1036,9 +1036,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.68,
-              "cap": 78
+              "perSec": 2.5,
+              "hpMult": 0.79,
+              "cap": 86
             },
             {
               "enemy": "archer",
@@ -1089,9 +1089,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.93,
-              "cap": 80
+              "perSec": 2.5,
+              "hpMult": 1.08,
+              "cap": 88
             },
             {
               "enemy": "archer",
@@ -1451,9 +1451,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.07,
-              "hpMult": 0.61,
-              "cap": 74
+              "perSec": 2,
+              "hpMult": 0.71,
+              "cap": 82
             },
             {
               "enemy": "archer",
@@ -1498,9 +1498,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.65,
-              "cap": 76
+              "perSec": 2.5,
+              "hpMult": 0.76,
+              "cap": 84
             },
             {
               "enemy": "archer",
@@ -1545,9 +1545,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.71,
-              "cap": 78
+              "perSec": 2.5,
+              "hpMult": 0.82,
+              "cap": 86
             },
             {
               "enemy": "archer",
@@ -1598,9 +1598,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.97,
-              "cap": 80
+              "perSec": 2.5,
+              "hpMult": 1.12,
+              "cap": 88
             },
             {
               "enemy": "archer",
@@ -1960,9 +1960,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.07,
-              "hpMult": 0.61,
-              "cap": 74
+              "perSec": 2,
+              "hpMult": 0.71,
+              "cap": 82
             },
             {
               "enemy": "archer",
@@ -2007,9 +2007,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.65,
-              "cap": 76
+              "perSec": 2.5,
+              "hpMult": 0.76,
+              "cap": 84
             },
             {
               "enemy": "archer",
@@ -2054,9 +2054,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.71,
-              "cap": 78
+              "perSec": 2.5,
+              "hpMult": 0.82,
+              "cap": 86
             },
             {
               "enemy": "archer",
@@ -2107,9 +2107,9 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.59,
-              "hpMult": 0.97,
-              "cap": 80
+              "perSec": 2.5,
+              "hpMult": 1.12,
+              "cap": 88
             },
             {
               "enemy": "archer",

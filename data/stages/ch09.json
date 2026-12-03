@@ -5,7 +5,7 @@
   "sect": "kongtong",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 0.72,
+  "bossHpMult": 0.84,
   "map": "kongtongCanyon",
   "boss": "boss_mountainbear",
   "floorColor": "#695647",
@@ -49,9 +49,15 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 2.71,
-          "hpMult": 0.61,
-          "cap": 74
+          "perSec": 2.65,
+          "hpMult": 0.96,
+          "cap": 94
+        },
+        {
+          "enemy": "netter",
+          "perSec": 0.65,
+          "hpMult": 3.35,
+          "cap": 90
         },
         {
           "enemy": "archer",
@@ -102,9 +108,15 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 3.39,
-          "hpMult": 0.64,
-          "cap": 76
+          "perSec": 3.31,
+          "hpMult": 1.02,
+          "cap": 96
+        },
+        {
+          "enemy": "netter",
+          "perSec": 0.65,
+          "hpMult": 3.56,
+          "cap": 92
         },
         {
           "enemy": "archer",
@@ -155,9 +167,15 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 3.39,
-          "hpMult": 0.75,
-          "cap": 78
+          "perSec": 3.31,
+          "hpMult": 1.18,
+          "cap": 98
+        },
+        {
+          "enemy": "netter",
+          "perSec": 0.65,
+          "hpMult": 4.14,
+          "cap": 94
         },
         {
           "enemy": "archer",
@@ -214,9 +232,15 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 3.39,
-          "hpMult": 1.02,
-          "cap": 80
+          "perSec": 3.31,
+          "hpMult": 1.61,
+          "cap": 100
+        },
+        {
+          "enemy": "netter",
+          "perSec": 0.65,
+          "hpMult": 5.65,
+          "cap": 96
         },
         {
           "enemy": "archer",
@@ -928,7 +952,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch09_n1",
-      "bossHpMult": 0.72,
+      "bossHpMult": 0.84,
       "silverMult": 1.246,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -961,9 +985,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.71,
-              "hpMult": 0.61,
-              "cap": 74
+              "perSec": 2.65,
+              "hpMult": 0.96,
+              "cap": 94
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 3.35,
+              "cap": 90
             },
             {
               "enemy": "archer",
@@ -1014,9 +1044,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 0.64,
-              "cap": 76
+              "perSec": 3.31,
+              "hpMult": 1.02,
+              "cap": 96
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 3.56,
+              "cap": 92
             },
             {
               "enemy": "archer",
@@ -1067,9 +1103,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 0.75,
-              "cap": 78
+              "perSec": 3.31,
+              "hpMult": 1.18,
+              "cap": 98
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 4.14,
+              "cap": 94
             },
             {
               "enemy": "archer",
@@ -1126,9 +1168,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 1.02,
-              "cap": 80
+              "perSec": 3.31,
+              "hpMult": 1.61,
+              "cap": 100
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 5.65,
+              "cap": 96
             },
             {
               "enemy": "archer",
@@ -1494,9 +1542,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.71,
-              "hpMult": 0.61,
-              "cap": 74
+              "perSec": 2.65,
+              "hpMult": 0.96,
+              "cap": 94
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 3.35,
+              "cap": 90
             },
             {
               "enemy": "archer",
@@ -1547,9 +1601,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 0.64,
-              "cap": 76
+              "perSec": 3.31,
+              "hpMult": 1.02,
+              "cap": 96
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 3.56,
+              "cap": 92
             },
             {
               "enemy": "archer",
@@ -1600,9 +1660,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 0.75,
-              "cap": 78
+              "perSec": 3.31,
+              "hpMult": 1.18,
+              "cap": 98
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 4.14,
+              "cap": 94
             },
             {
               "enemy": "archer",
@@ -1659,9 +1725,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 1.02,
-              "cap": 80
+              "perSec": 3.31,
+              "hpMult": 1.61,
+              "cap": 100
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 5.65,
+              "cap": 96
             },
             {
               "enemy": "archer",
@@ -2027,9 +2099,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 2.71,
-              "hpMult": 0.63,
-              "cap": 74
+              "perSec": 2.65,
+              "hpMult": 0.99,
+              "cap": 94
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 3.45,
+              "cap": 90
             },
             {
               "enemy": "archer",
@@ -2080,9 +2158,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 0.67,
-              "cap": 76
+              "perSec": 3.31,
+              "hpMult": 1.05,
+              "cap": 96
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 3.68,
+              "cap": 92
             },
             {
               "enemy": "archer",
@@ -2133,9 +2217,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 0.77,
-              "cap": 78
+              "perSec": 3.31,
+              "hpMult": 1.22,
+              "cap": 98
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 4.27,
+              "cap": 94
             },
             {
               "enemy": "archer",
@@ -2192,9 +2282,15 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 3.39,
-              "hpMult": 1.06,
-              "cap": 80
+              "perSec": 3.31,
+              "hpMult": 1.67,
+              "cap": 100
+            },
+            {
+              "enemy": "netter",
+              "perSec": 0.65,
+              "hpMult": 5.84,
+              "cap": 96
             },
             {
               "enemy": "archer",

@@ -38,15 +38,21 @@
       "boss_poisoncrone",
       "boss_thousandface",
       "boss_yinyangtwins",
+      "charger",
+      "dancer",
       "diancang",
       "drummer",
       "emei",
       "gaibang",
+      "grunt_ch02",
       "grunt_ch03",
+      "grunt_ch04",
       "grunt_ch05",
       "grunt_ch06",
       "grunt_ch08",
       "grunt_ch10",
+      "hawk",
+      "illusionist",
       "kongtong",
       "kunlun",
       "miniboss_ch02_a",
@@ -81,20 +87,23 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 1057.4,
-    "lazy": 8155.7
+    "lazy": 8585.7
   },
   "stageLazyBundles": {
     "ch01": [
       "boss_blackwind",
+      "charger",
       "elite_ch01_a",
       "elite_ch01_b",
       "elite_ch01_c",
+      "hawk",
       "miniboss_ch01_a",
       "miniboss_ch01_b",
       "spearman"
     ],
     "ch07": [
       "boss_bloodbutterfly",
+      "dancer",
       "miniboss_ch07_a",
       "miniboss_ch07_b",
       "netter",
@@ -117,6 +126,7 @@
     "ch08": [
       "boss_ghostarcher",
       "grunt_ch08",
+      "hawk",
       "miniboss_ch08_a",
       "miniboss_ch08_b",
       "netter",
@@ -124,6 +134,7 @@
     ],
     "ch03": [
       "boss_ironrakshasa",
+      "charger",
       "drummer",
       "grunt_ch03",
       "miniboss_ch03_a",
@@ -134,11 +145,14 @@
       "boss_leftenvoy",
       "drummer",
       "grunt_ch10",
+      "hawk",
+      "illusionist",
       "miniboss_ch10_a",
       "miniboss_ch10_b"
     ],
     "ch09": [
       "boss_mountainbear",
+      "charger",
       "drummer",
       "miniboss_ch09_a",
       "miniboss_ch09_b"
@@ -152,31 +166,37 @@
     ],
     "ch02": [
       "boss_thousandface",
+      "dancer",
+      "grunt_ch02",
+      "illusionist",
       "miniboss_ch02_a",
       "miniboss_ch02_b",
       "netter"
     ],
     "ch04": [
       "boss_yinyangtwins",
+      "dancer",
+      "grunt_ch04",
+      "illusionist",
       "miniboss_ch04_a",
       "miniboss_ch04_b"
     ]
   },
   "stageLazyBundlesKB": {
-    "ch01": 802.7,
-    "ch07": 607.9,
-    "ch06": 581.1,
-    "ch11": 569.2,
-    "ch08": 651.2,
-    "ch03": 587.6,
-    "ch10": 552.2,
-    "ch09": 471.2,
-    "ch05": 673.8,
-    "ch02": 497.6,
-    "ch04": 446.6
+    "ch01": 955.1,
+    "ch07": 704.7,
+    "ch06": 597.8,
+    "ch11": 565.3,
+    "ch08": 723.4,
+    "ch03": 663.9,
+    "ch10": 684.2,
+    "ch09": 547.5,
+    "ch05": 690.5,
+    "ch02": 706.8,
+    "ch04": 646.0
   },
-  "totalSprites": 64,
-  "totalKB": 9873.9,
+  "totalSprites": 70,
+  "totalKB": 10303.9,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1665,11 +1685,11 @@
       "tier": "enemy",
       "targetHeightPx": 160,
       "atlasSize": [
-        444,
+        484,
         934
       ],
       "cell": [
-        216,
+        236,
         182
       ],
       "anims": [
@@ -1678,8 +1698,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 69616,
-      "kb": 68.0,
+      "bytes": 65658,
+      "kb": 64.1,
       "stage": "ch03"
     },
     "netter": {
@@ -1713,11 +1733,83 @@
       "tier": "enemy",
       "targetHeightPx": 160,
       "atlasSize": [
-        692,
+        700,
+        934
+      ],
+      "cell": [
+        344,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 130584,
+      "kb": 127.5,
+      "stage": "ch05"
+    },
+    "charger": {
+      "image": "charger/charger.webp",
+      "json": "charger/charger.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        380,
+        934
+      ],
+      "cell": [
+        184,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 82110,
+      "kb": 80.2,
+      "stage": "ch01"
+    },
+    "dancer": {
+      "image": "dancer/dancer.webp",
+      "json": "dancer/dancer.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        440,
+        934
+      ],
+      "cell": [
+        214,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 81990,
+      "kb": 80.1,
+      "stage": "ch02"
+    },
+    "illusionist": {
+      "image": "illusionist/illusionist.webp",
+      "json": "illusionist/illusionist.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        464,
         914
       ],
       "cell": [
-        340,
+        226,
         178
       ],
       "anims": [
@@ -1726,9 +1818,81 @@
         "die"
       ],
       "static": false,
-      "bytes": 113484,
-      "kb": 110.8,
-      "stage": "ch05"
+      "bytes": 65192,
+      "kb": 63.7,
+      "stage": "ch02"
+    },
+    "hawk": {
+      "image": "hawk/hawk.webp",
+      "json": "hawk/hawk.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        640,
+        934
+      ],
+      "cell": [
+        314,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 73968,
+      "kb": 72.2,
+      "stage": "ch01"
+    },
+    "grunt_ch02": {
+      "image": "grunt_ch02/grunt_ch02.webp",
+      "json": "grunt_ch02/grunt_ch02.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        460,
+        934
+      ],
+      "cell": [
+        224,
+        182
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 66982,
+      "kb": 65.4,
+      "stage": "ch02"
+    },
+    "grunt_ch04": {
+      "image": "grunt_ch04/grunt_ch04.webp",
+      "json": "grunt_ch04/grunt_ch04.json",
+      "priority": "lazy",
+      "tier": "enemy",
+      "targetHeightPx": 160,
+      "atlasSize": [
+        388,
+        924
+      ],
+      "cell": [
+        188,
+        180
+      ],
+      "anims": [
+        "run",
+        "hurt",
+        "die"
+      ],
+      "static": false,
+      "bytes": 56920,
+      "kb": 55.6,
+      "stage": "ch04"
     }
   }
 }

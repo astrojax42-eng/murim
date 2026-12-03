@@ -1,0 +1,116 @@
+{
+  "id": "hawk",
+  "image": "hawk.webp",
+  "atlasSize": [
+    640,
+    934
+  ],
+  "cell": [
+    314,
+    182
+  ],
+  "anchor": [
+    0.5,
+    0.9396
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.66,
+  "recommendedHeightMeters": 0.95,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            314,
+            182
+          ],
+          [
+            322,
+            4,
+            314,
+            182
+          ],
+          [
+            4,
+            190,
+            314,
+            182
+          ],
+          [
+            322,
+            190,
+            314,
+            182
+          ],
+          [
+            4,
+            376,
+            314,
+            182
+          ],
+          [
+            322,
+            376,
+            314,
+            182
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            562,
+            314,
+            182
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            322,
+            562,
+            314,
+            182
+          ],
+          [
+            4,
+            748,
+            314,
+            182
+          ],
+          [
+            322,
+            748,
+            314,
+            182
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "pipelineVersion": "p1_37_mob_v1"
+}

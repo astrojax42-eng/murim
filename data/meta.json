@@ -2590,19 +2590,18 @@
     "entries": {
       "spearman": {
         "chapters": [
-          "ch01",
           "ch03",
           "ch08",
           "ch11"
         ],
         "bands": {
           "early": 0,
-          "mid1": 0.14,
-          "mid2": 0.18,
-          "late": 0.16
+          "mid1": 0.12,
+          "mid2": 0.16,
+          "late": 0.14
         },
-        "cap": 18,
-        "hpNorm": 1
+        "cap": 16,
+        "hpNorm": 1.05
       },
       "drummer": {
         "chapters": [
@@ -2618,7 +2617,7 @@
           "late": 0.1
         },
         "cap": 10,
-        "hpNorm": 1
+        "hpNorm": 1.05
       },
       "netter": {
         "chapters": [
@@ -2628,11 +2627,12 @@
         ],
         "bands": {
           "early": 0,
-          "mid1": 0.12,
-          "mid2": 0.14,
-          "late": 0.12
+          "mid1": 0,
+          "mid2": 0.08,
+          "late": 0.08
         },
-        "cap": 12,
+        "cap": 5,
+        "maxActiveZones": 2,
         "hpNorm": 1
       },
       "swarm_bug": {
@@ -2642,15 +2642,15 @@
           "ch07"
         ],
         "bands": {
-          "early": 0.16,
-          "mid1": 0.18,
-          "mid2": 0.16,
-          "late": 0.14
+          "early": 0.2,
+          "mid1": 0.22,
+          "mid2": 0.2,
+          "late": 0.2
         },
-        "cap": 32,
-        "hpNorm": 1
+        "cap": 36,
+        "hpNorm": 0.7,
+        "packSize": 10
       }
     }
-  },
-  "build": "20261203-132017-909efd"
+  }
 }

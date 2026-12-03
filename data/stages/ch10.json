@@ -446,6 +446,16 @@
       "reward": "chest_and_wipe",
       "spawnDistance": 7.2,
       "guardRadius": 3.8
+    },
+    {
+      "at": 185,
+      "type": "beacon",
+      "duration": 32,
+      "hp": 1400,
+      "radius": 1.4,
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     }
   ],
   "damageMult": 2.96,
@@ -1301,6 +1311,16 @@
           "reward": "chest_and_wipe",
           "spawnDistance": 7.2,
           "guardRadius": 3.8
+        },
+        {
+          "at": 185,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
         }
       ],
       "recommendedTraining": {
@@ -1762,6 +1782,16 @@
           "reward": "ally_companion",
           "spawnDistance": 7.2,
           "guardRadius": 3.6
+        },
+        {
+          "at": 185,
+          "type": "ally",
+          "duration": 35,
+          "hp": 1400,
+          "radius": 2.4,
+          "reward": "ally_companion",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
         }
       ],
       "recommendedTraining": {
@@ -2216,6 +2246,16 @@
       "events": [
         {
           "at": 75,
+          "type": "ward",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 2.2,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
+        },
+        {
+          "at": 185,
           "type": "ward",
           "duration": 32,
           "hp": 1400,

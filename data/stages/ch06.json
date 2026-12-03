@@ -5,7 +5,7 @@
   "sect": "zhongnan",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 0.84,
+  "bossHpMult": 0.7,
   "map": "zhongnanTombs",
   "boss": "boss_corpseking",
   "floorColor": "#4c5c59",
@@ -445,6 +445,16 @@
       "reward": "chest_and_wipe",
       "spawnDistance": 7.2,
       "guardRadius": 3.6
+    },
+    {
+      "at": 185,
+      "type": "ward",
+      "duration": 32,
+      "hp": 1400,
+      "radius": 2.2,
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.6
     }
   ],
   "damageMult": 2.6,
@@ -867,7 +877,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch06_n1",
-      "bossHpMult": 0.84,
+      "bossHpMult": 0.7,
       "silverMult": 0.436,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1301,6 +1311,16 @@
       "events": [
         {
           "at": 75,
+          "type": "ward",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 2.2,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
+        },
+        {
+          "at": 185,
           "type": "ward",
           "duration": 32,
           "hp": 1400,
@@ -1769,6 +1789,16 @@
           "reward": "ally_companion",
           "spawnDistance": 7.2,
           "guardRadius": 3.6
+        },
+        {
+          "at": 185,
+          "type": "ally",
+          "duration": 35,
+          "hp": 1400,
+          "radius": 2.4,
+          "reward": "ally_companion",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
         }
       ],
       "recommendedTraining": {
@@ -2223,6 +2253,16 @@
       "events": [
         {
           "at": 75,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        },
+        {
+          "at": 185,
           "type": "beacon",
           "duration": 32,
           "hp": 1400,

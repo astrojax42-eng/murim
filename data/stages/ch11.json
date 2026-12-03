@@ -5,7 +5,7 @@
   "sect": "all",
   "duration": 480,
   "bossAt": 480,
-  "bossHpMult": 1.12,
+  "bossHpMult": 0.71,
   "map": "bloodMoonSeal",
   "boss": "boss_bloodlord",
   "floorColor": "#5c4b59",
@@ -1074,7 +1074,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch11_n1",
-      "bossHpMult": 1.12,
+      "bossHpMult": 0.71,
       "silverMult": 2.579,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1515,6 +1515,16 @@
           "reward": "chest_and_wipe",
           "spawnDistance": 7.2,
           "guardRadius": 3.8
+        },
+        {
+          "at": 185,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
         }
       ],
       "recommendedTraining": {
@@ -1535,7 +1545,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch11_n2",
-      "bossHpMult": 1.12,
+      "bossHpMult": 0.82,
       "silverMult": 2.909,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1976,6 +1986,16 @@
           "reward": "chest_and_wipe",
           "spawnDistance": 7.2,
           "guardRadius": 3.6
+        },
+        {
+          "at": 185,
+          "type": "ward",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 2.2,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
         }
       ],
       "recommendedTraining": {
@@ -1996,7 +2016,7 @@
       "duration": 480,
       "bossAt": 480,
       "boss": "boss_bloodlord",
-      "bossHpMult": 1.12,
+      "bossHpMult": 0.81,
       "silverMult": 2.975,
       "enrageStartSec": 52,
       "freeRevivals": 0,

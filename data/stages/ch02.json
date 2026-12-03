@@ -5,7 +5,7 @@
   "sect": "gaibang",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 0.78,
+  "bossHpMult": 0.84,
   "map": "luoyangMarket",
   "boss": "boss_thousandface",
   "floorColor": "#5c5750",
@@ -479,6 +479,16 @@
       "reward": "chest_and_wipe",
       "spawnDistance": 7.2,
       "guardRadius": 3.8
+    },
+    {
+      "at": 185,
+      "type": "beacon",
+      "duration": 32,
+      "hp": 1400,
+      "radius": 1.4,
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     }
   ],
   "damageMult": 1.85,
@@ -901,7 +911,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch02_n1",
-      "bossHpMult": 0.78,
+      "bossHpMult": 0.84,
       "silverMult": 0.157,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1389,6 +1399,16 @@
       "events": [
         {
           "at": 75,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        },
+        {
+          "at": 185,
           "type": "beacon",
           "duration": 32,
           "hp": 1400,
@@ -1911,6 +1931,16 @@
           "reward": "ally_companion",
           "spawnDistance": 7.2,
           "guardRadius": 3.6
+        },
+        {
+          "at": 185,
+          "type": "ally",
+          "duration": 35,
+          "hp": 1400,
+          "radius": 2.4,
+          "reward": "ally_companion",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
         }
       ],
       "recommendedTraining": {
@@ -2419,6 +2449,16 @@
       "events": [
         {
           "at": 75,
+          "type": "plaque",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        },
+        {
+          "at": 185,
           "type": "plaque",
           "duration": 32,
           "hp": 1400,

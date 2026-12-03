@@ -446,6 +446,16 @@
       "reward": "chest_and_wipe",
       "spawnDistance": 7.2,
       "guardRadius": 3.8
+    },
+    {
+      "at": 185,
+      "type": "beacon",
+      "duration": 32,
+      "hp": 1400,
+      "radius": 1.4,
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     }
   ],
   "damageMult": 2.72,
@@ -1297,6 +1307,16 @@
           "reward": "chest_and_wipe",
           "spawnDistance": 7.2,
           "guardRadius": 3.8
+        },
+        {
+          "at": 185,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
         }
       ],
       "recommendedTraining": {
@@ -1317,7 +1337,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch07_n2",
-      "bossHpMult": 1,
+      "bossHpMult": 0.72,
       "silverMult": 0.68,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1758,6 +1778,16 @@
           "reward": "ally_companion",
           "spawnDistance": 7.2,
           "guardRadius": 3.6
+        },
+        {
+          "at": 185,
+          "type": "ally",
+          "duration": 35,
+          "hp": 1400,
+          "radius": 2.4,
+          "reward": "ally_companion",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
         }
       ],
       "recommendedTraining": {
@@ -1778,7 +1808,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_bloodbutterfly",
-      "bossHpMult": 1,
+      "bossHpMult": 0.66,
       "silverMult": 0.774,
       "enrageStartSec": 52,
       "freeRevivals": 0,
@@ -2212,6 +2242,16 @@
       "events": [
         {
           "at": 75,
+          "type": "plaque",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        },
+        {
+          "at": 185,
           "type": "plaque",
           "duration": 32,
           "hp": 1400,

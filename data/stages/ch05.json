@@ -5,7 +5,7 @@
   "sect": "emei",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 0.86,
+  "bossHpMult": 0.78,
   "map": "emeiSummit",
   "boss": "boss_poisonmatron",
   "floorColor": "#526258",
@@ -447,6 +447,16 @@
       "reward": "chest_and_wipe",
       "spawnDistance": 7.2,
       "guardRadius": 3.8
+    },
+    {
+      "at": 185,
+      "type": "beacon",
+      "duration": 32,
+      "hp": 1400,
+      "radius": 1.4,
+      "reward": "chest_and_wipe",
+      "spawnDistance": 7.2,
+      "guardRadius": 3.8
     }
   ],
   "damageMult": 2.66,
@@ -857,7 +867,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch05_n1",
-      "bossHpMult": 0.86,
+      "bossHpMult": 0.78,
       "silverMult": 0.299,
       "enrageStartSec": 50,
       "freeRevivals": 0,
@@ -1303,6 +1313,16 @@
       "events": [
         {
           "at": 75,
+          "type": "beacon",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        },
+        {
+          "at": 185,
           "type": "beacon",
           "duration": 32,
           "hp": 1400,
@@ -1783,6 +1803,16 @@
           "reward": "ally_companion",
           "spawnDistance": 7.2,
           "guardRadius": 3.6
+        },
+        {
+          "at": 185,
+          "type": "ally",
+          "duration": 35,
+          "hp": 1400,
+          "radius": 2.4,
+          "reward": "ally_companion",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.6
         }
       ],
       "recommendedTraining": {
@@ -2249,6 +2279,16 @@
       "events": [
         {
           "at": 75,
+          "type": "plaque",
+          "duration": 32,
+          "hp": 1400,
+          "radius": 1.4,
+          "reward": "chest_and_wipe",
+          "spawnDistance": 7.2,
+          "guardRadius": 3.8
+        },
+        {
+          "at": 185,
           "type": "plaque",
           "duration": 32,
           "hp": 1400,

@@ -12,7 +12,8 @@
     "nights": true,
     "cardRework": true,
     "bossEnrage": true,
-    "newEnemies": true
+    "newEnemies": true,
+    "antiKiteGate": true
   },
   "upgrades": [
     {
@@ -452,22 +453,22 @@
     "master": {
       "id": "master",
       "name": "고수",
-      "enemyHpMult": 1.13,
+      "enemyHpMult": 1.08,
       "enemySpeedMult": 1.09,
       "spawnMult": 1.12,
       "goldMult": 1.5,
       "bossPhase2": true,
-      "enemyDamageMult": 1.3
+      "enemyDamageMult": 1.18
     },
     "lethal": {
       "id": "lethal",
       "name": "생사",
-      "enemyHpMult": 1.18,
+      "enemyHpMult": 1.14,
       "enemySpeedMult": 1.13,
       "spawnMult": 1.18,
       "goldMult": 2.2,
       "bossPhase2": true,
-      "enemyDamageMult": 1.68
+      "enemyDamageMult": 1.48
     }
   },
   "defenseEvents": {
@@ -1180,8 +1181,8 @@
     "additiveBonusCap": 3,
     "vulnBonusCap": 0.5,
     "critMultMax": 2.5,
-    "cooldownReductionCap": 0.4,
-    "areaBonusCap": 0.6,
+    "cooldownReductionCap": 0.35,
+    "areaBonusCap": 0.45,
     "durationBonusCap": 0.8,
     "maxSingleHitBossHpRatio": 0.08,
     "additiveSources": [
@@ -1414,18 +1415,18 @@
     "arenaInitialRadius": 14,
     "arenaShrinkPerStage": 0.75,
     "arenaMinRadius": 8,
-    "pursuitFarDist": 6,
-    "pursuitFarSec": 2.5,
-    "pursuitTelegraphSec": 0.6,
+    "pursuitFarDist": 5.5,
+    "pursuitFarSec": 2,
+    "pursuitTelegraphSec": 0.78,
     "pursuitLagSec": 0.35,
     "pursuitRadius": 2.9,
     "pursuitOpenSec": 1.5,
     "pursuitDamageMult": 1.35,
-    "pursuitCooldownSec": 3.8,
-    "edgePullRatio": 0.85,
+    "pursuitCooldownSec": 3.2,
+    "edgePullRatio": 0.8,
     "proximityRadius": 4,
     "proximityBonus": 0.25,
-    "wardDist": 6,
+    "wardDist": 5,
     "wardDamageMult": 0.65,
     "enrageStartSec": 60,
     "bossEnrageStartSec": 150,
@@ -1559,7 +1560,8 @@
           "edgeZoneHpPctPerSec": 0.28
         }
       ]
-    }
+    },
+    "pursuitLeadSec": 0.25
   },
   "overtime": {
     "winCondition": "boss",
@@ -2119,8 +2121,8 @@
   ],
   "beaconHealZone": {
     "radius": 3.5,
-    "healPctPerSec": 0.026,
-    "durationSec": 25
+    "healPctPerSec": 0.036,
+    "durationSec": 32
   },
   "daily": {
     "firstWinSilverByStage": {
@@ -2653,5 +2655,27 @@
       }
     }
   },
-  "build": "20261203-162019-8221e5"
+  "antiKite": {
+    "enforceGate": true,
+    "wolfHowlMinElapsedSec": 95,
+    "maxActiveHowlWolves": 4,
+    "frontCut": {
+      "enabled": true,
+      "minSustainedMoveSec": 2.6,
+      "minAvgSpeed": 2.3,
+      "frontArcShare": 0.65,
+      "frontArcHalfRad": 0.72,
+      "escapeRotateIntervalSec": 10,
+      "escapeAvoidHeroHeading": true,
+      "escapeMinAwayDeg": 60
+    },
+    "elite": {
+      "enabled": true,
+      "kiteDistThreshold": 7.5,
+      "kiteTriggerSec": 4,
+      "enrageSpeedMult": 1.45,
+      "regenPctPerSec": 0.012
+    }
+  },
+  "build": "20261203-193726-3eb039"
 }

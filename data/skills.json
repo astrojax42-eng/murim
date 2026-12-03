@@ -17,7 +17,7 @@
       "color": "#f29cb8",
       "hitstop": 0.03,
       "vsMinionMult": 1.65,
-      "vsBossMult": 1.72,
+      "vsBossMult": 0.25,
       "critBonus": 0.06,
       "bossDamageMult": 1.22
     },
@@ -27,18 +27,18 @@
         "arc": 23,
         "range": 0.4,
         "knockback": 0.22,
-        "damage": 21
+        "damage": 12
       },
       {
         "range": 0.4,
         "cooldown": -0.04,
-        "damage": 15
+        "damage": 12
       },
       {
         "arc": 24,
         "range": 0.44,
         "cooldown": -0.05,
-        "damage": 11
+        "damage": 9
       }
     ],
     "onHit": [
@@ -157,14 +157,14 @@
     "behavior": "nova",
     "maxLevel": 4,
     "base": {
-      "damage": 42,
+      "damage": 46,
       "cooldown": 0.56,
       "radius": 3.55,
       "knockback": 0.44,
       "color": "#f0ae4a",
       "hitstop": 0.05,
-      "vsMinionMult": 2.4,
-      "vsBossMult": 4.6,
+      "vsMinionMult": 2.5,
+      "vsBossMult": 7.2,
       "bossDamageMult": 1.25
     },
     "levels": [
@@ -292,7 +292,7 @@
     "behavior": "comboZone",
     "maxLevel": 4,
     "base": {
-      "damage": 27,
+      "damage": 27.5,
       "cooldown": 0.58,
       "range": 3.75,
       "arc": 195,
@@ -303,8 +303,8 @@
       "comboZoneDps": 13.3,
       "color": "#91c967",
       "hitstop": 0.045,
-      "vsMinionMult": 1.56,
-      "vsBossMult": 2.4
+      "vsMinionMult": 1.7,
+      "vsBossMult": 0.9
     },
     "levels": [
       {},
@@ -575,8 +575,8 @@
     "behavior": "bounce",
     "maxLevel": 4,
     "base": {
-      "damage": 22.5,
-      "cooldown": 0.46,
+      "damage": 28.4,
+      "cooldown": 0.44,
       "count": 3,
       "bounces": 5,
       "bounceDecay": 0.88,
@@ -585,27 +585,25 @@
       "knockback": 0.44,
       "color": "#d5b0ff",
       "hitstop": 0.018,
-      "vsMinionMult": 1.65,
+      "vsMinionMult": 2.08,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.07
+      "vsBossMult": 0.03
     },
     "levels": [
       {},
       {
-        "bounces": 1,
         "speed": 1,
-        "damage": 18
+        "damage": 10
+      },
+      {
+        "cooldown": -0.02,
+        "damage": 8
       },
       {
         "bounces": 1,
-        "cooldown": -0.04,
-        "damage": 22
-      },
-      {
-        "bounces": 1,
-        "cooldown": -0.04,
-        "damage": 16
+        "cooldown": -0.02,
+        "damage": 6
       }
     ],
     "evolve": {
@@ -631,8 +629,7 @@
             "name": "다중반사",
             "desc": "튕김 횟수를 크게 늘려 몰려드는 잡졸을 빠르게 정리한다.",
             "patch": {
-              "bounces": 2,
-              "count": 1
+              "bounces": 1
             }
           },
           {
@@ -714,7 +711,7 @@
     "behavior": "summon",
     "maxLevel": 4,
     "base": {
-      "damage": 24.5,
+      "damage": 21.5,
       "cooldown": 2.2,
       "radius": 3,
       "duration": 8,
@@ -724,7 +721,7 @@
       "knockback": 0.58,
       "hitstop": 0.035,
       "vsMinionMult": 1.65,
-      "vsBossMult": 1.38
+      "vsBossMult": 0.85
     },
     "levels": [
       {},
@@ -852,7 +849,7 @@
     "behavior": "boomerang",
     "maxLevel": 4,
     "base": {
-      "damage": 29,
+      "damage": 31.5,
       "cooldown": 0.44,
       "count": 3,
       "range": 3.15,
@@ -861,9 +858,9 @@
       "color": "#5ef2be",
       "bossDamageMult": 1,
       "hitstop": 0.028,
-      "vsMinionMult": 1.52,
+      "vsMinionMult": 1.72,
       "maxHitsPerTarget": 2,
-      "vsBossMult": 2.15
+      "vsBossMult": 1.65
     },
     "levels": [
       {},
@@ -991,37 +988,37 @@
     "behavior": "projectile",
     "maxLevel": 4,
     "base": {
-      "damage": 33.5,
-      "cooldown": 0.48,
+      "damage": 23.5,
+      "cooldown": 0.52,
       "count": 3,
       "pierce": 99,
       "speed": 22,
-      "radius": 1.25,
+      "radius": 1.14,
       "knockback": 0.48,
       "bossDamageMult": 0.14,
       "color": "#ff8552",
       "hitstop": 0.052,
-      "vsMinionMult": 3.35,
+      "vsMinionMult": 2.25,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.2
+      "vsBossMult": 0.08
     },
     "levels": [
       {},
       {
         "radius": 0.1,
         "speed": 1.8,
-        "damage": 12
+        "damage": 9
       },
       {
         "radius": 0.12,
         "cooldown": -0.03,
-        "damage": 10
+        "damage": 5
       },
       {
         "count": 1,
         "radius": 0.16,
         "cooldown": -0.03,
-        "damage": 5
+        "damage": 3
       }
     ],
     "evolve": {
@@ -1131,7 +1128,7 @@
     "behavior": "fan",
     "maxLevel": 4,
     "base": {
-      "damage": 36.5,
+      "damage": 37.5,
       "cooldown": 0.41,
       "arc": 200,
       "range": 2.75,
@@ -1139,12 +1136,12 @@
       "comboEvery": 5,
       "hpCost": 0,
       "explodeRadius": 2.1,
-      "explodeDamage": 110,
+      "explodeDamage": 120,
       "color": "#d64545",
       "bossDamageMult": 9.5,
       "hitstop": 0.055,
       "vsMinionMult": 1.56,
-      "vsBossMult": 7.2,
+      "vsBossMult": 5.5,
       "critBonus": 0.14
     },
     "levels": [
@@ -1671,27 +1668,27 @@
     "kind": "sect",
     "owner": "emei",
     "name": "불광",
-    "desc": "적 30처치마다 체력 2 회복.\n초과분은 최대 22 보호막 전환",
+    "desc": "적 45처치마다 체력 2 회복.\n초과분은 최대 14 보호막 전환",
     "icon": "buddhaLight",
     "unlockLevel": 4,
     "trigger": "killHealShield",
     "maxLevel": 3,
     "base": {
-      "comboEvery": 30,
+      "comboEvery": 45,
       "healFlat": 2,
-      "shieldMax": 22,
+      "shieldMax": 14,
       "color": "#e4c2ff"
     },
     "levels": [
       {},
       {
-        "healFlat": 2,
-        "shieldMax": 7,
+        "healFlat": 1,
+        "shieldMax": 4,
         "comboEvery": -4
       },
       {
-        "healFlat": 2,
-        "shieldMax": 11,
+        "healFlat": 1,
+        "shieldMax": 6,
         "comboEvery": -6
       }
     ],
@@ -3621,7 +3618,7 @@
       "bossDamageMult": 1.24,
       "hitstop": 0.035,
       "critBonus": 0.1,
-      "vsBossMult": 1.75
+      "vsBossMult": 0.3
     },
     "onHit": [
       {
@@ -3652,7 +3649,7 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 189,
+      "damage": 222,
       "cooldown": 0.85,
       "radius": 3.1,
       "knockback": 0.72,
@@ -3663,7 +3660,7 @@
       "color": "#ffd059",
       "bossDamageMult": 2.2,
       "hitstop": 0.055,
-      "vsBossMult": 0.88
+      "vsBossMult": 1.45
     },
     "descTemplate": "{base.waves}겹 충격파로 휩쓸고 가장자리에서 연쇄 금빛 폭발이 일어납니다.",
     "sect": "shaolin",
@@ -3686,7 +3683,7 @@
     "fromPassive": "fate",
     "maxLevel": 1,
     "base": {
-      "damage": 248,
+      "damage": 252,
       "cooldown": 0.37,
       "range": 2.95,
       "arc": 134,
@@ -3698,7 +3695,7 @@
       "color": "#ff9642",
       "bossDamageMult": 1.3,
       "hitstop": 0.048,
-      "vsBossMult": 0.98
+      "vsBossMult": 0.95
     },
     "descTemplate": "매 타격마다 술병이 날아가며 {base.comboZoneDuration:sec} 불길 장판이 넓게 타오릅니다.",
     "sect": "gaibang",
@@ -3757,7 +3754,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 205,
+      "damage": 235,
       "cooldown": 0.58,
       "count": 4,
       "bounces": 6,
@@ -3770,7 +3767,7 @@
       "hitstop": 0.022,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.09,
+      "vsBossMult": 0.03,
       "vsMinionMult": 1.75
     },
     "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",
@@ -3793,7 +3790,7 @@
     "fromPassive": "longevity",
     "maxLevel": 1,
     "base": {
-      "damage": 150,
+      "damage": 132,
       "cooldown": 1.8,
       "radius": 2.05,
       "duration": 12.5,
@@ -3827,7 +3824,7 @@
     "fromPassive": "absorb",
     "maxLevel": 1,
     "base": {
-      "damage": 238,
+      "damage": 259,
       "cooldown": 0.48,
       "count": 4,
       "range": 3.6,
@@ -3861,7 +3858,7 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 211,
+      "damage": 137,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -3873,7 +3870,7 @@
       "color": "#ff9e52",
       "hitstop": 0.055,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.05,
+      "vsBossMult": 0.12,
       "vsMinionMult": 2.85
     },
     "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
@@ -3896,7 +3893,7 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 445,
+      "damage": 460,
       "cooldown": 0.34,
       "arc": 160,
       "range": 3.8,
@@ -4715,7 +4712,7 @@
     "kind": "ultimate",
     "owner": "emei",
     "name": "불광 보조",
-    "desc": "0.9초 무적과 체력 6% 회복 뒤 화면 전체에 빛을 터뜨립니다.",
+    "desc": "0.9초 무적과 체력 4% 회복 뒤 화면 전체에 빛을 터뜨립니다.",
     "icon": "buddhaRadiance",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -4725,11 +4722,11 @@
       "damage": 340,
       "radius": 11,
       "invulnDuration": 0.9,
-      "healPercent": 0.06,
+      "healPercent": 0.04,
       "knockback": 3,
       "color": "#f0d4ff",
       "waves": 3,
-      "bossDamageMult": 4.4
+      "bossDamageMult": 2.2
     },
     "descTemplate": "{base.invulnDuration:sec} 무적과 체력 {base.healPercent:pct} 회복 뒤 화면 전체에 빛을 터뜨립니다.",
     "sect": "emei",
@@ -4748,7 +4745,7 @@
         "behavior": "fan",
         "damageRatio": 0.32,
         "damage": 460,
-        "bossDamageMult": 0.55,
+        "bossDamageMult": 0.3,
         "invulnSec": 0.25,
         "length": 7.5,
         "width": 4.2,
@@ -4774,9 +4771,9 @@
         "behavior": "nova",
         "damageRatio": 0.45,
         "damage": 620,
-        "bossDamageMult": 0.65,
+        "bossDamageMult": 0.35,
         "radius": 7,
-        "healPercent": 0.05,
+        "healPercent": 0.03,
         "knockback": 6,
         "role": "escape",
         "invulnSec": 0.6,
@@ -4798,7 +4795,7 @@
         "behavior": "nova",
         "damageRatio": 1,
         "damage": 1450,
-        "bossDamageMult": 1.05,
+        "bossDamageMult": 0.55,
         "radius": 11,
         "knockback": 4.5,
         "role": "finisher",
@@ -4807,11 +4804,11 @@
         "screenWide": true,
         "eliteHpRatio": 0.4,
         "midBossHpRatio": 0.155,
-        "bossHpRatio": 0.105,
+        "bossHpRatio": 0.055,
         "bossOpenBonus": 0.6,
         "invulnSec": 0.9,
         "invulnDuration": 0.9,
-        "healPercent": 0.06
+        "healPercent": 0.04
       }
     ]
   },
@@ -5119,7 +5116,7 @@
         "behavior": "line",
         "damageRatio": 1,
         "damage": 1450,
-        "bossDamageMult": 1.05,
+        "bossDamageMult": 0.72,
         "length": 20,
         "width": 6,
         "knockback": 4.5,
@@ -5130,7 +5127,7 @@
         "screenWide": true,
         "eliteHpRatio": 0.4,
         "midBossHpRatio": 0.175,
-        "bossHpRatio": 0.12,
+        "bossHpRatio": 0.08,
         "bossOpenBonus": 0.6,
         "invulnSec": 0.6,
         "invulnDuration": 0.6

@@ -90,7 +90,7 @@
   "tierSummaryKB": {
     "boot": 660.8,
     "ch01": 1057.4,
-    "lazy": 8812.8
+    "lazy": 8857.2
   },
   "stageLazyBundles": {
     "ch01": [
@@ -189,20 +189,20 @@
     ]
   },
   "stageLazyBundlesKB": {
-    "ch01": 955.1,
+    "ch01": 962.1,
     "ch07": 786.0,
     "ch06": 597.8,
     "ch11": 635.4,
-    "ch08": 723.4,
-    "ch03": 663.9,
-    "ch10": 684.2,
-    "ch09": 613.9,
+    "ch08": 725.7,
+    "ch03": 668.6,
+    "ch10": 686.5,
+    "ch09": 618.6,
     "ch05": 690.5,
-    "ch02": 706.8,
-    "ch04": 655.3
+    "ch02": 729.4,
+    "ch04": 670.1
   },
   "totalSprites": 73,
-  "totalKB": 10531.0,
+  "totalKB": 10575.4,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -1776,8 +1776,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 82110,
-      "kb": 80.2,
+      "bytes": 86900,
+      "kb": 84.9,
       "stage": "ch01"
     },
     "dancer": {
@@ -1848,8 +1848,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 73968,
-      "kb": 72.2,
+      "bytes": 76260,
+      "kb": 74.5,
       "stage": "ch01"
     },
     "grunt_ch02": {
@@ -1872,8 +1872,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 66982,
-      "kb": 65.4,
+      "bytes": 90156,
+      "kb": 88.0,
       "stage": "ch02"
     },
     "grunt_ch04": {
@@ -1896,8 +1896,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 66464,
-      "kb": 64.9,
+      "bytes": 81626,
+      "kb": 79.7,
       "stage": "ch04"
     },
     "grunt_ch07": {

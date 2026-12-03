@@ -13,7 +13,8 @@
     "cardRework": true,
     "bossEnrage": true,
     "newEnemies": true,
-    "antiKiteGate": true
+    "antiKiteGate": true,
+    "newEnemiesBatch2": false
   },
   "upgrades": [
     {
@@ -2655,16 +2656,87 @@
       }
     }
   },
+  "newEnemiesBatch2Plan": {
+    "flag": "features.newEnemiesBatch2",
+    "batch": 2,
+    "entries": {
+      "charger": {
+        "chapters": [
+          "ch03",
+          "ch06",
+          "ch09",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0.08,
+          "mid2": 0.12,
+          "late": 0.12
+        },
+        "cap": 6,
+        "hpNorm": 1.2
+      },
+      "dancer": {
+        "chapters": [
+          "ch04",
+          "ch07",
+          "ch10",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0.1,
+          "mid2": 0.14,
+          "late": 0.14
+        },
+        "cap": 10,
+        "hpNorm": 0.9
+      },
+      "illusionist": {
+        "chapters": [
+          "ch05",
+          "ch08",
+          "ch10",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0,
+          "mid2": 0.07,
+          "late": 0.08
+        },
+        "cap": 4,
+        "hpNorm": 1
+      },
+      "hawk": {
+        "chapters": [
+          "ch02",
+          "ch06",
+          "ch08",
+          "ch10",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0,
+          "mid2": 0.1,
+          "late": 0.12
+        },
+        "cap": 8,
+        "hpNorm": 0.8
+      }
+    }
+  },
   "antiKite": {
     "enforceGate": true,
     "wolfHowlMinElapsedSec": 95,
     "maxActiveHowlWolves": 4,
     "frontCut": {
       "enabled": true,
-      "minSustainedMoveSec": 2.6,
-      "minAvgSpeed": 2.3,
-      "frontArcShare": 0.65,
-      "frontArcHalfRad": 0.72,
+      "minSustainedMoveSec": 2.2,
+      "minAvgSpeed": 2.2,
+      "frontArcShare": 0.72,
+      "frontArcHalfRad": 0.65,
       "escapeRotateIntervalSec": 10,
       "escapeAvoidHeroHeading": true,
       "escapeMinAwayDeg": 60
@@ -2677,5 +2749,5 @@
       "regenPctPerSec": 0.012
     }
   },
-  "build": "20261203-214222-73a7fa"
+  "build": "20261203-233324-a98b4d"
 }

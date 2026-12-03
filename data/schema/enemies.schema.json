@@ -61,7 +61,11 @@
           "telegraphCharge",
           "lungeThrust",
           "drummer",
-          "netter"
+          "netter",
+          "zigzag",
+          "illusionist",
+          "charger",
+          "dancer"
         ]
       },
       "sprite": {

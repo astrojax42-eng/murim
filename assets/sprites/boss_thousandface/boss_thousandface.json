@@ -2,8 +2,8 @@
   "id": "boss_thousandface",
   "image": "boss_thousandface.webp",
   "atlasSize": [
-    1150,
-    852
+    1532,
+    1276
   ],
   "cell": [
     378,
@@ -49,6 +49,12 @@
             420
           ],
           [
+            1150,
+            4,
+            378,
+            420
+          ],
+          [
             4,
             428,
             378,
@@ -59,10 +65,36 @@
             428,
             378,
             420
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             768,
             428,
+            378,
+            420
+          ],
+          [
+            1150,
+            428,
+            378,
+            420
+          ],
+          [
+            4,
+            852,
+            378,
+            420
+          ],
+          [
+            386,
+            852,
             378,
             420
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

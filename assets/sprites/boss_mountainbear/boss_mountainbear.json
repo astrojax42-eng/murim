@@ -2,8 +2,8 @@
   "id": "boss_mountainbear",
   "image": "boss_mountainbear.webp",
   "atlasSize": [
-    1078,
-    844
+    1436,
+    1264
   ],
   "cell": [
     354,
@@ -49,6 +49,12 @@
             416
           ],
           [
+            1078,
+            4,
+            354,
+            416
+          ],
+          [
             4,
             424,
             354,
@@ -59,10 +65,36 @@
             424,
             354,
             416
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             720,
             424,
+            354,
+            416
+          ],
+          [
+            1078,
+            424,
+            354,
+            416
+          ],
+          [
+            4,
+            844,
+            354,
+            416
+          ],
+          [
+            362,
+            844,
             354,
             416
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

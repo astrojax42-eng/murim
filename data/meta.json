@@ -2750,7 +2750,7 @@
       "regenPctPerSec": 0.012
     }
   },
-  "build": "20261204-111358-b84d4f",
+  "build": "20261204-123827-f1f2fc",
   "hitFeelKnockback": {
     "tiers": {
       "none": {

@@ -20,7 +20,8 @@
     "antiKite": true,
     "haomun": true,
     "meleeStagger": true,
-    "slashFeelV3": true
+    "slashFeelV3": true,
+    "haomunUpperTier": true
   },
   "upgrades": [
     {
@@ -1084,9 +1085,17 @@
     "jointStrikeDurationSec": 6
   },
   "defeatReward": {
-    "minBaseSilver": 110,
-    "perSurviveSec": 0.45,
-    "perKill": 0.08
+    "ch01Floor": {
+      "enabled": true,
+      "chapters": [
+        "ch01"
+      ],
+      "applyBeforeClearOnly": true,
+      "minElapsedSec": 15,
+      "minKills": 25,
+      "floorSilver": 20,
+      "mode": "maxFloor"
+    }
   },
   "enemyAggression": {
     "lungeEnabled": true,
@@ -2807,7 +2816,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-063615-d8fca8",
+  "build": "20261205-080922-907194",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3289,6 +3298,34 @@
           "freeItemBonusCapSilver": 90
         },
         "desc": "첫 소두목을 베어 낼 자신이 있을 때 챙겨 가는 하오문 현상 계약입니다."
+      },
+      {
+        "id": "elixir_thousand_ginseng",
+        "branch": "survival",
+        "tier": "jinpum",
+        "name": "천년삼환",
+        "baseCost": 95,
+        "unlockAtChapter": "ch05",
+        "effect": {
+          "startMaxHpBonus": 10,
+          "earlyDrSec": 30,
+          "earlyDrPct": 0.06
+        },
+        "desc": "천년 묵은 산삼 기운으로 출진 직후의 거센 공세를 단단히 버텨 냅니다."
+      },
+      {
+        "id": "elixir_great_return",
+        "branch": "growth",
+        "tier": "sinpum",
+        "name": "대환단",
+        "baseCost": 120,
+        "unlockAtChapter": "ch05",
+        "effect": {
+          "earlyXpSec": 60,
+          "earlyXpBonus": 0.12,
+          "ultChargeBonus": 0.06
+        },
+        "desc": "비전 대환단의 깊은 내공으로 초반 무공 각성과 절초 순환을 함께 앞당깁니다."
       }
     ],
     "rumors": [
@@ -3342,6 +3379,31 @@
           "defenseStartShieldSec": 6
         },
         "desc": "하오문 연락망으로 사형과 봉화대가 나타날 곳을 미리 알려 줍니다."
+      },
+      {
+        "id": "rumor_bloodmoon_intel",
+        "tier": "jinpum",
+        "name": "혈월 밀보",
+        "baseCost": 65,
+        "unlockAtChapter": "ch05",
+        "effect": {
+          "bossEarlyWarnSec": 35,
+          "bossEnrageBonusSec": 10
+        },
+        "desc": "혈월교 내부 밀서가 우두머리 등장 방향을 미리 알리고 폭주를 늦춰 줍니다."
+      },
+      {
+        "id": "rumor_elder_escort",
+        "tier": "jinpum",
+        "name": "장로 호위첩",
+        "baseCost": 75,
+        "unlockAtChapter": "ch05",
+        "effect": {
+          "defenseEventPreWarnSec": 20,
+          "defenseStartShieldSec": 8,
+          "earlySupplyMarkerSec": 45
+        },
+        "desc": "하오문 장로의 연통망으로 사형 구원 자리와 숨겨진 보급 상자를 미리 짚어 냅니다."
       }
     ],
     "displayItems": [
@@ -3592,6 +3654,56 @@
         "lateWaveDensityMult": 1.1,
         "targetNoTrinketWin": "30~40%"
       }
+    },
+    "secretChest": {
+      "id": "haomun_secret_chest",
+      "name": "하오문 비전 상자",
+      "desc": "다섯째 장 이상 연 고수에게만 내어 주는 하오문의 비전 보물 상자입니다.",
+      "unlockAtChapter": "ch05",
+      "singleCostSilver": 500,
+      "tenPullCostSilver": 4500,
+      "fixedPriceAcrossChapters": true,
+      "softPityTier": "jinpum",
+      "softPityAt": 10,
+      "softPityTrinketOnly": true,
+      "softPityPreferUnowned": true,
+      "hardPityTier": "sinpum",
+      "hardPityAt": 20,
+      "hardPityTrinketOnly": true,
+      "hardPityPreferUnowned": true,
+      "tenPullSequentialPityReset": true,
+      "dupShardsMult": 2,
+      "showRatesInUi": true,
+      "tiers": [
+        {
+          "id": "beompum",
+          "name": "범품",
+          "rate": 0.25,
+          "dupShards": 10,
+          "exchangeShards": 20
+        },
+        {
+          "id": "sangpum",
+          "name": "상품",
+          "rate": 0.45,
+          "dupShards": 30,
+          "exchangeShards": 50
+        },
+        {
+          "id": "jinpum",
+          "name": "진품",
+          "rate": 0.24,
+          "dupShards": 80,
+          "exchangeShards": 120
+        },
+        {
+          "id": "sinpum",
+          "name": "신품",
+          "rate": 0.06,
+          "dupShards": 240,
+          "exchangeShards": 300
+        }
+      ]
     }
   }
 }

@@ -3823,7 +3823,7 @@
     "fromPassive": "heavyBlade",
     "maxLevel": 1,
     "base": {
-      "damage": 240,
+      "damage": 264,
       "cooldown": 0.85,
       "radius": 3.1,
       "knockback": 0.72,
@@ -3834,7 +3834,7 @@
       "color": "#ffd059",
       "bossDamageMult": 2.2,
       "hitstop": 0.055,
-      "vsBossMult": 1.55
+      "vsBossMult": 1.7
     },
     "descTemplate": "{base.waves}겹 충격파로 휩쓸고 가장자리에서 연쇄 금빛 폭발이 일어납니다.",
     "sect": "shaolin",
@@ -3948,7 +3948,7 @@
     "fromPassive": "chain",
     "maxLevel": 1,
     "base": {
-      "damage": 266,
+      "damage": 242,
       "cooldown": 0.58,
       "count": 4,
       "bounces": 6,
@@ -3961,7 +3961,7 @@
       "hitstop": 0.022,
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.018,
+      "vsBossMult": 0.016,
       "vsMinionMult": 1.88
     },
     "descTemplate": "동시에 {base.count}갈래로 나가 각각 {base.bounces}번씩 적 사이를 튕깁니다.",

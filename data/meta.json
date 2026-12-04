@@ -15,7 +15,7 @@
     "newEnemies": true,
     "antiKiteGate": true,
     "newEnemiesBatch2": false,
-    "hitFeelKnockback": false
+    "hitFeelKnockback": true
   },
   "upgrades": [
     {
@@ -2750,7 +2750,7 @@
       "regenPctPerSec": 0.012
     }
   },
-  "build": "20261204-153216-1a42eb",
+  "build": "20261205-002729-083dc3",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -2779,33 +2779,39 @@
       "elite": 0.4,
       "midBoss": 0,
       "boss": 0
-    }
+    },
+    "preserveNoneMicroPush": true,
+    "pushScale": 3.3,
+    "chaseSlowSec": 0.055,
+    "icdSec": 0.6,
+    "chaseSlowBlendRate": 3,
+    "dominoIcdSec": 0.45
   },
   "allyRescue": {
-    "guardRadius": 4,
-    "guardDamageMult": 0.85,
-    "guardRegenPerSec": 0.004,
+    "guardRadius": 6,
+    "guardDamageMult": 0.9,
+    "guardRegenPerSec": 0.025,
     "guardRegenOnlyWhenClear": true,
     "guardRegenClearRadius": 3,
-    "hitCapRatio": 0.05,
-    "hitCooldown": 0.2,
+    "hitCapRatio": 0.08,
+    "hitCooldown": 0.14,
     "arrivalInvulnSec": 3.5,
     "postRescueInvulnSec": 3,
     "hpSource": "legacy",
-    "hpPerHeroMaxHp": 2.5,
+    "hpPerHeroMaxHp": 1.5,
     "hpBaseMin": 320,
-    "hpStageStep": 0.42,
+    "hpStageStep": 0.11,
     "hpScaleMult": 1,
     "enforceMinHeroHpMult": true,
     "postRescueHpScaleMult": 1,
-    "initialAttackers": 4,
-    "reinforceMinNearby": 4,
+    "initialAttackers": 5,
+    "reinforceMinNearby": 6,
     "reinforceRadius": 6,
-    "reinforceIntervalSec": 4.5,
-    "reinforceBatchMax": 2,
+    "reinforceIntervalSec": 3,
+    "reinforceBatchMax": 3,
     "contactMargin": 0.08,
     "enemyContactCd": 0.8,
-    "unattendedDamageMult": 2.2,
+    "unattendedDamageMult": 1.65,
     "unattendedHitCapRatio": 0.15
   },
   "beaconGuard": {
@@ -2815,6 +2821,7 @@
     "guardRegenOnlyWhenClear": true,
     "guardRegenClearRadius": 3,
     "hitCapRatio": 1,
-    "hitCooldown": 0
+    "hitCooldown": 0,
+    "hpStageStep": 0.64
   }
 }

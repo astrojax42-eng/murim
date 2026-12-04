@@ -37,22 +37,23 @@
       },
       "rank2": {
         "rank": "이류",
-        "name": "쾌검 가속",
-        "desc": "치명타 적중 시 0.3초 공격 대기 25% 단축",
+        "name": "쾌검 연성",
+        "desc": "매화검 대기 -11%, 피해 +11%, 정예·마두 피해 +13%",
         "effect": {
-          "type": "onCritHaste",
-          "duration": 0.3,
-          "cooldownMult": 0.75
+          "type": "capstoneStat",
+          "startSkillCdMult": 0.89,
+          "mightAdd": 0.11,
+          "bossDamageAdd": 0.13
         }
       },
       "rank3": {
         "rank": "일류",
-        "name": "깊은 매화흔",
-        "desc": "매화흔 최대 6중첩",
+        "name": "자하 호체",
+        "desc": "최대 체력 +21, 받는 피해 -7%",
         "effect": {
-          "type": "statusMaxStacks",
-          "status": "bleed",
-          "add": 1
+          "type": "capstoneDefense",
+          "maxHpAdd": 21,
+          "damageTakenMult": 0.93
         }
       },
       "rank4": {
@@ -67,11 +68,11 @@
       "rank5": {
         "rank": "초절정",
         "name": "매화 만개",
-        "desc": "낙화 폭발 범위 +25%, 치명타 피해 +15%",
+        "desc": "낙화 폭발 범위 +29%, 치명타 피해 +28%",
         "effect": {
           "type": "sectAreaAndCritMult",
-          "areaAdd": 0.25,
-          "critMultAdd": 0.15
+          "areaAdd": 0.29,
+          "critMultAdd": 0.28
         }
       },
       "rank6": {
@@ -86,11 +87,13 @@
       "rank7": {
         "rank": "현경",
         "name": "자하 검선",
-        "desc": "시작 시 치명타 +5%, 매화검 재사용 대기 -10% (현경 칭호)",
+        "desc": "치명타 +8%, 매화검 대기 -16%, 마두 피해 +20%, 방어 +1.1 (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
-          "critAdd": 0.05,
-          "startSkillCdMult": 0.9
+          "critAdd": 0.08,
+          "startSkillCdMult": 0.84,
+          "bossDamageAdd": 0.2,
+          "armorAdd": 1.1
         }
       }
     },
@@ -146,21 +149,23 @@
       },
       "rank2": {
         "rank": "이류",
-        "name": "강인한 종소리",
-        "desc": "금종조 재사용 대기 3초 감소",
+        "name": "나한 활보",
+        "desc": "나한권 범위 +26%, 대기 -17%, 피해 +20%, 정예·마두 피해 +22%",
         "effect": {
-          "type": "skillCooldownAdd",
-          "skill": "goldenBell",
-          "add": -3
+          "type": "capstoneStat",
+          "areaAdd": 0.26,
+          "startSkillCdMult": 0.83,
+          "mightAdd": 0.2,
+          "bossDamageAdd": 0.22
         }
       },
       "rank3": {
         "rank": "일류",
         "name": "충격 연쇄",
-        "desc": "밀쳐낸 적이 벽이나 다른 적에 부딪치면 추가 피해 12",
+        "desc": "밀쳐낸 적이 벽이나 다른 적에 부딪치면 추가 피해 24",
         "effect": {
           "type": "knockbackCollisionDamage",
-          "damage": 12
+          "damage": 24
         }
       },
       "rank4": {
@@ -175,12 +180,12 @@
       },
       "rank5": {
         "rank": "초절정",
-        "name": "금강 부동",
-        "desc": "최대 체력 +15, 받는 피해 추가 -5%",
+        "name": "금강 불괴",
+        "desc": "최대 체력 +30, 받는 피해 추가 -11%",
         "effect": {
           "type": "capstoneDefense",
-          "maxHpAdd": 15,
-          "damageTakenMult": 0.95
+          "maxHpAdd": 30,
+          "damageTakenMult": 0.89
         }
       },
       "rank6": {
@@ -195,12 +200,13 @@
       },
       "rank7": {
         "rank": "현경",
-        "name": "달마 환생",
-        "desc": "나한권 범위 +15%, 정예·마두 피해 +12% (현경 칭호)",
+        "name": "달마 화신",
+        "desc": "나한권 범위 +25%, 정예·마두 피해 +25%, 피해 +15% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
-          "areaAdd": 0.15,
-          "bossDamageAdd": 0.12
+          "areaAdd": 0.25,
+          "bossDamageAdd": 0.25,
+          "mightAdd": 0.15
         }
       }
     },
@@ -304,11 +310,11 @@
       "rank7": {
         "rank": "현경",
         "name": "천하 제일방",
-        "desc": "행운 +15%, 취타봉 화염 피해 +20% (현경 칭호)",
+        "desc": "행운 +15%, 취타봉 화염 피해 +10% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
           "luckAdd": 0.15,
-          "zoneDamageAdd": 0.2
+          "zoneDamageAdd": 0.1
         }
       }
     },
@@ -366,21 +372,21 @@
       },
       "rank2": {
         "rank": "이류",
-        "name": "청정 조식",
-        "desc": "태극 장판 안에서 초당 체력 1.5 회복",
+        "name": "음양 양생",
+        "desc": "태극 장판 안에서 초당 체력 0.4 회복",
         "effect": {
           "type": "zoneRegen",
-          "regen": 1.5
+          "regen": 0.4
         }
       },
       "rank3": {
         "rank": "일류",
-        "name": "삼재 검기",
-        "desc": "태극검 검기 +1",
+        "name": "삼재 운기",
+        "desc": "모든 지속 시간 +8%",
         "effect": {
-          "type": "skillAmountAdd",
-          "skill": "taijiSword",
-          "add": 1
+          "type": "statAdd",
+          "stat": "duration",
+          "add": 0.08
         }
       },
       "rank4": {
@@ -394,32 +400,32 @@
       },
       "rank5": {
         "rank": "초절정",
-        "name": "양의 순환",
-        "desc": "재사용 대기 -6%, 모든 지속 시간 +10%",
+        "name": "태극 유전",
+        "desc": "재사용 대기 -3%, 모든 지속 시간 +6%",
         "effect": {
           "type": "capstoneCdDuration",
-          "cooldownAdd": -0.06,
-          "durationAdd": 0.1
+          "cooldownAdd": -0.03,
+          "durationAdd": 0.06
         }
       },
       "rank6": {
         "rank": "화경",
-        "name": "부동심",
-        "desc": "가만히 서 있으면 2초 뒤 피해 +30%",
+        "name": "정중동",
+        "desc": "가만히 서 있으면 2초 뒤 피해 +8%",
         "effect": {
           "type": "stationaryDamageBonus",
           "delay": 2,
-          "add": 0.3
+          "add": 0.08
         }
       },
       "rank7": {
         "rank": "현경",
-        "name": "태극 무위",
-        "desc": "태극검 회전 속도 +20%, 피해 +12% (현경 칭호)",
+        "name": "태극 도성",
+        "desc": "태극검 회전 속도 +6%, 방어력 +0.6 (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
-          "orbitSpeedMult": 1.2,
-          "mightAdd": 0.12
+          "orbitSpeedMult": 1.06,
+          "armorAdd": 0.6
         }
       }
     },
@@ -596,11 +602,11 @@
       "rank3": {
         "rank": "일류",
         "name": "낙검 진동",
-        "desc": "검을 꽂을 때 반경 1.8m 충격파 (피해 18)",
+        "desc": "검을 꽂을 때 반경 2m 충격파 (피해 38)",
         "effect": {
           "type": "summonImpactNova",
-          "radius": 1.8,
-          "damage": 18
+          "radius": 2,
+          "damage": 38
         }
       },
       "rank4": {
@@ -615,11 +621,11 @@
       "rank5": {
         "rank": "초절정",
         "name": "칠성 결계",
-        "desc": "설치물 유지 +20%, 진 안 피해 감소 12%",
+        "desc": "설치물 유지 +30%, 진 안 피해 감소 18%",
         "effect": {
           "type": "summonDurationAndDr",
-          "durationAdd": 0.2,
-          "insideDr": 0.12
+          "durationAdd": 0.3,
+          "insideDr": 0.18
         }
       },
       "rank6": {
@@ -634,11 +640,12 @@
       "rank7": {
         "rank": "현경",
         "name": "전진 검성",
-        "desc": "검진 범위 +15%, 절초 피해 +18% (현경 칭호)",
+        "desc": "검진 범위 +26%, 정예·마두 피해 +26%, 절초 피해 +28% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
-          "areaAdd": 0.15,
-          "ultDamageAdd": 0.18
+          "areaAdd": 0.26,
+          "bossDamageAdd": 0.26,
+          "ultDamageAdd": 0.28
         }
       }
     },
@@ -804,60 +811,61 @@
       },
       "rank2": {
         "rank": "이류",
-        "name": "관통 가세",
-        "desc": "관통할 때마다 피해 +5%",
+        "name": "관통 연타",
+        "desc": "관통할 때마다 피해 +1.5%",
         "effect": {
           "type": "pierceDamageStack",
-          "perPierce": 0.05
+          "perPierce": 0.015
         }
       },
       "rank3": {
         "rank": "일류",
-        "name": "연속 저격",
-        "desc": "처치 시 다음 찌르기 즉시 발동 (재발동 0.4초)",
+        "name": "일격 필살",
+        "desc": "처치 시 다음 찌르기 즉시 발동 (재발동 2.0초)",
         "effect": {
           "type": "killResetCooldown",
           "skill": "sunPiercer",
-          "icd": 0.4
+          "icd": 2
         }
       },
       "rank4": {
         "rank": "절정",
-        "name": "급소 직격",
-        "desc": "치명타 피해 +50%",
+        "name": "예리한 일점",
+        "desc": "치명타 피해 +8%",
         "effect": {
           "type": "statAdd",
           "stat": "critMult",
-          "add": 0.5
+          "add": 0.08
         }
       },
       "rank5": {
         "rank": "초절정",
-        "name": "천리 관통",
-        "desc": "정예·마두 피해 +12%, 투사체 폭 +12%",
+        "name": "파갑 찌르기",
+        "desc": "정예·마두 피해 +4%, 투사체 폭 +5%",
         "effect": {
           "type": "eliteAndWidth",
-          "eliteDamageAdd": 0.12,
-          "widthMult": 1.12
+          "eliteDamageAdd": 0.04,
+          "widthMult": 1.05
         }
       },
       "rank6": {
         "rank": "화경",
-        "name": "쌍일 낙조",
-        "desc": "최대 절초 칸 +1",
+        "name": "일점 응시",
+        "desc": "치명타 확률 +3%",
         "effect": {
-          "type": "ultimateMaxCharges",
-          "charges": 2
+          "type": "statAdd",
+          "stat": "critChance",
+          "add": 0.03
         }
       },
       "rank7": {
         "rank": "현경",
-        "name": "사일 검제",
-        "desc": "사일검 재사용 대기 -10%, 치명타 피해 +20% (현경 칭호)",
+        "name": "점창 사일성",
+        "desc": "사일검 재사용 대기 -4%, 치명타 피해 +5% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
-          "startSkillCdMult": 0.9,
-          "critMultAdd": 0.2
+          "startSkillCdMult": 0.96,
+          "critMultAdd": 0.05
         }
       }
     },
@@ -915,11 +923,13 @@
       "rank2": {
         "rank": "이류",
         "name": "광폭 진동",
-        "desc": "폭발 범위 +25%",
+        "desc": "파심권 범위 +28%, 대기 -22%, 피해 +30%, 정예·마두 피해 +44%",
         "effect": {
-          "type": "skillAreaMult",
-          "skill": "heartBreakerFist",
-          "mult": 1.25
+          "type": "capstoneStat",
+          "areaAdd": 0.28,
+          "startSkillCdMult": 0.78,
+          "mightAdd": 0.3,
+          "bossDamageAdd": 0.44
         }
       },
       "rank3": {
@@ -944,11 +954,11 @@
       "rank5": {
         "rank": "초절정",
         "name": "칠상 투기",
-        "desc": "최대 체력 +15, 폭발 피해 +18%",
+        "desc": "최대 체력 +32, 폭발 피해 +36%",
         "effect": {
           "type": "hpAndExplode",
-          "maxHpAdd": 15,
-          "explodeMult": 1.18
+          "maxHpAdd": 32,
+          "explodeMult": 1.36
         }
       },
       "rank6": {
@@ -963,11 +973,13 @@
       "rank7": {
         "rank": "현경",
         "name": "파천 권성",
-        "desc": "방어력 +2, 체력 50% 미만 흡혈 +1.5% (현경 칭호)",
+        "desc": "방어력 +2, 체력 50% 미만 흡혈 +1.5%, 정예·마두 피해 +20%, 피해 +12% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
           "armorAdd": 2,
-          "lowHpLifesteal": 0.015
+          "lowHpLifesteal": 0.015,
+          "bossDamageAdd": 0.2,
+          "mightAdd": 0.12
         }
       }
     },
@@ -1024,59 +1036,59 @@
       },
       "rank2": {
         "rank": "이류",
-        "name": "경쾌한 발걸음",
-        "desc": "경공 재사용 대기 1초 감소",
+        "name": "질풍 경신",
+        "desc": "경공 재사용 대기 0.4초 감소",
         "effect": {
           "type": "dashCooldownAdd",
-          "add": -1
+          "add": -0.4
         }
       },
       "rank3": {
         "rank": "일류",
-        "name": "뇌전 일격",
-        "desc": "경공 직후 2초 치명타 +25%",
+        "name": "번개 일섬",
+        "desc": "경공 직후 2초 치명타 +6%",
         "effect": {
           "type": "postDashCritBonus",
           "duration": 2,
-          "add": 0.25
+          "add": 0.06
         }
       },
       "rank4": {
         "rank": "절정",
-        "name": "삼단 운룡보",
-        "desc": "경공 3회 충전",
+        "name": "운룡 연보",
+        "desc": "경공 2회 충전",
         "effect": {
           "type": "dashMaxCharges",
-          "charges": 3
+          "charges": 2
         }
       },
       "rank5": {
         "rank": "초절정",
-        "name": "전광 잔영",
-        "desc": "이동 속도 +6%, 질주 최대 피해 +15%",
+        "name": "질주 가속",
+        "desc": "이동 속도 +3%, 질주 최대 피해 +5%",
         "effect": {
           "type": "speedAndRunCap",
-          "moveSpeedMult": 1.06,
-          "runCapAdd": 0.15
+          "moveSpeedMult": 1.03,
+          "runCapAdd": 0.05
         }
       },
       "rank6": {
         "rank": "화경",
-        "name": "질풍 강기",
-        "desc": "기본 이동 속도(3.0) 초과분의 50%만큼 공격 피해 증가",
+        "name": "어풍 행공",
+        "desc": "기본 이동 속도(3.0) 초과분의 15%만큼 공격 피해 증가",
         "effect": {
           "type": "speedToMightRatio",
-          "ratio": 0.5
+          "ratio": 0.15
         }
       },
       "rank7": {
         "rank": "현경",
-        "name": "곤륜 뇌제",
-        "desc": "경공 재사용 대기 -0.5초, 모든 피해 +10% (현경 칭호)",
+        "name": "곤륜 검선",
+        "desc": "경공 재사용 대기 0.3초 감소, 치명타 +4% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
-          "dashCdAdd": -0.5,
-          "mightAdd": 0.1
+          "dashCdAdd": -0.3,
+          "critAdd": 0.04
         }
       }
     },

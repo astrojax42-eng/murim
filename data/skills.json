@@ -288,8 +288,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "distanceM": 0.35,
+      "impulse": 0.44
     }
   },
   "drunkStaff": {
@@ -314,7 +314,7 @@
       "color": "#91c967",
       "hitstop": 0.045,
       "vsMinionMult": 1.7,
-      "vsBossMult": 0.9
+      "vsBossMult": 0.46
     },
     "levels": [
       {},
@@ -327,15 +327,15 @@
       {
         "comboZoneRadius": 0.35,
         "cooldown": -0.05,
-        "damage": 23,
-        "comboZoneDps": 1.8
+        "damage": 13,
+        "comboZoneDps": 0.9
       },
       {
         "comboEvery": -1,
         "comboZoneRadius": 0.45,
         "comboZoneDuration": 0.55,
-        "damage": 18,
-        "comboZoneDps": 2.9
+        "damage": 9,
+        "comboZoneDps": 1.2
       }
     ],
     "evolve": {
@@ -437,8 +437,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "distanceM": 0.36,
+      "impulse": 0.44
     }
   },
   "taijiSword": {
@@ -462,7 +462,7 @@
       "vsMinionMult": 3.3,
       "targetHitIntervalSec": 0.2,
       "maxHitsPerSecPerTarget": 4.8,
-      "vsBossMult": 0.65
+      "vsBossMult": 0.52
     },
     "levels": [
       {},
@@ -474,13 +474,13 @@
       {
         "count": 1,
         "speed": 0.45,
-        "damage": 22
+        "damage": 18
       },
       {
         "count": 1,
         "radius": 0.3,
         "speed": 0.65,
-        "damage": 22
+        "damage": 16
       }
     ],
     "evolve": {
@@ -1044,13 +1044,13 @@
       {
         "radius": 0.12,
         "cooldown": -0.03,
-        "damage": 5
+        "damage": 3.5
       },
       {
         "count": 1,
         "radius": 0.16,
         "cooldown": -0.03,
-        "damage": 3
+        "damage": 2
       }
     ],
     "evolve": {
@@ -1304,8 +1304,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.35,
-      "impulse": 0.42
+      "distanceM": 0.26,
+      "impulse": 0.32
     }
   },
   "lightningSlash": {
@@ -1329,9 +1329,9 @@
       "arc": 132,
       "bossDamageMult": 1.05,
       "hitstop": 0.035,
-      "vsMinionMult": 2.35,
+      "vsMinionMult": 1.78,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 2.05
+      "vsBossMult": 0.85
     },
     "levels": [
       {},
@@ -1343,13 +1343,13 @@
       {
         "radius": 0.12,
         "cooldown": -0.06,
-        "damage": 14
+        "damage": 8
       },
       {
         "count": 1,
         "radius": 0.16,
         "cooldown": -0.06,
-        "damage": 8
+        "damage": 4
       }
     ],
     "evolve": {
@@ -1581,9 +1581,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "tier": "light",
+      "distanceM": 0.4,
+      "impulse": 0.5
     }
   },
   "begging": {
@@ -3833,9 +3833,9 @@
       "explodeDamage"
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
     }
   },
   "drunk8": {
@@ -3850,7 +3850,7 @@
     "fromPassive": "fate",
     "maxLevel": 1,
     "base": {
-      "damage": 252,
+      "damage": 145,
       "cooldown": 0.37,
       "range": 2.95,
       "arc": 134,
@@ -3862,7 +3862,7 @@
       "color": "#ff9642",
       "bossDamageMult": 1.3,
       "hitstop": 0.048,
-      "vsBossMult": 0.95
+      "vsBossMult": 0.4
     },
     "descTemplate": "매 타격마다 술병이 날아가며 {base.comboZoneDuration:sec} 불길 장판이 넓게 타오릅니다.",
     "sect": "gaibang",
@@ -3890,7 +3890,7 @@
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 336,
+      "damage": 248,
       "cooldown": 0.38,
       "count": 4,
       "radius": 1.85,
@@ -3903,8 +3903,8 @@
       "hitstop": 0.028,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.21,
-      "vsMinionMult": 2.25
+      "vsBossMult": 0.14,
+      "vsMinionMult": 1.65
     },
     "descTemplate": "검기 {base.count}개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다.",
     "sect": "wudang",
@@ -3972,7 +3972,7 @@
     "fromPassive": "longevity",
     "maxLevel": 1,
     "base": {
-      "damage": 132,
+      "damage": 162,
       "cooldown": 1.8,
       "radius": 2.05,
       "duration": 12.5,
@@ -3983,7 +3983,7 @@
       "bossDamageMult": 1.55,
       "knockback": 1,
       "hitstop": 0.038,
-      "vsBossMult": 0.48,
+      "vsBossMult": 0.72,
       "vsMinionMult": 1.75
     },
     "descTemplate": "{base.maxActive}자루의 검이 칠성 진형을 이뤄 천천히 따라오며 적을 베어냅니다.",
@@ -4033,9 +4033,9 @@
       "damage"
     ],
     "hitFeelKnockback": {
-      "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
     }
   },
   "nineSunsPierce": {
@@ -4050,7 +4050,7 @@
     "fromPassive": "innerPower",
     "maxLevel": 1,
     "base": {
-      "damage": 137,
+      "damage": 108,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -4062,8 +4062,8 @@
       "color": "#ff9e52",
       "hitstop": 0.055,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.12,
-      "vsMinionMult": 2.85
+      "vsBossMult": 0.08,
+      "vsMinionMult": 2.05
     },
     "descTemplate": "{base.count}줄기 검기가 부채로 퍼졌다가 한 점으로 꿰뚫습니다.",
     "sect": "diancang",
@@ -4090,7 +4090,7 @@
     "fromPassive": "ironShirt",
     "maxLevel": 1,
     "base": {
-      "damage": 460,
+      "damage": 550,
       "cooldown": 0.34,
       "arc": 160,
       "range": 3.8,
@@ -4103,7 +4103,7 @@
       "waves": 3,
       "bossDamageMult": 9.8,
       "hitstop": 0.06,
-      "vsBossMult": 3.5
+      "vsBossMult": 5.2
     },
     "descTemplate": "{base.comboEvery}타마다 체력 {base.hpCost}을 소모해 폭발이 연쇄로 {base.waves}번 터집니다.",
     "sect": "kongtong",
@@ -4114,9 +4114,9 @@
       "explodeDamage"
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.75,
-      "impulse": 0.88
+      "tier": "light",
+      "distanceM": 0.62,
+      "impulse": 0.74
     }
   },
   "thunderDragon": {
@@ -4131,7 +4131,7 @@
     "fromPassive": "lightStep",
     "maxLevel": 1,
     "base": {
-      "damage": 270,
+      "damage": 175,
       "cooldown": 0.54,
       "count": 4,
       "pierce": 99,
@@ -4143,8 +4143,8 @@
       "bossDamageMult": 0.9,
       "hitstop": 0.042,
       "maxHitsPerTarget": 1,
-      "vsBossMult": 0.85,
-      "vsMinionMult": 1.75
+      "vsBossMult": 0.34,
+      "vsMinionMult": 1.15
     },
     "descTemplate": "용 모양 번개 {base.count}줄기가 직선으로 뻗어 나가 적을 꿰뚫습니다.",
     "sect": "kunlun",
@@ -5099,9 +5099,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "heavy",
-      "distanceM": 1.45,
-      "impulse": 1.65
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
     }
   },
   "myriadSwords": {
@@ -5323,9 +5323,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
     }
   },
   "settingSunBeam": {
@@ -6014,8 +6014,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "distanceM": 0.35,
+      "impulse": 0.44
     }
   },
   "shaolin_prayerBeads": {
@@ -6195,9 +6195,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
     }
   },
   "gaibang_fireGourd": {
@@ -6362,9 +6362,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
     }
   },
   "gaibang_drunkStep": {
@@ -6445,8 +6445,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "distanceM": 0.23,
+      "impulse": 0.29
     }
   },
   "wudang_cloudPalm": {
@@ -6959,9 +6959,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
     }
   },
   "zhongnan_starFall": {
@@ -7470,9 +7470,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
     }
   },
   "diancang_fanRays": {
@@ -7728,8 +7728,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "medium",
-      "distanceM": 0.9,
-      "impulse": 1.05
+      "distanceM": 0.72,
+      "impulse": 0.85
     }
   },
   "kongtong_quakeStomp": {
@@ -7810,9 +7810,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "medium",
-      "distanceM": 0.8,
-      "impulse": 0.94
+      "tier": "light",
+      "distanceM": 0.58,
+      "impulse": 0.7
     }
   },
   "kongtong_ironUpper": {
@@ -7901,8 +7901,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "distanceM": 0.35,
+      "impulse": 0.42
     }
   },
   "kongtong_gritShell": {
@@ -7983,9 +7983,9 @@
       }
     ],
     "hitFeelKnockback": {
-      "tier": "light",
-      "distanceM": 0.35,
-      "impulse": 0.42
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
     }
   },
   "kunlun_frostWave": {
@@ -8254,8 +8254,8 @@
     ],
     "hitFeelKnockback": {
       "tier": "light",
-      "distanceM": 0.45,
-      "impulse": 0.55
+      "distanceM": 0.4,
+      "impulse": 0.5
     }
   },
   "moonChakram": {

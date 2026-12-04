@@ -3,7 +3,7 @@
   "image": "grunt.webp",
   "atlasSize": [
     616,
-    748
+    934
   ],
   "cell": [
     200,
@@ -117,6 +117,32 @@
           ]
         ]
       }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            748,
+            200,
+            182
+          ],
+          [
+            208,
+            748,
+            200,
+            182
+          ],
+          [
+            412,
+            748,
+            200,
+            182
+          ]
+        ]
+      }
     }
   },
   "recommendedHeightRatio": 0.85,
@@ -124,5 +150,5 @@
   "sourceType": "veo_hires_clean_plus_hit_die_strip",
   "tier": "enemy",
   "priority": "boot",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

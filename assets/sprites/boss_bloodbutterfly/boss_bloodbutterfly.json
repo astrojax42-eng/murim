@@ -2,8 +2,8 @@
   "id": "boss_bloodbutterfly",
   "image": "boss_bloodbutterfly.webp",
   "atlasSize": [
-    1372,
-    856
+    1828,
+    1282
   ],
   "cell": [
     452,
@@ -49,6 +49,12 @@
             422
           ],
           [
+            1372,
+            4,
+            452,
+            422
+          ],
+          [
             4,
             430,
             452,
@@ -59,10 +65,36 @@
             430,
             452,
             422
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             916,
             430,
+            452,
+            422
+          ],
+          [
+            1372,
+            430,
+            452,
+            422
+          ],
+          [
+            4,
+            856,
+            452,
+            422
+          ],
+          [
+            460,
+            856,
             452,
             422
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_45_boss33_v1"
 }

@@ -88,9 +88,9 @@
     ]
   },
   "tierSummaryKB": {
-    "boot": 660.8,
-    "ch01": 1057.4,
-    "lazy": 8857.2
+    "boot": 765.4,
+    "ch01": 1215.4,
+    "lazy": 9292.3
   },
   "stageLazyBundles": {
     "ch01": [
@@ -189,20 +189,20 @@
     ]
   },
   "stageLazyBundlesKB": {
-    "ch01": 962.1,
-    "ch07": 786.0,
-    "ch06": 597.8,
-    "ch11": 635.4,
-    "ch08": 725.7,
-    "ch03": 668.6,
-    "ch10": 686.5,
-    "ch09": 618.6,
-    "ch05": 690.5,
-    "ch02": 729.4,
-    "ch04": 670.1
+    "ch01": 1069.3,
+    "ch07": 781.1,
+    "ch06": 609.7,
+    "ch11": 656.1,
+    "ch08": 742.2,
+    "ch03": 661.7,
+    "ch10": 672.9,
+    "ch09": 614.1,
+    "ch05": 682.9,
+    "ch02": 765.3,
+    "ch04": 697.6
   },
   "totalSprites": 73,
-  "totalKB": 10575.4,
+  "totalKB": 11273.1,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -225,8 +225,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 48924,
-      "kb": 47.8
+      "bytes": 59552,
+      "kb": 58.2
     },
     "assassin": {
       "image": "assassin/assassin.webp",
@@ -249,8 +249,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 48876,
-      "kb": 47.7
+      "bytes": 62748,
+      "kb": 61.3
     },
     "bomber": {
       "image": "bomber/bomber.webp",
@@ -273,8 +273,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 51326,
-      "kb": 50.1
+      "bytes": 60704,
+      "kb": 59.3
     },
     "boss_blackwind": {
       "image": "boss_blackwind/boss_blackwind.webp",
@@ -295,8 +295,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 124846,
-      "kb": 121.9
+      "bytes": 144770,
+      "kb": 141.4
     },
     "boss_bloodbutterfly": {
       "image": "boss_bloodbutterfly/boss_bloodbutterfly.webp",
@@ -339,8 +339,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 128302,
-      "kb": 125.3
+      "bytes": 148232,
+      "kb": 144.8
     },
     "boss_cultlord": {
       "image": "boss_cultlord/boss_cultlord.webp",
@@ -361,8 +361,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 148278,
-      "kb": 144.8
+      "bytes": 176564,
+      "kb": 172.4
     },
     "boss_ghostarcher": {
       "image": "boss_ghostarcher/boss_ghostarcher.webp",
@@ -383,8 +383,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 150124,
-      "kb": 146.6
+      "bytes": 170420,
+      "kb": 166.4
     },
     "boss_ironrakshasa": {
       "image": "boss_ironrakshasa/boss_ironrakshasa.webp",
@@ -493,8 +493,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 168880,
-      "kb": 164.9
+      "bytes": 206554,
+      "kb": 201.7
     },
     "boss_yinyangtwins": {
       "image": "boss_yinyangtwins/boss_yinyangtwins.webp",
@@ -515,8 +515,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 197622,
-      "kb": 193.0
+      "bytes": 225774,
+      "kb": 220.5
     },
     "diancang": {
       "image": "diancang/diancang.webp",
@@ -547,8 +547,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 310270,
-      "kb": 303.0
+      "bytes": 347952,
+      "kb": 339.8
     },
     "elite_ch01_a": {
       "image": "elite_ch01_a/elite_ch01_a.webp",
@@ -571,8 +571,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 151204,
-      "kb": 147.7
+      "bytes": 180282,
+      "kb": 176.1
     },
     "elite_ch01_b": {
       "image": "elite_ch01_b/elite_ch01_b.webp",
@@ -595,8 +595,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 129810,
-      "kb": 126.8
+      "bytes": 156278,
+      "kb": 152.6
     },
     "elite_ch01_c": {
       "image": "elite_ch01_c/elite_ch01_c.webp",
@@ -619,8 +619,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 125412,
-      "kb": 122.5
+      "bytes": 158564,
+      "kb": 154.8
     },
     "emei": {
       "image": "emei/emei.webp",
@@ -684,8 +684,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 441486,
-      "kb": 431.1
+      "bytes": 502490,
+      "kb": 490.7
     },
     "grunt": {
       "image": "grunt/grunt.webp",
@@ -708,8 +708,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 56536,
-      "kb": 55.2
+      "bytes": 69730,
+      "kb": 68.1
     },
     "huashan": {
       "image": "huashan/huashan.webp",
@@ -741,8 +741,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 497058,
-      "kb": 485.4
+      "bytes": 559846,
+      "kb": 546.7
     },
     "jiangshi": {
       "image": "jiangshi/jiangshi.webp",
@@ -765,8 +765,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 50102,
-      "kb": 48.9
+      "bytes": 60022,
+      "kb": 58.6
     },
     "kongtong": {
       "image": "kongtong/kongtong.webp",
@@ -829,8 +829,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 423006,
-      "kb": 413.1
+      "bytes": 472800,
+      "kb": 461.7
     },
     "qingcheng": {
       "image": "qingcheng/qingcheng.webp",
@@ -861,8 +861,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 406802,
-      "kb": 397.3
+      "bytes": 454400,
+      "kb": 443.8
     },
     "shaman": {
       "image": "shaman/shaman.webp",
@@ -885,8 +885,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 58038,
-      "kb": 56.7
+      "bytes": 66536,
+      "kb": 65.0
     },
     "shaolin": {
       "image": "shaolin/shaolin.webp",
@@ -918,8 +918,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 417242,
-      "kb": 407.5
+      "bytes": 478542,
+      "kb": 467.3
     },
     "shield": {
       "image": "shield/shield.webp",
@@ -942,8 +942,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 50466,
-      "kb": 49.3
+      "bytes": 59644,
+      "kb": 58.2
     },
     "wolf": {
       "image": "wolf/wolf.webp",
@@ -966,8 +966,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 73060,
-      "kb": 71.3
+      "bytes": 94168,
+      "kb": 92.0
     },
     "wudang": {
       "image": "wudang/wudang.webp",
@@ -998,8 +998,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 373460,
-      "kb": 364.7
+      "bytes": 416412,
+      "kb": 406.7
     },
     "zhongnan": {
       "image": "zhongnan/zhongnan.webp",
@@ -1030,8 +1030,8 @@
         "ult7"
       ],
       "static": false,
-      "bytes": 300142,
-      "kb": 293.1
+      "bytes": 332350,
+      "kb": 324.6
     },
     "miniboss_ch01_a": {
       "image": "miniboss_ch01_a/miniboss_ch01_a.webp",
@@ -1074,8 +1074,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 104352,
-      "kb": 101.9
+      "bytes": 108022,
+      "kb": 105.5
     },
     "miniboss_ch02_a": {
       "image": "miniboss_ch02_a/miniboss_ch02_a.webp",
@@ -1316,8 +1316,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 119270,
-      "kb": 116.5
+      "bytes": 123032,
+      "kb": 120.1
     },
     "miniboss_ch07_b": {
       "image": "miniboss_ch07_b/miniboss_ch07_b.webp",
@@ -1470,8 +1470,8 @@
         "run"
       ],
       "static": false,
-      "bytes": 106224,
-      "kb": 103.7
+      "bytes": 96828,
+      "kb": 94.6
     },
     "miniboss_ch11_a": {
       "image": "miniboss_ch11_a/miniboss_ch11_a.webp",
@@ -1537,8 +1537,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 65434,
-      "kb": 63.9
+      "bytes": 63428,
+      "kb": 61.9
     },
     "grunt_ch03": {
       "image": "grunt_ch03/grunt_ch03.webp",
@@ -1680,8 +1680,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 62276,
-      "kb": 60.8,
+      "bytes": 59752,
+      "kb": 58.4,
       "stage": "ch01"
     },
     "drummer": {
@@ -1704,8 +1704,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 65658,
-      "kb": 64.1,
+      "bytes": 61032,
+      "kb": 59.6,
       "stage": "ch03"
     },
     "netter": {
@@ -1728,8 +1728,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 88222,
-      "kb": 86.2,
+      "bytes": 87320,
+      "kb": 85.3,
       "stage": "ch02"
     },
     "swarm_bug": {
@@ -1752,8 +1752,8 @@
         "die"
       ],
       "static": false,
-      "bytes": 130584,
-      "kb": 127.5,
+      "bytes": 122760,
+      "kb": 119.9,
       "stage": "ch05"
     },
     "charger": {

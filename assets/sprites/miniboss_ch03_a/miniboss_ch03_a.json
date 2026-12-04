@@ -2,8 +2,8 @@
   "id": "miniboss_ch03_a",
   "image": "miniboss_ch03_a.webp",
   "atlasSize": [
-    1394,
-    368
+    838,
+    732
   ],
   "cell": [
     274,
@@ -49,14 +49,20 @@
             360
           ],
           [
-            838,
             4,
+            368,
             274,
             360
           ],
           [
-            1116,
-            4,
+            282,
+            368,
+            274,
+            360
+          ],
+          [
+            560,
+            368,
             274,
             360
           ]
@@ -66,5 +72,5 @@
   },
   "tier": "miniboss",
   "priority": "lazy",
-  "pipelineVersion": "p1_40_miniboss_v1"
+  "pipelineVersion": "p1_45_boss33_v1"
 }

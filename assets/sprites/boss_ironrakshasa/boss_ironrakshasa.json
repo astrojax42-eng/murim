@@ -2,8 +2,8 @@
   "id": "boss_ironrakshasa",
   "image": "boss_ironrakshasa.webp",
   "atlasSize": [
-    943,
-    840
+    1256,
+    1258
   ],
   "cell": [
     309,
@@ -49,6 +49,12 @@
             414
           ],
           [
+            943,
+            4,
+            309,
+            414
+          ],
+          [
             4,
             422,
             309,
@@ -59,10 +65,36 @@
             422,
             309,
             414
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             630,
             422,
+            309,
+            414
+          ],
+          [
+            943,
+            422,
+            309,
+            414
+          ],
+          [
+            4,
+            840,
+            309,
+            414
+          ],
+          [
+            317,
+            840,
             309,
             414
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

@@ -14,7 +14,8 @@
     "bossEnrage": true,
     "newEnemies": true,
     "antiKiteGate": true,
-    "newEnemiesBatch2": false
+    "newEnemiesBatch2": false,
+    "hitFeelKnockback": false
   },
   "upgrades": [
     {
@@ -2749,5 +2750,46 @@
       "regenPctPerSec": 0.012
     }
   },
-  "build": "20261204-090919-cc2e68"
+  "build": "20261204-111358-b84d4f",
+  "hitFeelKnockback": {
+    "tiers": {
+      "none": {
+        "label": "없음",
+        "distanceM": 0,
+        "impulse": 0
+      },
+      "light": {
+        "label": "약",
+        "distanceM": 0.45,
+        "impulse": 0.55
+      },
+      "medium": {
+        "label": "중",
+        "distanceM": 0.9,
+        "impulse": 1.05
+      },
+      "heavy": {
+        "label": "강",
+        "distanceM": 1.45,
+        "impulse": 1.65
+      }
+    },
+    "targetMult": {
+      "normal": 1,
+      "elite": 0.4,
+      "midBoss": 0,
+      "boss": 0
+    }
+  },
+  "allyRescue": {
+    "guardRadius": 4,
+    "guardDamageMult": 0.75,
+    "guardRegenPerSec": 0.006,
+    "guardRegenOnlyWhenClear": true,
+    "guardRegenClearRadius": 3,
+    "hitCapRatio": 0.05,
+    "hitCooldown": 0.22,
+    "arrivalInvulnSec": 4,
+    "postRescueInvulnSec": 3
+  }
 }

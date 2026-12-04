@@ -1079,7 +1079,8 @@
       "phase3CooldownSec": 2.2,
       "phase2Tint": "#d62839",
       "phase3Tint": "#ff1e42"
-    }
+    },
+    "portraitKey": "boss_blackwind_face"
   },
   "boss_thousandface": {
     "id": "boss_thousandface",
@@ -1253,7 +1254,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2.15
-    }
+    },
+    "portraitKey": "boss_thousandface_face"
   },
   "boss_ironrakshasa": {
     "id": "boss_ironrakshasa",
@@ -1423,7 +1425,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2.15
-    }
+    },
+    "portraitKey": "boss_ironrakshasa_face"
   },
   "boss_yinyangtwins": {
     "id": "boss_yinyangtwins",
@@ -1608,7 +1611,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2.1
-    }
+    },
+    "portraitKey": "boss_yinyangtwins_face"
   },
   "elite_ch05_a": {
     "id": "elite_ch05_a",
@@ -2980,7 +2984,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2.05
-    }
+    },
+    "portraitKey": "boss_poisonmatron_face"
   },
   "boss_corpseking": {
     "id": "boss_corpseking",
@@ -3174,7 +3179,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2.05
-    }
+    },
+    "portraitKey": "boss_corpseking_face"
   },
   "boss_bloodbutterfly": {
     "id": "boss_bloodbutterfly",
@@ -3371,7 +3377,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2
-    }
+    },
+    "portraitKey": "boss_bloodbutterfly_face"
   },
   "boss_ghostbow": {
     "id": "boss_ghostbow",
@@ -3557,7 +3564,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2
-    }
+    },
+    "portraitKey": "boss_ghostbow_face"
   },
   "boss_mountainbear": {
     "id": "boss_mountainbear",
@@ -3750,7 +3758,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 2.05
-    }
+    },
+    "portraitKey": "boss_mountainbear_face"
   },
   "boss_leftenvoy": {
     "id": "boss_leftenvoy",
@@ -3946,7 +3955,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 1.95
-    }
+    },
+    "portraitKey": "boss_leftenvoy_face"
   },
   "boss_bloodlord": {
     "id": "boss_bloodlord",
@@ -4205,7 +4215,8 @@
       "phase3HpRatio": 0.35,
       "speedBonusPerPhase": 0.1,
       "phase3CooldownSec": 1.9
-    }
+    },
+    "portraitKey": "boss_bloodlord_face"
   },
   "miniboss_ch01_a": {
     "id": "miniboss_ch01_a",
@@ -4308,7 +4319,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch01_a_face"
   },
   "miniboss_ch01_b": {
     "id": "miniboss_ch01_b",
@@ -4335,7 +4347,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 155,
-    "introLine": "도객님께 닿기 전에 내 철도부터 넘어 서라.",
+    "introLine": "도객님께 닿기 전에 내 철도부터 넘어서라.",
     "patterns": [
       {
         "id": "mb1b_fan",
@@ -4413,7 +4425,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch01_b_face"
   },
   "miniboss_ch02_a": {
     "id": "miniboss_ch02_a",
@@ -4502,7 +4515,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch02_a_face"
   },
   "miniboss_ch02_b": {
     "id": "miniboss_ch02_b",
@@ -4592,7 +4606,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch02_b_face"
   },
   "miniboss_ch03_a": {
     "id": "miniboss_ch03_a",
@@ -4682,7 +4697,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch03_a_face"
   },
   "miniboss_ch03_b": {
     "id": "miniboss_ch03_b",
@@ -4772,7 +4788,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch03_b_face"
   },
   "miniboss_ch04_a": {
     "id": "miniboss_ch04_a",
@@ -4863,7 +4880,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch04_a_face"
   },
   "miniboss_ch04_b": {
     "id": "miniboss_ch04_b",
@@ -4952,7 +4970,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch04_b_face"
   },
   "miniboss_ch05_a": {
     "id": "miniboss_ch05_a",
@@ -5042,7 +5061,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch05_a_face"
   },
   "miniboss_ch05_b": {
     "id": "miniboss_ch05_b",
@@ -5132,7 +5152,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch05_b_face"
   },
   "miniboss_ch06_a": {
     "id": "miniboss_ch06_a",
@@ -5222,7 +5243,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch06_a_face"
   },
   "miniboss_ch06_b": {
     "id": "miniboss_ch06_b",
@@ -5312,7 +5334,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch06_b_face"
   },
   "miniboss_ch07_a": {
     "id": "miniboss_ch07_a",
@@ -5402,7 +5425,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch07_a_face"
   },
   "miniboss_ch07_b": {
     "id": "miniboss_ch07_b",
@@ -5491,7 +5515,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch07_b_face"
   },
   "miniboss_ch08_a": {
     "id": "miniboss_ch08_a",
@@ -5582,7 +5607,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch08_a_face"
   },
   "miniboss_ch08_b": {
     "id": "miniboss_ch08_b",
@@ -5671,7 +5697,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch08_b_face"
   },
   "miniboss_ch09_a": {
     "id": "miniboss_ch09_a",
@@ -5761,7 +5788,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch09_a_face"
   },
   "miniboss_ch09_b": {
     "id": "miniboss_ch09_b",
@@ -5851,7 +5879,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch09_b_face"
   },
   "miniboss_ch10_a": {
     "id": "miniboss_ch10_a",
@@ -5940,7 +5969,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch10_a_face"
   },
   "miniboss_ch10_b": {
     "id": "miniboss_ch10_b",
@@ -6029,7 +6059,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch10_b_face"
   },
   "miniboss_ch11_a": {
     "id": "miniboss_ch11_a",
@@ -6118,7 +6149,8 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch11_a_face"
   },
   "miniboss_ch11_b": {
     "id": "miniboss_ch11_b",
@@ -6208,12 +6240,13 @@
         "cooldown": 1.6,
         "telegraphColor": "#ff5252"
       }
-    }
+    },
+    "portraitKey": "miniboss_ch11_b_face"
   },
   "boss_ch01_n1": {
     "id": "boss_ch01_n1",
-    "name": "혈풍 선봉장",
-    "title": "화산 입구 약탈대장",
+    "name": "혈풍 약탈총장",
+    "title": "매화림 첫밤 선봉총장",
     "hp": 114000,
     "speed": 2.8,
     "damage": 20,
@@ -6234,7 +6267,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 90,
-    "introLine": "매화림의 첫 피는 내가 거두겠다. 덤벼 보아라.",
+    "introLine": "선봉대를 뚫고 여기까지 버텼느냐. 매화림의 첫밤은 내 칼끝에서 끝난다.",
     "patterns": [
       {
         "id": "boss_ch01_n1_cone",
@@ -6293,7 +6326,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "혈풍 선봉장: \"선봉이 여기서 꺾이다니.\"",
+    "deathLine": "혈풍 약탈총장: \"화산의 검기가 이토록 매서울 줄이야.\"",
     "enrageStartSec": 90,
     "noRepeatLast": 2,
     "idleActions": {
@@ -6317,8 +6350,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "혈풍 선봉장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "혈풍 약탈총장: \"제법 버티는군. 매화림째 붉게 물들여 주마.\""
+    },
+    "portraitKey": "miniboss_ch01_b_face"
   },
   "boss_ch01_n2": {
     "id": "boss_ch01_n2",
@@ -6344,7 +6378,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 155,
-    "introLine": "도객님께 닿기 전에 내 철도부터 넘어 서라.",
+    "introLine": "도객님께 닿기 전에 내 철도부터 넘어서라.",
     "patterns": [
       {
         "id": "boss_ch01_n2_cone",
@@ -6428,12 +6462,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "흑도 부관: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch01_b_face"
   },
   "boss_ch02_n1": {
     "id": "boss_ch02_n1",
-    "name": "백면 암살두목",
-    "title": "저잣거리 그림자 우두머리",
+    "name": "백면 야행총관",
+    "title": "낙양 첫밤 암살 지휘관",
     "hp": 232000,
     "speed": 2.86,
     "damage": 30,
@@ -6454,7 +6489,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 100,
-    "introLine": "골목 그림자마다 내 칼날이 숨어 있다. 피할 곳은 없다.",
+    "introLine": "살수들을 따돌렸다니 눈썰미가 제법이구나. 이제 진짜 그림자를 상대해 보거라.",
     "patterns": [
       {
         "id": "miniboss_ch02_a_p1",
@@ -6498,7 +6533,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "백면 암살두목: \"그림자가 들켰군.\"",
+    "deathLine": "백면 야행총관: \"낙양의 밤거리에 아직 기개가 남았군.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -6522,8 +6557,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "백면 암살두목: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "백면 야행총관: \"어둠이 더 깊어진다. 발밑 그림자를 조심하거라.\""
+    },
+    "portraitKey": "miniboss_ch02_b_face"
   },
   "boss_ch02_n2": {
     "id": "boss_ch02_n2",
@@ -6619,12 +6655,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "화약 총관: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch02_b_face"
   },
   "boss_ch03_n1": {
     "id": "boss_ch03_n1",
-    "name": "철갑 파문승",
-    "title": "산문 파괴 선봉",
+    "name": "철갑 파계총장",
+    "title": "숭산 첫밤 산문 돌파장",
     "hp": 188000,
     "speed": 3.18,
     "damage": 71,
@@ -6645,7 +6682,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 110,
-    "introLine": "계율을 버린 주먹이 얼마나 무거운지 맛보아라.",
+    "introLine": "산문 앞 선봉을 꺾었다 한들 내 무쇠 주먹 앞에서는 소용없다.",
     "patterns": [
       {
         "id": "miniboss_ch03_a_p1",
@@ -6690,7 +6727,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "철갑 파문승: \"결국 산문의 벽을 못 넘었군.\"",
+    "deathLine": "철갑 파계총장: \"숭산의 법도가 아직 무너지지 않았구나.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -6714,8 +6751,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "철갑 파문승: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "철갑 파계총장: \"철갑이 울린다. 돌계단째 부숴 버리겠다.\""
+    },
+    "portraitKey": "miniboss_ch03_b_face"
   },
   "boss_ch03_n2": {
     "id": "boss_ch03_n2",
@@ -6811,12 +6849,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "혈철 수문장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch03_b_face"
   },
   "boss_ch04_n1": {
     "id": "boss_ch04_n1",
-    "name": "음기 주술장",
-    "title": "해검지 흑진 지휘관",
+    "name": "음기 흑진도사",
+    "title": "해검지 첫밤 주술 총관",
     "hp": 222000,
     "speed": 2.95,
     "damage": 85,
@@ -6837,7 +6876,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 120,
-    "introLine": "해검지의 맑은 물이 내 음기에 차갑게 얼어붙으리라.",
+    "introLine": "흑진의 첫 관문을 넘었느냐. 해검지 수면 아래 깔린 한기를 맛보거라.",
     "patterns": [
       {
         "id": "miniboss_ch04_a_p1",
@@ -6883,7 +6922,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "음기 주술장: \"음기가 흩어져 버렸군.\"",
+    "deathLine": "음기 흑진도사: \"태극의 흐름이 내 음기를 흘려보내다니.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -6907,8 +6946,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "음기 주술장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "음기 흑진도사: \"물결이 얼어붙는다. 한 걸음도 움직이지 못하리라.\""
+    },
+    "portraitKey": "miniboss_ch04_b_face"
   },
   "boss_ch04_n2": {
     "id": "boss_ch04_n2",
@@ -7003,12 +7043,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "양염 호법: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch04_b_face"
   },
   "boss_ch05_n1": {
     "id": "boss_ch05_n1",
-    "name": "녹독 약사",
-    "title": "금정 독안개 살포장",
+    "name": "녹독 제독사",
+    "title": "금정 첫밤 독무 총책",
     "hp": 228000,
     "speed": 2.92,
     "damage": 42,
@@ -7029,7 +7070,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 130,
-    "introLine": "우물에 푼 독안개다. 숨 한 번 들이마시면 끝이다.",
+    "introLine": "옅은 독안개를 견뎠다고 방심하지 마라. 금정의 진짜 독무는 지금부터다.",
     "patterns": [
       {
         "id": "miniboss_ch05_a_p1",
@@ -7074,7 +7115,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "녹독 약사: \"해독도 없이 버텨 내다니.\"",
+    "deathLine": "녹독 제독사: \"이 독을 견디며 끝까지 버티다니.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -7098,8 +7139,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "녹독 약사: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "녹독 제독사: \"숨결마다 독기가 번진다. 어서 무릎을 꿇거라.\""
+    },
+    "portraitKey": "miniboss_ch05_b_face"
   },
   "boss_ch05_n2": {
     "id": "boss_ch05_n2",
@@ -7195,12 +7237,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "만독 총독: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch05_b_face"
   },
   "boss_ch06_n1": {
     "id": "boss_ch06_n1",
-    "name": "석관 강시장",
-    "title": "옛 능 숲 묘지기",
+    "name": "석관 수릉장",
+    "title": "옛 능 첫밤 묘지 총장",
     "hp": 226000,
     "speed": 3.5,
     "damage": 109,
@@ -7221,7 +7264,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 140,
-    "introLine": "돌관 뚜껑이 열렸다. 이제 네가 잠들 차례다.",
+    "introLine": "묘지기를 쓰러뜨렸느냐. 옛 능 숲 깊은 곳의 주인이 직접 맞이하마.",
     "patterns": [
       {
         "id": "miniboss_ch06_a_p1",
@@ -7284,7 +7327,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "석관 강시장: \"다시 흙으로 돌아가는군.\"",
+    "deathLine": "석관 수릉장: \"천 년 잠든 무덤이 또다시 고요해지는가.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -7308,8 +7351,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "석관 강시장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "석관 수릉장: \"흙 속에서 원혼이 깨어난다. 빠져나갈 길은 없다.\""
+    },
+    "portraitKey": "miniboss_ch06_b_face"
   },
   "boss_ch06_n2": {
     "id": "boss_ch06_n2",
@@ -7423,12 +7467,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "음혼 부적사: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch06_b_face"
   },
   "boss_ch07_n1": {
     "id": "boss_ch07_n1",
-    "name": "대숲 배신자",
-    "title": "청성 내응 검수",
+    "name": "대숲 암약총수",
+    "title": "청성 첫밤 배신 지휘자",
     "hp": 260000,
     "speed": 3.55,
     "damage": 187,
@@ -7449,7 +7494,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 150,
-    "introLine": "내응의 칼끝이 어디서 날아드는지 끝내 못 읽으리라.",
+    "introLine": "내응 검수를 베고 여기까지 올라왔군. 대숲의 덫을 직접 조여 주마.",
     "patterns": [
       {
         "id": "miniboss_ch07_a_p1",
@@ -7512,7 +7557,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "대숲 배신자: \"내가 틀렸던 것인가.\"",
+    "deathLine": "대숲 암약총수: \"청성의 바람이 이리 거셀 줄은 몰랐다.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -7536,8 +7581,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "대숲 배신자: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "대숲 암약총수: \"사방이 배신의 칼날이다. 등 뒤를 잘 살피거라.\""
+    },
+    "portraitKey": "miniboss_ch07_b_face"
   },
   "boss_ch07_n2": {
     "id": "boss_ch07_n2",
@@ -7641,12 +7687,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "적접 호위장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch07_b_face"
   },
   "boss_ch08_n1": {
     "id": "boss_ch08_n1",
-    "name": "창산 저격장",
-    "title": "호숫가 매복 궁수장",
+    "name": "창산 강궁총장",
+    "title": "창산호 첫밤 매복 총대장",
     "hp": 305000,
     "speed": 3.22,
     "damage": 107,
@@ -7667,7 +7714,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 160,
-    "introLine": "물결 위에서 숨을 곳은 없다. 화살을 받아라.",
+    "introLine": "호숫가 저격을 뚫고 건너왔느냐. 내 강궁 앞에서는 물 위가 곧 과녁이다.",
     "patterns": [
       {
         "id": "miniboss_ch08_a_p1",
@@ -7713,7 +7760,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "창산 저격장: \"화살보다 빠른 검이라니.\"",
+    "deathLine": "창산 강궁총장: \"화살비를 정면으로 가르며 파고들다니.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -7737,8 +7784,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "창산 저격장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "창산 강궁총장: \"활시위가 울린다. 이제 숨을 곳은 없다.\""
+    },
+    "portraitKey": "miniboss_ch08_b_face"
   },
   "boss_ch08_n2": {
     "id": "boss_ch08_n2",
@@ -7833,12 +7881,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "철시 총대장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch08_b_face"
   },
   "boss_ch09_n1": {
     "id": "boss_ch09_n1",
-    "name": "황토 철권장",
-    "title": "협곡 선봉 파괴자",
+    "name": "황토 파쇄총장",
+    "title": "협곡 첫밤 철권 총수",
     "hp": 324000,
     "speed": 3.45,
     "damage": 127,
@@ -7859,7 +7908,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 170,
-    "introLine": "협곡 바위처럼 단단한 쇠주먹을 정면으로 받아라.",
+    "introLine": "선봉 파괴자를 넘고 버텼구나. 협곡의 바위째 부수는 철권을 받아 내거라.",
     "patterns": [
       {
         "id": "miniboss_ch09_a_p1",
@@ -7913,7 +7962,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "황토 철권장: \"주먹이 밀릴 줄이야.\"",
+    "deathLine": "황토 파쇄총장: \"공동의 협곡에 진짜 주먹이 살아 있군.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -7937,8 +7986,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "황토 철권장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "황토 파쇄총장: \"땅이 흔들린다. 정면으로 버텨 내 보거라.\""
+    },
+    "portraitKey": "miniboss_ch09_b_face"
   },
   "boss_ch09_n2": {
     "id": "boss_ch09_n2",
@@ -8043,12 +8093,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "균열 거한: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch09_b_face"
   },
   "boss_ch10_n1": {
     "id": "boss_ch10_n1",
-    "name": "한빙 마검장",
-    "title": "설산 선봉 마검객",
+    "name": "한빙 설검총장",
+    "title": "설산 첫밤 빙검 총수",
     "hp": 340000,
     "speed": 3.62,
     "damage": 287,
@@ -8069,7 +8120,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 180,
-    "introLine": "서릿발 같은 마검에 베여 설원에 얼어붙어라.",
+    "introLine": "선봉 마검객을 베고 눈밭을 건넜느냐. 설산의 진짜 칼바람을 보여 주마.",
     "patterns": [
       {
         "id": "miniboss_ch10_a_p1",
@@ -8131,7 +8182,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "한빙 마검장: \"곤륜의 한기가 더 깊었군.\"",
+    "deathLine": "한빙 설검총장: \"차가운 설원 위에서도 검기가 식지 않는구나.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -8155,8 +8206,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "한빙 마검장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "한빙 설검총장: \"눈보라가 몰아친다. 숨결째 얼어붙어라.\""
+    },
+    "portraitKey": "miniboss_ch10_b_face"
   },
   "boss_ch10_n2": {
     "id": "boss_ch10_n2",
@@ -8269,12 +8321,13 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "설풍 호법장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch10_b_face"
   },
   "boss_ch11_n1": {
     "id": "boss_ch11_n1",
-    "name": "적월 제단장",
-    "title": "봉인 제단 첫 번째 문지기",
+    "name": "적월 수문총장",
+    "title": "봉인지 첫밤 제단 총수",
     "hp": 425000,
     "speed": 3.68,
     "damage": 353,
@@ -8295,7 +8348,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 190,
-    "introLine": "백 년 전 너희 선대가 세운 제단에 감히 발을 들이느냐.",
+    "introLine": "제단 문지기를 넘고 여기까지 왔구나. 붉은 달 아래 첫 관문을 내가 닫으마.",
     "patterns": [
       {
         "id": "miniboss_ch11_a_p1",
@@ -8357,7 +8410,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "적월 제단장: \"제단의 문이 열려 버렸군.\"",
+    "deathLine": "적월 수문총장: \"교주께 향하는 발걸음을 끝내 막지 못했는가.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -8381,8 +8434,9 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "적월 제단장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+      "line": "적월 수문총장: \"제단의 붉은 기운이 깨어난다. 여기서 물러서거라.\""
+    },
+    "portraitKey": "miniboss_ch11_b_face"
   },
   "boss_ch11_n2": {
     "id": "boss_ch11_n2",
@@ -8487,7 +8541,8 @@
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
       "line": "혈천 친위총장: \"제법 버티는군. 이제부터가 진짜다.\""
-    }
+    },
+    "portraitKey": "miniboss_ch11_b_face"
   },
   "spearman": {
     "id": "spearman",

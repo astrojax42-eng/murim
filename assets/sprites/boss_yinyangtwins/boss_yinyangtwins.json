@@ -2,8 +2,8 @@
   "id": "boss_yinyangtwins",
   "image": "boss_yinyangtwins.webp",
   "atlasSize": [
-    1258,
-    848
+    1676,
+    1270
   ],
   "cell": [
     414,
@@ -49,6 +49,12 @@
             418
           ],
           [
+            1258,
+            4,
+            414,
+            418
+          ],
+          [
             4,
             426,
             414,
@@ -59,10 +65,36 @@
             426,
             414,
             418
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             840,
             426,
+            414,
+            418
+          ],
+          [
+            1258,
+            426,
+            414,
+            418
+          ],
+          [
+            4,
+            848,
+            414,
+            418
+          ],
+          [
+            422,
+            848,
             414,
             418
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

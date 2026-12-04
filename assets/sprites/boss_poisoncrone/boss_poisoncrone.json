@@ -2,8 +2,8 @@
   "id": "boss_poisoncrone",
   "image": "boss_poisoncrone.webp",
   "atlasSize": [
-    1120,
-    858
+    1492,
+    1285
   ],
   "cell": [
     368,
@@ -49,6 +49,12 @@
             423
           ],
           [
+            1120,
+            4,
+            368,
+            423
+          ],
+          [
             4,
             431,
             368,
@@ -59,10 +65,36 @@
             431,
             368,
             423
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             748,
             431,
+            368,
+            423
+          ],
+          [
+            1120,
+            431,
+            368,
+            423
+          ],
+          [
+            4,
+            858,
+            368,
+            423
+          ],
+          [
+            376,
+            858,
             368,
             423
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

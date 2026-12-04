@@ -145,7 +145,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 쾌검결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "arhatStaff": {
     "id": "arhatStaff",
@@ -280,7 +285,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 중검결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "drunkStaff": {
     "id": "drunkStaff",
@@ -424,7 +434,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 천기결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "taijiSword": {
     "id": "taijiSword",
@@ -563,7 +578,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 운기조식과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "goldenNeedle": {
     "id": "goldenNeedle",
@@ -696,7 +716,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 연환결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "swordArray": {
     "id": "swordArray",
@@ -834,7 +859,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 장생결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "azureWindBlade": {
     "id": "azureWindBlade",
@@ -973,7 +1003,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 흡성결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "sunPiercer": {
     "id": "sunPiercer",
@@ -1113,7 +1148,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 내공심법과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "heartBreakerFist": {
     "id": "heartBreakerFist",
@@ -1261,7 +1301,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 철포삼과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.35,
+      "impulse": 0.42
+    }
   },
   "lightningSlash": {
     "id": "lightningSlash",
@@ -1402,7 +1447,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 경신법과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "fallingPetals": {
     "id": "fallingPetals",
@@ -1462,7 +1512,12 @@
         "changeLine": "낙화 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "goldenBell": {
     "id": "goldenBell",
@@ -1524,7 +1579,12 @@
         "changeLine": "금종조 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "begging": {
     "id": "begging",
@@ -1581,7 +1641,12 @@
         "changeLine": "동냥 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "yinYangField": {
     "id": "yinYangField",
@@ -1658,7 +1723,12 @@
         "changeLine": "양의진 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "buddhaLight": {
     "id": "buddhaLight",
@@ -1719,7 +1789,12 @@
         "changeLine": "불광 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "arrayEye": {
     "id": "arrayEye",
@@ -1777,7 +1852,12 @@
         "changeLine": "진안 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "whirlwind": {
     "id": "whirlwind",
@@ -1843,7 +1923,12 @@
         "changeLine": "선풍 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "weakpointSight": {
     "id": "weakpointSight",
@@ -1899,7 +1984,12 @@
         "changeLine": "약점 간파 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "reverseBlood": {
     "id": "reverseBlood",
@@ -1957,7 +2047,12 @@
         "changeLine": "역혈 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "cloudDragonStep": {
     "id": "cloudDragonStep",
@@ -2021,7 +2116,12 @@
         "changeLine": "운룡보 위력·범위 170 → 280 극대화",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "flyingDagger": {
     "id": "flyingDagger",
@@ -2104,7 +2204,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 연환결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "palmWind": {
     "id": "palmWind",
@@ -2185,7 +2290,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 중검결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "guardAura": {
     "id": "guardAura",
@@ -2265,7 +2375,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 철포삼과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "swordOrbit": {
     "id": "swordOrbit",
@@ -2350,7 +2465,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 쾌검결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "thunderTalisman": {
     "id": "thunderTalisman",
@@ -2430,7 +2550,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 내공심법과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "fireBomb": {
     "id": "fireBomb",
@@ -2512,7 +2637,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 장생결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "chainDart": {
     "id": "chainDart",
@@ -2597,7 +2727,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 천기결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "frostPalm": {
     "id": "frostPalm",
@@ -2688,7 +2823,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 운기조식과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "poisonMist": {
     "id": "poisonMist",
@@ -2784,7 +2924,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 흡성결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "lionRoar": {
     "id": "lionRoar",
@@ -2876,7 +3021,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 경신법과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "fistGale": {
     "id": "fistGale",
@@ -2957,7 +3107,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 쾌검결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "afterimage": {
     "id": "afterimage",
@@ -3043,7 +3198,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 경신법과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "innerPower": {
     "id": "innerPower",
@@ -3632,7 +3792,12 @@
     "affinityStats": [
       "damage",
       "comboZoneDps"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "dharma18": {
     "id": "dharma18",
@@ -3666,7 +3831,12 @@
     "affinityStats": [
       "damage",
       "explodeDamage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "drunk8": {
     "id": "drunk8",
@@ -3701,7 +3871,12 @@
     "affinityStats": [
       "damage",
       "comboZoneDps"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "taijiComet": {
     "id": "taijiComet",
@@ -3737,7 +3912,12 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "thousandNeedles": {
     "id": "thousandNeedles",
@@ -3773,7 +3953,12 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "bigDipperArray": {
     "id": "bigDipperArray",
@@ -3807,7 +3992,12 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "greatTyphoon": {
     "id": "greatTyphoon",
@@ -3841,7 +4031,12 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "nineSunsPierce": {
     "id": "nineSunsPierce",
@@ -3876,7 +4071,12 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "sevenInjuriesShatter": {
     "id": "sevenInjuriesShatter",
@@ -3912,7 +4112,12 @@
     "affinityStats": [
       "damage",
       "explodeDamage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.75,
+      "impulse": 0.88
+    }
   },
   "thunderDragon": {
     "id": "thunderDragon",
@@ -3947,7 +4152,12 @@
     "crossDraftable": false,
     "affinityStats": [
       "damage"
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "thousandDaggers": {
     "id": "thousandDaggers",
@@ -3974,7 +4184,12 @@
       "vsBossMult": 0.62
     },
     "descTemplate": "부채꼴로 {base.count}자루의 비도를 쏟아부어 적 무리를 꿰뚫습니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "thunderPalm": {
     "id": "thunderPalm",
@@ -3998,7 +4213,12 @@
       "hitstop": 0.05
     },
     "descTemplate": "거대한 장풍 끝에서 {base.explodeRadius:m} 폭발이 일어나 주변을 휩씁니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "diamondBody": {
     "id": "diamondBody",
@@ -4020,7 +4240,12 @@
       "hitstop": 0.028
     },
     "descTemplate": "넓은 금빛 강기({base.radius:m})로 적 연소.\n주기적으로 주변에 충격파 폭발",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "flyingSwordTenK": {
     "id": "flyingSwordTenK",
@@ -4047,7 +4272,12 @@
       "vsBossMult": 0.55
     },
     "descTemplate": "{base.count}자루 검기가 고속 회전하며 주변 적에게 검기를 날립니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "nineHeavenThunder": {
     "id": "nineHeavenThunder",
@@ -4071,7 +4301,12 @@
       "knockback": 0.4
     },
     "descTemplate": "강력한 낙뢰 {base.count}줄기가 떨어져 주변 적으로 {base.chainCount}회 연쇄됩니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "karmaFire": {
     "id": "karmaFire",
@@ -4095,7 +4330,12 @@
       "knockback": 0.45
     },
     "descTemplate": "꺼지지 않는 업화 장판 {base.count}개가 {base.duration:sec} 동안 주위로 번져 나갑니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "skyNet": {
     "id": "skyNet",
@@ -4123,7 +4363,12 @@
       "maxHitsPerTarget": 1
     },
     "descTemplate": "암기 {base.count}발이 {base.bounces}번 튕길 때마다 갈라지는 그물을 펼칩니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "glacierPalm": {
     "id": "glacierPalm",
@@ -4157,7 +4402,12 @@
       }
     ],
     "descTemplate": "광범위 냉기({base.range:m})로 적을 얼리고 얼어붙은 적이 깨지며 폭발합니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "miasmaCloud": {
     "id": "miasmaCloud",
@@ -4190,7 +4440,12 @@
       }
     ],
     "descTemplate": "거대한 독 구름({base.radius:m})이 {base.duration:sec} 동안 적을 녹입니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "heavenDragonRoar": {
     "id": "heavenDragonRoar",
@@ -4220,7 +4475,12 @@
       }
     ],
     "descTemplate": "대지를 울리는 포효({base.radius:m}) 방출.\n{base.stunDuration:sec} 기절 · 적 방어 약화",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "hundredStepFist": {
     "id": "hundredStepFist",
@@ -4243,7 +4503,12 @@
       "hitstop": 0.048
     },
     "descTemplate": "화면 끝까지 뚫고 나가는 굵은 권풍을 {base.count}연발로 날립니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "splitShadow": {
     "id": "splitShadow",
@@ -4266,7 +4531,12 @@
       "hitstop": 0.028
     },
     "descTemplate": "최대 {base.maxActive}개의 잔영이 {base.duration:sec} 동안 남아 주변 적을 베어냅니다.",
-    "sect": null
+    "sect": null,
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "petalStorm": {
     "id": "petalStorm",
@@ -4378,7 +4648,12 @@
         "invulnSec": 0.6,
         "invulnDuration": 0.6
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "goldenPalm": {
     "id": "goldenPalm",
@@ -4483,7 +4758,12 @@
         "invulnDuration": 0.6,
         "stunDuration": 1.5
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "dragonRoarPalm": {
     "id": "dragonRoarPalm",
@@ -4592,7 +4872,12 @@
         "invulnSec": 0.6,
         "invulnDuration": 0.6
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "wujiVortex": {
     "id": "wujiVortex",
@@ -4702,7 +4987,12 @@
         "pullForce": 3.5,
         "slowFactor": 0.45
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "buddhaRadiance": {
     "id": "buddhaRadiance",
@@ -4807,7 +5097,12 @@
         "invulnDuration": 0.9,
         "healPercent": 0.02
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   },
   "myriadSwords": {
     "id": "myriadSwords",
@@ -4913,7 +5208,12 @@
         "knockback": 4.5,
         "stunDuration": 0.4
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "windThunderRing": {
     "id": "windThunderRing",
@@ -5021,7 +5321,12 @@
         "invulnDuration": 0.6,
         "moveSpeedBonus": 0.4
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "settingSunBeam": {
     "id": "settingSunBeam",
@@ -5129,7 +5434,12 @@
         "invulnSec": 0.6,
         "invulnDuration": 0.6
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "bloodFrenzy": {
     "id": "bloodFrenzy",
@@ -5239,7 +5549,12 @@
         "attackSpeedBonus": 0.4,
         "lifesteal": 0.005
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "eightDragonFlash": {
     "id": "eightDragonFlash",
@@ -5343,7 +5658,12 @@
         "invulnDuration": 1,
         "knockback": 4.5
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "huashan_piercePetal": {
     "id": "huashan_piercePetal",
@@ -5430,7 +5750,12 @@
         "changeLine": "총 위력 64.3 → 128.6 · 발사 수 1→2줄기 · 대관통 폭 1.5m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "huashan_blossomRing": {
     "id": "huashan_blossomRing",
@@ -5513,7 +5838,12 @@
         "changeLine": "위력 24.7 → 29.5 · 회전 수 4→5개 · 광역 궤도 2.4m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "huashan_petalStep": {
     "id": "huashan_petalStep",
@@ -5599,7 +5929,12 @@
         "changeLine": "위력 23.7 → 34.2 · 잔류 5→7개 · 광역 궤적 2.5m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "shaolin_vajraSlam": {
     "id": "shaolin_vajraSlam",
@@ -5676,7 +6011,12 @@
         "changeLine": "총 위력 98.5 → 197 · 낙하 수 1→2발 · 대폭발 3m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "shaolin_prayerBeads": {
     "id": "shaolin_prayerBeads",
@@ -5758,7 +6098,12 @@
         "changeLine": "위력 28.7 → 35.4 · 회전 수 5→6개 · 광역 궤도 2.7m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "shaolin_chantWave": {
     "id": "shaolin_chantWave",
@@ -5848,7 +6193,12 @@
         "changeLine": "위력 38.8 → 51.9 · 대충격파 4.5→4.9m · 강한 밀침",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "gaibang_fireGourd": {
     "id": "gaibang_fireGourd",
@@ -5927,7 +6277,12 @@
         "changeLine": "총 위력 14.3 → 28.6 · 장판 수 1→2개 · 대형 지대 2.9m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "gaibang_dogFang": {
     "id": "gaibang_dogFang",
@@ -6005,7 +6360,12 @@
         "changeLine": "총 위력 56.9 → 113.8 · 발사 수 1→2줄기 · 대관통 폭 1.8m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "gaibang_drunkStep": {
     "id": "gaibang_drunkStep",
@@ -6082,7 +6442,12 @@
         "changeLine": "위력 13.4 → 18.9 · 대영역 2.7m · 고속 방출",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "wudang_cloudPalm": {
     "id": "wudang_cloudPalm",
@@ -6168,7 +6533,12 @@
         "changeLine": "위력 98.8 → 128.5 · 대범위 172→195도 · 사거리 5.1→5.3m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "wudang_poleBeam": {
     "id": "wudang_poleBeam",
@@ -6246,7 +6616,12 @@
         "changeLine": "총 위력 247.6 → 371.4 · 발사 수 2→3줄기 · 대관통 폭 2.3m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "wudang_stillLotus": {
     "id": "wudang_stillLotus",
@@ -6326,7 +6701,12 @@
         "changeLine": "위력 11.9 → 17.7 · 설치 수 3→4개 · 대진영 2.9m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "emei_lotusRain": {
     "id": "emei_lotusRain",
@@ -6403,7 +6783,12 @@
         "changeLine": "총 위력 80.8 → 161.6 · 낙하 수 2→4발 · 대폭발 2.7m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "emei_mercyLance": {
     "id": "emei_mercyLance",
@@ -6483,7 +6868,12 @@
         "changeLine": "총 위력 76.6 → 114.9 · 발사 수 2→3발 · 관통 +2명",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "emei_bellAura": {
     "id": "emei_bellAura",
@@ -6567,7 +6957,12 @@
         "changeLine": "위력 11.7 → 16.5 · 대영역 2.9m · 고속 방출",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "zhongnan_starFall": {
     "id": "zhongnan_starFall",
@@ -6643,7 +7038,12 @@
         "changeLine": "총 위력 76.4 → 229.2 · 낙하 수 1→3발 · 대폭발 2.8m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "zhongnan_wireNet": {
     "id": "zhongnan_wireNet",
@@ -6729,7 +7129,12 @@
         "changeLine": "총 위력 12.4 → 24.8 · 장판 수 1→2개 · 대형 지대 3.2m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "zhongnan_guardPillar": {
     "id": "zhongnan_guardPillar",
@@ -6806,7 +7211,12 @@
         "changeLine": "위력 45.3 → 60.2 · 대충격파 3.9→4.2m · 강한 밀침",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "qingcheng_bambooSlice": {
     "id": "qingcheng_bambooSlice",
@@ -6884,7 +7294,12 @@
         "changeLine": "위력 36.2 → 47.3 · 대범위 149→176도 · 사거리 3.6→3.9m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "qingcheng_galeNeedle": {
     "id": "qingcheng_galeNeedle",
@@ -6962,7 +7377,12 @@
         "changeLine": "총 위력 60.8 → 121.6 · 발사 수 1→2줄기 · 대관통 폭 1.5m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "qingcheng_mistStep": {
     "id": "qingcheng_mistStep",
@@ -7048,7 +7468,12 @@
         "changeLine": "위력 21.3 → 30.3 · 잔류 5→7개 · 광역 궤적 2.6m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "diancang_fanRays": {
     "id": "diancang_fanRays",
@@ -7130,7 +7555,12 @@
         "changeLine": "위력 29.4 → 34.8 · 발사 수 4→5발 · 관통 +2명",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "diancang_markSnipe": {
     "id": "diancang_markSnipe",
@@ -7206,7 +7636,12 @@
         "changeLine": "총 위력 83.7 → 167.4 · 낙하 수 1→2발 · 대폭발 2.5m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "diancang_mirrorWard": {
     "id": "diancang_mirrorWard",
@@ -7290,7 +7725,12 @@
         "changeLine": "위력 35 → 46 · 대충격파 4.1→4.4m · 강한 밀침",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "kongtong_quakeStomp": {
     "id": "kongtong_quakeStomp",
@@ -7368,7 +7808,12 @@
         "changeLine": "위력 53.7 → 70.8 · 대충격파 4→4.3m · 강한 밀침",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.8,
+      "impulse": 0.94
+    }
   },
   "kongtong_ironUpper": {
     "id": "kongtong_ironUpper",
@@ -7453,7 +7898,12 @@
         "changeLine": "총 위력 68.5 → 137 · 발사 수 1→2줄기 · 대관통 폭 1.9m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "kongtong_gritShell": {
     "id": "kongtong_gritShell",
@@ -7531,7 +7981,12 @@
         "changeLine": "위력 14.5 → 20.1 · 대영역 2.8m · 고속 방출",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.35,
+      "impulse": 0.42
+    }
   },
   "kunlun_frostWave": {
     "id": "kunlun_frostWave",
@@ -7616,7 +8071,12 @@
         "changeLine": "위력 37.9 → 50.4 · 대범위 137→160도 · 사거리 4.1→4.3m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "kunlun_iceSpear": {
     "id": "kunlun_iceSpear",
@@ -7704,7 +8164,12 @@
         "changeLine": "총 위력 62.7 → 125.4 · 발사 수 1→2줄기 · 대관통 폭 1.6m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "kunlun_snowOrbit": {
     "id": "kunlun_snowOrbit",
@@ -7786,7 +8251,12 @@
         "changeLine": "위력 26.9 → 32.5 · 회전 수 4→5개 · 광역 궤도 2.6m",
         "isEvoMaterial": false
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "moonChakram": {
     "id": "moonChakram",
@@ -7868,7 +8338,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 쾌검결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "eclipseRing": {
     "id": "eclipseRing",
@@ -7894,7 +8369,12 @@
       "maxHitsPerTarget": 2
     },
     "descTemplate": "해와 달을 본뜬 쌍륜 {base.count}개가 {base.range:m}를 오가며 전장을 가릅니다.",
-    "desc": "해와 달을 본뜬 쌍륜 4개가 6.8m를 오가며 전장을 가릅니다."
+    "desc": "해와 달을 본뜬 쌍륜 4개가 6.8m를 오가며 전장을 가릅니다.",
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "caltropTrap": {
     "id": "caltropTrap",
@@ -7984,7 +8464,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 장생결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "ironMineField": {
     "id": "ironMineField",
@@ -8016,7 +8501,12 @@
       }
     ],
     "descTemplate": "최대 {base.maxActive}곳에 쇠가시 진({base.radius:m}) 설치.\n몰려드는 적 무리를 붙잡아 지속 타격",
-    "desc": "최대 5곳에 쇠가시 진(2.6m) 설치.\n몰려드는 적 무리를 붙잡아 지속 타격"
+    "desc": "최대 5곳에 쇠가시 진(2.6m) 설치.\n몰려드는 적 무리를 붙잡아 지속 타격",
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "spiritWisp": {
     "id": "spiritWisp",
@@ -8101,7 +8591,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 정심결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "nineLampSpirit": {
     "id": "nineLampSpirit",
@@ -8129,7 +8624,12 @@
       "maxHitsPerTarget": 1
     },
     "descTemplate": "아홉 기령의 빛이 {base.count}갈래로 흩어져 최대 {base.bounces}번 적을 쫓아가 불태웁니다.",
-    "desc": "아홉 기령의 빛이 3갈래로 흩어져 최대 6번 적을 쫓아가 불태웁니다."
+    "desc": "아홉 기령의 빛이 3갈래로 흩어져 최대 6번 적을 쫓아가 불태웁니다.",
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "earthCleave": {
     "id": "earthCleave",
@@ -8211,7 +8711,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 중검술과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "light",
+      "distanceM": 0.45,
+      "impulse": 0.55
+    }
   },
   "canyonRift": {
     "id": "canyonRift",
@@ -8236,7 +8741,12 @@
       "hitstop": 0.05
     },
     "descTemplate": "대지를 가르는 {base.count}줄기 균열({base.length:m}).\n전방의 적 무리를 단번에 쓸어냄",
-    "desc": "대지를 가르는 2줄기 균열(11m).\n전방의 적 무리를 단번에 쓸어냄"
+    "desc": "대지를 가르는 2줄기 균열(11m).\n전방의 적 무리를 단번에 쓸어냄",
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "vortexFan": {
     "id": "vortexFan",
@@ -8326,7 +8836,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 흡성결과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "typhoonVortex": {
     "id": "typhoonVortex",
@@ -8359,7 +8874,12 @@
       }
     ],
     "descTemplate": "거대한 회오리 {base.count}곳({base.radius:m})이 적을 중심에 가두고 거세게 갈아 냅니다.",
-    "desc": "거대한 회오리 2곳(3.1m)이 적을 중심에 가두고 거세게 갈아 냅니다."
+    "desc": "거대한 회오리 2곳(3.1m)이 적을 중심에 가두고 거세게 갈아 냅니다.",
+    "hitFeelKnockback": {
+      "tier": "none",
+      "distanceM": 0,
+      "impulse": 0
+    }
   },
   "counterMirror": {
     "id": "counterMirror",
@@ -8446,7 +8966,12 @@
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 철포삼과 오의 각성 가능"
       }
-    ]
+    ],
+    "hitFeelKnockback": {
+      "tier": "medium",
+      "distanceM": 0.9,
+      "impulse": 1.05
+    }
   },
   "heavenlyMirror": {
     "id": "heavenlyMirror",
@@ -8475,6 +9000,11 @@
       }
     ],
     "descTemplate": "팔각 신광 고리({base.radius:m})로 적 밀침.\n적중 시 받는 피해 +{onHit.0.value:pct}",
-    "desc": "팔각 신광 고리(4.6m)로 적 밀침.\n적중 시 받는 피해 +25%"
+    "desc": "팔각 신광 고리(4.6m)로 적 밀침.\n적중 시 받는 피해 +25%",
+    "hitFeelKnockback": {
+      "tier": "heavy",
+      "distanceM": 1.45,
+      "impulse": 1.65
+    }
   }
 }

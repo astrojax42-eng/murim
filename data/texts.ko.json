@@ -4203,5 +4203,12 @@
   "enemy.boss_ch10_n1.intro": "선봉 마검객을 베고 눈밭을 건넜느냐. 설산의 진짜 칼바람을 보여 주마.",
   "enemy.boss_ch11_n1.name": "적월 수문총장",
   "enemy.boss_ch11_n1.title": "봉인지 첫밤 제단 총수",
-  "enemy.boss_ch11_n1.intro": "제단 문지기를 넘고 여기까지 왔구나. 붉은 달 아래 첫 관문을 내가 닫으마."
+  "enemy.boss_ch11_n1.intro": "제단 문지기를 넘고 여기까지 왔구나. 붉은 달 아래 첫 관문을 내가 닫으마.",
+  "event.ally.guardingReduce": "{name} 엄호 중 · 사형 피해 -{pct}%",
+  "event.ally.guarding": "{name} 엄호 중",
+  "event.ally.help": "구해 주시오!",
+  "event.ally.danger": "위험",
+  "event.ally.hp25": "{name} 위태롭다! 체력 25%",
+  "event.beacon.guardingReduce": "봉화대 수호 중 · 봉화 피해 -{pct}%",
+  "event.beacon.danger": "위험"
 }

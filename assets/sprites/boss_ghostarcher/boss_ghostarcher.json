@@ -2,8 +2,8 @@
   "id": "boss_ghostarcher",
   "image": "boss_ghostarcher.webp",
   "atlasSize": [
-    1018,
-    852
+    1356,
+    1276
   ],
   "cell": [
     334,
@@ -49,6 +49,12 @@
             420
           ],
           [
+            1018,
+            4,
+            334,
+            420
+          ],
+          [
             4,
             428,
             334,
@@ -59,10 +65,36 @@
             428,
             334,
             420
-          ],
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
           [
             680,
             428,
+            334,
+            420
+          ],
+          [
+            1018,
+            428,
+            334,
+            420
+          ],
+          [
+            4,
+            852,
+            334,
+            420
+          ],
+          [
+            342,
+            852,
             334,
             420
           ]
@@ -72,5 +104,5 @@
   },
   "tier": "boss",
   "priority": "lazy",
-  "pipelineVersion": "p1_11_clean_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

@@ -179,7 +179,7 @@
     "name": "주술사",
     "hp": 400,
     "speed": 1.5,
-    "damage": 21,
+    "damage": 15,
     "radius": 0.38,
     "xp": 4,
     "ai": "shaman",
@@ -402,7 +402,7 @@
   "elite_ch02_a": {
     "id": "elite_ch02_a",
     "name": "암시장 살수두목",
-    "hp": 1157,
+    "hp": 1250,
     "speed": 2.18,
     "damage": 16,
     "radius": 0.6,
@@ -459,7 +459,7 @@
   "elite_ch02_b": {
     "id": "elite_ch02_b",
     "name": "가면 화약사",
-    "hp": 1526,
+    "hp": 1648,
     "speed": 1.8,
     "damage": 17,
     "radius": 0.64,
@@ -514,7 +514,7 @@
   "elite_ch02_c": {
     "id": "elite_ch02_c",
     "name": "야차 쌍면객",
-    "hp": 1945,
+    "hp": 2101,
     "speed": 2.26,
     "damage": 17,
     "radius": 0.66,
@@ -571,7 +571,7 @@
   "elite_ch03_a": {
     "id": "elite_ch03_a",
     "name": "철퇴 파문승",
-    "hp": 1254,
+    "hp": 1430,
     "speed": 1.63,
     "damage": 31,
     "radius": 0.68,
@@ -626,7 +626,7 @@
   "elite_ch03_b": {
     "id": "elite_ch03_b",
     "name": "혈종 구리강시",
-    "hp": 1654,
+    "hp": 1886,
     "speed": 1.5,
     "damage": 32,
     "radius": 0.72,
@@ -681,7 +681,7 @@
   "elite_ch03_c": {
     "id": "elite_ch03_c",
     "name": "적혈 도끼장수",
-    "hp": 2108,
+    "hp": 2403,
     "speed": 1.91,
     "damage": 32,
     "radius": 0.72,
@@ -738,7 +738,7 @@
   "elite_ch04_a": {
     "id": "elite_ch04_a",
     "name": "혈검 타락도사",
-    "hp": 1420,
+    "hp": 1590,
     "speed": 1.93,
     "damage": 42,
     "radius": 0.62,
@@ -795,7 +795,7 @@
   "elite_ch04_b": {
     "id": "elite_ch04_b",
     "name": "음기 주술사장",
-    "hp": 1872,
+    "hp": 2097,
     "speed": 1.75,
     "damage": 43,
     "radius": 0.66,
@@ -852,7 +852,7 @@
   "elite_ch04_c": {
     "id": "elite_ch04_c",
     "name": "양기 거검수",
-    "hp": 2387,
+    "hp": 2673,
     "speed": 2.11,
     "damage": 45,
     "radius": 0.7,
@@ -1617,7 +1617,7 @@
   "elite_ch05_a": {
     "id": "elite_ch05_a",
     "name": "독침 시녀장",
-    "hp": 1579,
+    "hp": 1800,
     "speed": 2.03,
     "damage": 34,
     "radius": 0.62,
@@ -1674,7 +1674,7 @@
   "elite_ch05_b": {
     "id": "elite_ch05_b",
     "name": "부식 항아리꾼",
-    "hp": 2082,
+    "hp": 2373,
     "speed": 1.65,
     "damage": 30,
     "radius": 0.68,
@@ -1728,7 +1728,7 @@
   "elite_ch05_c": {
     "id": "elite_ch05_c",
     "name": "흑독 호법",
-    "hp": 2655,
+    "hp": 3027,
     "speed": 2.01,
     "damage": 38,
     "radius": 0.62,
@@ -1786,7 +1786,7 @@
   "elite_ch06_a": {
     "id": "elite_ch06_a",
     "name": "옛 무덤 수문장",
-    "hp": 1770,
+    "hp": 2018,
     "speed": 1.58,
     "damage": 44,
     "radius": 0.62,
@@ -1842,7 +1842,7 @@
   "elite_ch06_b": {
     "id": "elite_ch06_b",
     "name": "주술 관지기",
-    "hp": 2334,
+    "hp": 2661,
     "speed": 1.7,
     "damage": 45,
     "radius": 0.68,
@@ -1899,7 +1899,7 @@
   "elite_ch06_c": {
     "id": "elite_ch06_c",
     "name": "혈부 대강시",
-    "hp": 2975,
+    "hp": 3391,
     "speed": 1.81,
     "damage": 48,
     "radius": 0.62,
@@ -1954,7 +1954,7 @@
   "elite_ch07_a": {
     "id": "elite_ch07_a",
     "name": "변절 청풍객",
-    "hp": 1900,
+    "hp": 2166,
     "speed": 2.18,
     "damage": 63,
     "radius": 0.62,
@@ -2011,7 +2011,7 @@
   "elite_ch07_b": {
     "id": "elite_ch07_b",
     "name": "혈접 암살조장",
-    "hp": 2506,
+    "hp": 2857,
     "speed": 2.15,
     "damage": 66,
     "radius": 0.68,
@@ -2067,7 +2067,7 @@
   "elite_ch07_c": {
     "id": "elite_ch07_c",
     "name": "그림자 매복수",
-    "hp": 3194,
+    "hp": 3641,
     "speed": 2.26,
     "damage": 69,
     "radius": 0.62,
@@ -2125,7 +2125,7 @@
   "elite_ch08_a": {
     "id": "elite_ch08_a",
     "name": "창산 저격수장",
-    "hp": 2277,
+    "hp": 2596,
     "speed": 1.88,
     "damage": 54,
     "radius": 0.62,
@@ -2182,7 +2182,7 @@
   "elite_ch08_b": {
     "id": "elite_ch08_b",
     "name": "수상 강궁대장",
-    "hp": 3002,
+    "hp": 3422,
     "speed": 1.8,
     "damage": 56,
     "radius": 0.68,
@@ -2238,7 +2238,7 @@
   "elite_ch08_c": {
     "id": "elite_ch08_c",
     "name": "귀시 선봉장",
-    "hp": 3827,
+    "hp": 4363,
     "speed": 2.01,
     "damage": 58,
     "radius": 0.62,
@@ -2295,7 +2295,7 @@
   "elite_ch09_a": {
     "id": "elite_ch09_a",
     "name": "협곡 파쇄수",
-    "hp": 2528,
+    "hp": 2882,
     "speed": 1.68,
     "damage": 62,
     "radius": 0.62,
@@ -2350,7 +2350,7 @@
   "elite_ch09_b": {
     "id": "elite_ch09_b",
     "name": "황토 화약두목",
-    "hp": 3333,
+    "hp": 3800,
     "speed": 1.9,
     "damage": 64,
     "radius": 0.68,
@@ -2406,7 +2406,7 @@
   "elite_ch09_c": {
     "id": "elite_ch09_c",
     "name": "철권 폭도장",
-    "hp": 4249,
+    "hp": 4844,
     "speed": 1.91,
     "damage": 67,
     "radius": 0.62,
@@ -2462,7 +2462,7 @@
   "elite_ch10_a": {
     "id": "elite_ch10_a",
     "name": "한빙 마검객",
-    "hp": 2873,
+    "hp": 3275,
     "speed": 2.08,
     "damage": 87,
     "radius": 0.62,
@@ -2519,7 +2519,7 @@
   "elite_ch10_b": {
     "id": "elite_ch10_b",
     "name": "설산 혈천 호법",
-    "hp": 3789,
+    "hp": 4319,
     "speed": 1.85,
     "damage": 92,
     "radius": 0.68,
@@ -2574,7 +2574,7 @@
   "elite_ch10_c": {
     "id": "elite_ch10_c",
     "name": "혈월 친위대장",
-    "hp": 4829,
+    "hp": 5505,
     "speed": 2.11,
     "damage": 96,
     "radius": 0.62,
@@ -2632,7 +2632,7 @@
   "elite_ch11_a": {
     "id": "elite_ch11_a",
     "name": "혈월 제단 수호자",
-    "hp": 3430,
+    "hp": 3910,
     "speed": 1.93,
     "damage": 97,
     "radius": 0.62,
@@ -2689,7 +2689,7 @@
   "elite_ch11_b": {
     "id": "elite_ch11_b",
     "name": "십대마두 잔영",
-    "hp": 4524,
+    "hp": 5157,
     "speed": 2.15,
     "damage": 101,
     "radius": 0.68,
@@ -2744,7 +2744,7 @@
   "elite_ch11_c": {
     "id": "elite_ch11_c",
     "name": "교주 직속 마장",
-    "hp": 5766,
+    "hp": 6573,
     "speed": 2.06,
     "damage": 105,
     "radius": 0.62,

@@ -15,7 +15,12 @@
     "newEnemies": true,
     "antiKiteGate": true,
     "newEnemiesBatch2": false,
-    "hitFeelKnockback": true
+    "hitFeelKnockback": true,
+    "armorRatio": true,
+    "antiKite": true,
+    "haomun": true,
+    "meleeStagger": true,
+    "slashFeelV3": true
   },
   "upgrades": [
     {
@@ -436,12 +441,38 @@
     "easy": {
       "id": "easy",
       "name": "입문",
-      "enemyHpMult": 0.62,
-      "enemySpeedMult": 0.86,
-      "spawnMult": 0.78,
+      "enemyHpMult": 0.65,
+      "enemySpeedMult": 1,
+      "spawnMult": 0.9,
       "goldMult": 0.8,
       "bossPhase2": false,
-      "enemyDamageMult": 0.5
+      "enemyDamageMult": 0.65,
+      "byChapter": {
+        "ch01": {
+          "enemyHpMult": 0.65,
+          "enemyDamageMult": 0.65,
+          "enemySpeedMult": 1.02,
+          "spawnMult": 0.9
+        },
+        "ch02": {
+          "enemyHpMult": 0.61,
+          "enemyDamageMult": 0.61,
+          "enemySpeedMult": 1.4,
+          "spawnMult": 0.88
+        },
+        "ch03": {
+          "enemyHpMult": 0.66,
+          "enemyDamageMult": 0.66,
+          "enemySpeedMult": 1.45,
+          "spawnMult": 0.88
+        },
+        "ch04": {
+          "enemyHpMult": 0.42,
+          "enemyDamageMult": 0.42,
+          "enemySpeedMult": 1.15,
+          "spawnMult": 0.88
+        }
+      }
     },
     "normal": {
       "id": "normal",
@@ -1012,7 +1043,16 @@
     "contactInterval": 0.8,
     "spawnAheadBias": 0,
     "wolfSpeedMult": 1.05,
-    "archerLeadFactor": 0.45
+    "archerLeadFactor": 0.96,
+    "armorFormula": "ratio",
+    "armorRatioK": 15,
+    "normalMobDamagePerChapter": 0.24,
+    "normalMobScaleMaxBaseDamage": 8,
+    "normalMobScaledDamageCap": 21,
+    "armorRatioInvulnSec": 0.41,
+    "spawnAheadBiasCh01": 0,
+    "spawnAheadBiasLate": 0.24,
+    "enemyZoneDamagePerChapter": 0.08
   },
   "solo": {
     "greed": 0,
@@ -1053,7 +1093,7 @@
     "lungeDist": 0.6,
     "lungeDurationSec": 0.12,
     "earlyLungeDist": 0.42,
-    "archerLeadFactor": 0.64
+    "archerLeadFactor": 0.96
   },
   "rerollsPerRun": 1,
   "rerollConfig": {
@@ -1414,22 +1454,22 @@
     "bossSummonCap": 5,
     "hpMilestoneDropInterval": 0.5,
     "noSimultaneousPatterns": true,
-    "arenaInitialRadius": 14,
+    "arenaInitialRadius": 12.5,
     "arenaShrinkPerStage": 0.75,
     "arenaMinRadius": 8,
-    "pursuitFarDist": 5.5,
-    "pursuitFarSec": 2,
+    "pursuitFarDist": 4.8,
+    "pursuitFarSec": 1.4,
     "pursuitTelegraphSec": 0.78,
     "pursuitLagSec": 0.35,
-    "pursuitRadius": 2.9,
+    "pursuitRadius": 3.3,
     "pursuitOpenSec": 1.5,
     "pursuitDamageMult": 1.35,
-    "pursuitCooldownSec": 3.2,
-    "edgePullRatio": 0.8,
+    "pursuitCooldownSec": 2.3,
+    "edgePullRatio": 0.72,
     "proximityRadius": 4,
     "proximityBonus": 0.25,
     "wardDist": 5,
-    "wardDamageMult": 0.65,
+    "wardDamageMult": 0.6,
     "enrageStartSec": 60,
     "bossEnrageStartSec": 150,
     "enrageStepSec": 10,
@@ -1466,7 +1506,7 @@
       "warnBeforeSec": 30,
       "easyStartBonusSec": 30,
       "midBossWarnSec": 45,
-      "midBossEnrageSec": 60,
+      "midBossEnrageSec": 50,
       "fastKillReward": {
         "silverBonusPct": 0.15,
         "labelKey": "ui.result.fastKillBadge",
@@ -1529,9 +1569,9 @@
           "damageBonus": 0.55,
           "aoeRadiusBonus": 0,
           "bossDamageTakenMult": 1,
-          "edgeShrinkPerSec": 0.18,
+          "edgeShrinkPerSec": 0.22,
           "edgeMinRadius": 5.5,
-          "edgeZoneHpPctPerSec": 0.07
+          "edgeZoneHpPctPerSec": 0.06
         },
         {
           "tier": 2,
@@ -1561,9 +1601,16 @@
           "edgeMinRadius": 3.5,
           "edgeZoneHpPctPerSec": 0.28
         }
-      ]
+      ],
+      "ch01DeltaSec": 0,
+      "ch02To11DeltaSec": 0,
+      "tier1EdgeShrinkPerSec": 0.22,
+      "tier1EdgeZoneHpPctPerSec": 0.06
     },
-    "pursuitLeadSec": 0.25
+    "pursuitLeadSec": 0.62,
+    "orbitLeadSec": 0.72,
+    "orbitLeadMinSpeed": 2,
+    "tightCirclePursuitDist": 2.6
   },
   "overtime": {
     "winCondition": "boss",
@@ -2730,27 +2777,37 @@
   },
   "antiKite": {
     "enforceGate": true,
-    "wolfHowlMinElapsedSec": 95,
-    "maxActiveHowlWolves": 4,
+    "wolfHowlMinElapsedSec": 80,
+    "maxActiveHowlWolves": 7,
     "frontCut": {
       "enabled": true,
-      "minSustainedMoveSec": 2.2,
-      "minAvgSpeed": 2.2,
-      "frontArcShare": 0.72,
-      "frontArcHalfRad": 0.65,
-      "escapeRotateIntervalSec": 10,
+      "minSustainedMoveSec": 2.4,
+      "minAvgSpeed": 2,
+      "frontArcShare": 0.64,
+      "frontArcHalfRad": 0.8,
+      "escapeRotateIntervalSec": 7,
       "escapeAvoidHeroHeading": true,
-      "escapeMinAwayDeg": 60
+      "escapeMinAwayDeg": 60,
+      "curvatureLeadSec": 1.35
     },
     "elite": {
       "enabled": true,
-      "kiteDistThreshold": 7.5,
-      "kiteTriggerSec": 4,
-      "enrageSpeedMult": 1.45,
-      "regenPctPerSec": 0.012
-    }
+      "kiteDistThreshold": 5.5,
+      "kiteTriggerSec": 2,
+      "enrageSpeedMult": 1.7,
+      "regenPctPerSec": 0.022
+    },
+    "extraSpawnRewardMult": 1,
+    "aheadInterceptRewardMult": 0.56,
+    "xpRewardMult": 1,
+    "silverRewardMult": 1,
+    "wolfHowlLeadSec": 0.48,
+    "tightCircleFrontDistMin": 2.8,
+    "tightCircleFrontDistMax": 4.4,
+    "ultCircleDamageMult": 0.58,
+    "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-002729-083dc3",
+  "build": "20261205-063615-d8fca8",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -2785,7 +2842,16 @@
     "chaseSlowSec": 0.055,
     "icdSec": 0.6,
     "chaseSlowBlendRate": 3,
-    "dominoIcdSec": 0.45
+    "dominoIcdSec": 0.45,
+    "meleeStagger": {
+      "behavior": "clamp",
+      "clampRangeRatio": 0.9,
+      "staggerSec": 0.08,
+      "liftAmp": 0.24,
+      "liftDurSec": 0.16,
+      "clampHoldSec": 0.22,
+      "staggerHitstopSec": 0.045
+    }
   },
   "allyRescue": {
     "guardRadius": 6,
@@ -2823,5 +2889,709 @@
     "hitCapRatio": 1,
     "hitCooldown": 0,
     "hpStageStep": 0.64
+  },
+  "feel": {
+    "maxHitstopPerSec": 0.14,
+    "eliteHeavyHitstopSec": 0.04,
+    "bossHeavyHitstopSec": 0.072
+  },
+  "stageWaveDensity": {
+    "ch01": 1,
+    "ch02To11SpawnIntervalMult": 1
+  },
+  "haomun": {
+    "featureFlag": "haomun",
+    "defaultEnabled": false,
+    "requireDifficultySync": true,
+    "chapterPriceBasis": "highestUnlockedChapter",
+    "firstVisitBonusCh02": {
+      "oncePerAccount": true,
+      "unlockAtChapter": "ch02",
+      "trinketTierPool": [
+        "beompum",
+        "sangpum"
+      ],
+      "trinketCount": 1,
+      "elixirs": [
+        {
+          "id": "elixir_hp",
+          "count": 1,
+          "paidSilver": 0
+        },
+        {
+          "id": "elixir_early_dr",
+          "count": 1,
+          "paidSilver": 0
+        }
+      ]
+    },
+    "chest": {
+      "id": "jianghu_chest",
+      "name": "강호 보물 상자",
+      "singleCostSilver": 150,
+      "tenPullCostSilver": 1350,
+      "firstTenPullCostSilver": 500,
+      "fixedPriceAcrossChapters": true,
+      "softPityTier": "jinpum",
+      "softPityAt": 10,
+      "softPityTrinketOnly": true,
+      "softPityPreferUnowned": true,
+      "hardPityTier": "sinpum",
+      "hardPityAt": 40,
+      "hardPityTrinketOnly": true,
+      "hardPityPreferUnowned": true,
+      "tenPullSequentialPityReset": true,
+      "cosmeticDuplicateToShards": true,
+      "showRatesInUi": true,
+      "tiers": [
+        {
+          "id": "beompum",
+          "name": "범품",
+          "rate": 0.56,
+          "dupShards": 5,
+          "exchangeShards": 20
+        },
+        {
+          "id": "sangpum",
+          "name": "상품",
+          "rate": 0.29,
+          "dupShards": 15,
+          "exchangeShards": 50
+        },
+        {
+          "id": "jinpum",
+          "name": "진품",
+          "rate": 0.12,
+          "dupShards": 40,
+          "exchangeShards": 120
+        },
+        {
+          "id": "sinpum",
+          "name": "신품",
+          "rate": 0.03,
+          "dupShards": 120,
+          "exchangeShards": 300
+        }
+      ]
+    },
+    "chapterPriceMult": {
+      "ch01": 1,
+      "ch02": 1,
+      "ch03": 1.4,
+      "ch04": 1.4,
+      "ch05": 2.2,
+      "ch06": 2.2,
+      "ch07": 3.6,
+      "ch08": 3.6,
+      "ch09": 5,
+      "ch10": 6,
+      "ch11": 6
+    },
+    "earlyDeathElixirRefund": {
+      "thresholdSec": 90,
+      "refundRate": 0.5,
+      "refundBasis": "paidSilver",
+      "freeItemRefundSilver": 0
+    },
+    "limits": {
+      "maxEquippedTrinkets": 2,
+      "allowSameBranchTrinkets": false,
+      "maxRunElixirs": 2,
+      "allowSameBranchElixirs": false,
+      "maxRunRumors": 1,
+      "stackingMode": "additive",
+      "additiveCaps": {
+        "maxHpBonus": 45,
+        "damageReductionPct": 0.22,
+        "mightBonus": 0.1,
+        "eliteDamageBonus": 0.18,
+        "moveSpeedBonus": 0.07,
+        "xpGainBonus": 0.26,
+        "totalRevivalsPerRun": 2
+      }
+    },
+    "trinkets": [
+      {
+        "id": "surv_1",
+        "branch": "survival",
+        "tier": "beompum",
+        "name": "무명 호신패",
+        "stats": {
+          "maxHp": 5
+        },
+        "desc": "낡은 나무에 새긴 초라한 호신패로 기운을 조금 보탭니다."
+      },
+      {
+        "id": "surv_2",
+        "branch": "survival",
+        "tier": "sangpum",
+        "name": "청동 심갑패",
+        "stats": {
+          "maxHp": 8,
+          "armor": 0.2
+        },
+        "desc": "가슴에 품는 청동 패가 스치는 칼날을 무디게 합니다."
+      },
+      {
+        "id": "surv_3",
+        "branch": "survival",
+        "tier": "jinpum",
+        "name": "백옥 연명주",
+        "stats": {
+          "maxHp": 10,
+          "armor": 0.35,
+          "regen": 0.02
+        },
+        "desc": "은은한 온기가 도는 백옥 구슬이 상처를 천천히 달랩니다."
+      },
+      {
+        "id": "surv_4",
+        "branch": "survival",
+        "tier": "sinpum",
+        "name": "천년 설련옥",
+        "stats": {
+          "maxHp": 20,
+          "armor": 0.55,
+          "regen": 0.04
+        },
+        "desc": "만년설 속에서 캐낸 옥패가 생명의 맥을 굳건히 붙듭니다."
+      },
+      {
+        "id": "atk_1",
+        "branch": "attack",
+        "tier": "beompum",
+        "name": "무쇠 검수",
+        "stats": {
+          "might": 0.02
+        },
+        "desc": "묵직한 무쇠 장식이 손끝의 힘을 조금 더 실어 줍니다."
+      },
+      {
+        "id": "atk_2",
+        "branch": "attack",
+        "tier": "sangpum",
+        "name": "적동 패도장",
+        "stats": {
+          "might": 0.03,
+          "critChance": 0.008
+        },
+        "desc": "붉은 구리로 벼린 장식이 급소를 찌르는 감각을 깨웁니다."
+      },
+      {
+        "id": "atk_3",
+        "branch": "attack",
+        "tier": "jinpum",
+        "name": "흑철 파군인",
+        "stats": {
+          "might": 0.04,
+          "critChance": 0.01,
+          "cooldown": -0.005
+        },
+        "desc": "전장을 누빈 무인의 도장이 일격마다 날선 기세를 더합니다."
+      },
+      {
+        "id": "atk_4",
+        "branch": "attack",
+        "tier": "sinpum",
+        "name": "혈옥 무극인",
+        "stats": {
+          "might": 0.1,
+          "critChance": 0.015,
+          "cooldown": -0.01
+        },
+        "desc": "붉은 기운이 서린 옥도장이 온몸의 내공을 칼끝으로 모읍니다."
+      },
+      {
+        "id": "mob_1",
+        "branch": "mobility",
+        "tier": "beompum",
+        "name": "가죽 경공띠",
+        "stats": {
+          "moveSpeed": 0.025
+        },
+        "desc": "발목을 가볍게 감싸는 끈이 발걸음을 한결 덜어 줍니다."
+      },
+      {
+        "id": "mob_2",
+        "branch": "mobility",
+        "tier": "sangpum",
+        "name": "청풍 비연패",
+        "stats": {
+          "moveSpeed": 0.04,
+          "dashCooldownMult": 0.96
+        },
+        "desc": "제비 문양 패가 바람을 가르듯 빠른 몸놀림을 돕습니다."
+      },
+      {
+        "id": "mob_3",
+        "branch": "mobility",
+        "tier": "jinpum",
+        "name": "운무 답설령",
+        "stats": {
+          "moveSpeed": 0.055,
+          "dashCooldownMult": 0.93
+        },
+        "desc": "구름을 밟듯 가벼운 방울이 포위망 틈새를 미끄러지게 합니다."
+      },
+      {
+        "id": "mob_4",
+        "branch": "mobility",
+        "tier": "sinpum",
+        "name": "신행 축지부",
+        "stats": {
+          "moveSpeed": 0.07,
+          "dashCooldownMult": 0.9
+        },
+        "desc": "전설 속 보법이 담긴 부적이 적의 칼끝 앞에서 몸을 빼냅니다."
+      },
+      {
+        "id": "col_1",
+        "branch": "collect",
+        "tier": "beompum",
+        "name": "낡은 은자 주머니",
+        "stats": {
+          "pickup": 0.08,
+          "greed": 0.04
+        },
+        "desc": "손때 묻은 전대가 흩어진 구슬과 은자를 조금 더 모읍니다."
+      },
+      {
+        "id": "col_2",
+        "branch": "collect",
+        "tier": "sangpum",
+        "name": "자석 구슬고리",
+        "stats": {
+          "pickup": 0.12,
+          "growth": 0.03,
+          "greed": 0.06
+        },
+        "desc": "자철석 고리가 주위의 내공 구슬을 부드럽게 끌어당깁니다."
+      },
+      {
+        "id": "col_3",
+        "branch": "collect",
+        "tier": "jinpum",
+        "name": "황금 취보함",
+        "stats": {
+          "pickup": 0.17,
+          "growth": 0.055,
+          "greed": 0.09
+        },
+        "desc": "상단의 비전 보물함이 전장의 전리품을 놓치지 않고 거둡니다."
+      },
+      {
+        "id": "col_4",
+        "branch": "collect",
+        "tier": "sinpum",
+        "name": "하오문 만보패",
+        "stats": {
+          "pickup": 0.22,
+          "growth": 0.08,
+          "greed": 0.12
+        },
+        "desc": "하오문 장로의 통행패가 강호의 재물과 기연을 한데 모읍니다."
+      }
+    ],
+    "elixirs": [
+      {
+        "id": "elixir_hp",
+        "branch": "survival",
+        "tier": "beompum",
+        "name": "소환단",
+        "baseCost": 35,
+        "effect": {
+          "startMaxHpBonus": 25
+        },
+        "desc": "강호에서 가장 널리 쓰이는 보양 환약으로 체력을 북돋웁니다."
+      },
+      {
+        "id": "elixir_early_dr",
+        "branch": "survival",
+        "tier": "beompum",
+        "name": "금창고",
+        "baseCost": 40,
+        "effect": {
+          "earlyDrSec": 60,
+          "earlyDrPct": 0.12
+        },
+        "desc": "출진 전 바르는 비전 약고로 초반 포위의 상처를 덜어 냅니다."
+      },
+      {
+        "id": "elixir_revive",
+        "branch": "survival",
+        "tier": "jinpum",
+        "name": "기사회생환",
+        "baseCost": 55,
+        "effect": {
+          "extraRevivals": 1,
+          "reviveHpPct": 0.45,
+          "maxTotalRevivals": 2
+        },
+        "desc": "숨이 끊어질 찰나에 한 번 더 몸을 일으켜 세우는 귀한 환약입니다."
+      },
+      {
+        "id": "elixir_boss_dr",
+        "branch": "survival",
+        "tier": "sangpum",
+        "name": "호신단",
+        "baseCost": 45,
+        "effect": {
+          "eliteBossDrPct": 0.09
+        },
+        "desc": "강한 적의 묵직한 일격을 받아내는 단단한 내력을 덧입힙니다."
+      },
+      {
+        "id": "elixir_early_xp",
+        "branch": "growth",
+        "tier": "beompum",
+        "name": "청심환",
+        "baseCost": 40,
+        "effect": {
+          "earlyXpSec": 90,
+          "earlyXpBonus": 0.14
+        },
+        "desc": "마음을 맑혀 초반 깨달음과 무공 성장을 앞당깁니다."
+      },
+      {
+        "id": "elixir_early_lv",
+        "branch": "growth",
+        "tier": "sangpum",
+        "name": "선천단",
+        "baseCost": 45,
+        "effect": {
+          "firstNLevelsXpDiscountCount": 2,
+          "firstNLevelsXpDiscountPct": 0.35
+        },
+        "desc": "출발 직후 내공이 빠르게 차올라 초반 무공 선택을 앞당깁니다."
+      },
+      {
+        "id": "elixir_ult",
+        "branch": "growth",
+        "tier": "sangpum",
+        "name": "응기산",
+        "baseCost": 45,
+        "effect": {
+          "ultChargeBonus": 0.15
+        },
+        "desc": "흩어진 내기를 빠르게 모아 절초를 더 자주 펼치게 합니다."
+      },
+      {
+        "id": "elixir_bounty",
+        "branch": "growth",
+        "tier": "sangpum",
+        "name": "현상 주머니",
+        "baseCost": 45,
+        "effect": {
+          "firstMidBossKillBonusSilverBase": 90,
+          "scalesWithChapterPriceMult": true,
+          "bonusBasis": "minPaidOrRunChapter",
+          "paidSilverMult": 2,
+          "freeItemBonusCapSilver": 90
+        },
+        "desc": "첫 소두목을 베어 낼 자신이 있을 때 챙겨 가는 하오문 현상 계약입니다."
+      }
+    ],
+    "rumors": [
+      {
+        "id": "rumor_boss_warn",
+        "tier": "beompum",
+        "name": "적정 밀서",
+        "baseCost": 15,
+        "effect": {
+          "bossEarlyWarnSec": 30
+        },
+        "desc": "하오문 첩자가 우두머리가 오는 쪽을 미리 귀띔해 줍니다."
+      },
+      {
+        "id": "rumor_enrage_delay",
+        "tier": "sangpum",
+        "name": "야습 지연계",
+        "baseCost": 20,
+        "effect": {
+          "bossEnrageBonusSec": 20
+        },
+        "desc": "뒷골목에서 횃불로 시선을 끌어 마두가 날뛰는 때를 늦춥니다."
+      },
+      {
+        "id": "rumor_supply",
+        "tier": "beompum",
+        "name": "보물 지도 조각",
+        "baseCost": 20,
+        "effect": {
+          "earlySupplyMarkerSec": 40
+        },
+        "desc": "전장 한쪽에 숨겨 둔 보급 상자 자리를 지도에 표시해 줍니다."
+      },
+      {
+        "id": "rumor_weakpoint",
+        "tier": "sangpum",
+        "name": "약점 첩보",
+        "baseCost": 25,
+        "effect": {
+          "eliteMidBossDmgBonus": 0.08
+        },
+        "desc": "적 우두머리의 빈틈을 적은 쪽지로 급소를 더 잘 노립니다."
+      },
+      {
+        "id": "rumor_defense_warn",
+        "tier": "beompum",
+        "name": "피난 사형 연락",
+        "baseCost": 20,
+        "effect": {
+          "defenseEventPreWarnSec": 15,
+          "defenseStartShieldSec": 6
+        },
+        "desc": "하오문 연락망으로 사형과 봉화대가 나타날 곳을 미리 알려 줍니다."
+      }
+    ],
+    "displayItems": [
+      {
+        "id": "shard_unit",
+        "kind": "shard",
+        "tier": "beompum",
+        "name": "보물 조각",
+        "desc": "겹친 보물에서 얻는 조각으로, 모아서 원하는 장신구·치장과 바꿉니다."
+      },
+      {
+        "id": "shard_pouch_5",
+        "kind": "shardPack",
+        "tier": "beompum",
+        "name": "조각 꾸러미 5개",
+        "desc": "보물 조각 다섯 개를 묶어 둔 작은 꾸러미입니다."
+      },
+      {
+        "id": "elixir_pack_1",
+        "kind": "elixirPack",
+        "tier": "beompum",
+        "name": "영약 묶음 1개",
+        "desc": "출전 전 챙겨 갈 수 있는 실속 영약 한 봉지입니다."
+      },
+      {
+        "id": "elixir_pack_2",
+        "kind": "elixirPack",
+        "tier": "sangpum",
+        "name": "영약 묶음 2개",
+        "desc": "뒷골목 약방에서 두둑이 묶어 내어 주는 영약 두 봉지입니다."
+      }
+    ],
+    "gradePresentation": {
+      "tenPullTimeScale": 0.55,
+      "allowSkip": true,
+      "tiers": [
+        {
+          "id": "beompum",
+          "name": "범품",
+          "colorName": "청회빛",
+          "colorHex": "#9aa6b2",
+          "glowHex": "#6b7885",
+          "openDurationMs": 450,
+          "highlightPauseMs": 0,
+          "upgradeFakeoutRate": 0,
+          "fakeoutPath": [],
+          "revealLine": "쓸 만한 물건이군. 챙겨 두면 요긴하겠네.",
+          "keeperLineKey": "coldStreak",
+          "keeperTriggerRule": "단발 범품 3회 이상 연속 시 출력"
+        },
+        {
+          "id": "sangpum",
+          "name": "상품",
+          "colorName": "옥빛",
+          "colorHex": "#4fd19b",
+          "glowHex": "#2fa877",
+          "openDurationMs": 750,
+          "highlightPauseMs": 120,
+          "upgradeFakeoutRate": 0.15,
+          "fakeoutPath": [
+            "beompum->sangpum"
+          ],
+          "revealLine": "오, 제법 괜찮은 물건이 손에 잡혔네!",
+          "keeperLineKey": "tenPull",
+          "keeperTriggerRule": "10연속 마무리 대사 연동(단발은 등장 문구만)"
+        },
+        {
+          "id": "jinpum",
+          "name": "진품",
+          "colorName": "자줏빛",
+          "colorHex": "#c27dff",
+          "glowHex": "#8e44db",
+          "openDurationMs": 1350,
+          "highlightPauseMs": 320,
+          "upgradeFakeoutRate": 0.3,
+          "fakeoutPath": [
+            "sangpum->jinpum"
+          ],
+          "revealLine": "진품의 기운이 감도는군! 쉽사리 구하기 어려운 보물일세.",
+          "keeperLineKey": "highTier",
+          "keeperTriggerRule": "출현 즉시 주인장 highTier 대사 출력"
+        },
+        {
+          "id": "sinpum",
+          "name": "신품",
+          "colorName": "황금빛",
+          "colorHex": "#ffd15c",
+          "glowHex": "#ff8f2b",
+          "openDurationMs": 2200,
+          "highlightPauseMs": 550,
+          "upgradeFakeoutRate": 0.5,
+          "fakeoutPath": [
+            "jinpum->sinpum(0.35)",
+            "sangpum->jinpum->sinpum(0.15)"
+          ],
+          "revealLine": "강호에 하나뿐인 보물이 깨어났네! 오늘 밤의 주인은 자네일세!",
+          "keeperLineKey": "highTier",
+          "keeperTriggerRule": "출현 즉시 주인장 highTier 대사 + 최상위 황금 폭발 연출"
+        }
+      ]
+    },
+    "cosmetics": [
+      {
+        "id": "robe_ink",
+        "slot": "robeColor",
+        "tier": "sangpum",
+        "name": "먹빛 야행복",
+        "desc": "달빛을 삼키는 짙은 먹색으로 도포를 물들입니다."
+      },
+      {
+        "id": "robe_azure",
+        "slot": "robeColor",
+        "tier": "sangpum",
+        "name": "청람 협객복",
+        "desc": "새벽 산안개처럼 맑은 푸른빛 무복으로 갈아입습니다."
+      },
+      {
+        "id": "robe_crimson",
+        "slot": "robeColor",
+        "tier": "jinpum",
+        "name": "주홍 혈월포",
+        "desc": "붉은 달을 정면으로 마주하는 강렬한 주홍빛 자락입니다."
+      },
+      {
+        "id": "robe_gold",
+        "slot": "robeColor",
+        "tier": "sinpum",
+        "name": "고금 종사포",
+        "desc": "오랜 세월을 견딘 금실 수놓인 고수의 예복입니다."
+      },
+      {
+        "id": "aura_leaf",
+        "slot": "footAura",
+        "tier": "sangpum",
+        "name": "낙엽 바람결",
+        "desc": "발걸음을 옮길 때마다 마른 잎과 바람 자국이 흩날립니다."
+      },
+      {
+        "id": "aura_ink",
+        "slot": "footAura",
+        "tier": "jinpum",
+        "name": "먹물 잔영",
+        "desc": "움직인 자리에 수묵 붓자국 같은 검은 기운이 은은히 남습니다."
+      },
+      {
+        "id": "aura_plum",
+        "slot": "footAura",
+        "tier": "jinpum",
+        "name": "매화 꽃보라",
+        "desc": "발밑에서 붉은 꽃잎이 흩날리며 전장을 가릅니다."
+      },
+      {
+        "id": "aura_sword",
+        "slot": "footAura",
+        "tier": "sinpum",
+        "name": "금빛 검기륜",
+        "desc": "발아래 고금빛 원진이 천천히 돌며 고수의 품격을 드러냅니다."
+      },
+      {
+        "id": "title_regular",
+        "slot": "title",
+        "tier": "sangpum",
+        "name": "뒷골목 단골",
+        "desc": "하오문 문턱이 닳도록 드나든 협객에게 붙는 별호입니다."
+      },
+      {
+        "id": "title_watch",
+        "slot": "title",
+        "tier": "sangpum",
+        "name": "혈월의 파수꾼",
+        "desc": "붉은 달 아래 밤새 자리를 지킨 자의 이름입니다."
+      },
+      {
+        "id": "title_eye",
+        "slot": "title",
+        "tier": "jinpum",
+        "name": "강호 천리안",
+        "desc": "어둠 속 소문과 적정을 꿰뚫어 보는 이의 별호입니다."
+      },
+      {
+        "id": "title_vip",
+        "slot": "title",
+        "tier": "sinpum",
+        "name": "하오문 귀빈",
+        "desc": "뒷골목 상회가 최고 예우로 맞이하는 전설의 협객입니다."
+      }
+    ],
+    "keeperLines": {
+      "firstVisit": [
+        "1장의 밤을 넘기고 뒷골목까지 찾아왔구먼! 첫 인연 덤으로 호신패와 영약을 내어주지.",
+        "어서 오게, 새 손님이군. 첫 거래에는 상회 체면상 덤을 꼭 얹어 준다네.",
+        "등불을 보고 잘 찾아왔네. 첫 걸음이니 2장 밤길을 버틸 덤부터 챙겨 가시게."
+      ],
+      "shortSilver": [
+        "허허, 은자가 조금 모자라는군. 한 밤 더 넘기고 주머니가 두둑해지면 다시 들르게나.",
+        "아쉽지만 외상은 안 받는다네. 강호에서 은자를 조금 더 모아 오면 바로 내어주지.",
+        "몇 냥만 더 있으면 손에 넣을 텐데. 지금 챙긴 보물로 한 판 더 뛰고 오시게나."
+      ],
+      "highTier": [
+        "오호, 진품 이상의 기운이 터져 나왔군! 오늘 밤은 운이 자네 편인가 보네.",
+        "허어, 이 귀한 물건이 여기서 나오다니! 상자 고르는 눈썰미가 예사롭지 않구먼.",
+        "좋은 보물이 제 주인을 만났구먼. 이걸 차고 나가면 마두도 함부로 못 덤빌 걸세."
+      ],
+      "coldStreak": [
+        "잠시 운이 숨을 고르는 모양이군. 그래도 조각과 확정 횟수는 꼬박꼬박 쌓이고 있네.",
+        "허허, 너무 낙심 말게. 열 번 안에는 진품 이상이 꼭 나오니 조금만 더 지켜보시게.",
+        "빈손 같아도 겹친 물건은 조각으로 남지. 모으다 보면 원하는 보물과 바로 바꿀 수 있다네."
+      ],
+      "tenPull": [
+        "열 상자를 한꺼번에 펼쳤구먼! 겹친 보물은 조각으로 알뜰히 모아 두었네.",
+        "통 크게 열 번을 열었으니 손맛이 제법이지? 챙긴 영약과 보물을 한 번 훑어보시게.",
+        "한 번에 열 개를 열어 보니 뒷골목 창고가 다 들썩이는군. 내 보물 칸에서 바로 차 보게나."
+      ]
+    },
+    "difficultyRampByChapter": {
+      "ch01": {
+        "eliteHpMult": 1,
+        "bossHpMult": 1,
+        "bossEnrageSecDelta": 0,
+        "lateWaveDensityMult": 1,
+        "targetNoTrinketWin": "45~55%"
+      },
+      "ch02": {
+        "eliteHpMult": 1.06,
+        "bossHpMult": 1.06,
+        "bossEnrageSecDelta": 0,
+        "lateWaveDensityMult": 1.03,
+        "targetNoTrinketWin": "40~45%"
+      },
+      "ch03": {
+        "eliteHpMult": 1.11,
+        "bossHpMult": 1.11,
+        "bossEnrageSecDelta": 0,
+        "lateWaveDensityMult": 1.06,
+        "targetNoTrinketWin": "35~42%"
+      },
+      "ch04": {
+        "eliteHpMult": 1.15,
+        "bossHpMult": 1.15,
+        "bossEnrageSecDelta": 0,
+        "lateWaveDensityMult": 1.08,
+        "targetNoTrinketWin": "30~40%"
+      },
+      "ch05_to_ch11": {
+        "eliteHpMult": 1.16,
+        "bossHpMult": 1.18,
+        "bossEnrageSecDelta": -18,
+        "lateWaveDensityMult": 1.1,
+        "targetNoTrinketWin": "30~40%"
+      }
+    }
   }
 }

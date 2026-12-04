@@ -3,7 +3,7 @@
   "image": "elite_ch01_a.webp",
   "atlasSize": [
     1260,
-    847
+    1128
   ],
   "cell": [
     310,
@@ -117,6 +117,32 @@
           ]
         ]
       }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            847,
+            310,
+            277
+          ],
+          [
+            318,
+            847,
+            310,
+            277
+          ],
+          [
+            632,
+            847,
+            310,
+            277
+          ]
+        ]
+      }
     }
   },
   "recommendedHeightRatio": 1.45,
@@ -125,5 +151,6 @@
   "eliteTint": true,
   "tier": "elite",
   "priority": "ch01",
-  "sourceType": "veo_hires_clean_plus_hit_die_strip"
+  "sourceType": "veo_hires_clean_plus_hit_die_strip",
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

@@ -2750,7 +2750,7 @@
       "regenPctPerSec": 0.012
     }
   },
-  "build": "20261204-123827-f1f2fc",
+  "build": "20261204-153216-1a42eb",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -2783,13 +2783,38 @@
   },
   "allyRescue": {
     "guardRadius": 4,
-    "guardDamageMult": 0.75,
-    "guardRegenPerSec": 0.006,
+    "guardDamageMult": 0.85,
+    "guardRegenPerSec": 0.004,
     "guardRegenOnlyWhenClear": true,
     "guardRegenClearRadius": 3,
     "hitCapRatio": 0.05,
-    "hitCooldown": 0.22,
-    "arrivalInvulnSec": 4,
-    "postRescueInvulnSec": 3
+    "hitCooldown": 0.2,
+    "arrivalInvulnSec": 3.5,
+    "postRescueInvulnSec": 3,
+    "hpSource": "legacy",
+    "hpPerHeroMaxHp": 2.5,
+    "hpBaseMin": 320,
+    "hpStageStep": 0.42,
+    "hpScaleMult": 1,
+    "enforceMinHeroHpMult": true,
+    "postRescueHpScaleMult": 1,
+    "initialAttackers": 4,
+    "reinforceMinNearby": 4,
+    "reinforceRadius": 6,
+    "reinforceIntervalSec": 4.5,
+    "reinforceBatchMax": 2,
+    "contactMargin": 0.08,
+    "enemyContactCd": 0.8,
+    "unattendedDamageMult": 2.2,
+    "unattendedHitCapRatio": 0.15
+  },
+  "beaconGuard": {
+    "guardRadius": 4.5,
+    "guardDamageMult": 0.55,
+    "guardRegenPerSec": 0.004,
+    "guardRegenOnlyWhenClear": true,
+    "guardRegenClearRadius": 3,
+    "hitCapRatio": 1,
+    "hitCooldown": 0
   }
 }

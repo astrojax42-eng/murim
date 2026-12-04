@@ -3,7 +3,7 @@
   "image": "miniboss_ch01_a.webp",
   "atlasSize": [
     982,
-    732
+    1460
   ],
   "cell": [
     322,
@@ -68,9 +68,41 @@
           ]
         ]
       }
+    },
+    "die": {
+      "fps": 10,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            732,
+            322,
+            360
+          ],
+          [
+            330,
+            732,
+            322,
+            360
+          ],
+          [
+            656,
+            732,
+            322,
+            360
+          ],
+          [
+            4,
+            1096,
+            322,
+            360
+          ]
+        ]
+      }
     }
   },
   "tier": "miniboss",
   "priority": "ch01",
-  "pipelineVersion": "p1_40_miniboss_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

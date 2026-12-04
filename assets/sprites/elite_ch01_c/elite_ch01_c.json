@@ -3,7 +3,7 @@
   "image": "elite_ch01_c.webp",
   "atlasSize": [
     1090,
-    1172
+    1464
   ],
   "cell": [
     358,
@@ -108,10 +108,37 @@
           ]
         ]
       }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            366,
+            880,
+            358,
+            288
+          ],
+          [
+            728,
+            880,
+            358,
+            288
+          ],
+          [
+            4,
+            1172,
+            358,
+            288
+          ]
+        ]
+      }
     }
   },
   "derivedFrom": "assassin",
   "eliteTint": true,
   "tier": "elite",
-  "priority": "ch01"
+  "priority": "ch01",
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

@@ -3,7 +3,7 @@
   "image": "grunt_ch05.webp",
   "atlasSize": [
     904,
-    372
+    556
   ],
   "cell": [
     176,
@@ -108,9 +108,35 @@
           ]
         ]
       }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            372,
+            176,
+            180
+          ],
+          [
+            184,
+            372,
+            176,
+            180
+          ],
+          [
+            364,
+            372,
+            176,
+            180
+          ]
+        ]
+      }
     }
   },
   "tier": "enemy",
   "priority": "lazy",
-  "pipelineVersion": "p1_37_mob_v1"
+  "pipelineVersion": "p1_44_atk_die_v1"
 }

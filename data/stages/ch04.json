@@ -5,7 +5,7 @@
   "sect": "wudang",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.43,
+  "bossHpMult": 2.138,
   "map": "wudangPond",
   "boss": "boss_yinyangtwins",
   "floorColor": "#4c5b6e",
@@ -123,7 +123,7 @@
       "formationChance": 1,
       "formation": {
         "type": "surroundGap",
-        "interval": 11,
+        "interval": 6,
         "enemy": "wolf",
         "count": 12,
         "gapAngleDeg": 82,
@@ -164,6 +164,88 @@
     },
     {
       "from": 30,
+      "to": 40,
+      "theme": "0:30 첫 포위 + 0:45 첫 정예",
+      "spawnPattern": "allAround",
+      "formationChance": 1,
+      "formation": {
+        "type": "surroundGap",
+        "interval": 16,
+        "enemy": "wolf",
+        "count": 18,
+        "gapAngleDeg": 60,
+        "radius": 6.2
+      },
+      "spawns": [
+        {
+          "enemy": "shaman",
+          "perSec": 0.94,
+          "hpMult": 0.68,
+          "cap": 88
+        },
+        {
+          "enemy": "archer",
+          "perSec": 0.66,
+          "hpMult": 2.73,
+          "cap": 80
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 7.86,
+          "hpMult": 3.26,
+          "cap": 53
+        },
+        {
+          "enemy": "grunt",
+          "perSec": 7.86,
+          "hpMult": 3.1,
+          "cap": 53
+        }
+      ]
+    },
+    {
+      "from": 40,
+      "to": 50,
+      "theme": "0:30 첫 포위 + 0:45 첫 정예",
+      "spawnPattern": "allAround",
+      "formationChance": 1,
+      "formation": {
+        "type": "surroundGap",
+        "interval": 16,
+        "enemy": "wolf",
+        "count": 18,
+        "gapAngleDeg": 60,
+        "radius": 6.2
+      },
+      "spawns": [
+        {
+          "enemy": "archer",
+          "perSec": 0.66,
+          "hpMult": 2.73,
+          "cap": 80
+        },
+        {
+          "enemy": "assassin",
+          "perSec": 1.06,
+          "hpMult": 2.6,
+          "cap": 80
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 7.86,
+          "hpMult": 3.26,
+          "cap": 53
+        },
+        {
+          "enemy": "grunt",
+          "perSec": 7.86,
+          "hpMult": 3.1,
+          "cap": 53
+        }
+      ]
+    },
+    {
+      "from": 50,
       "to": 60,
       "theme": "0:30 첫 포위 + 0:45 첫 정예",
       "spawnPattern": "allAround",
@@ -393,7 +475,7 @@
   ],
   "elites": [
     {
-      "at": 40,
+      "at": 42,
       "enemy": "elite_ch04_a",
       "count": 1,
       "hpMult": 1.787
@@ -873,7 +955,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch04_n1",
-      "bossHpMult": 2.43,
+      "bossHpMult": 2.138,
       "silverMult": 0.201,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -991,7 +1073,7 @@
           "formationChance": 1,
           "formation": {
             "type": "surroundGap",
-            "interval": 11,
+            "interval": 6,
             "enemy": "wolf",
             "count": 12,
             "gapAngleDeg": 82,
@@ -1032,6 +1114,88 @@
         },
         {
           "from": 30,
+          "to": 40,
+          "theme": "0:30 첫 포위 + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 16,
+            "enemy": "wolf",
+            "count": 18,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "shaman",
+              "perSec": 0.94,
+              "hpMult": 0.68,
+              "cap": 88
+            },
+            {
+              "enemy": "archer",
+              "perSec": 0.66,
+              "hpMult": 2.73,
+              "cap": 80
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 7.86,
+              "hpMult": 3.26,
+              "cap": 53
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 7.86,
+              "hpMult": 3.1,
+              "cap": 53
+            }
+          ]
+        },
+        {
+          "from": 40,
+          "to": 50,
+          "theme": "0:30 첫 포위 + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 16,
+            "enemy": "wolf",
+            "count": 18,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "archer",
+              "perSec": 0.66,
+              "hpMult": 2.73,
+              "cap": 80
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 1.06,
+              "hpMult": 2.6,
+              "cap": 80
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 7.86,
+              "hpMult": 3.26,
+              "cap": 53
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 7.86,
+              "hpMult": 3.1,
+              "cap": 53
+            }
+          ]
+        },
+        {
+          "from": 50,
           "to": 60,
           "theme": "0:30 첫 포위 + 0:45 첫 정예",
           "spawnPattern": "allAround",
@@ -1261,7 +1425,7 @@
       ],
       "elites": [
         {
-          "at": 40,
+          "at": 42,
           "enemy": "elite_ch04_a",
           "count": 1,
           "hpMult": 1.787
@@ -1358,8 +1522,8 @@
       "climaxPlan": [
         {
           "slotIndex": 1,
-          "baseAtSec": 50,
-          "jitterSec": 4,
+          "baseAtSec": 56,
+          "jitterSec": 3,
           "type": "beacon_quick",
           "altPool": [
             "elite_duel"
@@ -1426,7 +1590,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch04_n2",
-      "bossHpMult": 2.797,
+      "bossHpMult": 2.461,
       "silverMult": 0.236,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -1544,7 +1708,7 @@
           "formationChance": 1,
           "formation": {
             "type": "surroundGap",
-            "interval": 11,
+            "interval": 6,
             "enemy": "wolf",
             "count": 12,
             "gapAngleDeg": 82,
@@ -1585,6 +1749,88 @@
         },
         {
           "from": 30,
+          "to": 40,
+          "theme": "0:30 첫 포위 + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 16,
+            "enemy": "wolf",
+            "count": 18,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "shaman",
+              "perSec": 0.94,
+              "hpMult": 0.68,
+              "cap": 88
+            },
+            {
+              "enemy": "archer",
+              "perSec": 0.66,
+              "hpMult": 2.73,
+              "cap": 80
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 8.14,
+              "hpMult": 3.26,
+              "cap": 53
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 8.14,
+              "hpMult": 3.1,
+              "cap": 53
+            }
+          ]
+        },
+        {
+          "from": 40,
+          "to": 50,
+          "theme": "0:30 첫 포위 + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 16,
+            "enemy": "wolf",
+            "count": 18,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "archer",
+              "perSec": 0.66,
+              "hpMult": 2.73,
+              "cap": 80
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 1.06,
+              "hpMult": 2.6,
+              "cap": 80
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 8.14,
+              "hpMult": 3.26,
+              "cap": 53
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 8.14,
+              "hpMult": 3.1,
+              "cap": 53
+            }
+          ]
+        },
+        {
+          "from": 50,
           "to": 60,
           "theme": "0:30 첫 포위 + 0:45 첫 정예",
           "spawnPattern": "allAround",
@@ -1814,7 +2060,7 @@
       ],
       "elites": [
         {
-          "at": 40,
+          "at": 42,
           "enemy": "elite_ch04_a",
           "count": 1,
           "hpMult": 1.787
@@ -1911,8 +2157,8 @@
       "climaxPlan": [
         {
           "slotIndex": 1,
-          "baseAtSec": 50,
-          "jitterSec": 4,
+          "baseAtSec": 56,
+          "jitterSec": 3,
           "type": "beacon_quick",
           "altPool": [
             "elite_duel"
@@ -1979,7 +2225,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_yinyangtwins",
-      "bossHpMult": 2.817,
+      "bossHpMult": 2.479,
       "silverMult": 0.261,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -2097,7 +2343,7 @@
           "formationChance": 1,
           "formation": {
             "type": "surroundGap",
-            "interval": 11,
+            "interval": 6,
             "enemy": "wolf",
             "count": 12,
             "gapAngleDeg": 82,
@@ -2138,6 +2384,88 @@
         },
         {
           "from": 30,
+          "to": 40,
+          "theme": "0:30 첫 포위 + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 16,
+            "enemy": "wolf",
+            "count": 18,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "shaman",
+              "perSec": 0.94,
+              "hpMult": 0.71,
+              "cap": 88
+            },
+            {
+              "enemy": "archer",
+              "perSec": 0.66,
+              "hpMult": 2.85,
+              "cap": 80
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 8.43,
+              "hpMult": 3.4,
+              "cap": 53
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 8.43,
+              "hpMult": 3.24,
+              "cap": 53
+            }
+          ]
+        },
+        {
+          "from": 40,
+          "to": 50,
+          "theme": "0:30 첫 포위 + 0:45 첫 정예",
+          "spawnPattern": "allAround",
+          "formationChance": 1,
+          "formation": {
+            "type": "surroundGap",
+            "interval": 16,
+            "enemy": "wolf",
+            "count": 18,
+            "gapAngleDeg": 60,
+            "radius": 6.2
+          },
+          "spawns": [
+            {
+              "enemy": "archer",
+              "perSec": 0.66,
+              "hpMult": 2.85,
+              "cap": 80
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 1.06,
+              "hpMult": 2.72,
+              "cap": 80
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 8.43,
+              "hpMult": 3.4,
+              "cap": 53
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 8.43,
+              "hpMult": 3.24,
+              "cap": 53
+            }
+          ]
+        },
+        {
+          "from": 50,
           "to": 60,
           "theme": "0:30 첫 포위 + 0:45 첫 정예",
           "spawnPattern": "allAround",
@@ -2367,7 +2695,7 @@
       ],
       "elites": [
         {
-          "at": 40,
+          "at": 42,
           "enemy": "elite_ch04_a",
           "count": 1,
           "hpMult": 1.787
@@ -2464,8 +2792,8 @@
       "climaxPlan": [
         {
           "slotIndex": 1,
-          "baseAtSec": 50,
-          "jitterSec": 4,
+          "baseAtSec": 56,
+          "jitterSec": 3,
           "type": "beacon_quick",
           "altPool": [
             "elite_duel"

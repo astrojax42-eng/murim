@@ -1,0 +1,208 @@
+{
+  "id": "enemy_projectiles_v2",
+  "version": 2,
+  "facing": "E",
+  "facingRad": 0.0,
+  "rotateByVelocity": true,
+  "blend": "normal",
+  "defaultTier": "standard_64",
+  "lowQualityTier": "low_48",
+  "types": {
+    "orb": {
+      "name": "화구",
+      "anchor": [
+        0.76,
+        0.5
+      ],
+      "worldScale": [
+        2.2,
+        1.1
+      ],
+      "colors": {
+        "ink": "#120A10",
+        "mid": "#DE6B2C",
+        "core": "#F0C46C",
+        "tail": "#9E2F20"
+      },
+      "tiers": {
+        "standard_64": {
+          "image": "orb_64.webp",
+          "size": [
+            128,
+            64
+          ],
+          "rect": [
+            0,
+            0,
+            128,
+            64
+          ],
+          "anchor": [
+            0.76,
+            0.5
+          ],
+          "headCenterPx": [
+            97.3,
+            32.0
+          ],
+          "hitboxRadiusPx": 14.1,
+          "kb": 2.42
+        },
+        "low_48": {
+          "image": "orb_48.webp",
+          "size": [
+            96,
+            48
+          ],
+          "rect": [
+            0,
+            0,
+            96,
+            48
+          ],
+          "anchor": [
+            0.76,
+            0.5
+          ],
+          "headCenterPx": [
+            73.0,
+            24.0
+          ],
+          "hitboxRadiusPx": 10.6,
+          "kb": 1.58
+        }
+      }
+    },
+    "magic": {
+      "name": "마탄",
+      "anchor": [
+        0.76,
+        0.5
+      ],
+      "worldScale": [
+        2.15,
+        1.08
+      ],
+      "colors": {
+        "ink": "#120A16",
+        "mid": "#9242B8",
+        "core": "#DF9EE8",
+        "tail": "#6E2A96"
+      },
+      "tiers": {
+        "standard_64": {
+          "image": "magic_64.webp",
+          "size": [
+            128,
+            64
+          ],
+          "rect": [
+            0,
+            0,
+            128,
+            64
+          ],
+          "anchor": [
+            0.76,
+            0.5
+          ],
+          "headCenterPx": [
+            97.3,
+            32.0
+          ],
+          "hitboxRadiusPx": 13.4,
+          "kb": 2.2
+        },
+        "low_48": {
+          "image": "magic_48.webp",
+          "size": [
+            96,
+            48
+          ],
+          "rect": [
+            0,
+            0,
+            96,
+            48
+          ],
+          "anchor": [
+            0.76,
+            0.5
+          ],
+          "headCenterPx": [
+            73.0,
+            24.0
+          ],
+          "hitboxRadiusPx": 10.1,
+          "kb": 1.47
+        }
+      }
+    },
+    "arrow": {
+      "name": "화살",
+      "anchor": [
+        0.78,
+        0.5
+      ],
+      "worldScale": [
+        2.3,
+        1.15
+      ],
+      "colors": {
+        "ink": "#120A10",
+        "mid": "#D44D34",
+        "core": "#E8C070",
+        "tail": "#B83628"
+      },
+      "tiers": {
+        "standard_64": {
+          "image": "arrow_64.webp",
+          "size": [
+            128,
+            64
+          ],
+          "rect": [
+            0,
+            0,
+            128,
+            64
+          ],
+          "anchor": [
+            0.78,
+            0.5
+          ],
+          "headCenterPx": [
+            99.8,
+            32.0
+          ],
+          "hitboxRadiusPx": 12.2,
+          "kb": 1.76
+        },
+        "low_48": {
+          "image": "arrow_48.webp",
+          "size": [
+            96,
+            48
+          ],
+          "rect": [
+            0,
+            0,
+            96,
+            48
+          ],
+          "anchor": [
+            0.78,
+            0.5
+          ],
+          "headCenterPx": [
+            74.9,
+            24.0
+          ],
+          "hitboxRadiusPx": 9.1,
+          "kb": 1.26
+        }
+      }
+    }
+  },
+  "totalWebpKb": 10.69
+}

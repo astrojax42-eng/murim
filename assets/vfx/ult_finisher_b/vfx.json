@@ -1,0 +1,81 @@
+{
+  "id": "ult_finisher_b",
+  "name": "고동금 기맥 파동",
+  "version": 1,
+  "blend": "normal",
+  "placement": "ground_decal",
+  "defaultTier": "standard_192_6f",
+  "lowQualityTier": "low_128_4f",
+  "totalWebpKb": 79.64,
+  "effects": {
+    "standard_192_6f": {
+      "image": "ult_finisher_b_192_6f.webp",
+      "meta": "ult_finisher_b_192_6f.json",
+      "frames": 6,
+      "cell": [
+        192,
+        192
+      ],
+      "sheetSize": [
+        1152,
+        192
+      ],
+      "fps": 23.0,
+      "durationSec": 0.26,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sizeMeters": 4.4,
+      "blend": "normal",
+      "placement": "ground_decal",
+      "kb": 42.26
+    },
+    "compact_128_6f": {
+      "image": "ult_finisher_b_128_6f.webp",
+      "meta": "ult_finisher_b_128_6f.json",
+      "frames": 6,
+      "cell": [
+        128,
+        128
+      ],
+      "sheetSize": [
+        768,
+        128
+      ],
+      "fps": 23.0,
+      "durationSec": 0.26,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sizeMeters": 4.4,
+      "blend": "normal",
+      "placement": "ground_decal",
+      "kb": 24.1
+    },
+    "low_128_4f": {
+      "image": "ult_finisher_b_128_4f_low.webp",
+      "meta": "ult_finisher_b_128_4f_low.json",
+      "frames": 4,
+      "cell": [
+        128,
+        128
+      ],
+      "sheetSize": [
+        512,
+        128
+      ],
+      "fps": 15.4,
+      "durationSec": 0.26,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sizeMeters": 4.4,
+      "blend": "normal",
+      "placement": "ground_decal",
+      "kb": 13.28
+    }
+  }
+}

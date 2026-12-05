@@ -5,7 +5,7 @@
   "sect": "zhongnan",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.673,
+  "bossHpMult": 2.05,
   "map": "zhongnanTombs",
   "boss": "boss_corpseking",
   "floorColor": "#4c5c59",
@@ -424,6 +424,12 @@
     }
   ],
   "elites": [
+    {
+      "at": 18,
+      "enemy": "elite_ch06_a",
+      "count": 1,
+      "hpMult": 0.65
+    },
     {
       "at": 40,
       "enemy": "elite_ch06_a",
@@ -941,7 +947,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch06_n1",
-      "bossHpMult": 2.673,
+      "bossHpMult": 2.05,
       "silverMult": 0.436,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -1353,6 +1359,12 @@
       ],
       "elites": [
         {
+          "at": 18,
+          "enemy": "elite_ch06_a",
+          "count": 1,
+          "hpMult": 0.65
+        },
+        {
           "at": 40,
           "enemy": "elite_ch06_a",
           "count": 1,
@@ -1538,7 +1550,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch06_n2",
-      "bossHpMult": 3.121,
+      "bossHpMult": 2.684,
       "silverMult": 0.478,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -1950,6 +1962,12 @@
       ],
       "elites": [
         {
+          "at": 18,
+          "enemy": "elite_ch06_a",
+          "count": 1,
+          "hpMult": 0.65
+        },
+        {
           "at": 40,
           "enemy": "elite_ch06_a",
           "count": 1,
@@ -2135,7 +2153,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_corpseking",
-      "bossHpMult": 3.03,
+      "bossHpMult": 2.606,
       "silverMult": 0.553,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -2546,6 +2564,12 @@
         }
       ],
       "elites": [
+        {
+          "at": 18,
+          "enemy": "elite_ch06_a",
+          "count": 1,
+          "hpMult": 0.65
+        },
         {
           "at": 40,
           "enemy": "elite_ch06_a",

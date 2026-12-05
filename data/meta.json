@@ -37,7 +37,9 @@
     "companionSynergyV2": true,
     "treasureGuideV1": true,
     "heroP35All": true,
-    "antiKiteNarrowV1": true
+    "antiKiteNarrowV1": true,
+    "ultFinisherWeightV1": true,
+    "combatReadableV1": true
   },
   "upgrades": [
     {
@@ -2844,7 +2846,7 @@
       "regenPctPerSec": 0.022
     },
     "extraSpawnRewardMult": 1,
-    "aheadInterceptRewardMult": 0.46,
+    "aheadInterceptRewardMult": 0.43,
     "xpRewardMult": 1,
     "silverRewardMult": 1,
     "wolfHowlLeadSec": 0.48,
@@ -2853,7 +2855,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261206-035616-bd79df",
+  "build": "20261206-064437-4ab01f",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3077,11 +3079,11 @@
         "tier": "sangpum",
         "name": "청동 심갑패",
         "stats": {
-          "maxHp": 14,
-          "armor": 1,
-          "regen": 0.08
+          "maxHp": 22,
+          "armor": 1.6,
+          "regen": 0.1
         },
-        "desc": "체력 +14 · 피해 약 -6.3% · 분당 회복 +5",
+        "desc": "체력 +22 · 피해 약 -9.6% · 분당 회복 +6",
         "detailDesc": "최대 체력 +14, 받는 피해 약 -6.3%(방어 +1.0), 분당 체력 +4.8 회복.\n스치는 피해를 줄여 초반 포위를 버팁니다."
       },
       {
@@ -3090,11 +3092,11 @@
         "tier": "jinpum",
         "name": "백옥 연명주",
         "stats": {
-          "maxHp": 19,
-          "armor": 2,
-          "regen": 0.11
+          "maxHp": 30,
+          "armor": 2.6,
+          "regen": 0.115
         },
-        "desc": "체력 +19 · 피해 약 -11.8% · 분당 회복 +7",
+        "desc": "체력 +30 · 피해 약 -14.8% · 분당 회복 +7",
         "detailDesc": "최대 체력 +19, 받는 피해 약 -11.8%(방어 +2.0), 분당 체력 +6.6 회복.\n중반 장기전과 독·화살비 구간 체력 유지에 유리합니다."
       },
       {
@@ -3103,11 +3105,11 @@
         "tier": "sinpum",
         "name": "천년 설련옥",
         "stats": {
-          "maxHp": 20,
-          "armor": 2.2,
+          "maxHp": 32,
+          "armor": 2.7,
           "regen": 0.12
         },
-        "desc": "체력 +20 · 피해 약 -12.8% · 분당 회복 +7",
+        "desc": "체력 +32 · 피해 약 -15.3% · 분당 회복 +7",
         "detailDesc": "최대 체력 +20, 받는 피해 약 -12.8%(방어 +2.2), 분당 체력 +7.2 회복.\n후반 고난도 보스전을 버티는 최상위 생존 보물."
       },
       {

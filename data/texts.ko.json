@@ -4210,5 +4210,12 @@
   "event.ally.danger": "위험",
   "event.ally.hp25": "{name} 위태롭다! 체력 25%",
   "event.beacon.guardingReduce": "봉화대 수호 중 · 봉화 피해 -{pct}%",
-  "event.beacon.danger": "위험"
+  "event.beacon.danger": "위험",
+  "haomun.keeper.firstVisit": "첫 방문이군. 덤부터 챙겨 가.",
+  "haomun.chest.jianghu.desc": "150냥 · 10회 진품 확정",
+  "haomun.chest.jianghu.detailDesc": "1회 150냥 / 10회 1,350냥(첫 10회 500냥).\n10회 진품·40회 신품 확정, 중복 시 조각 지급.",
+  "haomun.chest.secret.desc": "500냥·20회 신품·조각2배",
+  "haomun.chest.secret.detailDesc": "5장 돌파 해금 · 1회 500냥 / 10회 4,500냥.\n10회 진품·20회 신품 확정, 중복 조각 2배 지급.",
+  "haomun.refine.desc": "+5강 확정 강화(실패 0%)",
+  "haomun.refine.detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 강화.\n실패·하락 없이 전투 +2.5% / 기동·수집 +4% 상승."
 }

@@ -22,7 +22,8 @@
     "meleeStagger": true,
     "slashFeelV3": true,
     "haomunUpperTier": true,
-    "haomunTrinketRefine": true
+    "haomunTrinketRefine": true,
+    "haomunBloodmoonElixirs": false
   },
   "upgrades": [
     {
@@ -2817,7 +2818,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-095611-7a7919",
+  "build": "20261205-110124-3d06c9",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -2982,7 +2983,9 @@
           "dupShards": 120,
           "exchangeShards": 300
         }
-      ]
+      ],
+      "desc": "150냥 · 10회 진품 확정",
+      "detailDesc": "1회 150냥 / 10회 1,350냥(첫 10회 500냥).\n10회 진품·40회 신품 확정, 중복 시 조각 지급."
     },
     "chapterPriceMult": {
       "ch01": 1,
@@ -3029,7 +3032,8 @@
         "stats": {
           "maxHp": 5
         },
-        "desc": "낡은 나무에 새긴 초라한 호신패로 기운을 조금 보탭니다."
+        "desc": "체력 +5",
+        "detailDesc": "최대 체력 +5.\n초반 생존을 돕는 기본 생존 장신구."
       },
       {
         "id": "surv_2",
@@ -3040,7 +3044,8 @@
           "maxHp": 8,
           "armor": 0.2
         },
-        "desc": "가슴에 품는 청동 패가 스치는 칼날을 무디게 합니다."
+        "desc": "체력 +8 · 방어 +0.2",
+        "detailDesc": "최대 체력 +8, 방어 +0.2.\n스치는 피해를 줄여 초반 포위를 버팀."
       },
       {
         "id": "surv_3",
@@ -3052,7 +3057,8 @@
           "armor": 0.35,
           "regen": 0.02
         },
-        "desc": "은은한 온기가 도는 백옥 구슬이 상처를 천천히 달랩니다."
+        "desc": "체력+10·방어+0.35·회복",
+        "detailDesc": "최대 체력 +10, 방어 +0.35, 초당 회복 +0.02.\n중반 장기전에서 체력 유지를 도움."
       },
       {
         "id": "surv_4",
@@ -3064,7 +3070,8 @@
           "armor": 0.55,
           "regen": 0.04
         },
-        "desc": "만년설 속에서 캐낸 옥패가 생명의 맥을 굳건히 붙듭니다."
+        "desc": "체력+20·방어+0.55·회복",
+        "detailDesc": "최대 체력 +20, 방어 +0.55, 초당 회복 +0.04.\n후반 고난도 보스전을 버티는 최상위 생존 장신구."
       },
       {
         "id": "atk_1",
@@ -3074,7 +3081,8 @@
         "stats": {
           "might": 0.02
         },
-        "desc": "묵직한 무쇠 장식이 손끝의 힘을 조금 더 실어 줍니다."
+        "desc": "공격 +2%",
+        "detailDesc": "모든 공격 피해 +2%.\n초반 잡졸 정리를 돕는 기본 공격 장신구."
       },
       {
         "id": "atk_2",
@@ -3085,7 +3093,8 @@
           "might": 0.03,
           "critChance": 0.008
         },
-        "desc": "붉은 구리로 벼린 장식이 급소를 찌르는 감각을 깨웁니다."
+        "desc": "공격 +3% · 치명 +0.8%",
+        "detailDesc": "모든 공격 피해 +3%, 치명 확률 +0.8%.\n급소 타격 비중을 높이는 공격 장신구."
       },
       {
         "id": "atk_3",
@@ -3097,7 +3106,8 @@
           "critChance": 0.01,
           "cooldown": -0.005
         },
-        "desc": "전장을 누빈 무인의 도장이 일격마다 날선 기세를 더합니다."
+        "desc": "공격+4%·치명+1%·재사용↓",
+        "detailDesc": "공격 +4%, 치명 +1%, 재사용 대기 -0.5%.\n무공 회전과 일격 화력을 함께 끌어올림."
       },
       {
         "id": "atk_4",
@@ -3109,7 +3119,8 @@
           "critChance": 0.015,
           "cooldown": -0.01
         },
-        "desc": "붉은 기운이 서린 옥도장이 온몸의 내공을 칼끝으로 모읍니다."
+        "desc": "공격+10%·치명1.5%·재사용",
+        "detailDesc": "공격 +10%, 치명 +1.5%, 재사용 대기 -1%.\n전투 화력을 극대화하는 최상위 공격 장신구."
       },
       {
         "id": "mob_1",
@@ -3119,7 +3130,8 @@
         "stats": {
           "moveSpeed": 0.025
         },
-        "desc": "발목을 가볍게 감싸는 끈이 발걸음을 한결 덜어 줍니다."
+        "desc": "이동 +2.5%",
+        "detailDesc": "이동 속도 +2.5%.\n포위망 이탈을 돕는 기본 기동 장신구."
       },
       {
         "id": "mob_2",
@@ -3130,7 +3142,8 @@
           "moveSpeed": 0.04,
           "dashCooldownMult": 0.96
         },
-        "desc": "제비 문양 패가 바람을 가르듯 빠른 몸놀림을 돕습니다."
+        "desc": "이동 +4% · 경공 -4%",
+        "detailDesc": "이동 속도 +4%, 경공 재사용 -4%.\n빠른 자리 이동과 회피에 유리."
       },
       {
         "id": "mob_3",
@@ -3141,7 +3154,8 @@
           "moveSpeed": 0.055,
           "dashCooldownMult": 0.93
         },
-        "desc": "구름을 밟듯 가벼운 방울이 포위망 틈새를 미끄러지게 합니다."
+        "desc": "이동 +5.5% · 경공 -7%",
+        "detailDesc": "이동 속도 +5.5%, 경공 재사용 -7%.\n보스 예고 장판 회피와 추격 회피에 유리."
       },
       {
         "id": "mob_4",
@@ -3152,7 +3166,8 @@
           "moveSpeed": 0.07,
           "dashCooldownMult": 0.9
         },
-        "desc": "전설 속 보법이 담긴 부적이 적의 칼끝 앞에서 몸을 빼냅니다."
+        "desc": "이동 +7% · 경공 -10%",
+        "detailDesc": "이동 속도 +7%, 경공 재사용 -10%.\n전장을 자유롭게 누비는 최상위 기동 장신구."
       },
       {
         "id": "col_1",
@@ -3163,7 +3178,8 @@
           "pickup": 0.08,
           "greed": 0.04
         },
-        "desc": "손때 묻은 전대가 흩어진 구슬과 은자를 조금 더 모읍니다."
+        "desc": "자석 +8% · 은자 +4%",
+        "detailDesc": "구슬 자석 범위 +8%, 획득 은자 +4%.\n초반 은자 수급을 돕는 기본 수집 장신구."
       },
       {
         "id": "col_2",
@@ -3175,7 +3191,8 @@
           "growth": 0.03,
           "greed": 0.06
         },
-        "desc": "자철석 고리가 주위의 내공 구슬을 부드럽게 끌어당깁니다."
+        "desc": "은자+6%·경험+3%·자석",
+        "detailDesc": "획득 은자 +6%, 경험 +3%, 자석 범위 +12%.\n성장과 은자 수급을 고르게 보조."
       },
       {
         "id": "col_3",
@@ -3187,7 +3204,8 @@
           "growth": 0.055,
           "greed": 0.09
         },
-        "desc": "상단의 비전 보물함이 전장의 전리품을 놓치지 않고 거둡니다."
+        "desc": "은자+9%·경험+5.5%·자석",
+        "detailDesc": "획득 은자 +9%, 경험 +5.5%, 자석 범위 +17%.\n빠른 레벨업과 후반 은자 파밍에 유리."
       },
       {
         "id": "col_4",
@@ -3199,7 +3217,8 @@
           "growth": 0.08,
           "greed": 0.12
         },
-        "desc": "하오문 장로의 통행패가 강호의 재물과 기연을 한데 모읍니다."
+        "desc": "은자+12%·경험+8%·자석",
+        "detailDesc": "획득 은자 +12%, 경험 +8%, 자석 범위 +22%.\n전장 재화와 성장을 극대화하는 최상위 수집 장신구."
       }
     ],
     "elixirs": [
@@ -3212,7 +3231,8 @@
         "effect": {
           "startMaxHpBonus": 25
         },
-        "desc": "강호에서 가장 널리 쓰이는 보양 환약으로 체력을 북돋웁니다."
+        "desc": "체력 +25",
+        "detailDesc": "이번 판 시작 최대 체력 +25.\n출진 직후 체력 여유를 확보하는 기본 영약."
       },
       {
         "id": "elixir_early_dr",
@@ -3224,7 +3244,8 @@
           "earlyDrSec": 60,
           "earlyDrPct": 0.12
         },
-        "desc": "출진 전 바르는 비전 약고로 초반 포위의 상처를 덜어 냅니다."
+        "desc": "피해 -12%(60초)",
+        "detailDesc": "출진 후 60초 동안 받는 피해 -12%.\n초반 웨이브 적응 구간 생존에 유리."
       },
       {
         "id": "elixir_revive",
@@ -3237,7 +3258,8 @@
           "reviveHpPct": 0.45,
           "maxTotalRevivals": 2
         },
-        "desc": "숨이 끊어질 찰나에 한 번 더 몸을 일으켜 세우는 귀한 환약입니다."
+        "desc": "부활 +1회(체력 45%)",
+        "detailDesc": "이번 판 부활 +1회(체력 45%로 복귀).\n수련 부활은 그대로, 영약 추가는 최대 2회까지."
       },
       {
         "id": "elixir_boss_dr",
@@ -3248,7 +3270,8 @@
         "effect": {
           "eliteBossDrPct": 0.09
         },
-        "desc": "강한 적의 묵직한 일격을 받아내는 단단한 내력을 덧입힙니다."
+        "desc": "정예·보스 피해 -9%",
+        "detailDesc": "정예·소두목·보스에게 받는 피해 -9%.\n우두머리 결정타 부담을 줄여 주는 방어 영약."
       },
       {
         "id": "elixir_early_xp",
@@ -3260,7 +3283,8 @@
           "earlyXpSec": 90,
           "earlyXpBonus": 0.14
         },
-        "desc": "마음을 맑혀 초반 깨달음과 무공 성장을 앞당깁니다."
+        "desc": "경험 +14%(90초)",
+        "detailDesc": "출진 후 90초 동안 획득 경험 +14%.\n초반 무공 선택 속도를 끌어올림."
       },
       {
         "id": "elixir_early_lv",
@@ -3272,7 +3296,8 @@
           "firstNLevelsXpDiscountCount": 2,
           "firstNLevelsXpDiscountPct": 0.35
         },
-        "desc": "출발 직후 내공이 빠르게 차올라 초반 무공 선택을 앞당깁니다."
+        "desc": "필요 경험 -35%(2레벨)",
+        "detailDesc": "처음 2회 레벨업에 필요한 경험 -35%.\n출발 직후 무공 조합을 빠르게 갖춤."
       },
       {
         "id": "elixir_ult",
@@ -3283,7 +3308,8 @@
         "effect": {
           "ultChargeBonus": 0.15
         },
-        "desc": "흩어진 내기를 빠르게 모아 절초를 더 자주 펼치게 합니다."
+        "desc": "절초 충전 +15%",
+        "detailDesc": "판 전체 절초 기운 충전 속도 +15%.\n위기 탈출과 보스전 절초 회전율 강화."
       },
       {
         "id": "elixir_bounty",
@@ -3298,7 +3324,8 @@
           "paidSilverMult": 2,
           "freeItemBonusCapSilver": 90
         },
-        "desc": "첫 소두목을 베어 낼 자신이 있을 때 챙겨 가는 하오문 현상 계약입니다."
+        "desc": "첫 소두목 은자 2배",
+        "detailDesc": "첫 소두목 처치 시 지불 은자의 2배 현상금 지급.\n장별 가격 연동(무료 지급분은 최대 90냥)."
       },
       {
         "id": "elixir_thousand_ginseng",
@@ -3312,7 +3339,8 @@
           "earlyDrSec": 30,
           "earlyDrPct": 0.06
         },
-        "desc": "천년 묵은 산삼 기운으로 출진 직후의 거센 공세를 단단히 버텨 냅니다."
+        "desc": "체력+10·피해-6%(30초)",
+        "detailDesc": "5장 돌파 해금 · 체력 +10 및 30초간 피해 -6%.\n중후반 출진 직후 공세를 안정적으로 버팀."
       },
       {
         "id": "elixir_great_return",
@@ -3326,7 +3354,52 @@
           "earlyXpBonus": 0.12,
           "ultChargeBonus": 0.06
         },
-        "desc": "비전 대환단의 깊은 내공으로 초반 무공 각성과 절초 순환을 함께 앞당깁니다."
+        "desc": "경험+12%(60초)·절초+6%",
+        "detailDesc": "5장 돌파 해금 · 60초간 경험 +12%, 절초 충전 +6%.\n초반 무공 각성과 절초 순환을 함께 보조."
+      },
+      {
+        "id": "elixir_bloodmoon_rush",
+        "branch": "bloodmoon_rush",
+        "tier": "sinpum",
+        "name": "혈월 쇄도단",
+        "isBloodmoon": true,
+        "unlockAtChapter": "ch10",
+        "baseCost": 10000,
+        "fixedSilverCost": 10000,
+        "applyChapterPriceMult": false,
+        "maxStack": 5,
+        "earlyDeathRefundable": false,
+        "effect": {
+          "normalSpawnMult": 1.18,
+          "extraSpawnXpMult": 0,
+          "extraSpawnSilverMult": 0,
+          "extraSpawnDropMult": 0,
+          "extraSpawnUltMult": 0,
+          "vsNormalDmgBonus": 0.04,
+          "comboKeepAddSec": 0.8
+        },
+        "desc": "적+18%·일반피해+4%",
+        "detailDesc": "10장 돌파 해금(10,000냥 고정 · 환급 제외).\n일반 적 +18%(추가 적 보상 0), 일반 피해 +4%, 연참 +0.8초."
+      },
+      {
+        "id": "elixir_skybreak_slash",
+        "branch": "bloodmoon_slash",
+        "tier": "sinpum",
+        "name": "파천 쾌참환",
+        "isBloodmoon": true,
+        "unlockAtChapter": "ch10",
+        "baseCost": 8000,
+        "fixedSilverCost": 8000,
+        "applyChapterPriceMult": false,
+        "maxStack": 5,
+        "earlyDeathRefundable": false,
+        "effect": {
+          "areaAdd": 0.02,
+          "comboKeepAddSec": 1.2,
+          "slashFeelTierBoost": 1
+        },
+        "desc": "범위+2%·연참+1.2초",
+        "detailDesc": "10장 돌파 해금(8,000냥 고정 · 환급 제외).\n공격 범위 +2%, 연참 유지 +1.2초, 100연참 쾌참 연출 강화."
       }
     ],
     "rumors": [
@@ -3338,7 +3411,8 @@
         "effect": {
           "bossEarlyWarnSec": 30
         },
-        "desc": "하오문 첩자가 우두머리가 오는 쪽을 미리 귀띔해 줍니다."
+        "desc": "보스 방향 예고(30초 전)",
+        "detailDesc": "보스 등장 30초 전 방향을 미리 표시.\n사전 자리 잡기와 회피 준비에 유리."
       },
       {
         "id": "rumor_enrage_delay",
@@ -3348,7 +3422,8 @@
         "effect": {
           "bossEnrageBonusSec": 20
         },
-        "desc": "뒷골목에서 횃불로 시선을 끌어 마두가 날뛰는 때를 늦춥니다."
+        "desc": "보스 광폭화 +20초 지연",
+        "detailDesc": "보스 광폭화 시작 시점을 20초 늦춤.\n화력이 빠듯한 보스전에서 마무리 시간 확보."
       },
       {
         "id": "rumor_supply",
@@ -3358,7 +3433,8 @@
         "effect": {
           "earlySupplyMarkerSec": 40
         },
-        "desc": "전장 한쪽에 숨겨 둔 보급 상자 자리를 지도에 표시해 줍니다."
+        "desc": "보급 상자 표시(40초)",
+        "detailDesc": "출진 후 40초간 숨은 보급 상자 위치를 표시.\n초반 장비 강화 동선을 단축."
       },
       {
         "id": "rumor_weakpoint",
@@ -3368,7 +3444,8 @@
         "effect": {
           "eliteMidBossDmgBonus": 0.08
         },
-        "desc": "적 우두머리의 빈틈을 적은 쪽지로 급소를 더 잘 노립니다."
+        "desc": "정예·소두목 공격 +8%",
+        "detailDesc": "정예와 소두목에게 주는 공격 피해 +8%.\n중간 관문 돌파 속도를 끌어올림."
       },
       {
         "id": "rumor_defense_warn",
@@ -3379,7 +3456,8 @@
           "defenseEventPreWarnSec": 15,
           "defenseStartShieldSec": 6
         },
-        "desc": "하오문 연락망으로 사형과 봉화대가 나타날 곳을 미리 알려 줍니다."
+        "desc": "구원 예고15초·보호막6초",
+        "detailDesc": "사형 구원·봉화대 사건 15초 전 예고 + 보호막 6초.\n방어 사건 실패 위험을 줄임."
       },
       {
         "id": "rumor_bloodmoon_intel",
@@ -3391,7 +3469,8 @@
           "bossEarlyWarnSec": 35,
           "bossEnrageBonusSec": 10
         },
-        "desc": "혈월교 내부 밀서가 우두머리 등장 방향을 미리 알리고 폭주를 늦춰 줍니다."
+        "desc": "보스 예고35초·광폭+10초",
+        "detailDesc": "5장 돌파 해금 · 보스 35초 전 예고 + 광폭화 +10초 지연.\n후반 보스전 대비를 한 번에 해결."
       },
       {
         "id": "rumor_elder_escort",
@@ -3404,7 +3483,8 @@
           "defenseStartShieldSec": 8,
           "earlySupplyMarkerSec": 45
         },
-        "desc": "하오문 장로의 연통망으로 사형 구원 자리와 숨겨진 보급 상자를 미리 짚어 냅니다."
+        "desc": "구원 예고20초·보호막8초",
+        "detailDesc": "5장 돌파 해금 · 사형 구원 20초 전 예고·보호막 8초.\n출진 45초간 숨은 보급 상자 위치도 함께 표시."
       }
     ],
     "displayItems": [
@@ -3594,29 +3674,7 @@
     ],
     "keeperLines": {
       "firstVisit": [
-        "1장의 밤을 넘기고 뒷골목까지 찾아왔구먼! 첫 인연 덤으로 호신패와 영약을 내어주지.",
-        "어서 오게, 새 손님이군. 첫 거래에는 상회 체면상 덤을 꼭 얹어 준다네.",
-        "등불을 보고 잘 찾아왔네. 첫 걸음이니 2장 밤길을 버틸 덤부터 챙겨 가시게."
-      ],
-      "shortSilver": [
-        "허허, 은자가 조금 모자라는군. 한 밤 더 넘기고 주머니가 두둑해지면 다시 들르게나.",
-        "아쉽지만 외상은 안 받는다네. 강호에서 은자를 조금 더 모아 오면 바로 내어주지.",
-        "몇 냥만 더 있으면 손에 넣을 텐데. 지금 챙긴 보물로 한 판 더 뛰고 오시게나."
-      ],
-      "highTier": [
-        "오호, 진품 이상의 기운이 터져 나왔군! 오늘 밤은 운이 자네 편인가 보네.",
-        "허어, 이 귀한 물건이 여기서 나오다니! 상자 고르는 눈썰미가 예사롭지 않구먼.",
-        "좋은 보물이 제 주인을 만났구먼. 이걸 차고 나가면 마두도 함부로 못 덤빌 걸세."
-      ],
-      "coldStreak": [
-        "잠시 운이 숨을 고르는 모양이군. 그래도 조각과 확정 횟수는 꼬박꼬박 쌓이고 있네.",
-        "허허, 너무 낙심 말게. 열 번 안에는 진품 이상이 꼭 나오니 조금만 더 지켜보시게.",
-        "빈손 같아도 겹친 물건은 조각으로 남지. 모으다 보면 원하는 보물과 바로 바꿀 수 있다네."
-      ],
-      "tenPull": [
-        "열 상자를 한꺼번에 펼쳤구먼! 겹친 보물은 조각으로 알뜰히 모아 두었네.",
-        "통 크게 열 번을 열었으니 손맛이 제법이지? 챙긴 영약과 보물을 한 번 훑어보시게.",
-        "한 번에 열 개를 열어 보니 뒷골목 창고가 다 들썩이는군. 내 보물 칸에서 바로 차 보게나."
+        "첫 방문이군. 덤부터 챙겨 가."
       ]
     },
     "difficultyRampByChapter": {
@@ -3659,7 +3717,7 @@
     "secretChest": {
       "id": "haomun_secret_chest",
       "name": "하오문 비전 상자",
-      "desc": "다섯째 장 이상 연 고수에게만 내어 주는 하오문의 비전 보물 상자입니다.",
+      "desc": "500냥·20회 신품·조각2배",
       "unlockAtChapter": "ch05",
       "singleCostSilver": 500,
       "tenPullCostSilver": 4500,
@@ -3704,12 +3762,13 @@
           "dupShards": 240,
           "exchangeShards": 300
         }
-      ]
+      ],
+      "detailDesc": "5장 돌파 해금 · 1회 500냥 / 10회 4,500냥.\n10회 진품·20회 신품 확정, 중복 조각 2배 지급."
     },
     "trinketRefine": {
       "id": "haomun_trinket_refine",
       "name": "보물 제련",
-      "desc": "보물 조각과 은자를 들여 보유 장신구의 기운을 다섯 단계까지 확정으로 끌어올립니다.",
+      "desc": "+5강 확정 강화(실패 0%)",
       "unlockAtChapter": "ch05",
       "maxLevel": 5,
       "failRate": 0,
@@ -3814,7 +3873,8 @@
             300
           ]
         }
-      }
+      },
+      "detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 강화.\n실패·하락 없이 전투 +2.5% / 기동·수집 +4% 상승."
     }
   }
 }

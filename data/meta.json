@@ -21,7 +21,8 @@
     "haomun": true,
     "meleeStagger": true,
     "slashFeelV3": true,
-    "haomunUpperTier": true
+    "haomunUpperTier": true,
+    "haomunTrinketRefine": true
   },
   "upgrades": [
     {
@@ -2816,7 +2817,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-092718-83af98",
+  "build": "20261205-095611-7a7919",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3704,6 +3705,116 @@
           "exchangeShards": 300
         }
       ]
+    },
+    "trinketRefine": {
+      "id": "haomun_trinket_refine",
+      "name": "보물 제련",
+      "desc": "보물 조각과 은자를 들여 보유 장신구의 기운을 다섯 단계까지 확정으로 끌어올립니다.",
+      "unlockAtChapter": "ch05",
+      "maxLevel": 5,
+      "failRate": 0,
+      "downgradeOnFail": false,
+      "destroyOnFail": false,
+      "statBonusPerLevelPct": 0.025,
+      "statScalePerLevelByBranch": {
+        "survival": 0.025,
+        "attack": 0.025,
+        "mobility": 0.04,
+        "collect": 0.04
+      },
+      "maxLevelTotalScaleByBranch": {
+        "survival": 0.125,
+        "attack": 0.125,
+        "mobility": 0.2,
+        "collect": 0.2
+      },
+      "perTrinketRefineBonusCaps": {
+        "maxHp": 2,
+        "armor": 0.05,
+        "regen": 0.005,
+        "might": 0.008,
+        "critChance": 0.003,
+        "cooldown": -0.002,
+        "moveSpeed": 0.014,
+        "pickup": 0.045,
+        "growth": 0.016,
+        "greed": 0.024
+      },
+      "globalAdditiveCapsWithRefine": {
+        "maxHpBonus": 45,
+        "damageReductionPct": 0.22,
+        "mightBonus": 0.105,
+        "eliteDamageBonus": 0.18,
+        "moveSpeedBonus": 0.075,
+        "xpGainBonus": 0.26,
+        "totalRevivalsPerRun": 2
+      },
+      "costsByTier": {
+        "beompum": {
+          "silver": [
+            250,
+            500,
+            900,
+            1450,
+            2200
+          ],
+          "shards": [
+            10,
+            20,
+            35,
+            55,
+            80
+          ]
+        },
+        "sangpum": {
+          "silver": [
+            400,
+            850,
+            1500,
+            2400,
+            3600
+          ],
+          "shards": [
+            15,
+            30,
+            50,
+            80,
+            120
+          ]
+        },
+        "jinpum": {
+          "silver": [
+            650,
+            1350,
+            2400,
+            3850,
+            5800
+          ],
+          "shards": [
+            25,
+            50,
+            85,
+            130,
+            190
+          ]
+        },
+        "sinpum": {
+          "silver": [
+            1000,
+            2100,
+            3700,
+            6000,
+            9200
+          ],
+          "shards": [
+            40,
+            80,
+            130,
+            200,
+            300
+          ]
+        }
+      }
     }
   }
 }

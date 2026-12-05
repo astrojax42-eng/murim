@@ -32,7 +32,7 @@
     {
       "id": "hp",
       "name": "최대 체력",
-      "desc": "체력 +9",
+      "desc": "최대 체력 +9",
       "stat": "maxHp",
       "maxLevel": 20,
       "perLevel": 9,
@@ -58,13 +58,13 @@
         6000,
         7500
       ],
-      "descTemplate": "체력 {perLevel:signed}",
+      "descTemplate": "최대 체력 {perLevel:signed}",
       "detailDesc": "단계당 최대 체력 +9.\n초반 생존 여유를 넓히는 기본 수련."
     },
     {
       "id": "might",
       "name": "공격력",
-      "desc": "공격 +6.5%",
+      "desc": "모든 공격 피해 +6.5%",
       "stat": "might",
       "maxLevel": 18,
       "perLevel": 0.065,
@@ -88,13 +88,13 @@
         6000,
         8000
       ],
-      "descTemplate": "공격 {perLevel:signedPct}",
-      "detailDesc": "단계당 모든 공격 피해 +6.5%.\n전 무공 화력을 함께 끌어올림."
+      "descTemplate": "모든 공격 피해 {perLevel:signedPct}",
+      "detailDesc": "단계당 모든 무공 공격 피해 +6.5%.\n전체 화력을 고르게 끌어올립니다."
     },
     {
       "id": "armor",
       "name": "방어력",
-      "desc": "방어 +0.55",
+      "desc": "방어 +0.55 (피해 감소)",
       "stat": "armor",
       "maxLevel": 16,
       "perLevel": 0.55,
@@ -116,13 +116,13 @@
         4800,
         6500
       ],
-      "descTemplate": "방어 {perLevel:signed}",
-      "detailDesc": "단계당 방어 +0.55.\n적에게 받는 피해를 꾸준히 줄임."
+      "descTemplate": "방어 {perLevel:signed} (피해 감소)",
+      "detailDesc": "단계당 방어 +0.55.\n적에게 받는 피해를 꾸준히 줄여 줍니다."
     },
     {
       "id": "speed",
       "name": "이동 속도",
-      "desc": "이동 +0.04m/초",
+      "desc": "이동 속도 +1.4%",
       "stat": "moveSpeed",
       "maxLevel": 15,
       "perLevel": 0.045,
@@ -143,13 +143,13 @@
         2900,
         3800
       ],
-      "descTemplate": "이동 {perLevel:signedMeterPerSec}",
-      "detailDesc": "단계당 이동 +0.045m/초.\n포위망 이탈과 예고 회피에 유리."
+      "descTemplate": "이동 속도 {perLevel:signedPctBase:3.2}",
+      "detailDesc": "단계당 이동 속도 +1.4% (+0.045m).\n포위망 이탈과 보스 공격 회피에 유리합니다."
     },
     {
       "id": "pickup",
-      "name": "구슬 획득 범위",
-      "desc": "자석 +0.08m",
+      "name": "구슬 자석",
+      "desc": "구슬 자석 범위 +6.7%",
       "stat": "pickup",
       "maxLevel": 15,
       "perLevel": 0.08,
@@ -170,13 +170,13 @@
         2000,
         2700
       ],
-      "descTemplate": "자석 {perLevel:signedMeter}",
-      "detailDesc": "단계당 구슬 자석 범위 +0.08m.\n경험 구슬과 은자 회수를 빠르게 도움."
+      "descTemplate": "구슬 자석 범위 {perLevel:signedPctBase:1.2}",
+      "detailDesc": "단계당 경험 구슬 자석 범위 +6.7% (+0.08m).\n바닥 구슬과 은자를 더 넓게 끌어옵니다."
     },
     {
       "id": "growth",
-      "name": "경험치 획득",
-      "desc": "경험 +3.5%",
+      "name": "경험치",
+      "desc": "경험치 획득 +3.5%",
       "stat": "growth",
       "maxLevel": 15,
       "perLevel": 0.035,
@@ -197,13 +197,13 @@
         2900,
         3800
       ],
-      "descTemplate": "경험 {perLevel:signedPct}",
-      "detailDesc": "단계당 경험 획득 +3.5%.\n무공 레벨업과 오의 각성 속도를 앞당김."
+      "descTemplate": "경험치 획득 {perLevel:signedPct}",
+      "detailDesc": "단계당 경험치 획득 +3.5%.\n무공 레벨업과 오의 각성 속도를 앞당깁니다."
     },
     {
       "id": "greed",
-      "name": "은자 획득",
-      "desc": "은자 +5%",
+      "name": "은자",
+      "desc": "은자 획득 +5%",
       "stat": "greed",
       "maxLevel": 15,
       "perLevel": 0.05,
@@ -224,13 +224,13 @@
         2200,
         2900
       ],
-      "descTemplate": "은자 {perLevel:signedPct}",
-      "detailDesc": "단계당 은자 획득 +5%.\n수련과 하오문 재화 수급을 늘림."
+      "descTemplate": "은자 획득 {perLevel:signedPct}",
+      "detailDesc": "단계당 획득 은자 +5%.\n수련과 하오문 장신구·영약 구매를 앞당깁니다."
     },
     {
       "id": "regen",
-      "name": "체력 재생",
-      "desc": "회복 +0.04/초",
+      "name": "체력 회복",
+      "desc": "매초 체력 +0.04 회복",
       "stat": "regen",
       "maxLevel": 16,
       "perLevel": 0.04,
@@ -252,13 +252,13 @@
         3100,
         4000
       ],
-      "descTemplate": "회복 {perLevel:signed}/초",
-      "detailDesc": "단계당 초당 체력 회복 +0.04.\n장기전 체력 유지를 돕는 수련."
+      "descTemplate": "매초 체력 {perLevel:signed} 회복",
+      "detailDesc": "단계당 매초 체력 +0.04 자동 회복.\n장기전 체력 유지를 돕는 수련입니다."
     },
     {
       "id": "cooldown",
-      "name": "재사용 단축",
-      "desc": "재사용 -2%",
+      "name": "무공 재사용",
+      "desc": "무공 재사용 -2%",
       "stat": "cooldown",
       "maxLevel": 15,
       "perLevel": -0.02,
@@ -279,13 +279,13 @@
         4500,
         6000
       ],
-      "descTemplate": "재사용 {perLevel:signedPct}",
-      "detailDesc": "단계당 모든 무공 재사용 -2%.\n공격 빈도와 연타 밀도를 높임."
+      "descTemplate": "무공 재사용 {perLevel:signedPct}",
+      "detailDesc": "단계당 모든 무공 재사용 대기 -2%.\n공격이 더 자주 나가 화력이 오릅니다."
     },
     {
       "id": "area",
       "name": "무공 범위",
-      "desc": "범위 +2.5%",
+      "desc": "무공 공격 범위 +2.5%",
       "stat": "area",
       "maxLevel": 15,
       "perLevel": 0.025,
@@ -306,8 +306,8 @@
         4000,
         5500
       ],
-      "descTemplate": "범위 {perLevel:signedPct}",
-      "detailDesc": "단계당 모든 무공 범위 +2.5%.\n광역 정리와 써는 맛을 강화."
+      "descTemplate": "무공 공격 범위 {perLevel:signedPct}",
+      "detailDesc": "단계당 모든 무공 공격 범위 +2.5%.\n한 번에 더 넓은 적 무리를 베어 냅니다."
     },
     {
       "id": "projSpeed",
@@ -331,12 +331,12 @@
         2400
       ],
       "descTemplate": "투사체 속도 {perLevel:signedPct}",
-      "detailDesc": "단계당 투사체 속도 +3.5%.\n원거리 무공의 명중 속도를 높임."
+      "detailDesc": "단계당 투사체 날아가는 속도 +3.5%.\n원거리 무공이 적에게 더 빨리 닿습니다."
     },
     {
       "id": "crit",
       "name": "치명타 확률",
-      "desc": "치명 +1.8%",
+      "desc": "치명타 확률 +1.8%",
       "stat": "critChance",
       "maxLevel": 16,
       "perLevel": 0.018,
@@ -358,13 +358,13 @@
         6000,
         8000
       ],
-      "descTemplate": "치명 {perLevel:signedPct}",
-      "detailDesc": "단계당 치명 확률 +1.8%.\n폭발적인 일격 빈도를 끌어올림."
+      "descTemplate": "치명타 확률 {perLevel:signedPct}",
+      "detailDesc": "단계당 치명타 확률 +1.8%.\n강한 급소 일격이 더 자주 터집니다."
     },
     {
       "id": "revival",
-      "name": "부활 (기사회생)",
-      "desc": "부활 +1회",
+      "name": "전투 부활",
+      "desc": "전투 부활 +1회",
       "stat": "revival",
       "maxLevel": 3,
       "perLevel": 1,
@@ -373,13 +373,13 @@
         10000,
         40000
       ],
-      "descTemplate": "부활 {perLevel:signed}회",
-      "detailDesc": "판당 기사회생 부활 +1회.\n쓰러져도 체력을 회복하고 다시 일어남."
+      "descTemplate": "전투 부활 {perLevel:signed}회",
+      "detailDesc": "판당 쓰러져도 다시 일어나는 부활 +1회.\n위기에서 판을 뒤집는 핵심 생존 수련입니다."
     },
     {
       "id": "reroll",
       "name": "카드 새로고침",
-      "desc": "새로고침 +1회",
+      "desc": "카드 새로고침 +1회",
       "stat": "reroll",
       "maxLevel": 3,
       "perLevel": 1,
@@ -388,8 +388,8 @@
         3800,
         11500
       ],
-      "descTemplate": "새로고침 {perLevel:signed}회",
-      "detailDesc": "레벨업 카드 새로고침 +1회.\n원하는 무공과 오의 재료를 찾기 쉬움."
+      "descTemplate": "카드 새로고침 {perLevel:signed}회",
+      "detailDesc": "레벨업 선택지 새로고침 +1회.\n원하는 무공과 오의 재료 심법을 찾기 쉽습니다."
     },
     {
       "id": "banish",
@@ -404,12 +404,12 @@
         9500
       ],
       "descTemplate": "카드 제외 {perLevel:signed}회",
-      "detailDesc": "판당 원치 않는 카드 제외 +1회.\n핵심 무공 조합 집중에 유리."
+      "detailDesc": "판당 원치 않는 카드 제외 +1회.\n핵심 무공 조합에 집중하기 좋습니다."
     },
     {
       "id": "startLevel",
       "name": "시작 레벨",
-      "desc": "시작 레벨 +1",
+      "desc": "출전 시작 레벨 +1",
       "stat": "startLevel",
       "maxLevel": 3,
       "perLevel": 1,
@@ -418,14 +418,14 @@
         4800,
         15000
       ],
-      "descTemplate": "시작 레벨 {perLevel:signed}",
-      "detailDesc": "출진 시 시작 레벨 +1.\n첫 웨이브부터 무공을 빠르게 갖춤."
+      "descTemplate": "출전 시작 레벨 {perLevel:signed}",
+      "detailDesc": "전투 시작 시 레벨 +1.\n첫 웨이브부터 무공을 빠르게 갖추고 출발합니다."
     },
     {
       "id": "ultCharge",
-      "name": "절초 충전 속도",
-      "desc": "절초 +8%",
-      "descTemplate": "절초 {perLevel:signedPct}",
+      "name": "절초 충전",
+      "desc": "절초 기운 충전 +8%",
+      "descTemplate": "절초 기운 충전 {perLevel:signedPct}",
       "stat": "ultCharge",
       "maxLevel": 4,
       "perLevel": 0.08,
@@ -435,13 +435,13 @@
         17000,
         50000
       ],
-      "detailDesc": "단계당 절초 기운 충전 +8%.\n절초를 더 자주 펼쳐 위기를 돌파."
+      "detailDesc": "단계당 절초 기운 충전 속도 +8%.\n필살기(절초)를 더 자주 써 위기를 넘깁니다."
     },
     {
       "id": "ultMaxBars",
       "name": "절초 최대 칸",
-      "desc": "절초 칸 +1·초식",
-      "descTemplate": "절초 칸 {perLevel:signed}·초식",
+      "desc": "절초 칸 +1 (새 단계 해금)",
+      "descTemplate": "절초 칸 {perLevel:signed} (새 단계 해금)",
       "nextStageDescTemplate": "절초 최대 칸 {fromBars} → {toBars}칸 · {toBars}번째 초식: {stageName}",
       "stat": "ultMaxBars",
       "maxLevel": 4,
@@ -458,7 +458,7 @@
         160000,
         400000
       ],
-      "detailDesc": "단계당 절초 최대 칸 +1.\n다음 절초 초식을 함께 개방."
+      "detailDesc": "단계당 절초 최대 칸 +1 및 새 단계 해금.\n기운을 더 모을수록 강한 절초가 나갑니다."
     }
   ],
   "difficulties": {
@@ -2839,7 +2839,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-131522-e9c50e",
+  "build": "20261205-144825-088e4a",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3005,8 +3005,8 @@
           "exchangeShards": 300
         }
       ],
-      "desc": "150냥 · 10회 진품 확정",
-      "detailDesc": "1회 150냥 / 10회 1,350냥(첫 10회 500냥).\n10회 진품·40회 신품 확정, 중복 시 조각 지급."
+      "desc": "1회 150냥 · 10회 진품 확정",
+      "detailDesc": "1회 150냥 / 10회 1,350냥(첫 10회 500냥).\n10회 진품·40회 신품 확정, 중복 시 보물 조각 지급."
     },
     "chapterPriceMult": {
       "ch01": 1,
@@ -3053,7 +3053,7 @@
         "stats": {
           "maxHp": 5
         },
-        "desc": "체력 +5",
+        "desc": "최대 체력 +5",
         "detailDesc": "최대 체력 +5.\n초반 생존을 돕는 기본 생존 장신구."
       },
       {
@@ -3066,7 +3066,7 @@
           "armor": 0.2
         },
         "desc": "체력 +8 · 방어 +0.2",
-        "detailDesc": "최대 체력 +8, 방어 +0.2.\n스치는 피해를 줄여 초반 포위를 버팀."
+        "detailDesc": "최대 체력 +8, 방어 +0.2.\n스치는 피해를 줄여 초반 포위를 버팁니다."
       },
       {
         "id": "surv_3",
@@ -3078,8 +3078,8 @@
           "armor": 0.35,
           "regen": 0.02
         },
-        "desc": "체력+10·방어+0.35·회복",
-        "detailDesc": "최대 체력 +10, 방어 +0.35, 초당 회복 +0.02.\n중반 장기전에서 체력 유지를 도움."
+        "desc": "체력+10·방어+0.35·회복+0.02",
+        "detailDesc": "최대 체력 +10, 방어 +0.35, 매초 체력 +0.02 회복.\n중반 장기전 체력 유지에 유리합니다."
       },
       {
         "id": "surv_4",
@@ -3091,8 +3091,8 @@
           "armor": 0.55,
           "regen": 0.04
         },
-        "desc": "체력+20·방어+0.55·회복",
-        "detailDesc": "최대 체력 +20, 방어 +0.55, 초당 회복 +0.04.\n후반 고난도 보스전을 버티는 최상위 생존 장신구."
+        "desc": "체력+20·방어+0.55·회복+0.04",
+        "detailDesc": "최대 체력 +20, 방어 +0.55, 매초 체력 +0.04 회복.\n후반 고난도 보스전을 버티는 최상위 생존 장신구."
       },
       {
         "id": "atk_1",
@@ -3102,8 +3102,8 @@
         "stats": {
           "might": 0.02
         },
-        "desc": "공격 +2%",
-        "detailDesc": "모든 공격 피해 +2%.\n초반 잡졸 정리를 돕는 기본 공격 장신구."
+        "desc": "모든 공격 피해 +2%",
+        "detailDesc": "모든 공격 피해 +2%.\n초반 적 무리 정리를 돕는 기본 공격 장신구."
       },
       {
         "id": "atk_2",
@@ -3115,7 +3115,7 @@
           "critChance": 0.008
         },
         "desc": "공격 +3% · 치명 +0.8%",
-        "detailDesc": "모든 공격 피해 +3%, 치명 확률 +0.8%.\n급소 타격 비중을 높이는 공격 장신구."
+        "detailDesc": "모든 공격 피해 +3%, 치명타 확률 +0.8%.\n급소 일격 비중을 높이는 공격 장신구."
       },
       {
         "id": "atk_3",
@@ -3127,8 +3127,8 @@
           "critChance": 0.01,
           "cooldown": -0.005
         },
-        "desc": "공격+4%·치명+1%·재사용↓",
-        "detailDesc": "공격 +4%, 치명 +1%, 재사용 대기 -0.5%.\n무공 회전과 일격 화력을 함께 끌어올림."
+        "desc": "공격+4%·치명+1%·대기-0.5%",
+        "detailDesc": "공격 +4%, 치명 +1%, 무공 재사용 대기 -0.5%.\n공격 회전과 일격 화력을 함께 끌어올립니다."
       },
       {
         "id": "atk_4",
@@ -3140,8 +3140,8 @@
           "critChance": 0.015,
           "cooldown": -0.01
         },
-        "desc": "공격+10%·치명1.5%·재사용",
-        "detailDesc": "공격 +10%, 치명 +1.5%, 재사용 대기 -1%.\n전투 화력을 극대화하는 최상위 공격 장신구."
+        "desc": "공격+10%·치명+1.5%·대기-1%",
+        "detailDesc": "공격 +10%, 치명 +1.5%, 무공 재사용 대기 -1%.\n전투 화력을 극대화하는 최상위 공격 장신구."
       },
       {
         "id": "mob_1",
@@ -3151,7 +3151,7 @@
         "stats": {
           "moveSpeed": 0.025
         },
-        "desc": "이동 +2.5%",
+        "desc": "이동 속도 +2.5%",
         "detailDesc": "이동 속도 +2.5%.\n포위망 이탈을 돕는 기본 기동 장신구."
       },
       {
@@ -3163,8 +3163,8 @@
           "moveSpeed": 0.04,
           "dashCooldownMult": 0.96
         },
-        "desc": "이동 +4% · 경공 -4%",
-        "detailDesc": "이동 속도 +4%, 경공 재사용 -4%.\n빠른 자리 이동과 회피에 유리."
+        "desc": "이동 +4% · 경공 대기 -4%",
+        "detailDesc": "이동 속도 +4%, 경공(회피) 재사용 대기 -4%.\n빠른 자리 이동과 회피에 유리합니다."
       },
       {
         "id": "mob_3",
@@ -3175,8 +3175,8 @@
           "moveSpeed": 0.055,
           "dashCooldownMult": 0.93
         },
-        "desc": "이동 +5.5% · 경공 -7%",
-        "detailDesc": "이동 속도 +5.5%, 경공 재사용 -7%.\n보스 예고 장판 회피와 추격 회피에 유리."
+        "desc": "이동 +5.5% · 경공 대기 -7%",
+        "detailDesc": "이동 속도 +5.5%, 경공(회피) 재사용 대기 -7%.\n보스 예고 장판과 추격을 피하기 좋습니다."
       },
       {
         "id": "mob_4",
@@ -3187,8 +3187,8 @@
           "moveSpeed": 0.07,
           "dashCooldownMult": 0.9
         },
-        "desc": "이동 +7% · 경공 -10%",
-        "detailDesc": "이동 속도 +7%, 경공 재사용 -10%.\n전장을 자유롭게 누비는 최상위 기동 장신구."
+        "desc": "이동 +7% · 경공 대기 -10%",
+        "detailDesc": "이동 속도 +7%, 경공(회피) 재사용 대기 -10%.\n전장을 자유롭게 누비는 최상위 기동 장신구."
       },
       {
         "id": "col_1",
@@ -3199,7 +3199,7 @@
           "pickup": 0.08,
           "greed": 0.04
         },
-        "desc": "자석 +8% · 은자 +4%",
+        "desc": "자석 범위 +8% · 은자 +4%",
         "detailDesc": "구슬 자석 범위 +8%, 획득 은자 +4%.\n초반 은자 수급을 돕는 기본 수집 장신구."
       },
       {
@@ -3212,8 +3212,8 @@
           "growth": 0.03,
           "greed": 0.06
         },
-        "desc": "은자+6%·경험+3%·자석",
-        "detailDesc": "획득 은자 +6%, 경험 +3%, 자석 범위 +12%.\n성장과 은자 수급을 고르게 보조."
+        "desc": "은자+6%·경험+3%·자석+12%",
+        "detailDesc": "획득 은자 +6%, 경험치 +3%, 구슬 자석 범위 +12%.\n성장과 은자 수급을 고르게 보조합니다."
       },
       {
         "id": "col_3",
@@ -3225,8 +3225,8 @@
           "growth": 0.055,
           "greed": 0.09
         },
-        "desc": "은자+9%·경험+5.5%·자석",
-        "detailDesc": "획득 은자 +9%, 경험 +5.5%, 자석 범위 +17%.\n빠른 레벨업과 후반 은자 파밍에 유리."
+        "desc": "은자+9%·경험+5.5%·자석+17%",
+        "detailDesc": "획득 은자 +9%, 경험치 +5.5%, 구슬 자석 범위 +17%.\n빠른 레벨업과 후반 은자 파밍에 유리합니다."
       },
       {
         "id": "col_4",
@@ -3238,8 +3238,8 @@
           "growth": 0.08,
           "greed": 0.12
         },
-        "desc": "은자+12%·경험+8%·자석",
-        "detailDesc": "획득 은자 +12%, 경험 +8%, 자석 범위 +22%.\n전장 재화와 성장을 극대화하는 최상위 수집 장신구."
+        "desc": "은자+12%·경험+8%·자석+22%",
+        "detailDesc": "획득 은자 +12%, 경험치 +8%, 구슬 자석 범위 +22%.\n전장 재화와 성장을 극대화하는 최상위 수집 장신구."
       }
     ],
     "elixirs": [
@@ -3252,8 +3252,8 @@
         "effect": {
           "startMaxHpBonus": 25
         },
-        "desc": "체력 +25",
-        "detailDesc": "이번 판 시작 최대 체력 +25.\n출진 직후 체력 여유를 확보하는 기본 영약."
+        "desc": "이번 판 최대 체력 +25",
+        "detailDesc": "이번 판 시작 최대 체력 +25.\n출전 직후 체력 여유를 확보하는 기본 영약."
       },
       {
         "id": "elixir_early_dr",
@@ -3265,8 +3265,8 @@
           "earlyDrSec": 60,
           "earlyDrPct": 0.12
         },
-        "desc": "피해 -12%(60초)",
-        "detailDesc": "출진 후 60초 동안 받는 피해 -12%.\n초반 웨이브 적응 구간 생존에 유리."
+        "desc": "시작 60초 받는 피해 -12%",
+        "detailDesc": "출전 후 60초 동안 적에게 받는 피해 -12%.\n초반 웨이브 적응 구간 생존에 유리합니다."
       },
       {
         "id": "elixir_revive",
@@ -3279,8 +3279,8 @@
           "reviveHpPct": 0.45,
           "maxTotalRevivals": 2
         },
-        "desc": "부활 +1회(체력 45%)",
-        "detailDesc": "이번 판 부활 +1회(체력 45%로 복귀).\n수련 부활은 그대로, 영약 추가는 최대 2회까지."
+        "desc": "부활 +1회 (체력 45% 복귀)",
+        "detailDesc": "이번 판 부활 +1회(체력 45%로 복귀).\n수련 부활은 그대로 유지, 영약 추가는 최대 2회까지."
       },
       {
         "id": "elixir_boss_dr",
@@ -3291,8 +3291,8 @@
         "effect": {
           "eliteBossDrPct": 0.09
         },
-        "desc": "정예·보스 피해 -9%",
-        "detailDesc": "정예·소두목·보스에게 받는 피해 -9%.\n우두머리 결정타 부담을 줄여 주는 방어 영약."
+        "desc": "보스·정예 받는 피해 -9%",
+        "detailDesc": "정예·소두목·보스에게 받는 피해 -9%.\n강적의 결정타 부담을 줄여 주는 방어 영약."
       },
       {
         "id": "elixir_early_xp",
@@ -3304,8 +3304,8 @@
           "earlyXpSec": 90,
           "earlyXpBonus": 0.14
         },
-        "desc": "경험 +14%(90초)",
-        "detailDesc": "출진 후 90초 동안 획득 경험 +14%.\n초반 무공 선택 속도를 끌어올림."
+        "desc": "시작 90초 경험치 +14%",
+        "detailDesc": "출전 후 90초 동안 경험치 획득 +14%.\n초반 무공 선택 속도를 끌어올립니다."
       },
       {
         "id": "elixir_early_lv",
@@ -3317,8 +3317,8 @@
           "firstNLevelsXpDiscountCount": 2,
           "firstNLevelsXpDiscountPct": 0.35
         },
-        "desc": "필요 경험 -35%(2레벨)",
-        "detailDesc": "처음 2회 레벨업에 필요한 경험 -35%.\n출발 직후 무공 조합을 빠르게 갖춤."
+        "desc": "초반 2레벨업 경험 -35%",
+        "detailDesc": "처음 2번 레벨업에 필요한 경험치 -35%.\n출발 직후 무공 조합을 빠르게 갖춥니다."
       },
       {
         "id": "elixir_ult",
@@ -3329,8 +3329,8 @@
         "effect": {
           "ultChargeBonus": 0.15
         },
-        "desc": "절초 충전 +15%",
-        "detailDesc": "판 전체 절초 기운 충전 속도 +15%.\n위기 탈출과 보스전 절초 회전율 강화."
+        "desc": "판 전체 절초 충전 +15%",
+        "detailDesc": "이번 판 내내 절초 기운 충전 속도 +15%.\n위기 탈출과 보스전 절초 회전율을 높입니다."
       },
       {
         "id": "elixir_bounty",
@@ -3345,7 +3345,7 @@
           "paidSilverMult": 2,
           "freeItemBonusCapSilver": 90
         },
-        "desc": "첫 소두목 은자 2배",
+        "desc": "첫 소두목 처치 은자 2배",
         "detailDesc": "첫 소두목 처치 시 지불 은자의 2배 현상금 지급.\n장별 가격 연동(무료 지급분은 최대 90냥)."
       },
       {
@@ -3360,8 +3360,8 @@
           "earlyDrSec": 30,
           "earlyDrPct": 0.06
         },
-        "desc": "체력+10·피해-6%(30초)",
-        "detailDesc": "5장 돌파 해금 · 체력 +10 및 30초간 피해 -6%.\n중후반 출진 직후 공세를 안정적으로 버팀."
+        "desc": "체력+10 · 30초 받는피해 -6%",
+        "detailDesc": "5장 돌파 해금 · 최대 체력 +10 및 시작 30초 받는 피해 -6%.\n중후반 초반 공세를 안정적으로 버팁니다."
       },
       {
         "id": "elixir_great_return",
@@ -3375,8 +3375,8 @@
           "earlyXpBonus": 0.12,
           "ultChargeBonus": 0.06
         },
-        "desc": "경험+12%(60초)·절초+6%",
-        "detailDesc": "5장 돌파 해금 · 60초간 경험 +12%, 절초 충전 +6%.\n초반 무공 각성과 절초 순환을 함께 보조."
+        "desc": "60초 경험+12% · 절초 +6%",
+        "detailDesc": "5장 돌파 해금 · 시작 60초 경험치 +12%, 절초 충전 +6%.\n초반 무공 각성과 절초 순환을 함께 돕습니다."
       },
       {
         "id": "elixir_bloodmoon_rush",
@@ -3399,8 +3399,8 @@
           "vsNormalDmgBonus": 0.04,
           "comboKeepAddSec": 0.8
         },
-        "desc": "적+18%·일반피해+4%",
-        "detailDesc": "10장 돌파 해금(10,000냥 고정 · 환급 제외).\n일반 적 +18%(추가 적 보상 0), 일반 피해 +4%, 연참 +0.8초."
+        "desc": "일반 적 +18% · 일반 피해 +4%",
+        "detailDesc": "10장 돌파 해금(10,000냥 고정 · 환급 제외).\n일반 적 +18%(추가 적 보상 0), 일반 피해 +4%, 연속처치 +0.8초."
       },
       {
         "id": "elixir_skybreak_slash",
@@ -3419,8 +3419,8 @@
           "comboKeepAddSec": 1.2,
           "slashFeelTierBoost": 1
         },
-        "desc": "범위+2%·연참+1.2초",
-        "detailDesc": "10장 돌파 해금(8,000냥 고정 · 환급 제외).\n공격 범위 +2%, 연참 유지 +1.2초, 100연참 쾌참 연출 강화."
+        "desc": "범위 +2% · 연속처치 +1.2초",
+        "detailDesc": "10장 돌파 해금(8,000냥 고정 · 환급 제외).\n공격 범위 +2%, 연속처치 유지 +1.2초, 100연참 연출 강화."
       }
     ],
     "rumors": [
@@ -3432,8 +3432,8 @@
         "effect": {
           "bossEarlyWarnSec": 30
         },
-        "desc": "보스 방향 예고(30초 전)",
-        "detailDesc": "보스 등장 30초 전 방향을 미리 표시.\n사전 자리 잡기와 회피 준비에 유리."
+        "desc": "30초 전 보스 등장 방향 예고",
+        "detailDesc": "보스 등장 30초 전에 나올 방향을 미리 표시합니다.\n사전 자리 잡기와 회피 준비에 유리합니다."
       },
       {
         "id": "rumor_enrage_delay",
@@ -3443,8 +3443,8 @@
         "effect": {
           "bossEnrageBonusSec": 20
         },
-        "desc": "보스 광폭화 +20초 지연",
-        "detailDesc": "보스 광폭화 시작 시점을 20초 늦춤.\n화력이 빠듯한 보스전에서 마무리 시간 확보."
+        "desc": "보스 광폭화 20초 늦춤",
+        "detailDesc": "보스 광폭화 시작 시점을 20초 늦춥니다.\n화력이 빠듯한 보스전에서 마무리 시간을 벌어 줍니다."
       },
       {
         "id": "rumor_supply",
@@ -3454,8 +3454,8 @@
         "effect": {
           "earlySupplyMarkerSec": 40
         },
-        "desc": "보급 상자 표시(40초)",
-        "detailDesc": "출진 후 40초간 숨은 보급 상자 위치를 표시.\n초반 장비 강화 동선을 단축."
+        "desc": "40초간 숨은 상자 위치 표시",
+        "detailDesc": "출전 후 40초간 숨은 보급 상자 위치를 표시합니다.\n초반 보급 회수 동선을 단축합니다."
       },
       {
         "id": "rumor_weakpoint",
@@ -3465,8 +3465,8 @@
         "effect": {
           "eliteMidBossDmgBonus": 0.08
         },
-        "desc": "정예·소두목 공격 +8%",
-        "detailDesc": "정예와 소두목에게 주는 공격 피해 +8%.\n중간 관문 돌파 속도를 끌어올림."
+        "desc": "정예·소두목 공격 피해 +8%",
+        "detailDesc": "정예와 소두목에게 주는 공격 피해 +8%.\n중간 관문 돌파 속도를 끌어올립니다."
       },
       {
         "id": "rumor_defense_warn",
@@ -3477,8 +3477,8 @@
           "defenseEventPreWarnSec": 15,
           "defenseStartShieldSec": 6
         },
-        "desc": "구원 예고15초·보호막6초",
-        "detailDesc": "사형 구원·봉화대 사건 15초 전 예고 + 보호막 6초.\n방어 사건 실패 위험을 줄임."
+        "desc": "사건 15초 전 예고·보호막 6초",
+        "detailDesc": "사형 구원·봉화대 사건 15초 전 예고 + 보호막 6초.\n방어 사건 실패 위험을 줄여 줍니다."
       },
       {
         "id": "rumor_bloodmoon_intel",
@@ -3490,8 +3490,8 @@
           "bossEarlyWarnSec": 35,
           "bossEnrageBonusSec": 10
         },
-        "desc": "보스 예고35초·광폭+10초",
-        "detailDesc": "5장 돌파 해금 · 보스 35초 전 예고 + 광폭화 +10초 지연.\n후반 보스전 대비를 한 번에 해결."
+        "desc": "보스 35초 예고·광폭 10초 지연",
+        "detailDesc": "5장 돌파 해금 · 보스 35초 전 예고 + 광폭화 10초 지연.\n후반 보스전 대비를 한 번에 해결합니다."
       },
       {
         "id": "rumor_elder_escort",
@@ -3504,8 +3504,8 @@
           "defenseStartShieldSec": 8,
           "earlySupplyMarkerSec": 45
         },
-        "desc": "구원 예고20초·보호막8초",
-        "detailDesc": "5장 돌파 해금 · 사형 구원 20초 전 예고·보호막 8초.\n출진 45초간 숨은 보급 상자 위치도 함께 표시."
+        "desc": "사건 20초 예고·보호막 8초",
+        "detailDesc": "5장 돌파 해금 · 사건 20초 전 예고·보호막 8초.\n출전 45초간 숨은 보급 상자 위치도 함께 표시합니다."
       }
     ],
     "displayItems": [
@@ -3738,7 +3738,7 @@
     "secretChest": {
       "id": "haomun_secret_chest",
       "name": "하오문 비전 상자",
-      "desc": "500냥·20회 신품·조각2배",
+      "desc": "1회 500냥 · 20회 신품 확정",
       "unlockAtChapter": "ch05",
       "singleCostSilver": 500,
       "tenPullCostSilver": 4500,
@@ -3784,12 +3784,12 @@
           "exchangeShards": 300
         }
       ],
-      "detailDesc": "5장 돌파 해금 · 1회 500냥 / 10회 4,500냥.\n10회 진품·20회 신품 확정, 중복 조각 2배 지급."
+      "detailDesc": "5장 돌파 해금 · 1회 500냥 / 10회 4,500냥.\n10회 진품·20회 신품 확정, 중복 보물 조각 2배 지급."
     },
     "trinketRefine": {
       "id": "haomun_trinket_refine",
       "name": "보물 제련",
-      "desc": "+5강 확정 강화(실패 0%)",
+      "desc": "실패 없이 +5강 확정 강화",
       "unlockAtChapter": "ch05",
       "maxLevel": 5,
       "failRate": 0,
@@ -3895,7 +3895,7 @@
           ]
         }
       },
-      "detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 강화.\n실패·하락 없이 전투 +2.5% / 기동·수집 +4% 상승."
+      "detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 확정 강화.\n실패·하락 없이 전투 +2.5%, 기동·수집 +4%씩 상승."
     },
     "trinketResonance": {
       "id": "haomun_trinket_resonance",
@@ -3941,9 +3941,9 @@
             "mobility"
           ],
           "unlockAtChapter": "ch10",
-          "desc": "연참 +1.5초·200연참 검기",
+          "desc": "연속처치 +1.5초·200연참 검기",
           "maxEffectDesc": "연참 유지 +1.5초(단당 +0.3초) · 200연참 붉은 검기 잔영.",
-          "detailDesc": "공격+기동 장착 시 발동 · 연참 유지 +1.5초.\n200연참 도달 시 붉은 검기 파동 색감 해금.",
+          "detailDesc": "공격+기동 장신구 장착 시 발동 · 연속처치 유지 +1.5초.\n200연참 도달 시 붉은 검기 파동 연출을 해금합니다.",
           "effect": {
             "comboKeepAddSecMax": 1.5,
             "streakAuraMinStreak": 200,
@@ -3960,7 +3960,7 @@
           "unlockAtChapter": "ch10",
           "desc": "정예 막타 파동·명예 칭호",
           "maxEffectDesc": "정예 막타 타격감·화면 파동 강화 · 명예 칭호.",
-          "detailDesc": "생존+공격 장착 시 발동 · 정예 막타 파동 강화.\n전투 피해 변화 없이 묵직한 타격 연출과 칭호 해금.",
+          "detailDesc": "생존+공격 장신구 장착 시 발동 · 정예 막타 파동 강화.\n전투 수치 변화 없이 묵직한 타격 연출과 칭호를 해금합니다.",
           "effect": {
             "eliteFinisherWaveTier": 1,
             "honorTitle": "철벽의 파도",
@@ -3975,9 +3975,9 @@
             "collect"
           ],
           "unlockAtChapter": "ch10",
-          "desc": "자석 흡입 +35%·금빛 궤적",
+          "desc": "구슬 끌림 +35%·금빛 궤적",
           "maxEffectDesc": "자석 구슬 흡입 속도 +35%(단당 +7%) · 금빛 궤적.",
-          "detailDesc": "기동+수집 장착 시 발동 · 자석 구슬 흡입 속도 +35%.\n전맵 은자 진공 없이 쾌적한 수확과 금빛 궤적 해금.",
+          "detailDesc": "기동+수집 장신구 장착 시 발동 · 구슬 끌림 속도 +35%.\n화면 밖 자동 회수 없이 쾌적한 수확과 금빛 궤적을 해금합니다.",
           "effect": {
             "magnetPullSpeedBonusMax": 0.35,
             "visualAccentHex": "#ffd86b"
@@ -3991,9 +3991,9 @@
             "mobility"
           ],
           "unlockAtChapter": "ch10",
-          "desc": "경공 첫 타 비취 잔영·칭호",
+          "desc": "경공 후 첫 타 잔영·칭호",
           "maxEffectDesc": "경공 직후 첫 타격 비취 잔영 연출 · 명예 칭호.",
-          "detailDesc": "생존+기동 장착 시 발동 · 경공 후 첫 타격 잔영 연출.\n피해 변화 없이 경쾌한 기동 손맛과 칭호 해금.",
+          "detailDesc": "생존+기동 장신구 장착 시 발동 · 경공 후 첫 타격 잔영 연출.\n피해 변화 없이 경쾌한 기동 손맛과 칭호를 해금합니다.",
           "effect": {
             "dashFirstHitVfx": true,
             "honorTitle": "비취 연쇄",
@@ -4010,7 +4010,7 @@
           "unlockAtChapter": "ch10",
           "desc": "상자 금빛 폭죽·도감 휘장",
           "maxEffectDesc": "보물 상자 개봉 금빛 폭죽 연출 · 도감 휘장.",
-          "detailDesc": "공격+수집 장착 시 발동 · 상자 개봉 금빛 폭죽 연출.\n전투 수치 변화 없이 도감 휘장 해금.",
+          "detailDesc": "공격+수집 장신구 장착 시 발동 · 상자 개봉 금빛 폭죽 연출.\n전투 수치 변화 없이 도감 휘장을 해금합니다.",
           "effect": {
             "chestFireworkVfx": true,
             "honorTitle": "호문 비장",
@@ -4025,9 +4025,9 @@
             "collect"
           ],
           "unlockAtChapter": "ch11",
-          "desc": "11장 문파 휘장·입장 연출",
+          "desc": "11장 돌파 휘장·입장 연출",
           "maxEffectDesc": "11장 돌파 전용 문파 휘장 · 전장 입장 연출.",
-          "detailDesc": "11장 돌파 해금 · 생존+수집 장착 시 발동.\n전투 수치 변화 없이 종결 문파 휘장과 입장 연출 해금.",
+          "detailDesc": "11장 돌파 해금 · 생존+수집 장신구 장착 시 발동.\n전투 수치 변화 없이 종결 문파 휘장과 입장 연출을 해금합니다.",
           "effect": {
             "entryCrestVfx": true,
             "honorTitle": "혈월 종결자",

@@ -18,7 +18,7 @@
   "recommendedTraining": {
     "ratio": 0.452,
     "totalLevels": 94,
-    "label": "수련 94단계 (절정)",
+    "label": "수련 94단계 (숙련 4단·절정)",
     "masterRatio": 0.51,
     "lethalRatio": 0.567
   },
@@ -1435,7 +1435,7 @@
       "recommendedTraining": {
         "ratio": 0.452,
         "totalLevels": 94,
-        "label": "수련 94단계 (절정)",
+        "label": "수련 94단계 (숙련 4단·절정)",
         "masterRatio": 0.51,
         "lethalRatio": 0.567
       },
@@ -1968,7 +1968,7 @@
       "recommendedTraining": {
         "ratio": 0.481,
         "totalLevels": 100,
-        "label": "수련 100단계 (절정)",
+        "label": "수련 100단계 (숙련 4단·절정)",
         "masterRatio": 0.538,
         "lethalRatio": 0.596
       },
@@ -2501,7 +2501,7 @@
       "recommendedTraining": {
         "ratio": 0.51,
         "totalLevels": 106,
-        "label": "수련 106단계 (절정)",
+        "label": "수련 106단계 (숙련 4단·절정)",
         "masterRatio": 0.567,
         "lethalRatio": 0.625
       },

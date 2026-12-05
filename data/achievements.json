@@ -3,7 +3,7 @@
     "id": "ach_first_run",
     "category": "survival",
     "name": "첫 야경",
-    "desc": "1회 출전",
+    "desc": "전투 1번 출전하기",
     "condition": {
       "type": "totalRuns",
       "target": 1
@@ -13,13 +13,13 @@
       "amount": 60
     },
     "storyLine": "붉은 달 아래 처음 산문에 서다",
-    "detailDesc": "붉은 달 아래 처음 산문에 서다.\n달성 조건: 1회 출전."
+    "detailDesc": "붉은 달 아래 처음 산문에 서다\n달성 조건: 전투 1번 출전하기."
   },
   {
     "id": "ach_survive_3m",
     "category": "survival",
     "name": "달이 기울기 전에",
-    "desc": "1분 30초 생존",
+    "desc": "한 판에 1분 30초 생존",
     "condition": {
       "type": "surviveSec",
       "target": 90
@@ -29,13 +29,13 @@
       "amount": 80
     },
     "storyLine": "첫 고비를 넘어 밤에 적응하다",
-    "detailDesc": "첫 고비를 넘어 밤에 적응하다.\n달성 조건: 1분 30초 생존."
+    "detailDesc": "첫 고비를 넘어 밤에 적응하다\n달성 조건: 한 판에 1분 30초 생존."
   },
   {
     "id": "ach_survive_6m",
     "category": "survival",
     "name": "자시의 고비",
-    "desc": "3분 생존",
+    "desc": "한 판에 3분 생존",
     "condition": {
       "type": "surviveSec",
       "target": 180
@@ -46,13 +46,13 @@
       "amount": 100
     },
     "storyLine": "소두목을 넘어 밤의 허리를 건너다",
-    "detailDesc": "소두목을 넘어 밤의 허리를 건너다.\n달성 조건: 3분 생존."
+    "detailDesc": "소두목을 넘어 밤의 허리를 건너다\n달성 조건: 한 판에 3분 생존."
   },
   {
     "id": "ach_survive_9m",
     "category": "survival",
     "name": "축시의 혈전",
-    "desc": "4분 30초 생존",
+    "desc": "한 판에 4분 30초 생존",
     "condition": {
       "type": "surviveSec",
       "target": 270
@@ -62,13 +62,13 @@
       "amount": 140
     },
     "storyLine": "마두 출현 직전의 맹공을 견디다",
-    "detailDesc": "마두 출현 직전의 맹공을 견디다.\n달성 조건: 4분 30초 생존."
+    "detailDesc": "보스 출현 직전의 맹공을 견디다\n달성 조건: 한 판에 4분 30초 생존."
   },
   {
     "id": "ach_first_clear",
     "category": "survival",
     "name": "첫 새벽",
-    "desc": "1회 돌파",
+    "desc": "밤 1번 돌파하기",
     "condition": {
       "type": "totalClears",
       "target": 1
@@ -78,13 +78,13 @@
       "amount": 350
     },
     "storyLine": "마침내 첫 새벽빛을 맞이하다",
-    "detailDesc": "마침내 첫 새벽빛을 맞이하다.\n달성 조건: 1회 돌파."
+    "detailDesc": "마침내 첫 새벽빛을 맞이하다\n달성 조건: 밤 1번 돌파하기."
   },
   {
     "id": "ach_clears_10",
     "category": "survival",
     "name": "강호의 버팀목",
-    "desc": "10회 돌파",
+    "desc": "밤 총 10번 돌파",
     "condition": {
       "type": "totalClears",
       "target": 10
@@ -94,13 +94,13 @@
       "amount": 450
     },
     "storyLine": "열 번의 밤을 지켜 낸 이름",
-    "detailDesc": "열 번의 밤을 지켜 낸 이름.\n달성 조건: 10회 돌파."
+    "detailDesc": "열 번의 밤을 지켜 낸 이름\n달성 조건: 밤 총 10번 돌파."
   },
   {
     "id": "ach_no_revive_clear",
     "category": "survival",
     "name": "한 번의 목숨으로",
-    "desc": "무부활 1회 돌파",
+    "desc": "부활 없이 밤 1번 돌파",
     "condition": {
       "type": "clearNoRevive",
       "target": 1
@@ -110,13 +110,13 @@
       "amount": 240
     },
     "storyLine": "기사회생 없이 끝까지 서다",
-    "detailDesc": "기사회생 없이 끝까지 서다.\n달성 조건: 무부활 1회 돌파."
+    "detailDesc": "기사회생 없이 끝까지 서다\n달성 조건: 부활 없이 밤 1번 돌파."
   },
   {
     "id": "ach_kills_run_500",
     "category": "combat",
     "name": "칼끝에 맺힌 서리",
-    "desc": "1판 400처치",
+    "desc": "한 판에 적 400마리 처치",
     "condition": {
       "type": "runKills",
       "target": 400
@@ -127,13 +127,13 @@
       "amount": 100
     },
     "storyLine": "수백의 어둠을 홀로 가르다",
-    "detailDesc": "수백의 어둠을 홀로 가르다.\n달성 조건: 1판 400처치."
+    "detailDesc": "수백의 어둠을 홀로 가르다\n달성 조건: 한 판에 적 400마리 처치."
   },
   {
     "id": "ach_kills_run_2000",
     "category": "combat",
     "name": "천인참",
-    "desc": "1판 1,200처치",
+    "desc": "한 판에 적 1,200마리 처치",
     "condition": {
       "type": "runKills",
       "target": 1200
@@ -143,13 +143,13 @@
       "amount": 220
     },
     "storyLine": "천의 그림자를 넘어 새벽으로",
-    "detailDesc": "천의 그림자를 넘어 새벽으로.\n달성 조건: 1판 1,200처치."
+    "detailDesc": "천의 그림자를 넘어 새벽으로\n달성 조건: 한 판에 적 1,200마리 처치."
   },
   {
     "id": "ach_kills_run_5000",
     "category": "combat",
     "name": "만마 일소",
-    "desc": "1판 2,500처치",
+    "desc": "한 판에 적 2,500마리 처치",
     "condition": {
       "type": "runKills",
       "target": 2500
@@ -159,13 +159,13 @@
       "amount": 380
     },
     "storyLine": "밤의 물결을 단칼에 잠재우다",
-    "detailDesc": "밤의 물결을 단칼에 잠재우다.\n달성 조건: 1판 2,500처치."
+    "detailDesc": "밤의 물결을 단칼에 잠재우다\n달성 조건: 한 판에 적 2,500마리 처치."
   },
   {
     "id": "ach_kills_total_10000",
     "category": "combat",
     "name": "산문의 파수꾼",
-    "desc": "누적 1만처치",
+    "desc": "누적 적 1만 마리 처치",
     "condition": {
       "type": "totalKills",
       "target": 10000
@@ -175,13 +175,13 @@
       "amount": 260
     },
     "storyLine": "수많은 밤을 건너 쌓인 검흔",
-    "detailDesc": "수많은 밤을 건너 쌓인 검흔.\n달성 조건: 누적 1만처치."
+    "detailDesc": "수많은 밤을 건너 쌓인 검흔\n달성 조건: 누적 적 1만 마리 처치."
   },
   {
     "id": "ach_kills_total_50000",
     "category": "combat",
     "name": "마교가 두려워한 이름",
-    "desc": "누적 5만처치",
+    "desc": "누적 적 5만 마리 처치",
     "condition": {
       "type": "totalKills",
       "target": 50000
@@ -191,13 +191,13 @@
       "amount": 550
     },
     "storyLine": "어둠 속에서 가장 먼저 들리는 이름",
-    "detailDesc": "어둠 속에서 가장 먼저 들리는 이름.\n달성 조건: 누적 5만처치."
+    "detailDesc": "어둠 속에서 가장 먼저 들리는 이름\n달성 조건: 누적 적 5만 마리 처치."
   },
   {
     "id": "ach_kills_total_150000",
     "category": "combat",
     "name": "천하 무쌍",
-    "desc": "누적 15만처치",
+    "desc": "누적 적 15만 마리 처치",
     "condition": {
       "type": "totalKills",
       "target": 150000
@@ -207,13 +207,13 @@
       "amount": 1000
     },
     "storyLine": "백 년의 밤을 끝낸 전설",
-    "detailDesc": "백 년의 밤을 끝낸 전설.\n달성 조건: 누적 15만처치."
+    "detailDesc": "백 년의 밤을 끝낸 전설\n달성 조건: 누적 적 15만 마리 처치."
   },
   {
     "id": "ach_mass_kill",
     "category": "combat",
     "name": "눈 깜짝할 사이에",
-    "desc": "동시 20처치",
+    "desc": "한 번에 적 20마리 처치",
     "condition": {
       "type": "massKill",
       "target": 20
@@ -223,13 +223,13 @@
       "amount": 150
     },
     "storyLine": "한 번의 호흡으로 무리를 흩다",
-    "detailDesc": "한 번의 호흡으로 무리를 흩다.\n달성 조건: 동시 20처치."
+    "detailDesc": "한 번의 호흡으로 무리를 흩다\n달성 조건: 한 번에 적 20마리 처치."
   },
   {
     "id": "ach_boss_fast",
     "category": "combat",
     "name": "기선 제압",
-    "desc": "보스 45초 내 처치",
+    "desc": "보스 45초 안에 처치",
     "condition": {
       "type": "bossKillUnderSec",
       "target": 45
@@ -239,13 +239,13 @@
       "amount": 260
     },
     "storyLine": "마두에게 숨 쉴 틈을 주지 마라",
-    "detailDesc": "마두에게 숨 쉴 틈을 주지 마라.\n달성 조건: 보스 45초 내 처치."
+    "detailDesc": "보스에게 숨 쉴 틈을 주지 마라\n달성 조건: 보스 45초 안에 처치."
   },
   {
     "id": "ach_clear_ch01",
     "category": "stage",
     "name": "매화림의 새벽",
-    "desc": "1장 돌파",
+    "desc": "1장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch01"
@@ -256,13 +256,13 @@
       "amount": 150
     },
     "storyLine": "꽃잎이 지기 전에 어둠을 베다",
-    "detailDesc": "꽃잎이 지기 전에 어둠을 베다.\n달성 조건: 1장 돌파."
+    "detailDesc": "꽃잎이 지기 전에 어둠을 베다\n달성 조건: 1장 돌파하기."
   },
   {
     "id": "ach_clear_ch02",
     "category": "stage",
     "name": "낙양의 전령",
-    "desc": "2장 돌파",
+    "desc": "2장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch02"
@@ -273,13 +273,13 @@
       "amount": 180
     },
     "storyLine": "어두운 골목을 지켜 소식을 잇다",
-    "detailDesc": "어두운 골목을 지켜 소식을 잇다.\n달성 조건: 2장 돌파."
+    "detailDesc": "어두운 골목을 지켜 소식을 잇다\n달성 조건: 2장 돌파하기."
   },
   {
     "id": "ach_clear_ch03",
     "category": "stage",
     "name": "장경각의 등불",
-    "desc": "3장 돌파",
+    "desc": "3장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch03"
@@ -290,13 +290,13 @@
       "amount": 200
     },
     "storyLine": "숭산의 돌계단을 끝내 지켜 내다",
-    "detailDesc": "숭산의 돌계단을 끝내 지켜 내다.\n달성 조건: 3장 돌파."
+    "detailDesc": "숭산의 돌계단을 끝내 지켜 내다\n달성 조건: 3장 돌파하기."
   },
   {
     "id": "ach_clear_ch04",
     "category": "stage",
     "name": "해검지의 고요",
-    "desc": "4장 돌파",
+    "desc": "4장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch04"
@@ -307,13 +307,13 @@
       "amount": 220
     },
     "storyLine": "갈라진 물결을 다시 하나로",
-    "detailDesc": "갈라진 물결을 다시 하나로.\n달성 조건: 4장 돌파."
+    "detailDesc": "갈라진 물결을 다시 하나로\n달성 조건: 4장 돌파하기."
   },
   {
     "id": "ach_clear_ch05",
     "category": "stage",
     "name": "금정의 맑은 바람",
-    "desc": "5장 돌파",
+    "desc": "5장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch05"
@@ -324,13 +324,13 @@
       "amount": 250
     },
     "storyLine": "독안개 너머 동문들을 지켜 내다",
-    "detailDesc": "독안개 너머 동문들을 지켜 내다.\n달성 조건: 5장 돌파."
+    "detailDesc": "독안개 너머 동문들을 지켜 내다\n달성 조건: 5장 돌파하기."
   },
   {
     "id": "ach_clear_ch06",
     "category": "stage",
     "name": "옛 능의 진혼",
-    "desc": "6장 돌파",
+    "desc": "6장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch06"
@@ -341,13 +341,13 @@
       "amount": 280
     },
     "storyLine": "잠들지 못한 이들에게 안식을",
-    "detailDesc": "잠들지 못한 이들에게 안식을.\n달성 조건: 6장 돌파."
+    "detailDesc": "잠들지 못한 이들에게 안식을\n달성 조건: 6장 돌파하기."
   },
   {
     "id": "ach_clear_ch07",
     "category": "stage",
     "name": "대숲의 맹세",
-    "desc": "7장 돌파",
+    "desc": "7장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch07"
@@ -358,13 +358,13 @@
       "amount": 320
     },
     "storyLine": "배신의 안개를 바람으로 가르다",
-    "detailDesc": "배신의 안개를 바람으로 가르다.\n달성 조건: 7장 돌파."
+    "detailDesc": "배신의 안개를 바람으로 가르다\n달성 조건: 7장 돌파하기."
   },
   {
     "id": "ach_clear_ch08",
     "category": "stage",
     "name": "호숫가의 일섬",
-    "desc": "8장 돌파",
+    "desc": "8장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch08"
@@ -374,13 +374,13 @@
       "amount": 360
     },
     "storyLine": "화살비 너머 단 한 치의 빈틈을",
-    "detailDesc": "화살비 너머 단 한 치의 빈틈을.\n달성 조건: 8장 돌파."
+    "detailDesc": "화살비 너머 단 한 치의 빈틈을\n달성 조건: 8장 돌파하기."
   },
   {
     "id": "ach_clear_ch09",
     "category": "stage",
     "name": "무너지지 않는 협곡",
-    "desc": "9장 돌파",
+    "desc": "9장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch09"
@@ -390,13 +390,13 @@
       "amount": 400
     },
     "storyLine": "갈라지는 바위 앞에 홀로 서다",
-    "detailDesc": "갈라지는 바위 앞에 홀로 서다.\n달성 조건: 9장 돌파."
+    "detailDesc": "갈라지는 바위 앞에 홀로 서다\n달성 조건: 9장 돌파하기."
   },
   {
     "id": "ach_clear_ch10",
     "category": "stage",
     "name": "설산의 집결",
-    "desc": "10장 돌파",
+    "desc": "10장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch10"
@@ -406,13 +406,13 @@
       "amount": 500
     },
     "storyLine": "열 산문의 뜻이 눈보라를 넘다",
-    "detailDesc": "열 산문의 뜻이 눈보라를 넘다.\n달성 조건: 10장 돌파."
+    "detailDesc": "열 산문의 뜻이 눈보라를 넘다\n달성 조건: 10장 돌파하기."
   },
   {
     "id": "ach_clear_ch11",
     "category": "stage",
     "name": "백 년의 새벽",
-    "desc": "11장 돌파",
+    "desc": "11장 돌파하기",
     "condition": {
       "type": "clearStage",
       "stage": "ch11"
@@ -422,13 +422,13 @@
       "amount": 1000
     },
     "storyLine": "길었던 밤을 끝내고 해를 부르다",
-    "detailDesc": "길었던 밤을 끝내고 해를 부르다.\n달성 조건: 11장 돌파."
+    "detailDesc": "길었던 밤을 끝내고 해를 부르다\n달성 조건: 11장 돌파하기."
   },
   {
     "id": "ach_clear_master_any",
     "category": "stage",
     "name": "고수의 밤",
-    "desc": "고수 1회 돌파",
+    "desc": "고수 난이도 1번 돌파",
     "condition": {
       "type": "clearDifficulty",
       "difficulty": "master"
@@ -438,13 +438,13 @@
       "amount": 320
     },
     "storyLine": "더 거센 어둠 속으로 발을 딛다",
-    "detailDesc": "더 거센 어둠 속으로 발을 딛다.\n달성 조건: 고수 1회 돌파."
+    "detailDesc": "더 거센 어둠 속으로 발을 딛다\n달성 조건: 고수 난이도 1번 돌파."
   },
   {
     "id": "ach_clear_lethal_any",
     "category": "stage",
     "name": "생사결 돌파",
-    "desc": "생사결 1회 돌파",
+    "desc": "생사결 난이도 1번 돌파",
     "condition": {
       "type": "clearDifficulty",
       "difficulty": "lethal"
@@ -454,7 +454,7 @@
       "amount": 600
     },
     "storyLine": "목숨을 건 밤을 끝내 넘어서다",
-    "detailDesc": "목숨을 건 밤을 끝내 넘어서다.\n달성 조건: 생사결 1회 돌파."
+    "detailDesc": "목숨을 건 밤을 끝내 넘어서다\n달성 조건: 생사결 난이도 1번 돌파."
   },
   {
     "id": "ach_clear_lethal_ch11",
@@ -471,13 +471,13 @@
       "amount": 1500
     },
     "storyLine": "가장 깊은 어둠마저 무릎 꿇리다",
-    "detailDesc": "가장 깊은 어둠마저 무릎 꿇리다.\n달성 조건: 11장 생사결 돌파."
+    "detailDesc": "가장 깊은 어둠마저 무릎 꿇리다\n달성 조건: 11장 생사결 돌파."
   },
   {
     "id": "ach_sect_huashan",
     "category": "sect",
     "name": "화산의 매화",
-    "desc": "화산 1회 돌파",
+    "desc": "화산 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "huashan"
@@ -487,13 +487,13 @@
       "amount": 160
     },
     "storyLine": "서하의 매화검으로 새벽을 열다",
-    "detailDesc": "서하의 매화검으로 새벽을 열다.\n달성 조건: 화산 1회 돌파."
+    "detailDesc": "서하의 매화검으로 새벽을 열다\n달성 조건: 화산 1번 돌파."
   },
   {
     "id": "ach_sect_shaolin",
     "category": "sect",
     "name": "소림의 금종",
-    "desc": "소림 1회 돌파",
+    "desc": "소림 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "shaolin"
@@ -503,13 +503,13 @@
       "amount": 160
     },
     "storyLine": "혜강의 나한권으로 산문을 지키다",
-    "detailDesc": "혜강의 나한권으로 산문을 지키다.\n달성 조건: 소림 1회 돌파."
+    "detailDesc": "혜강의 나한권으로 산문을 지키다\n달성 조건: 소림 1번 돌파."
   },
   {
     "id": "ach_sect_gaibang",
     "category": "sect",
     "name": "개방의 의기",
-    "desc": "개방 1회 돌파",
+    "desc": "개방 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "gaibang"
@@ -519,13 +519,13 @@
       "amount": 160
     },
     "storyLine": "막동의 타구봉으로 골목을 지키다",
-    "detailDesc": "막동의 타구봉으로 골목을 지키다.\n달성 조건: 개방 1회 돌파."
+    "detailDesc": "막동의 타구봉으로 골목을 지키다\n달성 조건: 개방 1번 돌파."
   },
   {
     "id": "ach_sect_wudang",
     "category": "sect",
     "name": "무당의 태극",
-    "desc": "무당 1회 돌파",
+    "desc": "무당 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "wudang"
@@ -535,13 +535,13 @@
       "amount": 180
     },
     "storyLine": "청허의 태극검으로 밤을 잠재우다",
-    "detailDesc": "청허의 태극검으로 밤을 잠재우다.\n달성 조건: 무당 1회 돌파."
+    "detailDesc": "청허의 태극검으로 밤을 잠재우다\n달성 조건: 무당 1번 돌파."
   },
   {
     "id": "ach_sect_emei",
     "category": "sect",
     "name": "아미의 불광",
-    "desc": "아미 1회 돌파",
+    "desc": "아미 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "emei"
@@ -551,13 +551,13 @@
       "amount": 180
     },
     "storyLine": "연화의 불광으로 어둠을 밝히다",
-    "detailDesc": "연화의 불광으로 어둠을 밝히다.\n달성 조건: 아미 1회 돌파."
+    "detailDesc": "연화의 불광으로 어둠을 밝히다\n달성 조건: 아미 1번 돌파."
   },
   {
     "id": "ach_sect_zhongnan",
     "category": "sect",
     "name": "종남의 검진",
-    "desc": "종남 1회 돌파",
+    "desc": "종남 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "zhongnan"
@@ -567,13 +567,13 @@
       "amount": 180
     },
     "storyLine": "윤도의 검진으로 밤을 가두다",
-    "detailDesc": "윤도의 검진으로 밤을 가두다.\n달성 조건: 종남 1회 돌파."
+    "detailDesc": "윤도의 검진으로 밤을 가두다\n달성 조건: 종남 1번 돌파."
   },
   {
     "id": "ach_sect_qingcheng",
     "category": "sect",
     "name": "청성의 청풍",
-    "desc": "청성 1회 돌파",
+    "desc": "청성 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "qingcheng"
@@ -583,13 +583,13 @@
       "amount": 200
     },
     "storyLine": "소율의 바람으로 안개를 베다",
-    "detailDesc": "소율의 바람으로 안개를 베다.\n달성 조건: 청성 1회 돌파."
+    "detailDesc": "소율의 바람으로 안개를 베다\n달성 조건: 청성 1번 돌파."
   },
   {
     "id": "ach_sect_diancang",
     "category": "sect",
     "name": "점창의 사일",
-    "desc": "점창 1회 돌파",
+    "desc": "점창 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "diancang"
@@ -599,13 +599,13 @@
       "amount": 200
     },
     "storyLine": "위진의 일섬으로 강적을 끊다",
-    "detailDesc": "위진의 일섬으로 강적을 끊다.\n달성 조건: 점창 1회 돌파."
+    "detailDesc": "위진의 일섬으로 강적을 끊다\n달성 조건: 점창 1번 돌파."
   },
   {
     "id": "ach_sect_kongtong",
     "category": "sect",
     "name": "공동의 철권",
-    "desc": "공동 1회 돌파",
+    "desc": "공동 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "kongtong"
@@ -615,13 +615,13 @@
       "amount": 200
     },
     "storyLine": "철우의 주먹으로 밤을 뚫다",
-    "detailDesc": "철우의 주먹으로 밤을 뚫다.\n달성 조건: 공동 1회 돌파."
+    "detailDesc": "철우의 주먹으로 밤을 뚫다\n달성 조건: 공동 1번 돌파."
   },
   {
     "id": "ach_sect_kunlun",
     "category": "sect",
     "name": "곤륜의 운룡",
-    "desc": "곤륜 1회 돌파",
+    "desc": "곤륜 1번 돌파",
     "condition": {
       "type": "clearChar",
       "char": "kunlun"
@@ -631,13 +631,13 @@
       "amount": 220
     },
     "storyLine": "설아의 서리검으로 눈보라를 가르다",
-    "detailDesc": "설아의 서리검으로 눈보라를 가르다.\n달성 조건: 곤륜 1회 돌파."
+    "detailDesc": "설아의 서리검으로 눈보라를 가르다\n달성 조건: 곤륜 1번 돌파."
   },
   {
     "id": "ach_sect_all10",
     "category": "sect",
     "name": "구파일방 집결",
-    "desc": "10문파 모두 돌파",
+    "desc": "10개 문파 모두 돌파",
     "condition": {
       "type": "uniqueCharClears",
       "target": 10
@@ -647,13 +647,13 @@
       "amount": 1200
     },
     "storyLine": "열 문파의 이름이 하나의 새벽이 되다",
-    "detailDesc": "열 문파의 이름이 하나의 새벽이 되다.\n달성 조건: 10문파 모두 돌파."
+    "detailDesc": "열 문파의 이름이 하나의 새벽이 되다\n달성 조건: 10개 문파 모두 돌파."
   },
   {
     "id": "ach_evolve_first",
     "category": "build",
     "name": "첫 오의 각성",
-    "desc": "오의 1회 각성",
+    "desc": "오의 처음 1번 각성",
     "condition": {
       "type": "totalEvolutions",
       "target": 1
@@ -664,13 +664,13 @@
       "amount": 120
     },
     "storyLine": "무공과 심법이 비로소 하나가 되다",
-    "detailDesc": "무공과 심법이 비로소 하나가 되다.\n달성 조건: 오의 1회 각성."
+    "detailDesc": "무공과 심법이 비로소 하나가 되다\n달성 조건: 오의 처음 1번 각성."
   },
   {
     "id": "ach_evolve_3_run",
     "category": "build",
     "name": "오의 개안",
-    "desc": "1판 오의 1회",
+    "desc": "한 판에 오의 1번 각성",
     "condition": {
       "type": "runEvolutions",
       "target": 1
@@ -681,13 +681,13 @@
       "bonusRerolls": 1
     },
     "storyLine": "절학의 문을 열어 밤을 밝히다",
-    "detailDesc": "절학의 문을 열어 밤을 밝히다.\n달성 조건: 1판 오의 1회."
+    "detailDesc": "절학의 문을 열어 밤을 밝히다\n달성 조건: 한 판에 오의 1번 각성."
   },
   {
     "id": "ach_evolve_5_run",
     "category": "build",
     "name": "절정 무학",
-    "desc": "1판 오의 2회",
+    "desc": "한 판에 오의 2번 각성",
     "condition": {
       "type": "runEvolutions",
       "target": 2
@@ -697,13 +697,13 @@
       "amount": 450
     },
     "storyLine": "두 갈래 오의로 밤하늘을 수놓다",
-    "detailDesc": "두 갈래 오의로 밤하늘을 수놓다.\n달성 조건: 1판 오의 2회."
+    "detailDesc": "두 갈래 오의로 밤하늘을 수놓다\n달성 조건: 한 판에 오의 2번 각성."
   },
   {
     "id": "ach_evolve_all22",
     "category": "build",
     "name": "천하 무공 통달",
-    "desc": "오의 22종 각성",
+    "desc": "오의 22종 모두 각성",
     "condition": {
       "type": "uniqueEvolutions",
       "target": 22
@@ -713,13 +713,13 @@
       "amount": 1000
     },
     "storyLine": "강호의 모든 오의를 손에 익히다",
-    "detailDesc": "강호의 모든 오의를 손에 익히다.\n달성 조건: 오의 22종 각성."
+    "detailDesc": "강호의 모든 오의를 손에 익히다\n달성 조건: 오의 22종 모두 각성."
   },
   {
     "id": "ach_level_30",
     "category": "build",
     "name": "기해 충만",
-    "desc": "1판 10레벨 도달",
+    "desc": "한 판에 10레벨 도달",
     "condition": {
       "type": "runLevel",
       "target": 10
@@ -729,13 +729,13 @@
       "amount": 120
     },
     "storyLine": "단전에 맑은 기운이 차오르다",
-    "detailDesc": "단전에 맑은 기운이 차오르다.\n달성 조건: 1판 10레벨 도달."
+    "detailDesc": "단전에 맑은 기운이 차오르다\n달성 조건: 한 판에 10레벨 도달."
   },
   {
     "id": "ach_level_50",
     "category": "build",
     "name": "화경 입문",
-    "desc": "1판 14레벨 도달",
+    "desc": "한 판에 14레벨 도달",
     "condition": {
       "type": "runLevel",
       "target": 14
@@ -745,13 +745,13 @@
       "amount": 320
     },
     "storyLine": "움직임 하나가 곧 무공이 되다",
-    "detailDesc": "움직임 하나가 곧 무공이 되다.\n달성 조건: 1판 14레벨 도달."
+    "detailDesc": "움직임 하나가 곧 무공이 되다\n달성 조건: 한 판에 14레벨 도달."
   },
   {
     "id": "ach_full_slots",
     "category": "build",
     "name": "육합 무장",
-    "desc": "무공 6칸 채우기",
+    "desc": "무공 6칸 모두 채우기",
     "condition": {
       "type": "fullSlots",
       "target": 6
@@ -761,13 +761,13 @@
       "amount": 160
     },
     "storyLine": "여섯 비급을 빈틈없이 갖추다",
-    "detailDesc": "여섯 비급을 빈틈없이 갖추다.\n달성 조건: 무공 6칸 채우기."
+    "detailDesc": "여섯 비급을 빈틈없이 갖추다\n달성 조건: 무공 6칸 모두 채우기."
   },
   {
     "id": "ach_event_beacon",
     "category": "event",
     "name": "꺼지지 않는 불꽃",
-    "desc": "봉화대 1회",
+    "desc": "봉화대 방어 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "beacon",
@@ -778,13 +778,13 @@
       "amount": 140
     },
     "storyLine": "어둠 속 신호불을 끝까지 지켜라",
-    "detailDesc": "어둠 속 신호불을 끝까지 지켜라.\n달성 조건: 봉화대 1회."
+    "detailDesc": "어둠 속 신호불을 끝까지 지켜라\n달성 조건: 봉화대 방어 1번 성공."
   },
   {
     "id": "ach_event_ally",
     "category": "event",
     "name": "동문의 의리",
-    "desc": "사형 구원 1회",
+    "desc": "사형 구원 사건 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "ally",
@@ -795,13 +795,13 @@
       "amount": 140
     },
     "storyLine": "다친 사형의 곁을 끝까지 지키다",
-    "detailDesc": "다친 사형의 곁을 끝까지 지키다.\n달성 조건: 사형 구원 1회."
+    "detailDesc": "다친 사형의 곁을 끝까지 지키다\n달성 조건: 사형 구원 사건 1번 성공."
   },
   {
     "id": "ach_event_plaque",
     "category": "event",
     "name": "산문의 자존심",
-    "desc": "현판 탈환 1회",
+    "desc": "현판 탈환 사건 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "plaque",
@@ -812,13 +812,13 @@
       "amount": 140
     },
     "storyLine": "빼앗긴 현판을 어둠에서 되찾다",
-    "detailDesc": "빼앗긴 현판을 어둠에서 되찾다.\n달성 조건: 현판 탈환 1회."
+    "detailDesc": "빼앗긴 현판을 어둠에서 되찾다\n달성 조건: 현판 탈환 사건 1번 성공."
   },
   {
     "id": "ach_event_ward",
     "category": "event",
     "name": "삼재 결계",
-    "desc": "삼재 결계 1회",
+    "desc": "삼재 결계 사건 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "ward",
@@ -829,13 +829,13 @@
       "amount": 140
     },
     "storyLine": "세 결계석에 산문의 기운을 깨우다",
-    "detailDesc": "세 결계석에 산문의 기운을 깨우다.\n달성 조건: 삼재 결계 1회."
+    "detailDesc": "세 결계석에 산문의 기운을 깨우다\n달성 조건: 삼재 결계 사건 1번 성공."
   },
   {
     "id": "ach_event_total_20",
     "category": "event",
     "name": "흔들리지 않는 방패",
-    "desc": "방어 사건 20회",
+    "desc": "방어 사건 총 20번 성공",
     "condition": {
       "type": "eventSuccessTotal",
       "target": 20
@@ -845,13 +845,13 @@
       "amount": 420
     },
     "storyLine": "스무 번의 위기에도 산문은 섰다",
-    "detailDesc": "스무 번의 위기에도 산문은 섰다.\n달성 조건: 방어 사건 20회."
+    "detailDesc": "스무 번의 위기에도 산문은 섰다\n달성 조건: 방어 사건 총 20번 성공."
   },
   {
     "id": "ach_train_first",
     "category": "meta",
     "name": "수련장 첫걸음",
-    "desc": "수련 1단계 달성",
+    "desc": "수련 1단계 처음 올리기",
     "condition": {
       "type": "trainingLevelsTotal",
       "target": 1
@@ -861,13 +861,13 @@
       "amount": 80
     },
     "storyLine": "어젯밤의 은자로 내일을 벼리다",
-    "detailDesc": "어젯밤의 은자로 내일을 벼리다.\n달성 조건: 수련 1단계 달성."
+    "detailDesc": "어젯밤의 은자로 내일을 벼리다\n달성 조건: 수련 1단계 처음 올리기."
   },
   {
     "id": "ach_train_20",
     "category": "meta",
     "name": "꾸준한 단련",
-    "desc": "수련 20단계 달성",
+    "desc": "수련 총 20단계 달성",
     "condition": {
       "type": "trainingLevelsTotal",
       "target": 20
@@ -877,13 +877,13 @@
       "amount": 280
     },
     "storyLine": "하루하루 쌓인 호흡이 힘이 되다",
-    "detailDesc": "하루하루 쌓인 호흡이 힘이 되다.\n달성 조건: 수련 20단계 달성."
+    "detailDesc": "하루하루 쌓인 호흡이 힘이 되다\n달성 조건: 수련 총 20단계 달성."
   },
   {
     "id": "ach_train_max_one",
     "category": "meta",
     "name": "한 우물 파기",
-    "desc": "수련 1종 만렙",
+    "desc": "수련 1종 끝까지 강화",
     "condition": {
       "type": "trainingMaxedCount",
       "target": 1
@@ -893,13 +893,13 @@
       "amount": 240
     },
     "storyLine": "한 길을 끝까지 파고든 집념",
-    "detailDesc": "한 길을 끝까지 파고든 집념.\n달성 조건: 수련 1종 만렙."
+    "detailDesc": "한 길을 끝까지 파고든 집념\n달성 조건: 수련 1종 끝까지 강화."
   },
   {
     "id": "ach_mastery_rank4",
     "category": "meta",
     "name": "절정 고수",
-    "desc": "절정 경지 달성",
+    "desc": "절정 경지 달성하기",
     "condition": {
       "type": "anyMasteryRank",
       "rank": "rank4"
@@ -909,13 +909,13 @@
       "amount": 380
     },
     "storyLine": "강호에 이름을 떨치는 경지에 서다",
-    "detailDesc": "강호에 이름을 떨치는 경지에 서다.\n달성 조건: 절정 경지 달성."
+    "detailDesc": "강호에 이름을 떨치는 경지에 서다\n달성 조건: 절정 경지 달성하기."
   },
   {
     "id": "ach_mastery_rank7",
     "category": "meta",
     "name": "현경의 경지",
-    "desc": "현경 경지 달성",
+    "desc": "현경 경지 달성하기",
     "condition": {
       "type": "anyMasteryRank",
       "rank": "rank7"
@@ -925,13 +925,13 @@
       "amount": 900
     },
     "storyLine": "칼과 마음이 둘이 아닌 경지",
-    "detailDesc": "칼과 마음이 둘이 아닌 경지.\n달성 조건: 현경 경지 달성."
+    "detailDesc": "칼과 마음이 둘이 아닌 경지\n달성 조건: 현경 경지 달성하기."
   },
   {
     "id": "ach_daily_first",
     "category": "challenge",
     "name": "오늘의 시험",
-    "desc": "일일 도전 1회",
+    "desc": "일일 도전 1번 돌파",
     "condition": {
       "type": "dailyClears",
       "target": 1
@@ -941,13 +941,13 @@
       "amount": 260
     },
     "storyLine": "매일 달라지는 밤을 처음 넘다",
-    "detailDesc": "매일 달라지는 밤을 처음 넘다.\n달성 조건: 일일 도전 1회."
+    "detailDesc": "매일 달라지는 밤을 처음 넘다\n달성 조건: 일일 도전 1번 돌파."
   },
   {
     "id": "ach_daily_7",
     "category": "challenge",
     "name": "칠일 정진",
-    "desc": "일일 도전 7회",
+    "desc": "일일 도전 7번 돌파",
     "condition": {
       "type": "dailyClears",
       "target": 7
@@ -957,13 +957,13 @@
       "amount": 650
     },
     "storyLine": "이레 동안 어둠을 물러서게 하다",
-    "detailDesc": "이레 동안 어둠을 물러서게 하다.\n달성 조건: 일일 도전 7회."
+    "detailDesc": "이레 동안 어둠을 물러서게 하다\n달성 조건: 일일 도전 7번 돌파."
   },
   {
     "id": "ach_low_hp_clear",
     "category": "challenge",
     "name": "구사일생",
-    "desc": "체력 25% 이하 돌파",
+    "desc": "체력 25% 이하로 돌파",
     "condition": {
       "type": "clearLowHpRatio",
       "target": 0.25
@@ -973,6 +973,6 @@
       "amount": 400
     },
     "storyLine": "숨이 턱끝에 찬 순간 마두를 베다",
-    "detailDesc": "숨이 턱끝에 찬 순간 마두를 베다.\n달성 조건: 체력 25% 이하 돌파."
+    "detailDesc": "숨이 턱끝에 찬 순간 보스를 베다\n달성 조건: 체력 25% 이하로 돌파."
   }
 ]

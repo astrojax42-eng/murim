@@ -5,7 +5,7 @@
     "owner": "huashan",
     "name": "매화검",
     "roleTag": "광역",
-    "desc": "피해 18.4·부채·출혈",
+    "desc": "부채꼴 베기·출혈 · 피해 18.4",
     "icon": "plumSword",
     "behavior": "fan",
     "maxLevel": 4,
@@ -58,7 +58,7 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "이십사수 매화검",
     "evolveDisplay": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검",
-    "descTemplate": "피해 {base.damage}·부채·출혈",
+    "descTemplate": "부채꼴 베기·출혈 · 피해 {base.damage}",
     "sect": "huashan",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -72,22 +72,22 @@
           {
             "id": "plum_lv3_wide",
             "name": "매화만리",
-            "desc": "범위+0.55m · 각도+35도",
+            "desc": "베기 거리 +0.55m · 각도 +35도",
             "patch": {
               "range": 0.55,
               "arc": 35
             },
-            "detailDesc": "범위+0.55m · 각도+35도.\n부채꼴 사거리와 각도를 넓혀 광역 정리에 집중한다."
+            "detailDesc": "베기 거리 +0.55m · 각도 +35도.\n부채꼴 베기 거리와 각도를 넓혀 군중 정리에 집중합니다."
           },
           {
             "id": "plum_lv3_crit",
             "name": "일점홍",
-            "desc": "피해+8 · 보스+20%",
+            "desc": "피해 +8 · 보스 추가 피해 +20%",
             "patch": {
               "damage": 8,
               "bossDamageMult": 0.2
             },
-            "detailDesc": "피해+8 · 보스+20%.\n피해와 출혈 중첩을 높여 강적 돌파에 집중한다."
+            "detailDesc": "피해 +8 · 보스 추가 피해 +20%.\n기본 피해와 보스 추가 피해를 높여 강적을 빠르게 벱니다."
           }
         ]
       },
@@ -97,22 +97,22 @@
           {
             "id": "plum_lv6_flurry",
             "name": "사연난무",
-            "desc": "피해+7 · 재사용-0.1초",
+            "desc": "피해 +7 · 재사용 -0.1초",
             "patch": {
               "cooldown": -0.1,
               "damage": 7
             },
-            "detailDesc": "피해+7 · 재사용-0.1초.\n재사용 대기를 줄여 빠르고 거센 연참을 몰아친다."
+            "detailDesc": "피해 +7 · 재사용 -0.1초.\n재사용 대기를 줄여 빠르고 거센 연속 베기를 몰아칩니다."
           },
           {
             "id": "plum_lv6_wave",
             "name": "비매검기",
-            "desc": "범위+0.85m · 밀침+0.25",
+            "desc": "베기 거리 +0.85m · 밀침 강화",
             "patch": {
               "range": 0.85,
               "knockback": 0.25
             },
-            "detailDesc": "범위+0.85m · 밀침+0.25.\n사거리와 밀침을 크게 넓혀 먼 적까지 베어 낸다."
+            "detailDesc": "베기 거리 +0.85m · 밀침 강화.\n베기 거리와 밀침을 크게 늘려 먼 적까지 안전하게 벱니다."
           }
         ]
       }
@@ -164,7 +164,7 @@
     "owner": "shaolin",
     "name": "나한권",
     "roleTag": "광역",
-    "desc": "피해 46.5·충격파·밀침",
+    "desc": "충격파로 밀침 · 피해 46.5",
     "icon": "arhatStaff",
     "behavior": "nova",
     "maxLevel": 4,
@@ -205,7 +205,7 @@
     "evolvePartnerName": "중검결",
     "evolveIntoName": "달마 십팔수",
     "evolveDisplay": "나한권 4성 + 중검결 → 오의 달마 십팔수",
-    "descTemplate": "피해 {base.damage}·충격파·밀침",
+    "descTemplate": "충격파로 밀침 · 피해 {base.damage}",
     "sect": "shaolin",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -219,21 +219,21 @@
           {
             "id": "arhat_lv3_wide",
             "name": "광풍장파",
-            "desc": "범위+0.55m",
+            "desc": "충격파 범위 +0.55m 확장",
             "patch": {
               "radius": 0.55
             },
-            "detailDesc": "범위+0.55m.\n금빛 충격파 반경을 넓혀 사방 포위를 더 멀리서 밀어 낸다."
+            "detailDesc": "충격파 범위 +0.55m 확장.\n금빛 충격파 반경을 넓혀 사방 포위를 멀리서 밀어냅니다."
           },
           {
             "id": "arhat_lv3_heavy",
             "name": "금강중타",
-            "desc": "피해+11 · 보스+25%",
+            "desc": "피해 +11 · 보스 추가 피해 +25%",
             "patch": {
               "damage": 11,
               "bossDamageMult": 0.25
             },
-            "detailDesc": "피해+11 · 보스+25%.\n일권의 일격 피해와 마두 추가 피해를 묵직하게 키운다."
+            "detailDesc": "피해 +11 · 보스 추가 피해 +25%.\n일격 피해와 보스 추가 피해를 묵직하게 키웁니다."
           }
         ]
       },
@@ -243,22 +243,22 @@
           {
             "id": "arhat_lv6_double",
             "name": "쌍권연타",
-            "desc": "피해+8 · 재사용-0.12초",
+            "desc": "피해 +8 · 재사용 -0.12초",
             "patch": {
               "cooldown": -0.12,
               "damage": 8
             },
-            "detailDesc": "피해+8 · 재사용-0.12초.\n권격을 뻗는 주기를 당겨 쉼 없이 주변을 몰아친다."
+            "detailDesc": "피해 +8 · 재사용 -0.12초.\n공격 주기를 앞당겨 쉼 없이 주변 적을 몰아칩니다."
           },
           {
             "id": "arhat_lv6_quake",
             "name": "지진파동",
-            "desc": "범위+0.65m · 밀침+0.3",
+            "desc": "충격파 범위 +0.65m · 밀침 강화",
             "patch": {
               "radius": 0.65,
               "knockback": 0.3
             },
-            "detailDesc": "범위+0.65m · 밀침+0.3.\n반경과 밀침을 키워 주변 무리를 크게 흔든다."
+            "detailDesc": "충격파 범위 +0.65m · 밀침 강화.\n충격파 반경과 밀침을 키워 주변 적 무리를 크게 흩습니다."
           }
         ]
       }
@@ -315,7 +315,7 @@
     "owner": "gaibang",
     "name": "취타봉",
     "roleTag": "광역",
-    "desc": "피해 30.5·불장판(2.4초)",
+    "desc": "연타 후 2.4초 불장판·피해 30.5",
     "icon": "drunkStaff",
     "behavior": "comboZone",
     "maxLevel": 4,
@@ -363,7 +363,7 @@
     "evolvePartnerName": "천기결",
     "evolveIntoName": "취팔선",
     "evolveDisplay": "취타봉 4성 + 천기결 → 오의 취팔선",
-    "descTemplate": "피해 {base.damage}·불장판({base.comboZoneDuration:sec})",
+    "descTemplate": "연타 후 {base.comboZoneDuration:sec} 불장판·피해 {base.damage}",
     "sect": "gaibang",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -378,22 +378,22 @@
           {
             "id": "drunk_lv3_fire",
             "name": "만취대화",
-            "desc": "범위+0.65m · 지속+0.9초",
+            "desc": "불장판 +0.65m · 지속 +0.9초",
             "patch": {
               "comboZoneRadius": 0.65,
               "comboZoneDuration": 0.9
             },
-            "detailDesc": "범위+0.65m · 지속+0.9초.\n술병 불 장판의 범위와 지속 시간을 크게 넓힌다."
+            "detailDesc": "불장판 +0.65m · 지속 +0.9초.\n술병 불장판의 넓이와 유지 시간을 크게 늘립니다."
           },
           {
             "id": "drunk_lv3_strike",
             "name": "타구급소",
-            "desc": "피해+9 · 재사용-0.09초",
+            "desc": "피해 +9 · 재사용 -0.09초",
             "patch": {
               "damage": 9,
               "cooldown": -0.09
             },
-            "detailDesc": "피해+9 · 재사용-0.09초.\n봉 타격 피해와 공격 속도를 높여 근접 화력을 키운다."
+            "detailDesc": "피해 +9 · 재사용 -0.09초.\n봉 타격 피해와 공격 속도를 높여 근접 화력을 키웁니다."
           }
         ]
       },
@@ -403,22 +403,22 @@
           {
             "id": "drunk_lv6_triple",
             "name": "삼연주병",
-            "desc": "장판피해+8 · 발동-1타",
+            "desc": "불장판 피해 +8 · 1타 앞당김",
             "patch": {
               "comboEvery": -1,
               "comboZoneDps": 8
             },
-            "detailDesc": "장판피해+8 · 발동-1타.\n불 장판 발동 주기를 앞당겨 전장을 불길로 덮는다."
+            "detailDesc": "불장판 피해 +8 · 1타 앞당김.\n불장판이 1타 더 빨리 터지고 피해가 +8 오릅니다."
           },
           {
             "id": "drunk_lv6_heat",
             "name": "취룡열파",
-            "desc": "장판피해+12 · 범위+0.45m",
+            "desc": "불장판 피해 +12 · 범위 +0.45m",
             "patch": {
               "comboZoneDps": 12,
               "range": 0.45
             },
-            "detailDesc": "장판피해+12 · 범위+0.45m.\n불 장판 피해와 봉 사거리를 함께 강화한다."
+            "detailDesc": "불장판 피해 +12 · 범위 +0.45m.\n불장판 피해와 봉 타격 범위를 함께 강화합니다."
           }
         ]
       }
@@ -470,7 +470,7 @@
     "owner": "wudang",
     "name": "태극검",
     "roleTag": "생존",
-    "desc": "피해 46·6회전·밀침",
+    "desc": "검기 6개 회전 밀침·피해 46",
     "icon": "taijiSword",
     "behavior": "orbit",
     "maxLevel": 4,
@@ -514,7 +514,7 @@
     "evolvePartnerName": "운기조식",
     "evolveIntoName": "태극혜검",
     "evolveDisplay": "태극검 4성 + 운기조식 → 오의 태극혜검",
-    "descTemplate": "피해 {base.damage}·{base.count}회전·밀침",
+    "descTemplate": "검기 {base.count}개 회전 밀침·피해 {base.damage}",
     "sect": "wudang",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -528,22 +528,22 @@
           {
             "id": "taiji_lv3_outer",
             "name": "외원확장",
-            "desc": "수+1 · 범위+0.38m",
+            "desc": "검기 +1자루 · 회전 범위 +0.38m",
             "patch": {
               "radius": 0.38,
               "count": 1
             },
-            "detailDesc": "수+1 · 범위+0.38m.\n궤도 반경을 넓히고 검기 1자루를 더해 넓게 베어 낸다."
+            "detailDesc": "검기 +1자루 · 회전 범위 +0.38m.\n검기 1자루를 더하고 회전 반경을 넓혀 넓게 벱니다."
           },
           {
             "id": "taiji_lv3_inner",
             "name": "내원수비",
-            "desc": "피해+5 · 속도+1",
+            "desc": "피해 +5 · 회전 속도 빨라짐",
             "patch": {
               "speed": 1,
               "damage": 5
             },
-            "detailDesc": "피해+5 · 속도+1.\n회전 속도와 피해를 높여 근접 접근을 단단히 막는다."
+            "detailDesc": "피해 +5 · 회전 속도 빨라짐.\n회전 속도와 피해를 높여 근접 적의 접근을 막습니다."
           }
         ]
       },
@@ -553,22 +553,22 @@
           {
             "id": "taiji_lv6_flow",
             "name": "유수연검",
-            "desc": "수+1 · 재사용-0.03초",
+            "desc": "검기 +1자루 · 타격 간격 -0.03초",
             "patch": {
               "count": 1,
               "cooldown": -0.03
             },
-            "detailDesc": "수+1 · 재사용-0.03초.\n검기 1자루를 더하고 타격 간격을 촘촘히 다듬는다."
+            "detailDesc": "검기 +1자루 · 타격 간격 -0.03초.\n검기 1자루를 더하고 타격 간격을 촘촘히 줄입니다."
           },
           {
             "id": "taiji_lv6_seek",
             "name": "태극추적",
-            "desc": "피해+7 · 밀침+0.25",
+            "desc": "피해 +7 · 밀침 힘 강화",
             "patch": {
               "damage": 7,
               "knockback": 0.25
             },
-            "detailDesc": "피해+7 · 밀침+0.25.\n피해와 밀침을 크게 올려 강적 돌파력을 높인다."
+            "detailDesc": "피해 +7 · 밀침 힘 강화.\n피해와 밀침을 크게 올려 강적 돌파력을 높입니다."
           }
         ]
       }
@@ -620,7 +620,7 @@
     "owner": "emei",
     "name": "금정자",
     "roleTag": "광역",
-    "desc": "피해 31·4발·5튕김",
+    "desc": "4발 발사·5번 튕김·피해 31",
     "icon": "goldenNeedle",
     "behavior": "bounce",
     "maxLevel": 4,
@@ -660,7 +660,7 @@
     "evolvePartnerName": "연환결",
     "evolveIntoName": "천수 금정자",
     "evolveDisplay": "금정자 4성 + 연환결 → 오의 천수 금정자",
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.bounces}튕김",
+    "descTemplate": "{base.count}발 발사·{base.bounces}번 튕김·피해 {base.damage}",
     "sect": "emei",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -674,21 +674,21 @@
           {
             "id": "needle_lv3_bounce",
             "name": "다중반사",
-            "desc": "튕김+1",
+            "desc": "적 튕김 횟수 +1번 증가",
             "patch": {
               "bounces": 1
             },
-            "detailDesc": "튕김+1.\n튕김 횟수를 크게 늘려 몰려드는 잡졸을 빠르게 정리한다."
+            "detailDesc": "적 튕김 횟수 +1번 증가.\n튕김 횟수를 늘려 몰려드는 적 무리를 빠르게 정리합니다."
           },
           {
             "id": "needle_lv3_focus",
             "name": "금침관통",
-            "desc": "피해+8 · 보존+6%",
+            "desc": "피해 +8 · 튕길 때 피해 유지 +6%",
             "patch": {
               "damage": 8,
               "bounceDecay": 0.06
             },
-            "detailDesc": "피해+8 · 보존+6%.\n피해와 튕김 감쇠 보전을 높여 강적에게 집중한다."
+            "detailDesc": "피해 +8 · 튕길 때 피해 유지 +6%.\n기본 피해를 높이고 튕길 때 줄어드는 피해를 덜 깎습니다."
           }
         ]
       },
@@ -698,21 +698,21 @@
           {
             "id": "needle_lv6_split",
             "name": "분열금침",
-            "desc": "수+2",
+            "desc": "금침 발사 수 +2발 증가",
             "patch": {
               "count": 2
             },
-            "detailDesc": "수+2.\n발사 수를 늘려 화면 가득 금침 비를 뿌린다."
+            "detailDesc": "금침 발사 수 +2발 증가.\n한 번에 날리는 금침을 2발 늘려 화면 가득 뿌립니다."
           },
           {
             "id": "needle_lv6_purge",
             "name": "정화폭발",
-            "desc": "피해+10 · 속도+3",
+            "desc": "피해 +10 · 날아가는 속도 증가",
             "patch": {
               "damage": 10,
               "speed": 3
             },
-            "detailDesc": "피해+10 · 속도+3.\n피해와 투사체 속도를 높여 치명적인 연쇄 타격을 낸다."
+            "detailDesc": "피해 +10 · 날아가는 속도 증가.\n피해와 투사체 속도를 높여 연쇄 타격을 빠르게 넣습니다."
           }
         ]
       }
@@ -764,7 +764,7 @@
     "owner": "zhongnan",
     "name": "검진",
     "roleTag": "광역",
-    "desc": "피해 21.5·검진(8초)",
+    "desc": "8초 바닥 검진 · 피해 21.5",
     "icon": "swordArray",
     "behavior": "summon",
     "maxLevel": 4,
@@ -807,7 +807,7 @@
     "evolvePartnerName": "장생결",
     "evolveIntoName": "북두 칠성진",
     "evolveDisplay": "검진 4성 + 장생결 → 오의 북두 칠성진",
-    "descTemplate": "피해 {base.damage}·검진({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 바닥 검진 · 피해 {base.damage}",
     "sect": "zhongnan",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -821,22 +821,22 @@
           {
             "id": "array_lv3_wide",
             "name": "대진전개",
-            "desc": "범위+0.45m · 설치+1",
+            "desc": "검진 범위 +0.45m · 설치 +1개",
             "patch": {
               "radius": 0.45,
               "maxActive": 1
             },
-            "detailDesc": "범위+0.45m · 설치+1.\n검진 반경과 최대 설치 수를 늘려 넓은 구역을 장악한다."
+            "detailDesc": "검진 범위 +0.45m · 설치 +1개.\n검진 반경과 최대 설치 개수를 늘려 넓은 구역을 장악합니다."
           },
           {
             "id": "array_lv3_fast",
             "name": "속진연타",
-            "desc": "간격-0.08초 · 밀침+0.25",
+            "desc": "타격 간격 -0.08초 · 밀침 강화",
             "patch": {
               "tickInterval": -0.08,
               "knockback": 0.25
             },
-            "detailDesc": "간격-0.08초 · 밀침+0.25.\n검진 타격 간격을 줄이고 밀침을 높여 적 접근을 막는다."
+            "detailDesc": "타격 간격 -0.08초 · 밀침 강화.\n검진이 더 자주 때리고 밀쳐내 적 접근을 막습니다."
           }
         ]
       },
@@ -846,22 +846,22 @@
           {
             "id": "array_lv6_link",
             "name": "칠성연결",
-            "desc": "피해+5 · 지속+2초",
+            "desc": "피해 +5 · 검진 지속 +2초",
             "patch": {
               "duration": 2,
               "damage": 5
             },
-            "detailDesc": "피해+5 · 지속+2초.\n검진 지속 시간과 피해를 키워 단단한 장기전을 만든다."
+            "detailDesc": "피해 +5 · 검진 지속 +2초.\n검진 유지 시간과 피해를 키워 장기전에 강해집니다."
           },
           {
             "id": "array_lv6_burst",
             "name": "낙검폭진",
-            "desc": "재사용-0.35초·범위+0.4m",
+            "desc": "재사용 -0.35초 · 범위 +0.4m",
             "patch": {
               "cooldown": -0.35,
               "radius": 0.4
             },
-            "detailDesc": "재사용-0.35초 · 범위+0.4m.\n검진 재사용 대기를 줄이고 반경을 한층 더 넓힌다."
+            "detailDesc": "재사용 -0.35초 · 범위 +0.4m.\n검진을 더 자주 깔고 반경을 한층 더 넓힙니다."
           }
         ]
       }
@@ -913,7 +913,7 @@
     "owner": "qingcheng",
     "name": "청풍인",
     "roleTag": "광역",
-    "desc": "피해 33.5·3왕복·관통",
+    "desc": "칼날 3장 왕복 관통·피해 33.5",
     "icon": "azureWindBlade",
     "behavior": "boomerang",
     "maxLevel": 4,
@@ -957,7 +957,7 @@
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "대선풍",
     "evolveDisplay": "청풍인 4성 + 흡성결 → 오의 대선풍",
-    "descTemplate": "피해 {base.damage}·{base.count}왕복·관통",
+    "descTemplate": "칼날 {base.count}장 왕복 관통·피해 {base.damage}",
     "sect": "qingcheng",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -971,22 +971,22 @@
           {
             "id": "wind_lv3_twin",
             "name": "쌍풍회전",
-            "desc": "수+1 · 범위+0.8m",
+            "desc": "칼날 +1장 · 날아갈 거리 +0.8m",
             "patch": {
               "count": 1,
               "range": 0.8
             },
-            "detailDesc": "수+1 · 범위+0.8m.\n바람 칼날 수와 사거리를 늘려 넓은 무리를 휩쓴다."
+            "detailDesc": "칼날 +1장 · 날아갈 거리 +0.8m.\n바람 칼날 수와 왕복 거리를 늘려 넓은 무리를 휩씁니다."
           },
           {
             "id": "wind_lv3_return",
             "name": "회귀강참",
-            "desc": "피해+7 · 속도+2.5",
+            "desc": "피해 +7 · 칼날 속도 빨라짐",
             "patch": {
               "damage": 7,
               "speed": 2.5
             },
-            "detailDesc": "피해+7 · 속도+2.5.\n칼날 피해와 투사체 속도를 높여 왕복 화력을 키운다."
+            "detailDesc": "피해 +7 · 칼날 속도 빨라짐.\n칼날 피해와 속도를 높여 왕복 화력을 키웁니다."
           }
         ]
       },
@@ -996,22 +996,22 @@
           {
             "id": "wind_lv6_storm",
             "name": "천풍난무",
-            "desc": "수+1 · 재사용-0.09초",
+            "desc": "칼날 +1장 · 재사용 -0.09초",
             "patch": {
               "cooldown": -0.09,
               "count": 1
             },
-            "detailDesc": "수+1 · 재사용-0.09초.\n재사용 대기를 줄여 끊임없이 칼날을 오가게 한다."
+            "detailDesc": "칼날 +1장 · 재사용 -0.09초.\n칼날을 늘리고 재사용을 줄여 끊임없이 날립니다."
           },
           {
             "id": "wind_lv6_seek",
             "name": "추적풍인",
-            "desc": "피해+9 · 보스+20%",
+            "desc": "피해 +9 · 보스 추가 피해 +20%",
             "patch": {
               "damage": 9,
               "bossDamageMult": 0.2
             },
-            "detailDesc": "피해+9 · 보스+20%.\n마두 추가 피해와 기본 피해를 크게 강화한다."
+            "detailDesc": "피해 +9 · 보스 추가 피해 +20%.\n기본 피해와 보스 추가 피해를 크게 강화합니다."
           }
         ]
       }
@@ -1063,7 +1063,7 @@
     "owner": "diancang",
     "name": "사일검",
     "roleTag": "단일",
-    "desc": "피해 23.5·3직선 관통",
+    "desc": "직선 3줄기 관통 · 피해 23.5",
     "icon": "sunPiercer",
     "behavior": "projectile",
     "maxLevel": 4,
@@ -1108,7 +1108,7 @@
     "evolvePartnerName": "내공심법",
     "evolveIntoName": "구일 관천",
     "evolveDisplay": "사일검 4성 + 내공심법 → 오의 구일 관천",
-    "descTemplate": "피해 {base.damage}·{base.count}직선 관통",
+    "descTemplate": "직선 {base.count}줄기 관통 · 피해 {base.damage}",
     "sect": "diancang",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -1122,22 +1122,22 @@
           {
             "id": "sun_lv3_twin",
             "name": "쌍광관통",
-            "desc": "수+1 · 범위+0.16m",
+            "desc": "빛줄기 +1줄기 · 폭 +0.16m",
             "patch": {
               "count": 1,
               "radius": 0.16
             },
-            "detailDesc": "수+1 · 범위+0.16m.\n빛줄기 수와 폭을 늘려 직선 제압력을 키운다."
+            "detailDesc": "빛줄기 +1줄기 · 폭 +0.16m.\n빛줄기 수와 굵기를 늘려 직선 제압력을 키웁니다."
           },
           {
             "id": "sun_lv3_snipe",
             "name": "급소필살",
-            "desc": "피해+11 · 보스+25%",
+            "desc": "피해 +11 · 보스 추가 피해 +25%",
             "patch": {
               "damage": 11,
               "bossDamageMult": 0.25
             },
-            "detailDesc": "피해+11 · 보스+25%.\n정예·마두 추가 피해와 기본 피해를 크게 높인다."
+            "detailDesc": "피해 +11 · 보스 추가 피해 +25%.\n기본 피해와 정예·보스 추가 피해를 크게 높입니다."
           }
         ]
       },
@@ -1147,22 +1147,22 @@
           {
             "id": "sun_lv6_reflect",
             "name": "반사광창",
-            "desc": "수+1 · 재사용-0.08초",
+            "desc": "빛줄기 +1줄기 · 재사용 -0.08초",
             "patch": {
               "count": 1,
               "cooldown": -0.08
             },
-            "detailDesc": "수+1 · 재사용-0.08초.\n빛줄기 수를 추가하고 재사용 대기를 줄인다."
+            "detailDesc": "빛줄기 +1줄기 · 재사용 -0.08초.\n빛줄기를 추가하고 재사용 대기를 줄입니다."
           },
           {
             "id": "sun_lv6_break",
             "name": "파갑일섬",
-            "desc": "피해+14 · 속도+4",
+            "desc": "피해 +14 · 관통 속도 빨라짐",
             "patch": {
               "damage": 14,
               "speed": 4
             },
-            "detailDesc": "피해+14 · 속도+4.\n관통 피해와 투사체 속도를 극대화한다."
+            "detailDesc": "피해 +14 · 관통 속도 빨라짐.\n관통 피해와 투사체 속도를 크게 끌어올립니다."
           }
         ]
       }
@@ -1215,7 +1215,7 @@
     "owner": "kongtong",
     "name": "파심권",
     "roleTag": "단일",
-    "desc": "피해 37.5·5타 폭발",
+    "desc": "5타마다 폭발 · 피해 37.5",
     "icon": "heartBreakerFist",
     "behavior": "fan",
     "maxLevel": 4,
@@ -1267,7 +1267,7 @@
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "칠상 파천",
     "evolveDisplay": "파심권 4성 + 철포삼 → 오의 칠상 파천",
-    "descTemplate": "피해 {base.damage}·{base.comboEvery}타 폭발",
+    "descTemplate": "{base.comboEvery}타마다 폭발 · 피해 {base.damage}",
     "sect": "kongtong",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -1282,22 +1282,22 @@
           {
             "id": "fist_lv3_five",
             "name": "오타폭열",
-            "desc": "발동-2타 · 범위+0.65m",
+            "desc": "폭발 2타 앞당김 · 범위 +0.65m",
             "patch": {
               "comboEvery": -2,
               "explodeRadius": 0.65
             },
-            "detailDesc": "발동-2타 · 범위+0.65m.\n폭발 주기를 줄이고 폭발 반경을 넓혀 연쇄 화력을 키운다."
+            "detailDesc": "폭발 2타 앞당김 · 범위 +0.65m.\n폭발이 2타 더 빨리 터지고 폭발 반경이 넓어집니다."
           },
           {
             "id": "fist_lv3_heavy",
             "name": "철권중격",
-            "desc": "피해+10 · 범위+0.45m",
+            "desc": "피해 +10 · 사거리 +0.45m",
             "patch": {
               "damage": 10,
               "range": 0.45
             },
-            "detailDesc": "피해+10 · 범위+0.45m.\n기본 주먹 피해와 사거리를 늘려 정면 돌파를 강화한다."
+            "detailDesc": "피해 +10 · 사거리 +0.45m.\n기본 주먹 피해와 사거리를 늘려 정면 돌파를 강화합니다."
           }
         ]
       },
@@ -1307,22 +1307,22 @@
           {
             "id": "fist_lv6_quake",
             "name": "이중진동",
-            "desc": "폭발피해+18 · 범위+0.55m",
+            "desc": "폭발 피해 +18 · 범위 +0.55m",
             "patch": {
               "explodeDamage": 18,
               "explodeRadius": 0.55
             },
-            "detailDesc": "폭발피해+18 · 범위+0.55m.\n폭발 피해와 반경을 크게 끌어올린다."
+            "detailDesc": "폭발 피해 +18 · 범위 +0.55m.\n폭발 피해와 폭발 반경을 크게 끌어올립니다."
           },
           {
             "id": "fist_lv6_blood",
             "name": "혈기방출",
-            "desc": "재사용-0.09초 · 보스+25%",
+            "desc": "재사용 -0.09초 · 보스 +25%",
             "patch": {
               "cooldown": -0.09,
               "bossDamageMult": 0.25
             },
-            "detailDesc": "재사용-0.09초 · 보스+25%.\n공격 속도를 높이고 마두 추가 피해를 강화한다."
+            "detailDesc": "재사용 -0.09초 · 보스 +25%.\n공격 속도를 높이고 보스 추가 피해를 강화합니다."
           }
         ]
       }
@@ -1371,7 +1371,7 @@
       "liftAmp": 0.24,
       "staggerHitstopSec": 0.045
     },
-    "detailDesc": "기본 피해 37.5 · 재사용 0.41초 · 범위 2.75m.\n빠른 근접 권격으로 적을 연타. 5타마다 체력 0 소모 · 2.1m 폭발"
+    "detailDesc": "기본 피해 37.5 · 재사용 0.41초 · 범위 2.75m.\n빠른 근접 권격으로 적을 연타. 5타마다 2.1m 폭발"
   },
   "lightningSlash": {
     "id": "lightningSlash",
@@ -1379,7 +1379,7 @@
     "owner": "kunlun",
     "name": "섬전참",
     "roleTag": "이동",
-    "desc": "피해 38·2직선 번개",
+    "desc": "이동방향 번개 2줄기·피해 38",
     "icon": "lightningSlash",
     "behavior": "projectile",
     "maxLevel": 4,
@@ -1425,7 +1425,7 @@
     "evolvePartnerName": "경신법",
     "evolveIntoName": "뇌룡 구천",
     "evolveDisplay": "섬전참 4성 + 경신법 → 오의 뇌룡 구천",
-    "descTemplate": "피해 {base.damage}·{base.count}직선 번개",
+    "descTemplate": "이동방향 번개 {base.count}줄기·피해 {base.damage}",
     "sect": "kunlun",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -1439,22 +1439,22 @@
           {
             "id": "light_lv3_wide",
             "name": "광풍질주",
-            "desc": "범위+0.2m · 각도+22도",
+            "desc": "번개 폭 +0.2m · 각도 +22도",
             "patch": {
               "radius": 0.2,
               "arc": 22
             },
-            "detailDesc": "범위+0.2m · 각도+22도.\n참격 폭과 각도를 넓혀 달리는 길의 적을 쓸어 낸다."
+            "detailDesc": "번개 폭 +0.2m · 각도 +22도.\n참격 폭과 각도를 넓혀 달리는 길의 적을 쓸어냅니다."
           },
           {
             "id": "light_lv3_rapid",
             "name": "뇌전연참",
-            "desc": "수+1 · 재사용-0.09초",
+            "desc": "번개 +1줄기 · 재사용 -0.09초",
             "patch": {
               "count": 1,
               "cooldown": -0.09
             },
-            "detailDesc": "수+1 · 재사용-0.09초.\n참격 줄기 수를 늘리고 재사용 대기를 단축한다."
+            "detailDesc": "번개 +1줄기 · 재사용 -0.09초.\n번개 줄기 수를 늘리고 재사용 대기를 단축합니다."
           }
         ]
       },
@@ -1464,22 +1464,22 @@
           {
             "id": "light_lv6_frost",
             "name": "빙뢰교차",
-            "desc": "피해+9 · 밀침+0.25",
+            "desc": "피해 +9 · 밀침 힘 강화",
             "patch": {
               "damage": 9,
               "knockback": 0.25
             },
-            "detailDesc": "피해+9 · 밀침+0.25.\n피해와 밀침을 높여 질주 일격의 공격을 키운다."
+            "detailDesc": "피해 +9 · 밀침 힘 강화.\n피해와 밀침을 높여 질주 일격의 위력을 키웁니다."
           },
           {
             "id": "light_lv6_flash",
             "name": "잔광일섬",
-            "desc": "보스+25% · 속도+3.5",
+            "desc": "보스 피해 +25% · 속도 빨라짐",
             "patch": {
               "speed": 3.5,
               "bossDamageMult": 0.25
             },
-            "detailDesc": "보스+25% · 속도+3.5.\n투사체 속도와 마두 추가 피해를 크게 높인다."
+            "detailDesc": "보스 피해 +25% · 속도 빨라짐.\n투사체 속도와 보스 추가 피해를 크게 높입니다."
           }
         ]
       }
@@ -1531,7 +1531,7 @@
     "owner": "huashan",
     "name": "낙화",
     "roleTag": "광역",
-    "desc": "매화흔 폭발(1.45m)",
+    "desc": "표식 적 처치 시 1.45m 폭발",
     "icon": "fallingPetals",
     "unlockLevel": 4,
     "trigger": "onBleedKill",
@@ -1554,7 +1554,7 @@
         "radius": 0.24
       }
     ],
-    "descTemplate": "매화흔 폭발({base.radius:m})",
+    "descTemplate": "표식 적 처치 시 {base.radius:m} 폭발",
     "affinityStats": [
       "damage",
       "radius"
@@ -1590,7 +1590,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "매화흔 2중첩 이상 적 처치 시 폭발.\n주변 1.45m 범위에 꽃잎 피해 6."
+    "detailDesc": "매화검 표식(매화흔) 2중첩 이상 적을 처치하면 폭발.\n주변 1.45m 적에게 꽃잎 피해 6을 줍니다."
   },
   "goldenBell": {
     "id": "goldenBell",
@@ -1598,7 +1598,7 @@
     "owner": "shaolin",
     "name": "금종조",
     "roleTag": "생존",
-    "desc": "피격 무효(50초)",
+    "desc": "50초마다 공격 한 번 막음",
     "icon": "goldenBell",
     "unlockLevel": 4,
     "trigger": "shieldPeriodic",
@@ -1623,7 +1623,7 @@
         "radius": 0.55
       }
     ],
-    "descTemplate": "피격 무효({base.cooldown:sec})",
+    "descTemplate": "{base.cooldown:sec}마다 공격 한 번 막음",
     "affinityStats": [
       "damage",
       "radius"
@@ -1660,7 +1660,7 @@
       "impulse": 0.5,
       "mode": "push"
     },
-    "detailDesc": "50초마다 피격 1회 무효화.\n주변 1.65m 적을 강하게 밀침(피해 9.5)."
+    "detailDesc": "50초마다 적 공격을 1번 완전히 막아냅니다.\n막을 때 주변 1.65m 적을 밀어냅니다(피해 9.5)."
   },
   "begging": {
     "id": "begging",
@@ -1668,7 +1668,7 @@
     "owner": "gaibang",
     "name": "동냥",
     "roleTag": "생존",
-    "desc": "은자·만두+9%·회복+6%",
+    "desc": "은자·만두 +9% · 회복 +6%",
     "icon": "begging",
     "unlockLevel": 4,
     "trigger": "lootBonus",
@@ -1688,7 +1688,7 @@
         "count": 0.458
       }
     ],
-    "descTemplate": "은자·만두{base.count:signedPct}·회복{base.healPercent:signedPct}",
+    "descTemplate": "은자·만두 {base.count:signedPct} · 회복 {base.healPercent:signedPct}",
     "affinityStats": [
       "healPercent",
       "count"
@@ -1732,7 +1732,7 @@
     "owner": "wudang",
     "name": "양의진",
     "roleTag": "생존",
-    "desc": "둔화 45%·반사(2.5초)",
+    "desc": "2.5초 장판·둔화 45%·반사",
     "icon": "yinYangField",
     "unlockLevel": 4,
     "trigger": "periodicZone",
@@ -1772,7 +1772,7 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "둔화 {base.slowFactor:pct}·반사({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 장판·둔화 {base.slowFactor:pct}·반사",
     "affinityStats": [
       "damage",
       "duration"
@@ -1816,7 +1816,7 @@
     "owner": "emei",
     "name": "불광",
     "roleTag": "생존",
-    "desc": "42처치 회복2·보호막",
+    "desc": "42처치마다 회복 2·보호막",
     "icon": "buddhaLight",
     "unlockLevel": 2,
     "trigger": "killHealShield",
@@ -1840,7 +1840,7 @@
         "comboEvery": -6
       }
     ],
-    "descTemplate": "{base.comboEvery}처치 회복{base.healFlat}·보호막",
+    "descTemplate": "{base.comboEvery}처치마다 회복 {base.healFlat}·보호막",
     "affinityStats": [
       "shieldMax",
       "healFlat"
@@ -1884,7 +1884,7 @@
     "owner": "zhongnan",
     "name": "진안",
     "roleTag": "생존",
-    "desc": "공격+10%·피해-14%",
+    "desc": "검진 안 공격+10%·받는피해-14%",
     "icon": "arrayEye",
     "unlockLevel": 4,
     "trigger": "insideSummonBuff",
@@ -1905,7 +1905,7 @@
         "armor": 0.092
       }
     ],
-    "descTemplate": "공격{base.damage:signedPct}·피해-{base.armor:pct}",
+    "descTemplate": "검진 안 공격{base.damage:signedPct}·받는피해-{base.armor:pct}",
     "affinityStats": [
       "damage",
       "armor"
@@ -1941,7 +1941,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "자신의 검진 안에서 전투 강화.\n공격 +10% · 받는 피해 -14%."
+    "detailDesc": "자신이 깐 검진 안에 서면 전투력이 오릅니다.\n공격 피해 +10%, 자신이 받는 피해 -14%."
   },
   "whirlwind": {
     "id": "whirlwind",
@@ -1949,7 +1949,7 @@
     "owner": "qingcheng",
     "name": "선풍",
     "roleTag": "광역",
-    "desc": "회오리 흡인(1.4초)",
+    "desc": "1.4초 적 모으는 회오리",
     "icon": "whirlwind",
     "unlockLevel": 4,
     "trigger": "boomerangTurnZone",
@@ -1978,7 +1978,7 @@
         "pullForce": 0.183
       }
     ],
-    "descTemplate": "회오리 흡인({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 적 모으는 회오리",
     "affinityStats": [
       "damage",
       "duration"
@@ -2022,7 +2022,7 @@
     "owner": "diancang",
     "name": "약점 간파",
     "roleTag": "보스",
-    "desc": "연속 공격+4%×4",
+    "desc": "연속 적중 공격 +4%(4회)",
     "icon": "weakpointSight",
     "unlockLevel": 4,
     "trigger": "consecutiveHitBonus",
@@ -2042,7 +2042,7 @@
         "maxActive": 1
       }
     ],
-    "descTemplate": "연속 공격+{base.damage:pct}×{base.maxActive}",
+    "descTemplate": "연속 적중 공격 +{base.damage:pct}({base.maxActive}회)",
     "affinityStats": [
       "damage"
     ],
@@ -2077,7 +2077,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "같은 적 연속 적중 시 공격 +4%.\n최대 4중첩(+16%)까지 누적."
+    "detailDesc": "같은 적을 연속 맞힐 때마다 공격 +4%씩 증가.\n최대 4번 중첩되어 공격 +16%까지 오릅니다."
   },
   "reverseBlood": {
     "id": "reverseBlood",
@@ -2085,7 +2085,7 @@
     "owner": "kongtong",
     "name": "역혈",
     "roleTag": "생존",
-    "desc": "체력손실 공격+1%·공속",
+    "desc": "체력 잃을수록 공격·공속 +1%",
     "icon": "reverseBlood",
     "unlockLevel": 4,
     "trigger": "missingHpBuff",
@@ -2106,7 +2106,7 @@
         "attackSpeedBonus": 0.031
       }
     ],
-    "descTemplate": "체력손실 공격{base.damage:signedPct}·공속",
+    "descTemplate": "체력 잃을수록 공격·공속 {base.damage:signedPct}",
     "affinityStats": [
       "damage",
       "attackSpeedBonus"
@@ -2142,7 +2142,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "잃은 체력 10%마다 공격 +1% · 공격 속도 +1%.\n체력이 낮을수록 반격 화력이 상승."
+    "detailDesc": "체력이 10% 줄어들 때마다 공격 +1%, 공격 속도 +1%.\n체력이 낮을수록 반격 화력이 강해집니다."
   },
   "cloudDragonStep": {
     "id": "cloudDragonStep",
@@ -2150,7 +2150,7 @@
     "owner": "kunlun",
     "name": "운룡보",
     "roleTag": "이동",
-    "desc": "경공 2회·번개(1.15초)",
+    "desc": "경공 2회 충전·1.15초 번개",
     "icon": "cloudDragonStep",
     "unlockLevel": 4,
     "trigger": "dashTrail",
@@ -2177,7 +2177,7 @@
         "radius": 0.336
       }
     ],
-    "descTemplate": "경공 {base.count:plus1}회·번개({base.duration:sec})",
+    "descTemplate": "경공 {base.count:plus1}회 충전·{base.duration:sec} 번개",
     "affinityStats": [
       "damage",
       "duration"
@@ -2220,7 +2220,7 @@
     "kind": "weapon",
     "name": "비도",
     "roleTag": "단일",
-    "desc": "피해 43·2발·3관통",
+    "desc": "비도 2발·3명 관통·피해 43",
     "icon": "flyingDagger",
     "behavior": "projectile",
     "maxLevel": 4,
@@ -2261,7 +2261,7 @@
     "evolvePartnerName": "연환결",
     "evolveIntoName": "만천비도",
     "evolveDisplay": "비도 4성 + 연환결 → 오의 만천비도",
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.pierce}관통",
+    "descTemplate": "비도 {base.count}발·{base.pierce}명 관통·피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2310,7 +2310,7 @@
     "kind": "weapon",
     "name": "장풍",
     "roleTag": "광역",
-    "desc": "피해 57·3.6m 밀침",
+    "desc": "전방 3.6m 밀침 · 피해 57",
     "icon": "palmWind",
     "behavior": "fan",
     "maxLevel": 4,
@@ -2349,7 +2349,7 @@
     "evolvePartnerName": "중검결",
     "evolveIntoName": "벽력장",
     "evolveDisplay": "장풍 4성 + 중검결 → 오의 벽력장",
-    "descTemplate": "피해 {base.damage}·{base.range:m} 밀침",
+    "descTemplate": "전방 {base.range:m} 밀침 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2398,7 +2398,7 @@
     "kind": "weapon",
     "name": "호신강기",
     "roleTag": "생존",
-    "desc": "피해 11·2.15m 주변",
+    "desc": "주변 2.15m 지속타격·피해 11",
     "icon": "guardAura",
     "behavior": "aura",
     "maxLevel": 4,
@@ -2436,7 +2436,7 @@
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "금강불괴",
     "evolveDisplay": "호신강기 4성 + 철포삼 → 오의 금강불괴",
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 주변",
+    "descTemplate": "주변 {base.radius:m} 지속타격·피해 {base.damage}",
     "sect": null,
     "role": "utility",
     "levelSteps": [
@@ -2485,7 +2485,7 @@
     "kind": "weapon",
     "name": "어검",
     "roleTag": "생존",
-    "desc": "피해 22·3회전",
+    "desc": "검기 3자루 회전 · 피해 22",
     "icon": "swordOrbit",
     "behavior": "orbit",
     "maxLevel": 4,
@@ -2528,7 +2528,7 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "어검 만리",
     "evolveDisplay": "어검 4성 + 쾌검결 → 오의 어검 만리",
-    "descTemplate": "피해 {base.damage}·{base.count}회전",
+    "descTemplate": "검기 {base.count}자루 회전 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2577,7 +2577,7 @@
     "kind": "weapon",
     "name": "낙뢰부",
     "roleTag": "광역",
-    "desc": "피해 41·2낙뢰",
+    "desc": "무작위 번개 2줄기 · 피해 41",
     "icon": "thunderTalisman",
     "behavior": "strike",
     "maxLevel": 4,
@@ -2615,7 +2615,7 @@
     "evolvePartnerName": "내공심법",
     "evolveIntoName": "구천 응뢰",
     "evolveDisplay": "낙뢰부 4성 + 내공심법 → 오의 구천 응뢰",
-    "descTemplate": "피해 {base.damage}·{base.count}낙뢰",
+    "descTemplate": "무작위 번개 {base.count}줄기 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2664,7 +2664,7 @@
     "kind": "weapon",
     "name": "화탄",
     "roleTag": "광역",
-    "desc": "피해 10.4·불장판(2.5초)",
+    "desc": "2.5초 화염 장판 · 피해 10.4",
     "icon": "fireBomb",
     "behavior": "zone",
     "maxLevel": 4,
@@ -2704,7 +2704,7 @@
     "evolvePartnerName": "장생결",
     "evolveIntoName": "업화",
     "evolveDisplay": "화탄 4성 + 장생결 → 오의 업화",
-    "descTemplate": "피해 {base.damage}·불장판({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 화염 장판 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2753,7 +2753,7 @@
     "kind": "weapon",
     "name": "철련자",
     "roleTag": "광역",
-    "desc": "피해 41·3발·5튕김",
+    "desc": "암기 3발·5번 튕김·피해 41",
     "icon": "chainDart",
     "behavior": "bounce",
     "maxLevel": 4,
@@ -2796,7 +2796,7 @@
     "evolvePartnerName": "천기결",
     "evolveIntoName": "천라지망",
     "evolveDisplay": "철련자 4성 + 천기결 → 오의 천라지망",
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.bounces}튕김",
+    "descTemplate": "암기 {base.count}발·{base.bounces}번 튕김·피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2845,7 +2845,7 @@
     "kind": "weapon",
     "name": "빙백장",
     "roleTag": "생존",
-    "desc": "피해 66·둔화·빙결",
+    "desc": "냉기 둔화·빙결 · 피해 66",
     "icon": "frostPalm",
     "behavior": "fan",
     "maxLevel": 4,
@@ -2894,7 +2894,7 @@
     "evolvePartnerName": "운기조식",
     "evolveIntoName": "빙하 만장",
     "evolveDisplay": "빙백장 4성 + 운기조식 → 오의 빙하 만장",
-    "descTemplate": "피해 {base.damage}·둔화·빙결",
+    "descTemplate": "냉기 둔화·빙결 · 피해 {base.damage}",
     "sect": null,
     "role": "utility",
     "levelSteps": [
@@ -2943,7 +2943,7 @@
     "kind": "weapon",
     "name": "독무",
     "roleTag": "광역",
-    "desc": "피해 8.5·독(2.6초)",
+    "desc": "2.6초 독 구름 · 피해 8.5",
     "icon": "poisonMist",
     "behavior": "zone",
     "maxLevel": 4,
@@ -2997,7 +2997,7 @@
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "만독 장기",
     "evolveDisplay": "독무 4성 + 흡성결 → 오의 만독 장기",
-    "descTemplate": "피해 {base.damage}·독({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 독 구름 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -3046,7 +3046,7 @@
     "kind": "weapon",
     "name": "사자후",
     "roleTag": "보스",
-    "desc": "피해 202·기절(0.4초)",
+    "desc": "충격파 0.4초 기절 · 피해 202",
     "icon": "lionRoar",
     "behavior": "nova",
     "maxLevel": 4,
@@ -3089,7 +3089,7 @@
     "evolvePartnerName": "경신법",
     "evolveIntoName": "천룡후",
     "evolveDisplay": "사자후 4성 + 경신법 → 오의 천룡후",
-    "descTemplate": "피해 {base.damage}·기절({base.stunDuration:sec})",
+    "descTemplate": "충격파 {base.stunDuration:sec} 기절 · 피해 {base.damage}",
     "onHit": [
       {
         "status": "vuln",
@@ -3145,7 +3145,7 @@
     "kind": "weapon",
     "name": "권풍",
     "roleTag": "단일",
-    "desc": "피해 45·6.2m 관통",
+    "desc": "직선 6.2m 관통 · 피해 45",
     "icon": "fistGale",
     "behavior": "line",
     "maxLevel": 4,
@@ -3184,7 +3184,7 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "백보신권",
     "evolveDisplay": "권풍 4성 + 쾌검결 → 오의 백보신권",
-    "descTemplate": "피해 {base.damage}·{base.length:m} 관통",
+    "descTemplate": "직선 {base.length:m} 관통 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -3233,7 +3233,7 @@
     "kind": "weapon",
     "name": "잔영",
     "roleTag": "이동",
-    "desc": "피해 36·잔영(2.35초)",
+    "desc": "2.35초 잔영 베기 · 피해 36",
     "icon": "afterimage",
     "behavior": "trail",
     "maxLevel": 4,
@@ -3277,7 +3277,7 @@
     "evolvePartnerName": "경신법",
     "evolveIntoName": "분광 착영",
     "evolveDisplay": "잔영 4성 + 경신법 → 오의 분광 착영",
-    "descTemplate": "피해 {base.damage}·잔영({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 잔영 베기 · 피해 {base.damage}",
     "sect": null,
     "role": "utility",
     "levelSteps": [
@@ -3326,7 +3326,7 @@
     "kind": "passive",
     "name": "내공심법",
     "roleTag": "단일",
-    "desc": "공격 +26%",
+    "desc": "모든 공격 피해 +26%",
     "icon": "innerPower",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3334,7 +3334,7 @@
       "thunderTalisman"
     ],
     "evolveDisplay": "오의 재료: 사일검 · 낙뢰부",
-    "descTemplate": "공격 +{levels.0.might:pct}",
+    "descTemplate": "모든 공격 피해 +{levels.0.might:pct}",
     "sect": null,
     "levels": [
       {
@@ -3373,14 +3373,14 @@
         "evoHint": "오의 재료 (사일검 + 내공심법 → 구일 관천 / 낙뢰부 + 내공심법 → 구천 응뢰)"
       }
     ],
-    "detailDesc": "1성 기준 모든 공격 피해 +26%.\n오의 재료: 사일검 · 낙뢰부."
+    "detailDesc": "1단계 기준 모든 공격 피해 +26%.\n오의 재료: 사일검 · 낙뢰부."
   },
   "lightStep": {
     "id": "lightStep",
     "kind": "passive",
     "name": "경신법",
     "roleTag": "이동",
-    "desc": "이동 +14.3%",
+    "desc": "이동 속도 +14.3%",
     "icon": "lightStep",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3389,7 +3389,7 @@
       "afterimage"
     ],
     "evolveDisplay": "오의 재료: 섬전참 · 사자후 · 잔영",
-    "descTemplate": "이동 +{levels.0.moveSpeed:pctBase:3.2}",
+    "descTemplate": "이동 속도 +{levels.0.moveSpeed:pctBase:3.2}",
     "sect": null,
     "levels": [
       {
@@ -3428,14 +3428,14 @@
         "evoHint": "오의 재료 (섬전참 + 경신법 → 뇌룡 구천 / 사자후 + 경신법 → 천룡후 외 1종)"
       }
     ],
-    "detailDesc": "1성 기준 이동 속도 +14.3%.\n포위망 이탈과 보스 회피에 유리."
+    "detailDesc": "1단계 기준 이동 속도 +14.3%.\n포위망 이탈과 보스 회피에 유리."
   },
   "ironShirt": {
     "id": "ironShirt",
     "kind": "passive",
     "name": "철포삼",
     "roleTag": "생존",
-    "desc": "방어 +1.07",
+    "desc": "방어 +1.1 (피해 감소)",
     "icon": "ironShirt",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3444,7 +3444,7 @@
       "counterMirror"
     ],
     "evolveDisplay": "오의 재료: 파심권 · 호신강기 · 반격호경",
-    "descTemplate": "방어 +{levels.0.armor}",
+    "descTemplate": "방어 +{levels.0.armor:dec1} (피해 감소)",
     "sect": null,
     "levels": [
       {
@@ -3483,14 +3483,14 @@
         "evoHint": "오의 재료 (파심권 + 철포삼 → 칠상 파천 / 호신강기 + 철포삼 → 금강불괴 외 1종)"
       }
     ],
-    "detailDesc": "1성 기준 방어 +1.07.\n받는 피해를 줄여 안정적으로 버팀."
+    "detailDesc": "1단계 기준 방어 +1.1.\n적에게 받는 피해를 줄여 안정적으로 버팁니다."
   },
   "meditation": {
     "id": "meditation",
     "kind": "passive",
     "name": "운기조식",
     "roleTag": "생존",
-    "desc": "회복 +0.32/초",
+    "desc": "매초 체력 +0.3 회복",
     "icon": "meditation",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3499,7 +3499,7 @@
       "spiritWisp"
     ],
     "evolveDisplay": "오의 재료: 태극검 · 빙백장 · 기령등",
-    "descTemplate": "회복 +{levels.0.regen}/초",
+    "descTemplate": "매초 체력 +{levels.0.regen:dec1} 회복",
     "sect": null,
     "ultSynergy": {
       "afterCastAreaBonus": 0.15,
@@ -3543,14 +3543,14 @@
         "evoHint": "오의 재료 (태극검 + 운기조식 → 태극혜검 / 빙백장 + 운기조식 → 빙하 만장 외 1종)"
       }
     ],
-    "detailDesc": "1성 기준 초당 회복 +0.32.\n전투 중 체력을 꾸준히 보충."
+    "detailDesc": "1단계 기준 매초 체력 +0.3 자동 회복.\n전투 중 체력을 꾸준히 보충합니다."
   },
   "absorb": {
     "id": "absorb",
     "kind": "passive",
     "name": "흡성결",
     "roleTag": "이동",
-    "desc": "자석 +44.7%",
+    "desc": "구슬 자석 범위 +44.7%",
     "icon": "absorb",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3559,7 +3559,7 @@
       "vortexFan"
     ],
     "evolveDisplay": "오의 재료: 청풍인 · 독무 · 선풍선",
-    "descTemplate": "자석 +{levels.0.pickup:pctBase:1.2}",
+    "descTemplate": "구슬 자석 범위 +{levels.0.pickup:pctBase:1.2}",
     "sect": null,
     "levels": [
       {
@@ -3598,14 +3598,14 @@
         "evoHint": "오의 재료 (청풍인 + 흡성결 → 대선풍 / 독무 + 흡성결 → 만독 장기 외 1종)"
       }
     ],
-    "detailDesc": "1성 기준 구슬 자석 범위 +44.7%.\n넓은 구역의 경험 구슬을 한 번에 회수."
+    "detailDesc": "1단계 기준 구슬 자석 범위 +44.7%.\n넓은 구역의 경험 구슬을 한 번에 회수."
   },
   "swiftBlade": {
     "id": "swiftBlade",
     "kind": "passive",
     "name": "쾌검결",
     "roleTag": "단일",
-    "desc": "재사용 -10.7%",
+    "desc": "무공 재사용 -10.7%",
     "icon": "swiftBlade",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3615,7 +3615,7 @@
       "moonChakram"
     ],
     "evolveDisplay": "오의 재료: 매화검 · 어검 · 권풍 · 월륜표",
-    "descTemplate": "재사용 -{levels.0.cooldown:absPct}",
+    "descTemplate": "무공 재사용 -{levels.0.cooldown:absPct}",
     "sect": null,
     "levels": [
       {
@@ -3654,14 +3654,14 @@
         "evoHint": "오의 재료 (매화검 + 쾌검결 → 이십사수 매화검 / 어검 + 쾌검결 → 어검 만리 외 2종)"
       }
     ],
-    "detailDesc": "1성 기준 무공 재사용 -10.7%.\n모든 무공 발동 속도를 앞당김."
+    "detailDesc": "1단계 기준 무공 재사용 -10.7%.\n모든 무공 발동 속도를 앞당김."
   },
   "heavyBlade": {
     "id": "heavyBlade",
     "kind": "passive",
     "name": "중검결",
     "roleTag": "광역",
-    "desc": "범위 +17.9%",
+    "desc": "무공 공격 범위 +17.9%",
     "icon": "heavyBlade",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3670,7 +3670,7 @@
       "earthCleave"
     ],
     "evolveDisplay": "오의 재료: 나한권 · 장풍 · 지열검기",
-    "descTemplate": "범위 +{levels.0.area:pct}",
+    "descTemplate": "무공 공격 범위 +{levels.0.area:pct}",
     "sect": null,
     "levels": [
       {
@@ -3709,14 +3709,14 @@
         "evoHint": "오의 재료 (나한권 + 중검결 → 달마 십팔수 / 장풍 + 중검결 → 벽력장 외 1종)"
       }
     ],
-    "detailDesc": "1성 기준 무공 범위 +17.9%.\n타격 면적을 넓혀 군중 정리에 유리."
+    "detailDesc": "1단계 기준 무공 범위 +17.9%.\n타격 면적을 넓혀 군중 정리에 유리."
   },
   "chain": {
     "id": "chain",
     "kind": "passive",
     "name": "연환결",
     "roleTag": "광역",
-    "desc": "투사체 +1·속도+12%",
+    "desc": "투사체 +1개 · 속도 +12%",
     "icon": "chain",
     "maxLevel": 3,
     "levels": [
@@ -3737,7 +3737,7 @@
       "flyingDagger"
     ],
     "evolveDisplay": "오의 재료: 금정자 · 비도",
-    "descTemplate": "투사체 {levels:firstAmount}·속도{levels:firstProjSpeedPct}",
+    "descTemplate": "투사체 {levels:firstAmount}개 · 속도 {levels:firstProjSpeedPct}",
     "sect": null,
     "levelSteps": [
       {
@@ -3765,14 +3765,14 @@
         "evoHint": "오의 재료 (금정자 + 연환결 → 천수 금정자 / 비도 + 연환결 → 만천비도)"
       }
     ],
-    "detailDesc": "2·3성 투사체 +1, 그 외 투사체 속도 +12%.\n다수 투사체 무공의 핵심 심법."
+    "detailDesc": "2·3단계 투사체 +1, 그 외 투사체 속도 +12%.\n다수 투사체 무공의 핵심 심법."
   },
   "longevity": {
     "id": "longevity",
     "kind": "passive",
     "name": "장생결",
     "roleTag": "생존",
-    "desc": "체력+17.86·지속+16.1%",
+    "desc": "체력 +18 · 무공 지속 +16.1%",
     "icon": "longevity",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3781,7 +3781,7 @@
       "caltropTrap"
     ],
     "evolveDisplay": "오의 재료: 검진 · 화탄 · 철질려",
-    "descTemplate": "체력+{levels.0.maxHp}·지속+{levels.0.duration:pct}",
+    "descTemplate": "체력 +{levels.0.maxHp:int} · 무공 지속 +{levels.0.duration:pct}",
     "sect": null,
     "levels": [
       {
@@ -3823,14 +3823,14 @@
         "evoHint": "오의 재료 (검진 + 장생결 → 북두 칠성진 / 화탄 + 장생결 → 업화 외 1종)"
       }
     ],
-    "detailDesc": "1성 기준 체력 +17.86, 지속 시간 +16.1%.\n생존과 장판·소환 유지에 유리."
+    "detailDesc": "1단계 기준 최대 체력 +18, 장판·소환·상태 지속 시간 +16.1%.\n생존력과 장판·소환 무공 유지에 유리합니다."
   },
   "fate": {
     "id": "fate",
     "kind": "passive",
     "name": "천기결",
     "roleTag": "이동",
-    "desc": "행운+17.9%·경험+8.9%",
+    "desc": "행운 +17.9% · 경험 +8.9%",
     "icon": "fate",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3838,7 +3838,7 @@
       "chainDart"
     ],
     "evolveDisplay": "오의 재료: 취타봉 · 철련자",
-    "descTemplate": "행운+{levels.0.luck:pct}·경험+{levels.0.growth:pct}",
+    "descTemplate": "행운 +{levels.0.luck:pct} · 경험 +{levels.0.growth:pct}",
     "sect": null,
     "ultSynergy": {
       "ultChargeRateBonus": 0.12,
@@ -3884,7 +3884,7 @@
         "evoHint": "오의 재료 (취타봉 + 천기결 → 취팔선 / 철련자 + 천기결 → 천라지망)"
       }
     ],
-    "detailDesc": "1성 기준 행운 +17.9%, 경험 +8.9%.\n만두·은자 등장과 성장을 함께 보조."
+    "detailDesc": "1단계 기준 행운 +17.9%, 경험 +8.9%.\n만두·은자 등장과 성장을 함께 보조."
   },
   "plum24": {
     "id": "plum24",
@@ -3892,7 +3892,7 @@
     "owner": "huashan",
     "name": "이십사수 매화검",
     "roleTag": "광역",
-    "desc": "피해 77·전방위(2.4초)",
+    "desc": "전방위 베기·2.4초 장판·피해 77",
     "icon": "plum24",
     "behavior": "fan",
     "fromWeapon": "plumSword",
@@ -3922,7 +3922,7 @@
         "dps": 7
       }
     ],
-    "descTemplate": "피해 {base.damage}·전방위({base.comboZoneDuration:sec})",
+    "descTemplate": "전방위 베기·{base.comboZoneDuration:sec} 장판·피해 {base.damage}",
     "sect": "huashan",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -3943,7 +3943,7 @@
     "owner": "shaolin",
     "name": "달마 십팔수",
     "roleTag": "광역",
-    "desc": "피해 264·3겹 폭발",
+    "desc": "3겹 충격파 폭발 · 피해 264",
     "icon": "dharma18",
     "behavior": "nova",
     "fromWeapon": "arhatStaff",
@@ -3963,7 +3963,7 @@
       "hitstop": 0.055,
       "vsBossMult": 1.7
     },
-    "descTemplate": "피해 {base.damage}·{base.waves}겹 폭발",
+    "descTemplate": "{base.waves}겹 충격파 폭발 · 피해 {base.damage}",
     "sect": "shaolin",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -3989,7 +3989,7 @@
     "owner": "gaibang",
     "name": "취팔선",
     "roleTag": "광역",
-    "desc": "피해 152·불장판(3초)",
+    "desc": "매 타격 3초 불장판·피해 152",
     "icon": "drunk8",
     "behavior": "comboZone",
     "fromWeapon": "drunkStaff",
@@ -4010,7 +4010,7 @@
       "hitstop": 0.048,
       "vsBossMult": 0.46
     },
-    "descTemplate": "피해 {base.damage}·불장판({base.comboZoneDuration:sec})",
+    "descTemplate": "매 타격 {base.comboZoneDuration:sec} 불장판·피해 {base.damage}",
     "sect": "gaibang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4031,7 +4031,7 @@
     "owner": "wudang",
     "name": "태극혜검",
     "roleTag": "생존",
-    "desc": "피해 266·4회전 흡인",
+    "desc": "검기 4개 흡인 회전·피해 266",
     "icon": "taijiComet",
     "behavior": "orbit",
     "fromWeapon": "taijiSword",
@@ -4054,7 +4054,7 @@
       "vsBossMult": 0.165,
       "vsMinionMult": 1.65
     },
-    "descTemplate": "피해 {base.damage}·{base.count}회전 흡인",
+    "descTemplate": "검기 {base.count}개 흡인 회전·피해 {base.damage}",
     "sect": "wudang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4074,7 +4074,7 @@
     "owner": "emei",
     "name": "천수 금정자",
     "roleTag": "광역",
-    "desc": "피해 242·4발·6튕김",
+    "desc": "금침 4발·6번 튕김·피해 242",
     "icon": "thousandNeedles",
     "behavior": "bounce",
     "fromWeapon": "goldenNeedle",
@@ -4097,7 +4097,7 @@
       "vsBossMult": 0.016,
       "vsMinionMult": 1.88
     },
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.bounces}튕김",
+    "descTemplate": "금침 {base.count}발·{base.bounces}번 튕김·피해 {base.damage}",
     "sect": "emei",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4117,7 +4117,7 @@
     "owner": "zhongnan",
     "name": "북두 칠성진",
     "roleTag": "광역",
-    "desc": "피해 136·7검진",
+    "desc": "추적 검진 7자루 · 피해 136",
     "icon": "bigDipperArray",
     "behavior": "summon",
     "fromWeapon": "swordArray",
@@ -4138,7 +4138,7 @@
       "vsBossMult": 0.54,
       "vsMinionMult": 1.52
     },
-    "descTemplate": "피해 {base.damage}·{base.maxActive}검진",
+    "descTemplate": "추적 검진 {base.maxActive}자루 · 피해 {base.damage}",
     "sect": "zhongnan",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4158,7 +4158,7 @@
     "owner": "qingcheng",
     "name": "대선풍",
     "roleTag": "광역",
-    "desc": "피해 306·4태풍 왕복",
+    "desc": "태풍 칼날 4장 왕복·피해 306",
     "icon": "greatTyphoon",
     "behavior": "boomerang",
     "fromWeapon": "azureWindBlade",
@@ -4179,7 +4179,7 @@
       "vsBossMult": 0.47,
       "vsMinionMult": 2.08
     },
-    "descTemplate": "피해 {base.damage}·{base.count}태풍 왕복",
+    "descTemplate": "태풍 칼날 {base.count}장 왕복·피해 {base.damage}",
     "sect": "qingcheng",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4199,7 +4199,7 @@
     "owner": "diancang",
     "name": "구일 관천",
     "roleTag": "단일",
-    "desc": "피해 168·4줄기 관통",
+    "desc": "검기 4줄기 집중관통·피해 168",
     "icon": "nineSunsPierce",
     "behavior": "projectile",
     "fromWeapon": "sunPiercer",
@@ -4221,7 +4221,7 @@
       "vsBossMult": 0.15,
       "vsMinionMult": 2.6
     },
-    "descTemplate": "피해 {base.damage}·{base.count}줄기 관통",
+    "descTemplate": "검기 {base.count}줄기 집중관통·피해 {base.damage}",
     "sect": "diancang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4242,7 +4242,7 @@
     "owner": "kongtong",
     "name": "칠상 파천",
     "roleTag": "보스",
-    "desc": "피해 365·3연쇄폭발",
+    "desc": "폭발 3연쇄 · 피해 365",
     "icon": "sevenInjuriesShatter",
     "behavior": "fan",
     "fromWeapon": "heartBreakerFist",
@@ -4264,7 +4264,7 @@
       "hitstop": 0.06,
       "vsBossMult": 3.1
     },
-    "descTemplate": "피해 {base.damage}·{base.waves}연쇄폭발",
+    "descTemplate": "폭발 {base.waves}연쇄 · 피해 {base.damage}",
     "sect": "kongtong",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4282,7 +4282,7 @@
       "liftAmp": 0.26,
       "staggerHitstopSec": 0.052
     },
-    "detailDesc": "기본 피해 365 · 재사용 0.34초 · 범위 3.8m.\n7타마다 체력 0을 소모해 폭발이 연쇄로 3번 터집니다."
+    "detailDesc": "기본 피해 365 · 재사용 0.34초 · 범위 3.8m.\n7타마다 폭발이 연쇄로 3번 터집니다."
   },
   "thunderDragon": {
     "id": "thunderDragon",
@@ -4290,7 +4290,7 @@
     "owner": "kunlun",
     "name": "뇌룡 구천",
     "roleTag": "이동",
-    "desc": "피해 248·4뇌룡 관통",
+    "desc": "뇌룡 번개 4줄기 관통·피해 248",
     "icon": "thunderDragon",
     "behavior": "projectile",
     "fromWeapon": "lightningSlash",
@@ -4312,7 +4312,7 @@
       "vsBossMult": 0.54,
       "vsMinionMult": 1.48
     },
-    "descTemplate": "피해 {base.damage}·{base.count}뇌룡 관통",
+    "descTemplate": "뇌룡 번개 {base.count}줄기 관통·피해 {base.damage}",
     "sect": "kunlun",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4331,7 +4331,7 @@
     "kind": "evolution",
     "name": "만천비도",
     "roleTag": "단일",
-    "desc": "피해 94.2·5비도 관통",
+    "desc": "비도 5발 부채꼴 관통·피해 94.2",
     "icon": "thousandDaggers",
     "behavior": "projectile",
     "fromWeapon": "flyingDagger",
@@ -4351,7 +4351,7 @@
       "maxHitsPerTarget": 1,
       "vsBossMult": 0.62
     },
-    "descTemplate": "피해 {base.damage}·{base.count}비도 관통",
+    "descTemplate": "비도 {base.count}발 부채꼴 관통·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "none",
@@ -4365,7 +4365,7 @@
     "kind": "evolution",
     "name": "벽력장",
     "roleTag": "광역",
-    "desc": "피해 94.5·장풍·폭발",
+    "desc": "대형 장풍·끝 폭발 · 피해 94.5",
     "icon": "thunderPalm",
     "behavior": "fan",
     "fromWeapon": "palmWind",
@@ -4382,7 +4382,7 @@
       "color": "#69cfff",
       "hitstop": 0.05
     },
-    "descTemplate": "피해 {base.damage}·장풍·폭발",
+    "descTemplate": "대형 장풍·끝 폭발 · 피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "heavy",
@@ -4396,7 +4396,7 @@
     "kind": "evolution",
     "name": "금강불괴",
     "roleTag": "생존",
-    "desc": "피해 24·2.95m 충격파",
+    "desc": "주변 2.95m 연소·충격파·피해 24",
     "icon": "diamondBody",
     "behavior": "aura",
     "fromWeapon": "guardAura",
@@ -4411,7 +4411,7 @@
       "color": "#ffe57f",
       "hitstop": 0.028
     },
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 충격파",
+    "descTemplate": "주변 {base.radius:m} 연소·충격파·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "medium",
@@ -4425,7 +4425,7 @@
     "kind": "evolution",
     "name": "어검 만리",
     "roleTag": "광역",
-    "desc": "피해 66·4회전 사격",
+    "desc": "검기 4자루 회전 사격·피해 66",
     "icon": "flyingSwordTenK",
     "behavior": "orbit",
     "fromWeapon": "swordOrbit",
@@ -4445,7 +4445,7 @@
       "maxHitsPerSecPerTarget": 3.5,
       "vsBossMult": 0.55
     },
-    "descTemplate": "피해 {base.damage}·{base.count}회전 사격",
+    "descTemplate": "검기 {base.count}자루 회전 사격·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "none",
@@ -4459,7 +4459,7 @@
     "kind": "evolution",
     "name": "구천 응뢰",
     "roleTag": "광역",
-    "desc": "피해 171.8·3낙뢰 연쇄",
+    "desc": "낙뢰 3줄기 연쇄 · 피해 171.8",
     "icon": "nineHeavenThunder",
     "behavior": "strike",
     "fromWeapon": "thunderTalisman",
@@ -4476,7 +4476,7 @@
       "hitstop": 0.032,
       "knockback": 0.4
     },
-    "descTemplate": "피해 {base.damage}·{base.count}낙뢰 연쇄",
+    "descTemplate": "낙뢰 {base.count}줄기 연쇄 · 피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "light",
@@ -4490,7 +4490,7 @@
     "kind": "evolution",
     "name": "업화",
     "roleTag": "광역",
-    "desc": "피해 34·업화(2.8초)",
+    "desc": "2.8초 번지는 불장판·피해 34",
     "icon": "karmaFire",
     "behavior": "zone",
     "fromWeapon": "fireBomb",
@@ -4507,7 +4507,7 @@
       "hitstop": 0.03,
       "knockback": 0.45
     },
-    "descTemplate": "피해 {base.damage}·업화({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 번지는 불장판·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "light",
@@ -4521,7 +4521,7 @@
     "kind": "evolution",
     "name": "천라지망",
     "roleTag": "광역",
-    "desc": "피해 124.9·4발·6튕김",
+    "desc": "암기 4발·6번 분열·피해 124.9",
     "icon": "skyNet",
     "behavior": "bounce",
     "fromWeapon": "chainDart",
@@ -4542,7 +4542,7 @@
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1
     },
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.bounces}튕김",
+    "descTemplate": "암기 {base.count}발·{base.bounces}번 분열·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "none",
@@ -4556,7 +4556,7 @@
     "kind": "evolution",
     "name": "빙하 만장",
     "roleTag": "생존",
-    "desc": "피해 116.7·빙결 폭발",
+    "desc": "냉기 빙결·깨짐 폭발·피해 116.7",
     "icon": "glacierPalm",
     "behavior": "fan",
     "fromWeapon": "frostPalm",
@@ -4583,7 +4583,7 @@
         "triggerDuration": 0.8
       }
     ],
-    "descTemplate": "피해 {base.damage}·빙결 폭발",
+    "descTemplate": "냉기 빙결·깨짐 폭발·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "heavy",
@@ -4597,7 +4597,7 @@
     "kind": "evolution",
     "name": "만독 장기",
     "roleTag": "광역",
-    "desc": "피해 32·독(3.2초)",
+    "desc": "3.2초 대형 독구름 · 피해 32",
     "icon": "miasmaCloud",
     "behavior": "zone",
     "fromWeapon": "poisonMist",
@@ -4623,7 +4623,7 @@
         "dps": 14
       }
     ],
-    "descTemplate": "피해 {base.damage}·독({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 대형 독구름 · 피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "none",
@@ -4637,7 +4637,7 @@
     "kind": "evolution",
     "name": "천룡후",
     "roleTag": "보스",
-    "desc": "피해 610·기절(0.68초)",
+    "desc": "광역 포효·0.68초 기절·피해 610",
     "icon": "heavenDragonRoar",
     "behavior": "nova",
     "fromWeapon": "lionRoar",
@@ -4660,7 +4660,7 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "피해 {base.damage}·기절({base.stunDuration:sec})",
+    "descTemplate": "광역 포효·{base.stunDuration:sec} 기절·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "heavy",
@@ -4674,7 +4674,7 @@
     "kind": "evolution",
     "name": "백보신권",
     "roleTag": "단일",
-    "desc": "피해 90.5·3연발 관통",
+    "desc": "굵은 권풍 3연발 관통·피해 90.5",
     "icon": "hundredStepFist",
     "behavior": "line",
     "fromWeapon": "fistGale",
@@ -4690,7 +4690,7 @@
       "color": "#ff9638",
       "hitstop": 0.048
     },
-    "descTemplate": "피해 {base.damage}·{base.count}연발 관통",
+    "descTemplate": "굵은 권풍 {base.count}연발 관통·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "heavy",
@@ -4704,7 +4704,7 @@
     "kind": "evolution",
     "name": "분광 착영",
     "roleTag": "이동",
-    "desc": "피해 78·5잔영(3.2초)",
+    "desc": "잔영 최대 5개(3.2초)·피해 78",
     "icon": "splitShadow",
     "behavior": "trail",
     "fromWeapon": "afterimage",
@@ -4720,7 +4720,7 @@
       "color": "#d8b5ff",
       "hitstop": 0.028
     },
-    "descTemplate": "피해 {base.damage}·{base.maxActive}잔영({base.duration:sec})",
+    "descTemplate": "잔영 최대 {base.maxActive}개({base.duration:sec})·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "light",
@@ -4735,7 +4735,7 @@
     "owner": "huashan",
     "name": "만천화우",
     "roleTag": "광역",
-    "desc": "피해 340·전체(11m)",
+    "desc": "전체 꽃잎 폭풍 · 피해 340",
     "icon": "petalStorm",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -4758,7 +4758,7 @@
         "dps": 8
       }
     ],
-    "descTemplate": "피해 {base.damage}·전체({base.radius:m})",
+    "descTemplate": "전체 꽃잎 폭풍 · 피해 {base.damage}",
     "sect": "huashan",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4854,7 +4854,7 @@
     "owner": "shaolin",
     "name": "금강 여래장",
     "roleTag": "광역",
-    "desc": "피해 350×3·기절(1.5초)",
+    "desc": "피해 350씩 3타 · 기절 1.5초",
     "icon": "goldenPalm",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -4869,7 +4869,7 @@
       "color": "#ffd447",
       "bossDamageMult": 4.5
     },
-    "descTemplate": "피해 {base.damage}×{base.waves}·기절({base.stunDuration:sec})",
+    "descTemplate": "피해 {base.damage}씩 {base.waves}타 · 기절 {base.stunDuration:sec}",
     "sect": "shaolin",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -4958,7 +4958,7 @@
       "distanceM": 1.45,
       "impulse": 1.65
     },
-    "detailDesc": "9.5m 금빛 손바닥 3연타(피해 350).\n적중 시 1.5초 기절."
+    "detailDesc": "9.5m 범위 금빛 손바닥으로 피해 350씩 3번 강타.\n적중 시 1.5초 동안 기절시킵니다."
   },
   "dragonRoarPalm": {
     "id": "dragonRoarPalm",
@@ -4966,7 +4966,7 @@
     "owner": "gaibang",
     "name": "용음 파천장",
     "roleTag": "광역",
-    "desc": "피해 640×3·불(4.5초)",
+    "desc": "화룡 3줄기 피해 640·불길",
     "icon": "dragonRoarPalm",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -4983,7 +4983,7 @@
       "count": 3,
       "bossDamageMult": 4.4
     },
-    "descTemplate": "피해 {base.damage}×{base.count}·불({base.comboZoneDuration:sec})",
+    "descTemplate": "화룡 {base.count}줄기 피해 {base.damage}·불길",
     "sect": "gaibang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5074,7 +5074,7 @@
       "distanceM": 1.45,
       "impulse": 1.65
     },
-    "detailDesc": "화룡 장풍 3줄기 관통(피해 640).\n경로에 4.5초 불길 장판 생성."
+    "detailDesc": "화룡 장풍 3줄기를 날려 각 피해 640 관통.\n지나간 자리에 4.5초 불길 장판을 남깁니다."
   },
   "wujiVortex": {
     "id": "wujiVortex",
@@ -5082,7 +5082,7 @@
     "owner": "wudang",
     "name": "무극",
     "roleTag": "광역",
-    "desc": "피해 185·흡인(3.5초)",
+    "desc": "3.5초 적 흡인 태극·피해 185",
     "icon": "wujiVortex",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5100,7 +5100,7 @@
       "color": "#b8d4ff",
       "bossDamageMult": 2.2
     },
-    "descTemplate": "피해 {base.damage}·흡인({base.duration:sec})",
+    "descTemplate": "{base.duration:sec} 적 흡인 태극·피해 {base.damage}",
     "sect": "wudang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5199,7 +5199,7 @@
     "owner": "emei",
     "name": "불광 보조",
     "roleTag": "생존",
-    "desc": "피해 340·무적(0.9초)",
+    "desc": "전체 빛 폭발(340)·무적 0.9초",
     "icon": "buddhaRadiance",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5215,7 +5215,7 @@
       "waves": 3,
       "bossDamageMult": 1.2
     },
-    "descTemplate": "피해 {base.damage}·무적({base.invulnDuration:sec})",
+    "descTemplate": "전체 빛 폭발({base.damage})·무적 {base.invulnDuration:sec}",
     "sect": "emei",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5311,7 +5311,7 @@
     "owner": "zhongnan",
     "name": "만검귀종",
     "roleTag": "보스",
-    "desc": "피해 420·16연타",
+    "desc": "검기 16연타 · 피해 420",
     "icon": "myriadSwords",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5325,7 +5325,7 @@
       "color": "#5ef2e4",
       "bossDamageMult": 3.8
     },
-    "descTemplate": "피해 {base.damage}·{base.count}연타",
+    "descTemplate": "검기 {base.count}연타 · 피해 {base.damage}",
     "sect": "zhongnan",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5424,7 +5424,7 @@
     "owner": "qingcheng",
     "name": "풍뢰",
     "roleTag": "이동",
-    "desc": "피해 190·이동+40%",
+    "desc": "폭풍 고리(190)·이동 +40%",
     "icon": "windThunderRing",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5441,7 +5441,7 @@
       "color": "#7affd8",
       "bossDamageMult": 3.8
     },
-    "descTemplate": "피해 {base.damage}·이동+{base.moveSpeedBonus:pct}",
+    "descTemplate": "폭풍 고리({base.damage})·이동 +{base.moveSpeedBonus:pct}",
     "sect": "qingcheng",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5539,7 +5539,7 @@
     "owner": "diancang",
     "name": "낙일",
     "roleTag": "보스",
-    "desc": "피해 140·보스+40%",
+    "desc": "직선 광선(140)·보스 +40%",
     "icon": "settingSunBeam",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5554,7 +5554,7 @@
       "color": "#ff884d",
       "count": 3
     },
-    "descTemplate": "피해 {base.damage}·보스{base.bossDamageMult:bonusPct}",
+    "descTemplate": "직선 광선({base.damage})·보스 {base.bossDamageMult:bonusPct}",
     "sect": "diancang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5654,7 +5654,7 @@
     "owner": "kongtong",
     "name": "혈기 폭주",
     "roleTag": "생존",
-    "desc": "피해 370·공속+40%",
+    "desc": "광폭화(370)·공속 +40%",
     "icon": "bloodFrenzy",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5671,7 +5671,7 @@
       "bossDamageMult": 6.8,
       "waves": 3
     },
-    "descTemplate": "피해 {base.damage}·공속+{base.attackSpeedBonus:pct}",
+    "descTemplate": "광폭화({base.damage})·공속 +{base.attackSpeedBonus:pct}",
     "sect": "kongtong",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5771,7 +5771,7 @@
     "owner": "kunlun",
     "name": "운룡 팔전",
     "roleTag": "이동",
-    "desc": "피해 450·16연쇄",
+    "desc": "순간이동 16연쇄 · 피해 450",
     "icon": "eightDragonFlash",
     "gaugeCost": 100,
     "freezeTime": 0.3,
@@ -5785,7 +5785,7 @@
       "color": "#8ee8ff",
       "bossDamageMult": 4
     },
-    "descTemplate": "피해 {base.damage}·{base.count}연쇄",
+    "descTemplate": "순간이동 {base.count}연쇄 · 피해 {base.damage}",
     "sect": "kunlun",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -5931,8 +5931,8 @@
         "length": 1
       }
     ],
-    "descTemplate": "피해 {base.damage}·보스{base.bossDamageMult:bonusPct}",
-    "desc": "피해 39·보스+45%",
+    "descTemplate": "강적 관통·보스 {base.bossDamageMult:bonusPct}·피해 {base.damage}",
+    "desc": "강적 관통·보스 +45%·피해 39",
     "levelSteps": [
       {
         "level": 1,
@@ -5968,7 +5968,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "기본 피해 39 · 재사용 1.35초.\n강적에게 직선 검기(8.8m)를 찌름. 출혈 · 정예·마두 피해 +45%"
+    "detailDesc": "기본 피해 39 · 재사용 1.35초.\n강적에게 직선 검기(8.8m)를 찌름. 출혈 · 정예·보스 피해 +45%"
   },
   "huashan_blossomRing": {
     "id": "huashan_blossomRing",
@@ -6021,8 +6021,8 @@
         "damage": 4.8
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.count}회전·치명",
-    "desc": "피해 21·3회전·치명",
+    "descTemplate": "검기 {base.count}자루 회전·치명·피해 {base.damage}",
+    "desc": "검기 3자루 회전·치명·피해 21",
     "levelSteps": [
       {
         "level": 1,
@@ -6114,8 +6114,8 @@
         "damage": 10.5
       }
     ],
-    "descTemplate": "피해 {base.damage}·잔영({base.duration:sec})",
-    "desc": "피해 17·잔영(2.3초)",
+    "descTemplate": "이동경로 {base.duration:sec} 검기·피해 {base.damage}",
+    "desc": "이동경로 2.3초 검기·피해 17",
     "levelSteps": [
       {
         "level": 1,
@@ -6198,8 +6198,8 @@
         "radius": 0.38
       }
     ],
-    "descTemplate": "피해 {base.damage}·기절({base.stunDuration:sec})",
-    "desc": "피해 54·기절(0.28초)",
+    "descTemplate": "강적 내려찍기·기절·피해 {base.damage}",
+    "desc": "강적 내려찍기·기절·피해 54",
     "levelSteps": [
       {
         "level": 1,
@@ -6287,8 +6287,8 @@
         "damage": 6.7
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.count}회전·밀침",
-    "desc": "피해 20·4회전·밀침",
+    "descTemplate": "염주 {base.count}알 회전 밀침·피해 {base.damage}",
+    "desc": "염주 4알 회전 밀침·피해 20",
     "levelSteps": [
       {
         "level": 1,
@@ -6384,8 +6384,8 @@
         "damage": 13.1
       }
     ],
-    "descTemplate": "피해 {base.damage}·취약+{onHit.0.value:pct}",
-    "desc": "피해 24·취약+15%",
+    "descTemplate": "적 받는피해 +{onHit.0.value:pct} · 피해 {base.damage}",
+    "desc": "적 받는피해 +15% · 피해 24",
     "levelSteps": [
       {
         "level": 1,
@@ -6470,8 +6470,8 @@
         "duration": 0.55
       }
     ],
-    "descTemplate": "피해 {base.damage}·화염({base.duration:sec})",
-    "desc": "피해 7.5·화염(2.6초)",
+    "descTemplate": "화염 술병 {base.duration:sec} 연소·피해 {base.damage}",
+    "desc": "화염 술병 2.6초 연소·피해 7.5",
     "levelSteps": [
       {
         "level": 1,
@@ -6555,8 +6555,8 @@
         "length": 1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.length:m} 밀침",
-    "desc": "피해 30·6.8m 밀침",
+    "descTemplate": "정면 {base.length:m} 관통 밀침·피해 {base.damage}",
+    "desc": "정면 6.8m 관통 밀침·피해 30",
     "levelSteps": [
       {
         "level": 1,
@@ -6639,8 +6639,8 @@
         "damage": 5.5
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 화염",
-    "desc": "피해 8·2.05m 화염",
+    "descTemplate": "주변 {base.radius:m} 화염 밀침·피해 {base.damage}",
+    "desc": "주변 2.05m 화염 밀침·피해 8",
     "levelSteps": [
       {
         "level": 1,
@@ -6732,8 +6732,8 @@
         "damage": 29.7
       }
     ],
-    "descTemplate": "피해 {base.damage}·둔화({onHit.0.duration:sec})",
-    "desc": "피해 66·둔화(1.5초)",
+    "descTemplate": "장풍 {onHit.0.duration:sec} 둔화 · 피해 {base.damage}",
+    "desc": "장풍 1.5초 둔화 · 피해 66",
     "levelSteps": [
       {
         "level": 1,
@@ -6817,8 +6817,8 @@
         "length": 1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.length:m} 관통",
-    "desc": "피해 76·9m 관통",
+    "descTemplate": "정면 {base.length:m} 직선 관통·피해 {base.damage}",
+    "desc": "정면 9m 직선 관통·피해 76",
     "levelSteps": [
       {
         "level": 1,
@@ -6904,8 +6904,8 @@
         "damage": 5.8
       }
     ],
-    "descTemplate": "피해 {base.damage}·태극({base.duration:sec})",
-    "desc": "피해 12.5·태극(6초)",
+    "descTemplate": "{base.duration:sec} 바닥 태극진 · 피해 {base.damage}",
+    "desc": "6초 바닥 태극진 · 피해 12.5",
     "levelSteps": [
       {
         "level": 1,
@@ -6988,8 +6988,8 @@
         "radius": 0.38
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.count}낙하",
-    "desc": "피해 22·2낙하",
+    "descTemplate": "연화 침 {base.count}발 낙하 · 피해 {base.damage}",
+    "desc": "연화 침 2발 낙하 · 피해 22",
     "levelSteps": [
       {
         "level": 1,
@@ -7075,8 +7075,8 @@
         "cooldown": -0.04
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.pierce}관통 광침",
-    "desc": "피해 29·6관통 광침",
+    "descTemplate": "광침 {base.pierce}명 관통 · 피해 {base.damage}",
+    "desc": "광침 6명 관통 · 피해 29",
     "levelSteps": [
       {
         "level": 1,
@@ -7166,8 +7166,8 @@
         "damage": 4.8
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 둔화",
-    "desc": "피해 7·2.2m 둔화",
+    "descTemplate": "주변 {base.radius:m} 종소리 둔화·피해 {base.damage}",
+    "desc": "주변 2.2m 종소리 둔화·피해 7",
     "levelSteps": [
       {
         "level": 1,
@@ -7249,8 +7249,8 @@
         "radius": 0.38
       }
     ],
-    "descTemplate": "피해 {base.damage}·낙검({base.radius:m})",
-    "desc": "피해 42·낙검(1.85m)",
+    "descTemplate": "강적 위 별빛 낙검 · 피해 {base.damage}",
+    "desc": "강적 위 별빛 낙검 · 피해 42",
     "levelSteps": [
       {
         "level": 1,
@@ -7342,8 +7342,8 @@
         "duration": 0.55
       }
     ],
-    "descTemplate": "피해 {base.damage}·둔화({base.duration:sec})",
-    "desc": "피해 6.5·둔화(3.2초)",
+    "descTemplate": "{base.duration:sec} 둔화 그물 · 피해 {base.damage}",
+    "desc": "3.2초 둔화 그물 · 피해 6.5",
     "levelSteps": [
       {
         "level": 1,
@@ -7426,8 +7426,8 @@
         "damage": 14.9
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 밀침",
-    "desc": "피해 28·3.4m 밀침",
+    "descTemplate": "주변 {base.radius:m} 밀침 파동·피해 {base.damage}",
+    "desc": "주변 3.4m 밀침 파동·피해 28",
     "levelSteps": [
       {
         "level": 1,
@@ -7511,8 +7511,8 @@
         "damage": 11.1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.range:m} 연참",
-    "desc": "피해 24·3.2m 연참",
+    "descTemplate": "전방 {base.range:m} 연속 베기·피해 {base.damage}",
+    "desc": "전방 3.2m 연속 베기·피해 24",
     "levelSteps": [
       {
         "level": 1,
@@ -7596,8 +7596,8 @@
         "length": 1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.length:m} 관통",
-    "desc": "피해 32·8.2m 관통",
+    "descTemplate": "고속 {base.length:m} 관통 · 피해 {base.damage}",
+    "desc": "고속 8.2m 관통 · 피해 32",
     "levelSteps": [
       {
         "level": 1,
@@ -7689,8 +7689,8 @@
         "damage": 9
       }
     ],
-    "descTemplate": "피해 {base.damage}·잔영({base.duration:sec})",
-    "desc": "피해 13·잔영(2.3초)",
+    "descTemplate": "이동경로 {base.duration:sec} 바람띠·피해 {base.damage}",
+    "desc": "이동경로 2.3초 바람띠·피해 13",
     "levelSteps": [
       {
         "level": 1,
@@ -7778,8 +7778,8 @@
         "damage": 5.4
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.count}갈래 관통",
-    "desc": "피해 20·3갈래 관통",
+    "descTemplate": "부채꼴 {base.count}줄기 관통·피해 {base.damage}",
+    "desc": "부채꼴 3줄기 관통·피해 20",
     "levelSteps": [
       {
         "level": 1,
@@ -7861,8 +7861,8 @@
         "radius": 0.38
       }
     ],
-    "descTemplate": "피해 {base.damage}·보스{base.bossDamageMult:bonusPct}",
-    "desc": "피해 30·보스+10%",
+    "descTemplate": "급소 빛창·보스 {base.bossDamageMult:bonusPct}·피해 {base.damage}",
+    "desc": "급소 빛창·보스 +10%·피해 30",
     "levelSteps": [
       {
         "level": 1,
@@ -7898,7 +7898,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "기본 피해 30 · 재사용 2.1초 · 범위 1.55m.\n강적 급소 위로 빛창을 내리꽂음. 정예·마두 추가 피해 +10%"
+    "detailDesc": "기본 피해 30 · 재사용 2.1초 · 범위 1.55m.\n강적 급소 위로 빛창을 내리꽂음. 정예·보스 추가 피해 +10%"
   },
   "diancang_mirrorWard": {
     "id": "diancang_mirrorWard",
@@ -7952,8 +7952,8 @@
         "damage": 11
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 밀침",
-    "desc": "피해 22·3.6m 밀침",
+    "descTemplate": "물결 {base.radius:m} 밀침 · 피해 {base.damage}",
+    "desc": "물결 3.6m 밀침 · 피해 22",
     "levelSteps": [
       {
         "level": 1,
@@ -8037,8 +8037,8 @@
         "damage": 17.1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 충격파",
-    "desc": "피해 34·3.5m 충격파",
+    "descTemplate": "주변 {base.radius:m} 충격파 · 피해 {base.damage}",
+    "desc": "주변 3.5m 충격파 · 피해 34",
     "levelSteps": [
       {
         "level": 1,
@@ -8129,8 +8129,8 @@
         "length": 1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.length:m} 파갑",
-    "desc": "피해 36·6m 파갑",
+    "descTemplate": "{base.length:m} 적 방어 약화 · 피해 {base.damage}",
+    "desc": "6m 적 방어 약화 · 피해 36",
     "levelSteps": [
       {
         "level": 1,
@@ -8214,8 +8214,8 @@
         "damage": 5.6
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.radius:m} 밀침",
-    "desc": "피해 9·2.1m 밀침",
+    "descTemplate": "주변 {base.radius:m} 근접 밀침·피해 {base.damage}",
+    "desc": "주변 2.1m 근접 밀침·피해 9",
     "levelSteps": [
       {
         "level": 1,
@@ -8306,8 +8306,8 @@
         "damage": 12.5
       }
     ],
-    "descTemplate": "피해 {base.damage}·둔화({onHit.0.duration:sec})",
-    "desc": "피해 25·둔화(1.6초)",
+    "descTemplate": "설풍 {onHit.0.duration:sec} 둔화 · 피해 {base.damage}",
+    "desc": "설풍 1.6초 둔화 · 피해 25",
     "levelSteps": [
       {
         "level": 1,
@@ -8401,8 +8401,8 @@
         "length": 1
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.length:m} 빙결",
-    "desc": "피해 33·9m 빙결",
+    "descTemplate": "{base.length:m} 얼음 창 빙결·피해 {base.damage}",
+    "desc": "9m 얼음 창 빙결·피해 33",
     "levelSteps": [
       {
         "level": 1,
@@ -8490,8 +8490,8 @@
         "damage": 5.6
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.count}회전 서리",
-    "desc": "피해 19·3회전 서리",
+    "descTemplate": "서리 결정 {base.count}개 회전·피해 {base.damage}",
+    "desc": "서리 결정 3개 회전·피해 19",
     "levelSteps": [
       {
         "level": 1,
@@ -8575,8 +8575,8 @@
     "evolvePartnerName": "쾌검결",
     "evolveIntoName": "일월쌍륜",
     "evolveDisplay": "월륜표 4성 + 쾌검결 → 오의 일월쌍륜",
-    "descTemplate": "피해 {base.damage}·{base.range:m} 왕복",
-    "desc": "피해 21·5.2m 왕복",
+    "descTemplate": "원반 {base.range:m} 왕복 베기·피해 {base.damage}",
+    "desc": "원반 5.2m 왕복 베기·피해 21",
     "levelSteps": [
       {
         "level": 1,
@@ -8642,8 +8642,8 @@
       "hitstop": 0.03,
       "maxHitsPerTarget": 2
     },
-    "descTemplate": "피해 {base.damage}·{base.count}쌍륜 왕복",
-    "desc": "피해 48·4쌍륜 왕복",
+    "descTemplate": "쌍륜 {base.count}개 왕복 베기·피해 {base.damage}",
+    "desc": "쌍륜 4개 왕복 베기·피해 48",
     "hitFeelKnockback": {
       "tier": "none",
       "distanceM": 0,
@@ -8705,8 +8705,8 @@
     "evolvePartnerName": "장생결",
     "evolveIntoName": "천라함정진",
     "evolveDisplay": "철질려 4성 + 장생결 → 오의 천라함정진",
-    "descTemplate": "피해 {base.damage}·함정({base.duration:sec})",
-    "desc": "피해 12·함정(7초)",
+    "descTemplate": "{base.duration:sec} 쇠가시 함정 · 피해 {base.damage}",
+    "desc": "7초 쇠가시 함정 · 피해 12",
     "levelSteps": [
       {
         "level": 1,
@@ -8778,8 +8778,8 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.maxActive}함정",
-    "desc": "피해 30·5함정",
+    "descTemplate": "쇠가시 함정 최대 {base.maxActive}곳·피해 {base.damage}",
+    "desc": "쇠가시 함정 최대 5곳·피해 30",
     "hitFeelKnockback": {
       "tier": "none",
       "distanceM": 0,
@@ -8836,8 +8836,8 @@
     "evolvePartnerName": "정심결",
     "evolveIntoName": "구혼기령",
     "evolveDisplay": "기령등 4성 + 정심결 → 오의 구혼기령",
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.bounces}연쇄",
-    "desc": "피해 39·2발·4연쇄",
+    "descTemplate": "기령 {base.count}발·{base.bounces}연쇄 · 피해 {base.damage}",
+    "desc": "기령 2발·4연쇄 · 피해 39",
     "levelSteps": [
       {
         "level": 1,
@@ -8905,8 +8905,8 @@
       "forbidSameTargetRehit": true,
       "maxHitsPerTarget": 1
     },
-    "descTemplate": "피해 {base.damage}·{base.count}발·{base.bounces}연쇄",
-    "desc": "피해 140.1·3발·6연쇄",
+    "descTemplate": "기령 {base.count}발·{base.bounces}연쇄·피해 {base.damage}",
+    "desc": "기령 3발·6연쇄·피해 140.1",
     "hitFeelKnockback": {
       "tier": "none",
       "distanceM": 0,
@@ -8960,8 +8960,8 @@
     "evolvePartnerName": "중검술",
     "evolveIntoName": "대지분열참",
     "evolveDisplay": "지열검기 4성 + 중검술 → 오의 대지분열참",
-    "descTemplate": "피해 {base.damage}·{base.length:m} 균열",
-    "desc": "피해 47·7.4m 균열",
+    "descTemplate": "{base.length:m} 지면 균열 · 피해 {base.damage}",
+    "desc": "7.4m 지면 균열 · 피해 47",
     "levelSteps": [
       {
         "level": 1,
@@ -9026,8 +9026,8 @@
       "color": "#ffae42",
       "hitstop": 0.05
     },
-    "descTemplate": "피해 {base.damage}·{base.count}균열({base.length:m})",
-    "desc": "피해 93.7·2균열(11m)",
+    "descTemplate": "{base.length:m} 지면 균열 {base.count}줄기·피해 {base.damage}",
+    "desc": "11m 지면 균열 2줄기·피해 93.7",
     "hitFeelKnockback": {
       "tier": "medium",
       "distanceM": 0.9,
@@ -9089,8 +9089,8 @@
     "evolvePartnerName": "흡성결",
     "evolveIntoName": "대선풍진",
     "evolveDisplay": "선풍선 4성 + 흡성결 → 오의 대선풍진",
-    "descTemplate": "피해 {base.damage}·흡인({base.duration:sec})",
-    "desc": "피해 6.8·흡인(2.6초)",
+    "descTemplate": "{base.duration:sec} 적 흡인 회오리·피해 {base.damage}",
+    "desc": "2.6초 적 흡인 회오리·피해 6.8",
     "levelSteps": [
       {
         "level": 1,
@@ -9163,8 +9163,8 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "피해 {base.damage}·{base.count}회오리",
-    "desc": "피해 17·2회오리",
+    "descTemplate": "대형 회오리 {base.count}곳 흡인·피해 {base.damage}",
+    "desc": "대형 회오리 2곳 흡인·피해 17",
     "hitFeelKnockback": {
       "tier": "none",
       "distanceM": 0,
@@ -9223,8 +9223,8 @@
     "evolvePartnerName": "철포삼",
     "evolveIntoName": "파사신경",
     "evolveDisplay": "반격호경 4성 + 철포삼 → 오의 파사신경",
-    "descTemplate": "피해 {base.damage}·취약+{onHit.0.value:pct}",
-    "desc": "피해 46·취약+16%",
+    "descTemplate": "밀침·적 받는피해+{onHit.0.value:pct}·피해 {base.damage}",
+    "desc": "밀침·적 받는피해+16%·피해 46",
     "levelSteps": [
       {
         "level": 1,
@@ -9293,8 +9293,8 @@
         "value": 0.25
       }
     ],
-    "descTemplate": "피해 {base.damage}·취약+{onHit.0.value:pct}",
-    "desc": "피해 115·취약+25%",
+    "descTemplate": "밀침·적 받는피해+{onHit.0.value:pct}·피해 {base.damage}",
+    "desc": "밀침·적 받는피해+25%·피해 115",
     "hitFeelKnockback": {
       "tier": "heavy",
       "distanceM": 1.45,

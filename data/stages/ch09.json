@@ -18,7 +18,7 @@
   "recommendedTraining": {
     "ratio": 0.798,
     "totalLevels": 166,
-    "label": "수련 166단계 (화경)",
+    "label": "수련 166단계 (숙련 6단·화경)",
     "masterRatio": 0.856,
     "lethalRatio": 0.904
   },
@@ -1494,7 +1494,7 @@
       "recommendedTraining": {
         "ratio": 0.798,
         "totalLevels": 166,
-        "label": "수련 166단계 (화경)",
+        "label": "수련 166단계 (숙련 6단·화경)",
         "masterRatio": 0.856,
         "lethalRatio": 0.904
       },
@@ -2051,7 +2051,7 @@
       "recommendedTraining": {
         "ratio": 0.827,
         "totalLevels": 172,
-        "label": "수련 172단계 (화경)",
+        "label": "수련 172단계 (숙련 6단·화경)",
         "masterRatio": 0.88,
         "lethalRatio": 0.923
       },
@@ -2608,7 +2608,7 @@
       "recommendedTraining": {
         "ratio": 0.856,
         "totalLevels": 178,
-        "label": "수련 178단계 (화경)",
+        "label": "수련 178단계 (숙련 6단·화경)",
         "masterRatio": 0.904,
         "lethalRatio": 0.942
       },

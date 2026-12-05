@@ -39,7 +39,8 @@
     "heroP35All": true,
     "antiKiteNarrowV1": true,
     "ultFinisherWeightV1": true,
-    "combatReadableV1": true
+    "combatReadableV1": true,
+    "collectionV2": true
   },
   "upgrades": [
     {
@@ -2855,7 +2856,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261206-064437-4ab01f",
+  "build": "20261206-083516-327b4a",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -4100,5 +4101,3484 @@
     "bossOpenMinSec": 1.2,
     "bossOpenPunishDamageMult": 2.1,
     "bossOpenPunishMaxHpPct": 0.045
+  },
+  "collectionV2": {
+    "schemaVersion": 2,
+    "atlases": [
+      {
+        "id": "atlas_trinkets_v088",
+        "url": "/assets/icons/collection_v2/trinkets_v088_128.webp",
+        "lowUrl": "/assets/icons/collection_v2/trinkets_v088_64.webp",
+        "tileSize": 128,
+        "lowTileSize": 64,
+        "columns": 8,
+        "rows": 6
+      },
+      {
+        "id": "atlas_elixirs_v088",
+        "url": "/assets/icons/collection_v2/elixirs_v088_128.webp",
+        "lowUrl": "/assets/icons/collection_v2/elixirs_v088_64.webp",
+        "tileSize": 128,
+        "lowTileSize": 64,
+        "columns": 4,
+        "rows": 3
+      }
+    ],
+    "rankThresholds": [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    "perRankBonusPct": 0.06,
+    "caps": {
+      "might": 0.21,
+      "maxHp": 120,
+      "armor": 1.55,
+      "critChance": 0.045,
+      "moveSpeed": 0.075,
+      "cooldown": -0.05,
+      "greed": 0.2,
+      "growth": 0.09,
+      "pickup": 0.2
+    },
+    "enemyOffset": {
+      "fromChapter": 3,
+      "enemyHpMult": 1.05,
+      "enemyDamageMult": 1.04
+    },
+    "entries": [
+      {
+        "id": "surv_1",
+        "category": "trinket",
+        "name": "무명 호신패",
+        "tier": "beompum",
+        "branch": "survival",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 0,
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": true,
+        "uiLine": "체력 +2"
+      },
+      {
+        "id": "surv_2",
+        "category": "trinket",
+        "name": "청동 심갑패",
+        "tier": "sangpum",
+        "branch": "survival",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 1,
+        "stats": {
+          "maxHp": 3
+        },
+        "stackable": true,
+        "uiLine": "체력 +3"
+      },
+      {
+        "id": "surv_3",
+        "category": "trinket",
+        "name": "백옥 연명주",
+        "tier": "jinpum",
+        "branch": "survival",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 2,
+        "stats": {
+          "maxHp": 5,
+          "armor": 0.08
+        },
+        "stackable": true,
+        "uiLine": "체력 +5 · 피해 약 -0.5%"
+      },
+      {
+        "id": "surv_4",
+        "category": "trinket",
+        "name": "천년 설련옥",
+        "tier": "sinpum",
+        "branch": "survival",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 3,
+        "stats": {
+          "maxHp": 6,
+          "armor": 0.12
+        },
+        "stackable": true,
+        "uiLine": "체력 +6 · 피해 약 -0.8%"
+      },
+      {
+        "id": "atk_1",
+        "category": "trinket",
+        "name": "무쇠 검수",
+        "tier": "beompum",
+        "branch": "attack",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 4,
+        "stats": {
+          "might": 0.003
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.3%"
+      },
+      {
+        "id": "atk_2",
+        "category": "trinket",
+        "name": "적동 패도장",
+        "tier": "sangpum",
+        "branch": "attack",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 5,
+        "stats": {
+          "might": 0.005
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.5%"
+      },
+      {
+        "id": "atk_3",
+        "category": "trinket",
+        "name": "흑철 파군인",
+        "tier": "jinpum",
+        "branch": "attack",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 6,
+        "stats": {
+          "might": 0.006
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.6%"
+      },
+      {
+        "id": "atk_4",
+        "category": "trinket",
+        "name": "혈옥 무극인",
+        "tier": "sinpum",
+        "branch": "attack",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 7,
+        "stats": {
+          "might": 0.008,
+          "critChance": 0.002
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.8% · 치명 +0.2%"
+      },
+      {
+        "id": "mob_1",
+        "category": "trinket",
+        "name": "가죽 경공띠",
+        "tier": "beompum",
+        "branch": "mobility",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 8,
+        "stats": {
+          "moveSpeed": 0.004
+        },
+        "stackable": true,
+        "uiLine": "이동 +0.4%"
+      },
+      {
+        "id": "mob_2",
+        "category": "trinket",
+        "name": "청풍 비연패",
+        "tier": "sangpum",
+        "branch": "mobility",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 9,
+        "stats": {
+          "moveSpeed": 0.005
+        },
+        "stackable": true,
+        "uiLine": "이동 +0.5%"
+      },
+      {
+        "id": "mob_3",
+        "category": "trinket",
+        "name": "운무 답설령",
+        "tier": "jinpum",
+        "branch": "mobility",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 10,
+        "stats": {
+          "moveSpeed": 0.006
+        },
+        "stackable": true,
+        "uiLine": "이동 +0.6%"
+      },
+      {
+        "id": "mob_4",
+        "category": "trinket",
+        "name": "신행 축지부",
+        "tier": "sinpum",
+        "branch": "mobility",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 11,
+        "stats": {
+          "moveSpeed": 0.007
+        },
+        "stackable": true,
+        "uiLine": "이동 +0.7%"
+      },
+      {
+        "id": "col_1",
+        "category": "trinket",
+        "name": "은자 주머니",
+        "tier": "beompum",
+        "branch": "collect",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 12,
+        "stats": {
+          "greed": 0.008
+        },
+        "stackable": true,
+        "uiLine": "은자 +0.8%"
+      },
+      {
+        "id": "col_2",
+        "category": "trinket",
+        "name": "자석 구슬고리",
+        "tier": "sangpum",
+        "branch": "collect",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 13,
+        "stats": {
+          "growth": 0.008
+        },
+        "stackable": true,
+        "uiLine": "경험 +0.8%"
+      },
+      {
+        "id": "col_3",
+        "category": "trinket",
+        "name": "황금 취보함",
+        "tier": "jinpum",
+        "branch": "collect",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 14,
+        "stats": {
+          "pickup": 0.02,
+          "greed": 0.012
+        },
+        "stackable": true,
+        "uiLine": "자석 +2% · 은자 +1.2%"
+      },
+      {
+        "id": "col_4",
+        "category": "trinket",
+        "name": "하오문 만보패",
+        "tier": "sinpum",
+        "branch": "collect",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 15,
+        "stats": {
+          "growth": 0.012,
+          "greed": 0.016
+        },
+        "stackable": true,
+        "uiLine": "경험 +1.2% · 은자 +1.6%"
+      },
+      {
+        "id": "ult_1",
+        "category": "trinket",
+        "name": "낡은 절초결",
+        "tier": "beompum",
+        "branch": "ult",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 16,
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.2%"
+      },
+      {
+        "id": "ult_2",
+        "category": "trinket",
+        "name": "청동 일섬패",
+        "tier": "sangpum",
+        "branch": "ult",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 17,
+        "stats": {
+          "might": 0.003
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.3%"
+      },
+      {
+        "id": "ult_3",
+        "category": "trinket",
+        "name": "자금 절초비급",
+        "tier": "jinpum",
+        "branch": "ult",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 18,
+        "stats": {
+          "might": 0.004,
+          "cooldown": -0.002
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.4% · 대기 -0.2%"
+      },
+      {
+        "id": "ult_4",
+        "category": "trinket",
+        "name": "천강 절초신인",
+        "tier": "sinpum",
+        "branch": "ult",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 19,
+        "stats": {
+          "might": 0.005,
+          "critChance": 0.002
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.5% · 치명 +0.2%"
+      },
+      {
+        "id": "ally_1",
+        "category": "trinket",
+        "name": "나무 의형패",
+        "tier": "beompum",
+        "branch": "ally",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 20,
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": true,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "ally_2",
+        "category": "trinket",
+        "name": "백동 결연패",
+        "tier": "sangpum",
+        "branch": "ally",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 21,
+        "stats": {
+          "maxHp": 2,
+          "might": 0.001
+        },
+        "stackable": true,
+        "uiLine": "체력 +2 · 공격 +0.1%"
+      },
+      {
+        "id": "ally_3",
+        "category": "trinket",
+        "name": "청옥 결의패",
+        "tier": "jinpum",
+        "branch": "ally",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 22,
+        "stats": {
+          "maxHp": 2,
+          "might": 0.002
+        },
+        "stackable": true,
+        "uiLine": "체력 +2 · 공격 +0.2%"
+      },
+      {
+        "id": "ally_4",
+        "category": "trinket",
+        "name": "황금 맹약인",
+        "tier": "sinpum",
+        "branch": "ally",
+        "sources": [
+          "chest"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 23,
+        "stats": {
+          "maxHp": 3,
+          "might": 0.003
+        },
+        "stackable": true,
+        "uiLine": "체력 +3 · 공격 +0.3%"
+      },
+      {
+        "id": "ch01_clr",
+        "category": "trinket",
+        "name": "화산 매화패",
+        "tier": "sangpum",
+        "branch": "chapter",
+        "sources": [
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 24,
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": true,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "ch01_drp",
+        "category": "trinket",
+        "name": "매화림 검수",
+        "tier": "jinpum",
+        "branch": "chapter",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 25,
+        "stats": {
+          "might": 0.003
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.3%"
+      },
+      {
+        "id": "ch02_clr",
+        "category": "trinket",
+        "name": "낙양 야등패",
+        "tier": "sangpum",
+        "branch": "chapter",
+        "sources": [
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 26,
+        "stats": {
+          "greed": 0.008
+        },
+        "stackable": true,
+        "uiLine": "은자 +0.8%"
+      },
+      {
+        "id": "ch02_drp",
+        "category": "trinket",
+        "name": "저잣거리 비수",
+        "tier": "jinpum",
+        "branch": "chapter",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 27,
+        "stats": {
+          "moveSpeed": 0.004
+        },
+        "stackable": true,
+        "uiLine": "이동 +0.4%"
+      },
+      {
+        "id": "ch03_clr",
+        "category": "trinket",
+        "name": "소림 염주",
+        "tier": "sangpum",
+        "branch": "chapter",
+        "sources": [
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 28,
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": true,
+        "uiLine": "체력 +2"
+      },
+      {
+        "id": "ch03_drp",
+        "category": "trinket",
+        "name": "금강 철괴패",
+        "tier": "jinpum",
+        "branch": "chapter",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 29,
+        "stats": {
+          "armor": 0.1
+        },
+        "stackable": true,
+        "uiLine": "피해 약 -0.7%"
+      },
+      {
+        "id": "ch04_clr",
+        "category": "trinket",
+        "name": "무당 태극패",
+        "tier": "sangpum",
+        "branch": "chapter",
+        "sources": [
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 30,
+        "stats": {
+          "cooldown": -0.002
+        },
+        "stackable": true,
+        "uiLine": "대기 -0.2%"
+      },
+      {
+        "id": "ch04_drp",
+        "category": "trinket",
+        "name": "해검지 청옥",
+        "tier": "jinpum",
+        "branch": "chapter",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 31,
+        "stats": {
+          "might": 0.003,
+          "cooldown": -0.002
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.3% · 대기 -0.2%"
+      },
+      {
+        "id": "ch05_clr",
+        "category": "trinket",
+        "name": "아미 해독향",
+        "tier": "sangpum",
+        "branch": "chapter",
+        "sources": [
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 32,
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": true,
+        "uiLine": "체력 +2"
+      },
+      {
+        "id": "ch05_drp",
+        "category": "trinket",
+        "name": "금정 비취침",
+        "tier": "jinpum",
+        "branch": "chapter",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 33,
+        "stats": {
+          "maxHp": 2,
+          "might": 0.002
+        },
+        "stackable": true,
+        "uiLine": "체력 +2 · 공격 +0.2%"
+      },
+      {
+        "id": "ch06_clr",
+        "category": "trinket",
+        "name": "종남 진혼패",
+        "tier": "sangpum",
+        "branch": "chapter",
+        "sources": [
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 34,
+        "stats": {
+          "pickup": 0.015
+        },
+        "stackable": true,
+        "uiLine": "자석 +1.5%"
+      },
+      {
+        "id": "ch06_drp",
+        "category": "trinket",
+        "name": "옛 능 청동거울",
+        "tier": "jinpum",
+        "branch": "chapter",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 35,
+        "stats": {
+          "armor": 0.1
+        },
+        "stackable": true,
+        "uiLine": "피해 약 -0.7%"
+      },
+      {
+        "id": "boss_ch01",
+        "category": "trinket",
+        "name": "흑풍 붉은 깃",
+        "tier": "jinpum",
+        "branch": "boss",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 36,
+        "stats": {
+          "might": 0.003
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.3%"
+      },
+      {
+        "id": "boss_ch02",
+        "category": "trinket",
+        "name": "천면 백옥탈",
+        "tier": "jinpum",
+        "branch": "boss",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 37,
+        "stats": {
+          "critChance": 0.002
+        },
+        "stackable": true,
+        "uiLine": "치명 +0.2%"
+      },
+      {
+        "id": "boss_ch03",
+        "category": "trinket",
+        "name": "나찰 쇠고리",
+        "tier": "sinpum",
+        "branch": "boss",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 38,
+        "stats": {
+          "maxHp": 3,
+          "armor": 0.12
+        },
+        "stackable": true,
+        "uiLine": "체력 +3 · 피해 약 -0.8%"
+      },
+      {
+        "id": "boss_ch04",
+        "category": "trinket",
+        "name": "음양 쌍옥패",
+        "tier": "sinpum",
+        "branch": "boss",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 39,
+        "stats": {
+          "might": 0.004,
+          "cooldown": -0.002
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.4% · 대기 -0.2%"
+      },
+      {
+        "id": "boss_ch05",
+        "category": "trinket",
+        "name": "독모 비취병",
+        "tier": "sinpum",
+        "branch": "boss",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 40,
+        "stats": {
+          "maxHp": 3,
+          "armor": 0.1
+        },
+        "stackable": true,
+        "uiLine": "체력 +3 · 피해 약 -0.7%"
+      },
+      {
+        "id": "boss_ch06",
+        "category": "trinket",
+        "name": "시해 금관편",
+        "tier": "sinpum",
+        "branch": "boss",
+        "sources": [
+          "bossDrop"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 41,
+        "stats": {
+          "might": 0.005,
+          "maxHp": 2
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.5% · 체력 +2"
+      },
+      {
+        "id": "sect_huashan",
+        "category": "trinket",
+        "name": "화산 자하패",
+        "tier": "sinpum",
+        "branch": "sect",
+        "sources": [
+          "sectVictory"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 42,
+        "stats": {
+          "might": 0.004
+        },
+        "stackable": true,
+        "uiLine": "공격 +0.4%"
+      },
+      {
+        "id": "sect_shaolin",
+        "category": "trinket",
+        "name": "소림 달마주",
+        "tier": "sinpum",
+        "branch": "sect",
+        "sources": [
+          "sectVictory"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 43,
+        "stats": {
+          "maxHp": 3,
+          "armor": 0.12
+        },
+        "stackable": true,
+        "uiLine": "체력 +3 · 피해 약 -0.8%"
+      },
+      {
+        "id": "sect_gaibang",
+        "category": "trinket",
+        "name": "개방 취주병",
+        "tier": "jinpum",
+        "branch": "sect",
+        "sources": [
+          "sectVictory"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 44,
+        "stats": {
+          "greed": 0.012,
+          "might": 0.002
+        },
+        "stackable": true,
+        "uiLine": "은자 +1.2% · 공격 +0.2%"
+      },
+      {
+        "id": "sect_wudang",
+        "category": "trinket",
+        "name": "무당 진무인",
+        "tier": "sinpum",
+        "branch": "sect",
+        "sources": [
+          "sectVictory"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 45,
+        "stats": {
+          "cooldown": -0.002,
+          "armor": 0.1
+        },
+        "stackable": true,
+        "uiLine": "대기 -0.2% · 피해 약 -0.7%"
+      },
+      {
+        "id": "ach_kills_1k",
+        "category": "trinket",
+        "name": "백인참 철패",
+        "tier": "sangpum",
+        "branch": "achievement",
+        "sources": [
+          "achievement"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 46,
+        "stats": {
+          "growth": 0.008,
+          "might": 0.002
+        },
+        "stackable": true,
+        "uiLine": "경험 +0.8% · 공격 +0.2%"
+      },
+      {
+        "id": "ach_streak_500",
+        "category": "trinket",
+        "name": "오백연참 끈",
+        "tier": "jinpum",
+        "branch": "achievement",
+        "sources": [
+          "achievement"
+        ],
+        "iconAtlasId": "atlas_trinkets_v088",
+        "iconCell": 47,
+        "stats": {
+          "moveSpeed": 0.004,
+          "critChance": 0.002
+        },
+        "stackable": true,
+        "uiLine": "이동 +0.4% · 치명 +0.2%"
+      },
+      {
+        "id": "cosmetic:robe_ink",
+        "category": "cosmetic",
+        "name": "먹빛 야행복",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "cosmetic:robe_azure",
+        "category": "cosmetic",
+        "name": "청람 협객복",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "cosmetic:robe_crimson",
+        "category": "cosmetic",
+        "name": "주홍 혈월포",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "cosmetic:robe_gold",
+        "category": "cosmetic",
+        "name": "고금 종사포",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.2%"
+      },
+      {
+        "id": "cosmetic:aura_leaf",
+        "category": "cosmetic",
+        "name": "낙엽 바람결",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "moveSpeed": 0.002
+        },
+        "stackable": false,
+        "uiLine": "이동 +0.2%"
+      },
+      {
+        "id": "cosmetic:aura_ink",
+        "category": "cosmetic",
+        "name": "먹물 잔영",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "moveSpeed": 0.002
+        },
+        "stackable": false,
+        "uiLine": "이동 +0.2%"
+      },
+      {
+        "id": "cosmetic:aura_plum",
+        "category": "cosmetic",
+        "name": "매화 꽃보라",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "critChance": 0.001
+        },
+        "stackable": false,
+        "uiLine": "치명 +0.1%"
+      },
+      {
+        "id": "cosmetic:aura_sword",
+        "category": "cosmetic",
+        "name": "금빛 검기륜",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.2%"
+      },
+      {
+        "id": "cosmetic:title_regular",
+        "category": "cosmetic",
+        "name": "뒷골목 단골",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "greed": 0.005
+        },
+        "stackable": false,
+        "uiLine": "은자 +0.5%"
+      },
+      {
+        "id": "cosmetic:title_watch",
+        "category": "cosmetic",
+        "name": "혈월 파수꾼",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "cosmetic:title_eye",
+        "category": "cosmetic",
+        "name": "강호 천리안",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "pickup": 0.01
+        },
+        "stackable": false,
+        "uiLine": "자석 +1.0%"
+      },
+      {
+        "id": "cosmetic:title_vip",
+        "category": "cosmetic",
+        "name": "하오문 귀빈",
+        "sources": [
+          "cosmetic",
+          "chest"
+        ],
+        "stats": {
+          "greed": 0.008
+        },
+        "stackable": false,
+        "uiLine": "은자 +0.8%"
+      },
+      {
+        "id": "elixir:elixir_hp",
+        "category": "elixir",
+        "name": "소환단",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "elixir:elixir_early_dr",
+        "category": "elixir",
+        "name": "금창고",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "elixir:elixir_revive",
+        "category": "elixir",
+        "name": "기사회생환",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": false,
+        "uiLine": "체력 +2"
+      },
+      {
+        "id": "elixir:elixir_boss_dr",
+        "category": "elixir",
+        "name": "호신단",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "armor": 0.03
+        },
+        "stackable": false,
+        "uiLine": "피해 약 -0.2%"
+      },
+      {
+        "id": "elixir:elixir_early_xp",
+        "category": "elixir",
+        "name": "청심환",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "growth": 0.003
+        },
+        "stackable": false,
+        "uiLine": "경험 +0.3%"
+      },
+      {
+        "id": "elixir:elixir_early_lv",
+        "category": "elixir",
+        "name": "선천단",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "growth": 0.003
+        },
+        "stackable": false,
+        "uiLine": "경험 +0.3%"
+      },
+      {
+        "id": "elixir:elixir_ult",
+        "category": "elixir",
+        "name": "응기산",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.2%"
+      },
+      {
+        "id": "elixir:elixir_bounty",
+        "category": "elixir",
+        "name": "현상 주머니",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "greed": 0.005
+        },
+        "stackable": false,
+        "uiLine": "은자 +0.5%"
+      },
+      {
+        "id": "elixir:elixir_thousand_ginseng",
+        "category": "elixir",
+        "name": "천년삼환",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": false,
+        "uiLine": "체력 +2"
+      },
+      {
+        "id": "elixir:elixir_great_return",
+        "category": "elixir",
+        "name": "대환단",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": false,
+        "uiLine": "체력 +2"
+      },
+      {
+        "id": "elixir:elixir_bloodmoon_rush",
+        "category": "elixir",
+        "name": "혈월 쇄도단",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.2%"
+      },
+      {
+        "id": "elixir:elixir_skybreak_slash",
+        "category": "elixir",
+        "name": "파천 쾌참환",
+        "sources": [
+          "elixir"
+        ],
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.2%"
+      },
+      {
+        "id": "elixir:qi_dew",
+        "category": "elixir",
+        "name": "청령 이슬",
+        "tier": "beompum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 0,
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "내공 +10"
+      },
+      {
+        "id": "elixir:qi_ginseng",
+        "category": "elixir",
+        "name": "백년 산삼",
+        "tier": "beompum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 1,
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "내공 +12"
+      },
+      {
+        "id": "elixir:qi_jujube",
+        "category": "elixir",
+        "name": "붉은 주과",
+        "tier": "sangpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 2,
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "내공 +20"
+      },
+      {
+        "id": "elixir:qi_lingzhi",
+        "category": "elixir",
+        "name": "자하 영지",
+        "tier": "sangpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 3,
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": false,
+        "uiLine": "내공 +25"
+      },
+      {
+        "id": "elixir:qi_taecheong",
+        "category": "elixir",
+        "name": "태청단",
+        "tier": "jinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 4,
+        "stats": {
+          "cooldown": -0.001
+        },
+        "stackable": false,
+        "uiLine": "내공 +35"
+      },
+      {
+        "id": "elixir:qi_jaso",
+        "category": "elixir",
+        "name": "자소단",
+        "tier": "jinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 5,
+        "stats": {
+          "might": 0.002
+        },
+        "stackable": false,
+        "uiLine": "내공 +40"
+      },
+      {
+        "id": "elixir:qi_hasuo",
+        "category": "elixir",
+        "name": "천년하수오",
+        "tier": "jinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 6,
+        "stats": {
+          "maxHp": 2
+        },
+        "stackable": false,
+        "uiLine": "내공 +45"
+      },
+      {
+        "id": "elixir:qi_gujeon",
+        "category": "elixir",
+        "name": "구전금단",
+        "tier": "jinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 7,
+        "stats": {
+          "armor": 0.04
+        },
+        "stackable": false,
+        "uiLine": "내공 +50"
+      },
+      {
+        "id": "elixir:qi_icecore",
+        "category": "elixir",
+        "name": "천년빙정",
+        "tier": "sinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 8,
+        "stats": {
+          "maxHp": 3
+        },
+        "stackable": false,
+        "uiLine": "내공 +90"
+      },
+      {
+        "id": "elixir:qi_snowroot",
+        "category": "elixir",
+        "name": "만년설삼",
+        "tier": "sinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 9,
+        "stats": {
+          "maxHp": 3
+        },
+        "stackable": false,
+        "uiLine": "내공 +100"
+      },
+      {
+        "id": "elixir:qi_gongcheong",
+        "category": "elixir",
+        "name": "공청석유",
+        "tier": "sinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 10,
+        "stats": {
+          "might": 0.003
+        },
+        "stackable": false,
+        "uiLine": "내공 +110"
+      },
+      {
+        "id": "elixir:qi_dragonorb",
+        "category": "elixir",
+        "name": "화룡 내단",
+        "tier": "sinpum",
+        "branch": "qiElixir",
+        "sources": [
+          "elixir",
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "iconAtlasId": "atlas_elixirs_v088",
+        "iconCell": 11,
+        "stats": {
+          "might": 0.003
+        },
+        "stackable": false,
+        "uiLine": "내공 +115"
+      },
+      {
+        "id": "boss:ch01",
+        "category": "bossKill",
+        "name": "흑풍도객",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch02",
+        "category": "bossKill",
+        "name": "천면귀",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch03",
+        "category": "bossKill",
+        "name": "철혈나찰",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch04",
+        "category": "bossKill",
+        "name": "음양쌍귀",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch05",
+        "category": "bossKill",
+        "name": "독수모모",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch06",
+        "category": "bossKill",
+        "name": "시해왕",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch07",
+        "category": "bossKill",
+        "name": "혈접부인",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch08",
+        "category": "bossKill",
+        "name": "귀궁",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch09",
+        "category": "bossKill",
+        "name": "파산거웅",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch10",
+        "category": "bossKill",
+        "name": "혈천 좌사",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "boss:ch11",
+        "category": "bossKill",
+        "name": "혈천교주",
+        "sources": [
+          "bossDrop",
+          "stageFirstClear"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "sect:huashan",
+        "category": "sectVictory",
+        "name": "화산 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:shaolin",
+        "category": "sectVictory",
+        "name": "소림 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:gaibang",
+        "category": "sectVictory",
+        "name": "개방 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:wudang",
+        "category": "sectVictory",
+        "name": "무당 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:emei",
+        "category": "sectVictory",
+        "name": "아미 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:zhongnan",
+        "category": "sectVictory",
+        "name": "종남 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:qingcheng",
+        "category": "sectVictory",
+        "name": "청성 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:diancang",
+        "category": "sectVictory",
+        "name": "점창 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:kongtong",
+        "category": "sectVictory",
+        "name": "공동 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "sect:kunlun",
+        "category": "sectVictory",
+        "name": "곤륜 승리",
+        "sources": [
+          "sectVictory"
+        ],
+        "stats": {
+          "maxHp": 1
+        },
+        "stackable": false,
+        "uiLine": "체력 +1"
+      },
+      {
+        "id": "refine:any_r1",
+        "category": "refineRank",
+        "name": "제련 +1 달성",
+        "sources": [
+          "refineRank"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "refine:any_r2",
+        "category": "refineRank",
+        "name": "제련 +2 달성",
+        "sources": [
+          "refineRank"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "refine:any_r3",
+        "category": "refineRank",
+        "name": "제련 +3 달성",
+        "sources": [
+          "refineRank"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "refine:any_r4",
+        "category": "refineRank",
+        "name": "제련 +4 달성",
+        "sources": [
+          "refineRank"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      },
+      {
+        "id": "refine:any_r5",
+        "category": "refineRank",
+        "name": "제련 +5 달성",
+        "sources": [
+          "refineRank"
+        ],
+        "stats": {
+          "might": 0.001
+        },
+        "stackable": false,
+        "uiLine": "공격 +0.1%"
+      }
+    ],
+    "sets": [
+      {
+        "id": "set_branch_survival",
+        "name": "철벽 호신",
+        "group": "보물",
+        "requires": [
+          "surv_1",
+          "surv_2",
+          "surv_3",
+          "surv_4"
+        ],
+        "stats": {
+          "maxHp": 6
+        },
+        "tactile": {
+          "type": "startAndBossShield",
+          "shieldAmount": 12
+        },
+        "uiLine": "체력 +6 · 개막 보호막 12"
+      },
+      {
+        "id": "set_branch_attack",
+        "name": "파군 병장",
+        "group": "보물",
+        "requires": [
+          "atk_1",
+          "atk_2",
+          "atk_3",
+          "atk_4"
+        ],
+        "stats": {
+          "might": 0.01
+        },
+        "tactile": {
+          "type": "streakAtkSpeedBurst",
+          "everyKills": 35,
+          "atkSpeedBonus": 0.07,
+          "durationSec": 2.5
+        },
+        "uiLine": "공격 +1.0% · 35연참 가속"
+      },
+      {
+        "id": "set_branch_mobility",
+        "name": "비연 경공",
+        "group": "보물",
+        "requires": [
+          "mob_1",
+          "mob_2",
+          "mob_3",
+          "mob_4"
+        ],
+        "stats": {
+          "cooldown": -0.007
+        },
+        "tactile": {
+          "type": "dashMagnetPulse",
+          "pickupBonus": 0.25,
+          "durationSec": 1.5
+        },
+        "uiLine": "대기 -0.7% · 경공 자석"
+      },
+      {
+        "id": "set_branch_collect",
+        "name": "호문 거상",
+        "group": "보물",
+        "requires": [
+          "col_1",
+          "col_2",
+          "col_3",
+          "col_4"
+        ],
+        "stats": {
+          "greed": 0.018
+        },
+        "tactile": {
+          "type": "eliteExtraSilver",
+          "bonusPct": 0.08
+        },
+        "uiLine": "은자 +1.8% · 정예 은자 +8%"
+      },
+      {
+        "id": "set_tier_beompum",
+        "name": "입문 꾸러미",
+        "group": "보물",
+        "requires": [
+          "surv_1",
+          "atk_1",
+          "mob_1",
+          "col_1"
+        ],
+        "stats": {
+          "maxHp": 4,
+          "might": 0.005
+        },
+        "uiLine": "체력 +4 · 공격 +0.5%"
+      },
+      {
+        "id": "set_tier_sangpum",
+        "name": "명품 꾸러미",
+        "group": "보물",
+        "requires": [
+          "surv_2",
+          "atk_2",
+          "mob_2",
+          "col_2"
+        ],
+        "stats": {
+          "might": 0.007,
+          "moveSpeed": 0.008
+        },
+        "uiLine": "공격 +0.7% · 이동 +0.8%"
+      },
+      {
+        "id": "set_tier_jinpum",
+        "name": "하오문 진품고",
+        "group": "보물",
+        "requires": [
+          "surv_3",
+          "atk_3",
+          "mob_3",
+          "col_3"
+        ],
+        "stats": {
+          "might": 0.009,
+          "maxHp": 5,
+          "critChance": 0.004
+        },
+        "uiLine": "공격 +0.9% · 체력 +5 · 치명 +0.4%"
+      },
+      {
+        "id": "set_tier_sinpum",
+        "name": "하오문 신품전",
+        "group": "보물",
+        "requires": [
+          "surv_4",
+          "atk_4",
+          "mob_4",
+          "col_4"
+        ],
+        "stats": {
+          "might": 0.012,
+          "armor": 0.08
+        },
+        "tactile": {
+          "type": "bossDamageBonus",
+          "bonusPct": 0.04
+        },
+        "uiLine": "공격 +1.2% · 피해 약 -0.5% · 마두 +4%"
+      },
+      {
+        "id": "set_branch_ult",
+        "name": "절초 비전",
+        "group": "보물",
+        "requires": [
+          "ult_1",
+          "ult_2",
+          "ult_3",
+          "ult_4"
+        ],
+        "stats": {
+          "might": 0.008,
+          "critChance": 0.002
+        },
+        "uiLine": "공격 +0.8% · 치명 +0.2%"
+      },
+      {
+        "id": "set_branch_ally",
+        "name": "동료 맹약",
+        "group": "보물",
+        "requires": [
+          "ally_1",
+          "ally_2",
+          "ally_3",
+          "ally_4"
+        ],
+        "stats": {
+          "maxHp": 6,
+          "might": 0.005
+        },
+        "uiLine": "체력 +6 · 공격 +0.5%"
+      },
+      {
+        "id": "set_new_beom",
+        "name": "비전 입문",
+        "group": "보물",
+        "requires": [
+          "ult_1",
+          "ally_1",
+          "ach_kills_1k"
+        ],
+        "stats": {
+          "maxHp": 3,
+          "might": 0.003
+        },
+        "uiLine": "체력 +3 · 공격 +0.3%"
+      },
+      {
+        "id": "set_new_sang",
+        "name": "비전 명품",
+        "group": "보물",
+        "requires": [
+          "ult_2",
+          "ally_2",
+          "ch01_clr",
+          "ch02_clr"
+        ],
+        "stats": {
+          "might": 0.005,
+          "greed": 0.008
+        },
+        "uiLine": "공격 +0.5% · 은자 +0.8%"
+      },
+      {
+        "id": "set_new_jin",
+        "name": "비전 진품",
+        "group": "보물",
+        "requires": [
+          "ult_3",
+          "ally_3",
+          "ach_streak_500"
+        ],
+        "stats": {
+          "might": 0.007,
+          "critChance": 0.002
+        },
+        "uiLine": "공격 +0.7% · 치명 +0.2%"
+      },
+      {
+        "id": "set_new_sin",
+        "name": "비전 신품",
+        "group": "보물",
+        "requires": [
+          "ult_4",
+          "ally_4",
+          "sect_huashan",
+          "sect_shaolin"
+        ],
+        "stats": {
+          "might": 0.01,
+          "maxHp": 6
+        },
+        "uiLine": "공격 +1.0% · 체력 +6"
+      },
+      {
+        "id": "set_ch01",
+        "name": "화산 산길",
+        "group": "장별",
+        "requires": [
+          "ch01_clr",
+          "ch01_drp",
+          "boss_ch01"
+        ],
+        "stats": {
+          "might": 0.005,
+          "maxHp": 3
+        },
+        "uiLine": "공격 +0.5% · 체력 +3"
+      },
+      {
+        "id": "set_ch02",
+        "name": "낙양 밤거리",
+        "group": "장별",
+        "requires": [
+          "ch02_clr",
+          "ch02_drp",
+          "boss_ch02"
+        ],
+        "stats": {
+          "moveSpeed": 0.005,
+          "greed": 0.01
+        },
+        "uiLine": "이동 +0.5% · 은자 +1.0%"
+      },
+      {
+        "id": "set_ch03",
+        "name": "소림 산문",
+        "group": "장별",
+        "requires": [
+          "ch03_clr",
+          "ch03_drp",
+          "boss_ch03"
+        ],
+        "stats": {
+          "maxHp": 5,
+          "armor": 0.09
+        },
+        "uiLine": "체력 +5 · 피해 약 -0.6%"
+      },
+      {
+        "id": "set_ch04",
+        "name": "무당 해검지",
+        "group": "장별",
+        "requires": [
+          "ch04_clr",
+          "ch04_drp",
+          "boss_ch04"
+        ],
+        "stats": {
+          "might": 0.006,
+          "cooldown": -0.003
+        },
+        "uiLine": "공격 +0.6% · 대기 -0.3%"
+      },
+      {
+        "id": "set_ch05",
+        "name": "아미 금정",
+        "group": "장별",
+        "requires": [
+          "ch05_clr",
+          "ch05_drp",
+          "boss_ch05"
+        ],
+        "stats": {
+          "maxHp": 6,
+          "armor": 0.08
+        },
+        "uiLine": "체력 +6 · 피해 약 -0.5%"
+      },
+      {
+        "id": "set_ch06",
+        "name": "종남 옛 능",
+        "group": "장별",
+        "requires": [
+          "ch06_clr",
+          "ch06_drp",
+          "boss_ch06"
+        ],
+        "stats": {
+          "might": 0.007,
+          "pickup": 0.015
+        },
+        "uiLine": "공격 +0.7% · 자석 +1.5%"
+      },
+      {
+        "id": "set_clr_early",
+        "name": "초반 돌파",
+        "group": "장별",
+        "requires": [
+          "ch01_clr",
+          "ch02_clr",
+          "ch03_clr"
+        ],
+        "stats": {
+          "maxHp": 4,
+          "growth": 0.008
+        },
+        "uiLine": "체력 +4 · 경험 +0.8%"
+      },
+      {
+        "id": "set_clr_mid",
+        "name": "중반 돌파",
+        "group": "장별",
+        "requires": [
+          "ch04_clr",
+          "ch05_clr",
+          "ch06_clr"
+        ],
+        "stats": {
+          "maxHp": 5,
+          "greed": 0.01
+        },
+        "uiLine": "체력 +5 · 은자 +1.0%"
+      },
+      {
+        "id": "set_drp_early",
+        "name": "초반 비보",
+        "group": "장별",
+        "requires": [
+          "ch01_drp",
+          "ch02_drp",
+          "ch03_drp"
+        ],
+        "stats": {
+          "might": 0.006,
+          "moveSpeed": 0.004
+        },
+        "uiLine": "공격 +0.6% · 이동 +0.4%"
+      },
+      {
+        "id": "set_drp_mid",
+        "name": "중반 비보",
+        "group": "장별",
+        "requires": [
+          "ch04_drp",
+          "ch05_drp",
+          "ch06_drp"
+        ],
+        "stats": {
+          "might": 0.008,
+          "cooldown": -0.003
+        },
+        "uiLine": "공격 +0.8% · 대기 -0.3%"
+      },
+      {
+        "id": "set_boss_early",
+        "name": "초반 마두전",
+        "group": "마두",
+        "requires": [
+          "boss_ch01",
+          "boss_ch02",
+          "boss_ch03"
+        ],
+        "stats": {
+          "might": 0.007,
+          "maxHp": 4
+        },
+        "uiLine": "공격 +0.7% · 체력 +4"
+      },
+      {
+        "id": "set_boss_mid",
+        "name": "중반 마두전",
+        "group": "마두",
+        "requires": [
+          "boss_ch04",
+          "boss_ch05",
+          "boss_ch06"
+        ],
+        "stats": {
+          "might": 0.009,
+          "armor": 0.09
+        },
+        "uiLine": "공격 +0.9% · 피해 약 -0.6%"
+      },
+      {
+        "id": "set_poison_dark",
+        "name": "독과 어둠",
+        "group": "장별",
+        "requires": [
+          "ch05_clr",
+          "ch05_drp",
+          "ch06_clr",
+          "ch06_drp"
+        ],
+        "stats": {
+          "maxHp": 5,
+          "pickup": 0.015
+        },
+        "uiLine": "체력 +5 · 자석 +1.5%"
+      },
+      {
+        "id": "set_blood_dawn",
+        "name": "혈월의 서막",
+        "group": "마두",
+        "requires": [
+          "boss:ch01",
+          "boss:ch02",
+          "boss:ch03",
+          "boss:ch04"
+        ],
+        "stats": {
+          "might": 0.006,
+          "critChance": 0.002
+        },
+        "uiLine": "공격 +0.6% · 치명 +0.2%"
+      },
+      {
+        "id": "set_sect_4relics",
+        "name": "정파 사비보",
+        "group": "문파",
+        "requires": [
+          "sect_huashan",
+          "sect_shaolin",
+          "sect_gaibang",
+          "sect_wudang"
+        ],
+        "stats": {
+          "might": 0.01,
+          "maxHp": 6
+        },
+        "uiLine": "공격 +1.0% · 체력 +6"
+      },
+      {
+        "id": "set_sect_sword",
+        "name": "검문 사파",
+        "group": "문파",
+        "requires": [
+          "sect:huashan",
+          "sect:wudang",
+          "sect:qingcheng",
+          "sect:diancang"
+        ],
+        "stats": {
+          "might": 0.007,
+          "critChance": 0.003
+        },
+        "uiLine": "공격 +0.7% · 치명 +0.3%"
+      },
+      {
+        "id": "set_sect_body",
+        "name": "외공 삼파",
+        "group": "문파",
+        "requires": [
+          "sect:shaolin",
+          "sect:gaibang",
+          "sect:kongtong"
+        ],
+        "stats": {
+          "maxHp": 6,
+          "armor": 0.08
+        },
+        "uiLine": "체력 +6 · 피해 약 -0.5%"
+      },
+      {
+        "id": "set_sect_qi",
+        "name": "기문 삼파",
+        "group": "문파",
+        "requires": [
+          "sect:emei",
+          "sect:zhongnan",
+          "sect:kunlun"
+        ],
+        "stats": {
+          "cooldown": -0.004,
+          "growth": 0.01
+        },
+        "uiLine": "대기 -0.4% · 경험 +1.0%"
+      },
+      {
+        "id": "set_hw_bond",
+        "name": "화산 무당",
+        "group": "문파",
+        "requires": [
+          "sect:huashan",
+          "sect:wudang",
+          "sect_huashan",
+          "sect_wudang"
+        ],
+        "stats": {
+          "might": 0.008,
+          "cooldown": -0.003
+        },
+        "uiLine": "공격 +0.8% · 대기 -0.3%"
+      },
+      {
+        "id": "set_sg_bond",
+        "name": "소림 개방",
+        "group": "문파",
+        "requires": [
+          "sect:shaolin",
+          "sect:gaibang",
+          "sect_shaolin",
+          "sect_gaibang"
+        ],
+        "stats": {
+          "maxHp": 6,
+          "greed": 0.012
+        },
+        "uiLine": "체력 +6 · 은자 +1.2%"
+      },
+      {
+        "id": "set_boss_late1",
+        "name": "강호 후반전",
+        "group": "마두",
+        "requires": [
+          "boss:ch05",
+          "boss:ch06",
+          "boss:ch07",
+          "boss:ch08"
+        ],
+        "stats": {
+          "might": 0.008,
+          "maxHp": 5
+        },
+        "uiLine": "공격 +0.8% · 체력 +5"
+      },
+      {
+        "id": "set_boss_final",
+        "name": "혈월 종결",
+        "group": "마두",
+        "requires": [
+          "boss:ch09",
+          "boss:ch10",
+          "boss:ch11"
+        ],
+        "stats": {
+          "might": 0.01,
+          "armor": 0.1
+        },
+        "uiLine": "공격 +1.0% · 피해 약 -0.7%"
+      },
+      {
+        "id": "set_cos_robes",
+        "name": "협객 의복함",
+        "group": "치장",
+        "requires": [
+          "cosmetic:robe_ink",
+          "cosmetic:robe_azure",
+          "cosmetic:robe_crimson",
+          "cosmetic:robe_gold"
+        ],
+        "stats": {
+          "maxHp": 5,
+          "greed": 0.01
+        },
+        "uiLine": "체력 +5 · 은자 +1.0%"
+      },
+      {
+        "id": "set_cos_auras",
+        "name": "기운 자취함",
+        "group": "치장",
+        "requires": [
+          "cosmetic:aura_leaf",
+          "cosmetic:aura_ink",
+          "cosmetic:aura_plum",
+          "cosmetic:aura_sword"
+        ],
+        "stats": {
+          "moveSpeed": 0.006,
+          "pickup": 0.015
+        },
+        "uiLine": "이동 +0.6% · 자석 +1.5%"
+      },
+      {
+        "id": "set_cos_titles",
+        "name": "강호 명호함",
+        "group": "치장",
+        "requires": [
+          "cosmetic:title_regular",
+          "cosmetic:title_watch",
+          "cosmetic:title_eye",
+          "cosmetic:title_vip"
+        ],
+        "stats": {
+          "greed": 0.015,
+          "growth": 0.008
+        },
+        "uiLine": "은자 +1.5% · 경험 +0.8%"
+      },
+      {
+        "id": "set_cos_start",
+        "name": "입문 치장",
+        "group": "치장",
+        "requires": [
+          "cosmetic:robe_ink",
+          "cosmetic:aura_leaf",
+          "cosmetic:title_regular"
+        ],
+        "stats": {
+          "maxHp": 3,
+          "moveSpeed": 0.003
+        },
+        "uiLine": "체력 +3 · 이동 +0.3%"
+      },
+      {
+        "id": "set_cos_blood",
+        "name": "혈월 치장",
+        "group": "치장",
+        "requires": [
+          "cosmetic:robe_crimson",
+          "cosmetic:aura_plum",
+          "cosmetic:title_watch"
+        ],
+        "stats": {
+          "might": 0.005,
+          "critChance": 0.002
+        },
+        "uiLine": "공격 +0.5% · 치명 +0.2%"
+      },
+      {
+        "id": "set_cos_master",
+        "name": "종사 치장",
+        "group": "치장",
+        "requires": [
+          "cosmetic:robe_gold",
+          "cosmetic:aura_sword",
+          "cosmetic:title_vip"
+        ],
+        "stats": {
+          "might": 0.008,
+          "greed": 0.012
+        },
+        "uiLine": "공격 +0.8% · 은자 +1.2%"
+      },
+      {
+        "id": "set_elx_surv",
+        "name": "생존 단약통",
+        "group": "영약",
+        "requires": [
+          "elixir:elixir_hp",
+          "elixir:elixir_early_dr",
+          "elixir:elixir_revive",
+          "elixir:elixir_boss_dr"
+        ],
+        "stats": {
+          "maxHp": 5,
+          "armor": 0.08
+        },
+        "uiLine": "체력 +5 · 피해 약 -0.5%"
+      },
+      {
+        "id": "set_elx_grow",
+        "name": "성장 단약통",
+        "group": "영약",
+        "requires": [
+          "elixir:elixir_early_xp",
+          "elixir:elixir_early_lv",
+          "elixir:elixir_ult",
+          "elixir:elixir_bounty"
+        ],
+        "stats": {
+          "growth": 0.01,
+          "greed": 0.01
+        },
+        "uiLine": "경험 +1.0% · 은자 +1.0%"
+      },
+      {
+        "id": "set_elx_high",
+        "name": "고급 비약통",
+        "group": "영약",
+        "requires": [
+          "elixir:elixir_thousand_ginseng",
+          "elixir:elixir_great_return",
+          "elixir:elixir_bloodmoon_rush",
+          "elixir:elixir_skybreak_slash"
+        ],
+        "stats": {
+          "might": 0.008,
+          "maxHp": 5
+        },
+        "uiLine": "공격 +0.8% · 체력 +5"
+      },
+      {
+        "id": "set_elx_basic",
+        "name": "초보 상비약",
+        "group": "영약",
+        "requires": [
+          "elixir:elixir_hp",
+          "elixir:elixir_early_dr",
+          "elixir:elixir_early_xp"
+        ],
+        "stats": {
+          "maxHp": 3,
+          "growth": 0.005
+        },
+        "uiLine": "체력 +3 · 경험 +0.5%"
+      },
+      {
+        "id": "set_elx_final",
+        "name": "결전 영약",
+        "group": "영약",
+        "requires": [
+          "elixir:elixir_boss_dr",
+          "elixir:elixir_revive",
+          "elixir:elixir_great_return"
+        ],
+        "stats": {
+          "armor": 0.09,
+          "maxHp": 4
+        },
+        "uiLine": "피해 약 -0.6% · 체력 +4"
+      },
+      {
+        "id": "set_elx_rush",
+        "name": "혈월 폭주약",
+        "group": "영약",
+        "requires": [
+          "elixir:elixir_ult",
+          "elixir:elixir_bloodmoon_rush",
+          "elixir:elixir_skybreak_slash"
+        ],
+        "stats": {
+          "might": 0.006,
+          "critChance": 0.002
+        },
+        "uiLine": "공격 +0.6% · 치명 +0.2%"
+      },
+      {
+        "id": "set_ref_early",
+        "name": "초입 제련",
+        "group": "제련",
+        "requires": [
+          "refine:any_r1",
+          "refine:any_r2",
+          "ch05_clr"
+        ],
+        "stats": {
+          "maxHp": 4,
+          "might": 0.004
+        },
+        "uiLine": "체력 +4 · 공격 +0.4%"
+      },
+      {
+        "id": "set_ref_mid",
+        "name": "중급 제련",
+        "group": "제련",
+        "requires": [
+          "refine:any_r2",
+          "refine:any_r3",
+          "ch06_clr"
+        ],
+        "stats": {
+          "might": 0.006,
+          "armor": 0.08
+        },
+        "uiLine": "공격 +0.6% · 피해 약 -0.5%"
+      },
+      {
+        "id": "set_ref_high",
+        "name": "장인 제련",
+        "group": "제련",
+        "requires": [
+          "refine:any_r3",
+          "refine:any_r4",
+          "refine:any_r5"
+        ],
+        "stats": {
+          "might": 0.01,
+          "maxHp": 6
+        },
+        "uiLine": "공격 +1.0% · 체력 +6"
+      },
+      {
+        "id": "set_ref_master",
+        "name": "신병 완성",
+        "group": "제련",
+        "requires": [
+          "refine:any_r5",
+          "surv_4",
+          "atk_4"
+        ],
+        "stats": {
+          "might": 0.01,
+          "armor": 0.1
+        },
+        "uiLine": "공격 +1.0% · 피해 약 -0.7%"
+      },
+      {
+        "id": "set_syn_atk_ult",
+        "name": "일섬 준비",
+        "group": "혼합",
+        "requires": [
+          "atk_1",
+          "atk_2",
+          "ult_1",
+          "ult_2"
+        ],
+        "stats": {
+          "might": 0.005,
+          "cooldown": -0.002
+        },
+        "uiLine": "공격 +0.5% · 대기 -0.2%"
+      },
+      {
+        "id": "set_syn_ally_surv",
+        "name": "사형 호위",
+        "group": "혼합",
+        "requires": [
+          "ally_3",
+          "ally_4",
+          "surv_3",
+          "surv_4"
+        ],
+        "stats": {
+          "maxHp": 6,
+          "armor": 0.08
+        },
+        "uiLine": "체력 +6 · 피해 약 -0.5%"
+      },
+      {
+        "id": "set_syn_ally_atk",
+        "name": "합공 일격",
+        "group": "혼합",
+        "requires": [
+          "ally_3",
+          "ally_4",
+          "atk_3",
+          "atk_4"
+        ],
+        "stats": {
+          "might": 0.009,
+          "critChance": 0.003
+        },
+        "uiLine": "공격 +0.9% · 치명 +0.3%"
+      },
+      {
+        "id": "set_syn_master_ult",
+        "name": "종사 검기",
+        "group": "혼합",
+        "requires": [
+          "ult_3",
+          "ult_4",
+          "cosmetic:aura_sword",
+          "cosmetic:robe_gold"
+        ],
+        "stats": {
+          "might": 0.008,
+          "cooldown": -0.003
+        },
+        "uiLine": "공격 +0.8% · 대기 -0.3%"
+      },
+      {
+        "id": "set_syn_boss_elx",
+        "name": "마두 사냥",
+        "group": "혼합",
+        "requires": [
+          "boss_ch01",
+          "boss_ch03",
+          "boss_ch05",
+          "elixir:elixir_great_return"
+        ],
+        "stats": {
+          "might": 0.007,
+          "maxHp": 4
+        },
+        "uiLine": "공격 +0.7% · 체력 +4"
+      },
+      {
+        "id": "set_syn_first_step",
+        "name": "첫 발자국",
+        "group": "혼합",
+        "requires": [
+          "ach_kills_1k",
+          "ach_streak_500",
+          "ch01_clr"
+        ],
+        "stats": {
+          "growth": 0.008,
+          "moveSpeed": 0.003
+        },
+        "uiLine": "경험 +0.8% · 이동 +0.3%"
+      },
+      {
+        "id": "set_syn_merchant",
+        "name": "거상의 눈",
+        "group": "혼합",
+        "requires": [
+          "col_3",
+          "col_4",
+          "cosmetic:title_eye",
+          "elixir:elixir_bounty"
+        ],
+        "stats": {
+          "greed": 0.015,
+          "pickup": 0.02
+        },
+        "uiLine": "은자 +1.5% · 자석 +2.0%"
+      },
+      {
+        "id": "set_syn_ironwall",
+        "name": "불굴 철벽",
+        "group": "혼합",
+        "requires": [
+          "surv_3",
+          "surv_4",
+          "elixir:elixir_boss_dr",
+          "sect_shaolin"
+        ],
+        "stats": {
+          "maxHp": 7,
+          "armor": 0.1
+        },
+        "uiLine": "체력 +7 · 피해 약 -0.7%"
+      },
+      {
+        "id": "set_syn_sword_god",
+        "name": "검성 경지",
+        "group": "혼합",
+        "requires": [
+          "ult_4",
+          "sect_huashan",
+          "elixir:elixir_skybreak_slash",
+          "boss_ch04"
+        ],
+        "stats": {
+          "might": 0.01,
+          "critChance": 0.003
+        },
+        "uiLine": "공격 +1.0% · 치명 +0.3%"
+      },
+      {
+        "id": "set_syn_night_run",
+        "name": "밤길 질주",
+        "group": "혼합",
+        "requires": [
+          "mob_2",
+          "mob_3",
+          "ch02_clr",
+          "cosmetic:robe_ink"
+        ],
+        "stats": {
+          "moveSpeed": 0.005,
+          "greed": 0.008
+        },
+        "uiLine": "이동 +0.5% · 은자 +0.8%"
+      },
+      {
+        "id": "set_syn_ally_bond",
+        "name": "강호 의리",
+        "group": "혼합",
+        "requires": [
+          "ally_1",
+          "ally_2",
+          "sect_gaibang"
+        ],
+        "stats": {
+          "maxHp": 4,
+          "greed": 0.01
+        },
+        "uiLine": "체력 +4 · 은자 +1.0%"
+      },
+      {
+        "id": "set_syn_plum_wind",
+        "name": "매화 검풍",
+        "group": "혼합",
+        "requires": [
+          "ch01_clr",
+          "ch01_drp",
+          "cosmetic:aura_plum"
+        ],
+        "stats": {
+          "might": 0.005,
+          "moveSpeed": 0.004
+        },
+        "uiLine": "공격 +0.5% · 이동 +0.4%"
+      },
+      {
+        "id": "set_qi_snow",
+        "name": "설산 비보",
+        "group": "기연",
+        "requires": [
+          "surv_4",
+          "elixir:qi_snowroot",
+          "elixir:qi_icecore"
+        ],
+        "stats": {
+          "maxHp": 8,
+          "armor": 0.1
+        },
+        "uiLine": "체력 +8 · 피해 약 -0.7%"
+      },
+      {
+        "id": "set_qi_dragon",
+        "name": "화룡 기운",
+        "group": "기연",
+        "requires": [
+          "atk_4",
+          "ult_4",
+          "elixir:qi_dragonorb"
+        ],
+        "stats": {
+          "might": 0.012,
+          "critChance": 0.003
+        },
+        "uiLine": "공격 +1.2% · 치명 +0.3%"
+      },
+      {
+        "id": "set_qi_oil",
+        "name": "석유 기연",
+        "group": "기연",
+        "requires": [
+          "ally_4",
+          "sect_wudang",
+          "elixir:qi_gongcheong"
+        ],
+        "stats": {
+          "might": 0.01,
+          "cooldown": -0.004
+        },
+        "uiLine": "공격 +1.0% · 대기 -0.4%"
+      },
+      {
+        "id": "set_qi_herbs",
+        "name": "천년 약초",
+        "group": "기연",
+        "requires": [
+          "surv_3",
+          "ch05_clr",
+          "elixir:qi_ginseng",
+          "elixir:qi_hasuo"
+        ],
+        "stats": {
+          "maxHp": 7,
+          "armor": 0.08
+        },
+        "uiLine": "체력 +7 · 피해 약 -0.5%"
+      },
+      {
+        "id": "set_qi_dew",
+        "name": "청령 아침",
+        "group": "기연",
+        "requires": [
+          "surv_1",
+          "ch01_clr",
+          "elixir:qi_dew"
+        ],
+        "stats": {
+          "maxHp": 4,
+          "growth": 0.008
+        },
+        "uiLine": "체력 +4 · 경험 +0.8%"
+      },
+      {
+        "id": "set_qi_red",
+        "name": "붉은 기운",
+        "group": "기연",
+        "requires": [
+          "atk_2",
+          "boss_ch01",
+          "elixir:qi_jujube"
+        ],
+        "stats": {
+          "might": 0.006,
+          "moveSpeed": 0.004
+        },
+        "uiLine": "공격 +0.6% · 이동 +0.4%"
+      },
+      {
+        "id": "set_qi_zaha",
+        "name": "자하 비전",
+        "group": "기연",
+        "requires": [
+          "sect_huashan",
+          "ally_3",
+          "elixir:qi_lingzhi"
+        ],
+        "stats": {
+          "might": 0.008,
+          "maxHp": 4
+        },
+        "uiLine": "공격 +0.8% · 체력 +4"
+      },
+      {
+        "id": "set_qi_dao",
+        "name": "도문 단약",
+        "group": "기연",
+        "requires": [
+          "ch04_clr",
+          "ch04_drp",
+          "elixir:qi_taecheong"
+        ],
+        "stats": {
+          "cooldown": -0.004,
+          "maxHp": 5
+        },
+        "uiLine": "대기 -0.4% · 체력 +5"
+      },
+      {
+        "id": "set_qi_jaso",
+        "name": "자소 검기",
+        "group": "기연",
+        "requires": [
+          "ult_3",
+          "ch06_drp",
+          "elixir:qi_jaso"
+        ],
+        "stats": {
+          "might": 0.008,
+          "pickup": 0.015
+        },
+        "uiLine": "공격 +0.8% · 자석 +1.5%"
+      },
+      {
+        "id": "set_qi_gujeon",
+        "name": "소림 구전",
+        "group": "기연",
+        "requires": [
+          "ch03_clr",
+          "sect_shaolin",
+          "elixir:qi_gujeon"
+        ],
+        "stats": {
+          "maxHp": 7,
+          "armor": 0.1
+        },
+        "uiLine": "체력 +7 · 피해 약 -0.7%"
+      },
+      {
+        "id": "set_qi_low",
+        "name": "입문 영약",
+        "group": "기연",
+        "requires": [
+          "elixir:qi_dew",
+          "elixir:qi_ginseng",
+          "elixir:qi_jujube",
+          "elixir:qi_lingzhi"
+        ],
+        "stats": {
+          "maxHp": 5,
+          "greed": 0.01
+        },
+        "uiLine": "체력 +5 · 은자 +1.0%"
+      },
+      {
+        "id": "set_qi_mid",
+        "name": "진품 영약",
+        "group": "기연",
+        "requires": [
+          "elixir:qi_taecheong",
+          "elixir:qi_jaso",
+          "elixir:qi_hasuo",
+          "elixir:qi_gujeon"
+        ],
+        "stats": {
+          "might": 0.009,
+          "cooldown": -0.003
+        },
+        "uiLine": "공격 +0.9% · 대기 -0.3%"
+      },
+      {
+        "id": "set_qi_high",
+        "name": "사대 신약",
+        "group": "기연",
+        "requires": [
+          "elixir:qi_icecore",
+          "elixir:qi_snowroot",
+          "elixir:qi_gongcheong",
+          "elixir:qi_dragonorb"
+        ],
+        "stats": {
+          "might": 0.012,
+          "maxHp": 8
+        },
+        "uiLine": "공격 +1.2% · 체력 +8"
+      },
+      {
+        "id": "set_qi_grand",
+        "name": "만보 내공",
+        "group": "기연",
+        "requires": [
+          "col_4",
+          "boss_ch06",
+          "elixir:qi_gongcheong",
+          "elixir:qi_dragonorb"
+        ],
+        "stats": {
+          "greed": 0.02,
+          "might": 0.01
+        },
+        "uiLine": "은자 +2.0% · 공격 +1.0%"
+      }
+    ],
+    "milestones": [
+      {
+        "count": 4,
+        "pct": 8,
+        "category": "trinket",
+        "name": "보물 수집가",
+        "stats": {
+          "maxHp": 2,
+          "might": 0.001
+        },
+        "uiLine": "체력 +2 · 공격 +0.1%"
+      },
+      {
+        "count": 8,
+        "pct": 17,
+        "category": "trinket",
+        "name": "강호 감정사",
+        "stats": {
+          "might": 0.002,
+          "pickup": 0.04
+        },
+        "uiLine": "공격 +0.2% · 자석 +4%"
+      },
+      {
+        "count": 12,
+        "pct": 25,
+        "category": "trinket",
+        "name": "하오문 단골",
+        "stats": {
+          "maxHp": 3,
+          "armor": 0.06,
+          "might": 0.003
+        },
+        "uiLine": "체력 +3 · 피해 약 -0.4% · 공격 +0.3%"
+      },
+      {
+        "count": 16,
+        "pct": 33,
+        "category": "trinket",
+        "name": "만보의 주인",
+        "stats": {
+          "might": 0.003,
+          "cooldown": -0.006
+        },
+        "uiLine": "공격 +0.3% · 대기 -0.6%"
+      },
+      {
+        "count": 28,
+        "pct": 25,
+        "category": "all",
+        "name": "수집 초입",
+        "stats": {
+          "maxHp": 2,
+          "armor": 0.1,
+          "might": 0.002
+        },
+        "uiLine": "체력 +2 · 피해 약 -0.7% · 공격 +0.2%"
+      },
+      {
+        "count": 44,
+        "pct": 40,
+        "category": "all",
+        "name": "강호 감식가",
+        "stats": {
+          "maxHp": 3,
+          "armor": 0.12,
+          "greed": 0.012
+        },
+        "uiLine": "체력 +3 · 피해 약 -0.8% · 은자 +1.2%"
+      },
+      {
+        "count": 60,
+        "pct": 55,
+        "category": "all",
+        "name": "백보 수집가",
+        "stats": {
+          "might": 0.006,
+          "moveSpeed": 0.006,
+          "armor": 0.12
+        },
+        "uiLine": "공격 +0.6% · 이동 +0.6% · 피해 약 -0.8%"
+      },
+      {
+        "count": 78,
+        "pct": 71,
+        "category": "all",
+        "name": "호문 큰손",
+        "stats": {
+          "maxHp": 6,
+          "armor": 0.14,
+          "might": 0.01
+        },
+        "uiLine": "체력 +6 · 피해 약 -0.9% · 공격 +1.0%"
+      },
+      {
+        "count": 96,
+        "pct": 87,
+        "category": "all",
+        "name": "강호 대감정",
+        "stats": {
+          "might": 0.015,
+          "cooldown": -0.008,
+          "critChance": 0.005
+        },
+        "uiLine": "공격 +1.5% · 대기 -0.8% · 치명 +0.5%"
+      },
+      {
+        "count": 110,
+        "pct": 100,
+        "category": "all",
+        "name": "천하 만보록",
+        "stats": {
+          "maxHp": 10,
+          "might": 0.02,
+          "armor": 0.18,
+          "critChance": 0.005
+        },
+        "uiLine": "체력 +10 · 공격 +2.0% · 피해 약 -1.2% · 치명 +0.5%"
+      }
+    ],
+    "permanentElixirs": {
+      "masteryScorePerNaegong": 40,
+      "elixirs": [
+        {
+          "id": "qi_dew",
+          "name": "청령 이슬",
+          "tier": "beompum",
+          "maxDoses": 5,
+          "naegongPerDose": 10,
+          "shopPrice": 1200,
+          "unlockChapter": "ch01",
+          "firstStageClearChapters": [
+            "ch01",
+            "ch02"
+          ],
+          "secretChestWeight": 28,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 0,
+          "uiLine": "내공 +10",
+          "detailLine": "1~2장 완주 · 비밀 상자 · 하오문 진귀품"
+        },
+        {
+          "id": "qi_ginseng",
+          "name": "백년 산삼",
+          "tier": "beompum",
+          "maxDoses": 5,
+          "naegongPerDose": 12,
+          "shopPrice": 1500,
+          "unlockChapter": "ch01",
+          "firstStageClearChapters": [
+            "ch03",
+            "ch04"
+          ],
+          "secretChestWeight": 26,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 1,
+          "uiLine": "내공 +12",
+          "detailLine": "3~4장 완주 · 비밀 상자 · 하오문 진귀품"
+        },
+        {
+          "id": "qi_jujube",
+          "name": "붉은 주과",
+          "tier": "sangpum",
+          "maxDoses": 3,
+          "naegongPerDose": 20,
+          "shopPrice": 2800,
+          "unlockChapter": "ch03",
+          "firstBossClearChapters": [
+            "ch01",
+            "ch02"
+          ],
+          "secretChestWeight": 18,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 2,
+          "uiLine": "내공 +20",
+          "detailLine": "1~2장 마두 첫 처치 · 비밀 상자 · 진귀품"
+        },
+        {
+          "id": "qi_lingzhi",
+          "name": "자하 영지",
+          "tier": "sangpum",
+          "maxDoses": 3,
+          "naegongPerDose": 25,
+          "shopPrice": 3400,
+          "unlockChapter": "ch04",
+          "firstBossClearChapters": [
+            "ch03",
+            "ch04"
+          ],
+          "secretChestWeight": 16,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 3,
+          "uiLine": "내공 +25",
+          "detailLine": "3~4장 마두 첫 처치 · 비밀 상자 · 진귀품"
+        },
+        {
+          "id": "qi_taecheong",
+          "name": "태청단",
+          "tier": "jinpum",
+          "maxDoses": 2,
+          "naegongPerDose": 35,
+          "shopPrice": 5200,
+          "unlockChapter": "ch05",
+          "firstStageClearChapters": [
+            "ch05"
+          ],
+          "secretChestWeight": 10,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 4,
+          "uiLine": "내공 +35",
+          "detailLine": "5장 완주 · 비밀 상자 · 하오문 진귀품"
+        },
+        {
+          "id": "qi_jaso",
+          "name": "자소단",
+          "tier": "jinpum",
+          "maxDoses": 2,
+          "naegongPerDose": 40,
+          "shopPrice": 6000,
+          "unlockChapter": "ch06",
+          "firstStageClearChapters": [
+            "ch06"
+          ],
+          "secretChestWeight": 9,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 5,
+          "uiLine": "내공 +40",
+          "detailLine": "6장 완주 · 비밀 상자 · 하오문 진귀품"
+        },
+        {
+          "id": "qi_hasuo",
+          "name": "천년하수오",
+          "tier": "jinpum",
+          "maxDoses": 2,
+          "naegongPerDose": 45,
+          "shopPrice": 6800,
+          "unlockChapter": "ch07",
+          "firstBossClearChapters": [
+            "ch05"
+          ],
+          "secretChestWeight": 8,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 6,
+          "uiLine": "내공 +45",
+          "detailLine": "5장 마두 첫 처치 · 비밀 상자 · 진귀품"
+        },
+        {
+          "id": "qi_gujeon",
+          "name": "구전금단",
+          "tier": "jinpum",
+          "maxDoses": 2,
+          "naegongPerDose": 50,
+          "shopPrice": 7800,
+          "unlockChapter": "ch08",
+          "firstBossClearChapters": [
+            "ch06"
+          ],
+          "secretChestWeight": 7,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 7,
+          "uiLine": "내공 +50",
+          "detailLine": "6장 마두 첫 처치 · 비밀 상자 · 진귀품"
+        },
+        {
+          "id": "qi_icecore",
+          "name": "천년빙정",
+          "tier": "sinpum",
+          "maxDoses": 1,
+          "naegongPerDose": 90,
+          "shopPrice": 11000,
+          "unlockChapter": "ch07",
+          "firstStageClearChapters": [
+            "ch07"
+          ],
+          "firstBossClearChapters": [
+            "ch07"
+          ],
+          "secretChestWeight": 4,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 8,
+          "uiLine": "내공 +90",
+          "detailLine": "7장 완주·마두 첫 처치 · 비밀 상자 · 진귀품"
+        },
+        {
+          "id": "qi_snowroot",
+          "name": "만년설삼",
+          "tier": "sinpum",
+          "maxDoses": 1,
+          "naegongPerDose": 100,
+          "shopPrice": 12500,
+          "unlockChapter": "ch08",
+          "firstStageClearChapters": [
+            "ch08"
+          ],
+          "firstBossClearChapters": [
+            "ch08"
+          ],
+          "secretChestWeight": 3,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 9,
+          "uiLine": "내공 +100",
+          "detailLine": "8장 완주·마두 첫 처치 · 비밀 상자 · 진귀품"
+        },
+        {
+          "id": "qi_gongcheong",
+          "name": "공청석유",
+          "tier": "sinpum",
+          "maxDoses": 1,
+          "naegongPerDose": 110,
+          "shopPrice": 14000,
+          "unlockChapter": "ch09",
+          "firstStageClearChapters": [
+            "ch09",
+            "ch10"
+          ],
+          "firstBossClearChapters": [
+            "ch09"
+          ],
+          "secretChestWeight": 2,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 10,
+          "uiLine": "내공 +110",
+          "detailLine": "9~10장 완주 · 마두 첫 처치 · 진귀품"
+        },
+        {
+          "id": "qi_dragonorb",
+          "name": "화룡 내단",
+          "tier": "sinpum",
+          "maxDoses": 1,
+          "naegongPerDose": 115,
+          "shopPrice": 16000,
+          "unlockChapter": "ch11",
+          "firstStageClearChapters": [
+            "ch11"
+          ],
+          "firstBossClearChapters": [
+            "ch10",
+            "ch11"
+          ],
+          "secretChestWeight": 2,
+          "secretChestChance": 0.14,
+          "iconAtlasId": "atlas_elixirs_v088",
+          "iconCell": 11,
+          "uiLine": "내공 +115",
+          "detailLine": "10~11장 마두·완주 · 비밀 상자 · 진귀품"
+        }
+      ],
+      "naegongTiers": [
+        {
+          "id": "ng_1",
+          "name": "내공 1단",
+          "minNaegong": 100,
+          "stats": {
+            "maxHp": 3,
+            "armor": 0.1
+          },
+          "uiLine": "체력 +3 · 피해 약 -0.7%"
+        },
+        {
+          "id": "ng_2",
+          "name": "내공 2단",
+          "minNaegong": 200,
+          "stats": {
+            "might": 0.004
+          },
+          "uiLine": "공격 +0.4%"
+        },
+        {
+          "id": "ng_3",
+          "name": "내공 3단",
+          "minNaegong": 300,
+          "stats": {
+            "armor": 0.14
+          },
+          "uiLine": "피해 약 -0.9%"
+        },
+        {
+          "id": "ng_4",
+          "name": "내공 4단",
+          "minNaegong": 400,
+          "stats": {
+            "maxHp": 4,
+            "moveSpeed": 0.005
+          },
+          "uiLine": "체력 +4 · 이동 +0.5%"
+        },
+        {
+          "id": "ng_5",
+          "name": "내공 5단",
+          "minNaegong": 500,
+          "stats": {
+            "might": 0.008,
+            "cooldown": -0.005
+          },
+          "uiLine": "공격 +0.8% · 대기 -0.5%"
+        },
+        {
+          "id": "ng_6",
+          "name": "내공 6단",
+          "minNaegong": 600,
+          "stats": {
+            "maxHp": 6,
+            "armor": 0.12
+          },
+          "uiLine": "체력 +6 · 피해 약 -0.8%"
+        },
+        {
+          "id": "ng_7",
+          "name": "내공 7단",
+          "minNaegong": 700,
+          "stats": {
+            "might": 0.01,
+            "critChance": 0.005
+          },
+          "uiLine": "공격 +1.0% · 치명 +0.5%"
+        },
+        {
+          "id": "ng_8",
+          "name": "내공 8단",
+          "minNaegong": 800,
+          "stats": {
+            "maxHp": 8,
+            "moveSpeed": 0.01
+          },
+          "uiLine": "체력 +8 · 이동 +1.0%"
+        },
+        {
+          "id": "ng_9",
+          "name": "내공 9단",
+          "minNaegong": 900,
+          "stats": {
+            "might": 0.012,
+            "armor": 0.18
+          },
+          "uiLine": "공격 +1.2% · 피해 약 -1.2%"
+        },
+        {
+          "id": "ng_10",
+          "name": "내공 10단",
+          "minNaegong": 1000,
+          "stats": {
+            "maxHp": 10,
+            "might": 0.016,
+            "cooldown": -0.012,
+            "critChance": 0.008
+          },
+          "uiLine": "체력 +10 · 공격 +1.6% · 대기 -1.2% · 치명 +0.8%"
+        }
+      ]
+    }
   }
 }

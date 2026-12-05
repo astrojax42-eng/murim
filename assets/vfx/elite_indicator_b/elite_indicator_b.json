@@ -1,0 +1,107 @@
+{
+  "id": "elite_indicator_b",
+  "name": "비취청 정예 등장 예고 표식",
+  "version": 1,
+  "facing": "E",
+  "facingRad": 0.0,
+  "rotateByDirection": true,
+  "blend": "normal",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "edgePaddingPx": 18,
+  "pulse": {
+    "frames": 3,
+    "fps": 5.0,
+    "durationSec": 0.6,
+    "scales": [
+      1.0,
+      1.2,
+      1.08
+    ],
+    "loop": false,
+    "afterPulseFrame": 0,
+    "reduceFlashFrame": 0,
+    "reduceFlashAlpha": 0.92,
+    "whiteFlash": false
+  },
+  "colors": {
+    "jadeMain": "#5CC8B8",
+    "jadeShadow": "#349488",
+    "amberTip": "#E4B858",
+    "inkOutline": "#10181C"
+  },
+  "tiers": {
+    "standard_44": {
+      "image": "elite_indicator_b_44_3f.webp",
+      "baseDisplayPx": 44,
+      "peakDisplayPx": 53,
+      "cell": [
+        56,
+        56
+      ],
+      "sheetSize": [
+        168,
+        56
+      ],
+      "frames": 3,
+      "frameRects": [
+        [
+          0,
+          0,
+          56,
+          56
+        ],
+        [
+          56,
+          0,
+          56,
+          56
+        ],
+        [
+          112,
+          0,
+          56,
+          56
+        ]
+      ],
+      "kb": 3.24
+    },
+    "low_36": {
+      "image": "elite_indicator_b_36_3f_low.webp",
+      "baseDisplayPx": 36,
+      "peakDisplayPx": 43,
+      "cell": [
+        44,
+        44
+      ],
+      "sheetSize": [
+        132,
+        44
+      ],
+      "frames": 3,
+      "frameRects": [
+        [
+          0,
+          0,
+          44,
+          44
+        ],
+        [
+          44,
+          0,
+          44,
+          44
+        ],
+        [
+          88,
+          0,
+          44,
+          44
+        ]
+      ],
+      "kb": 2.54
+    }
+  }
+}

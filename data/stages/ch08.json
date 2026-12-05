@@ -5,7 +5,7 @@
   "sect": "diancang",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.6,
+  "bossHpMult": 2.95,
   "map": "diancangLake",
   "boss": "boss_ghostbow",
   "floorColor": "#4a5c70",
@@ -25,10 +25,10 @@
   "hazard": {
     "type": "arrowRain",
     "name": "화살비",
-    "desc": "주기적으로 3곳에 1.35초 붉은 원 예고 뒤 화살비가 쏟아진다.",
-    "interval": 16,
+    "desc": "주기적으로 4곳에 1.35초 붉은 원 예고 뒤 화살비가 쏟아진다.",
+    "interval": 13.5,
     "telegraph": 1.35,
-    "zones": 3,
+    "zones": 4,
     "radius": 2.35,
     "damage": 52
   },
@@ -415,19 +415,19 @@
   ],
   "elites": [
     {
-      "at": 55,
+      "at": 45,
       "enemy": "elite_ch08_a",
       "count": 1,
       "hpMult": 1.572
     },
     {
-      "at": 68,
+      "at": 74,
       "enemy": "elite_ch08_a",
       "count": 1,
       "hpMult": 2.073
     },
     {
-      "at": 96,
+      "at": 102,
       "enemy": "elite_ch08_a",
       "count": 1,
       "hpMult": 2.662
@@ -903,7 +903,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch08_n1",
-      "bossHpMult": 2.6,
+      "bossHpMult": 2.95,
       "silverMult": 0.863,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -1303,19 +1303,19 @@
       ],
       "elites": [
         {
-          "at": 55,
+          "at": 45,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 1.572
         },
         {
-          "at": 68,
+          "at": 74,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 2.073
         },
         {
-          "at": 96,
+          "at": 102,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 2.662
@@ -1868,19 +1868,19 @@
       ],
       "elites": [
         {
-          "at": 55,
+          "at": 45,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 1.572
         },
         {
-          "at": 68,
+          "at": 74,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 2.073
         },
         {
-          "at": 96,
+          "at": 102,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 2.662
@@ -2433,19 +2433,19 @@
       ],
       "elites": [
         {
-          "at": 55,
+          "at": 45,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 1.572
         },
         {
-          "at": 68,
+          "at": 74,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 2.073
         },
         {
-          "at": 96,
+          "at": 102,
           "enemy": "elite_ch08_a",
           "count": 1,
           "hpMult": 2.662

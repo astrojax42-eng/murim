@@ -23,7 +23,8 @@
     "slashFeelV3": true,
     "haomunUpperTier": true,
     "haomunTrinketRefine": true,
-    "haomunBloodmoonElixirs": false
+    "haomunBloodmoonElixirs": true,
+    "haomunTrinketResonance": false
   },
   "upgrades": [
     {
@@ -2818,7 +2819,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-110124-3d06c9",
+  "build": "20261205-122422-456f09",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3875,6 +3876,145 @@
         }
       },
       "detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 강화.\n실패·하락 없이 전투 +2.5% / 기동·수집 +4% 상승."
+    },
+    "trinketResonance": {
+      "id": "haomun_trinket_resonance",
+      "name": "보물 공명 인장",
+      "desc": "2갈래 조합 공명(실패 0%)",
+      "detailDesc": "10장 돌파 해금(혈월 종결은 11장) · 장착 2갈래 일치 시 1종 발동.\n실패 없이 5단까지 각인, 써는 맛·수집·기동 연출 강화.",
+      "unlockAtChapter": "ch10",
+      "maxRankPerSeal": 5,
+      "failRate": 0,
+      "costsByRank": [
+        {
+          "rank": 1,
+          "silver": 30000,
+          "shards": 80
+        },
+        {
+          "rank": 2,
+          "silver": 55000,
+          "shards": 130
+        },
+        {
+          "rank": 3,
+          "silver": 80000,
+          "shards": 180
+        },
+        {
+          "rank": 4,
+          "silver": 105000,
+          "shards": 230
+        },
+        {
+          "rank": 5,
+          "silver": 130000,
+          "shards": 280
+        }
+      ],
+      "seals": [
+        {
+          "id": "res_crimson_sweep",
+          "name": "적월 쾌참 공명",
+          "requiredBranches": [
+            "attack",
+            "mobility"
+          ],
+          "unlockAtChapter": "ch10",
+          "desc": "연참 +1.5초·200연참 검기",
+          "maxEffectDesc": "연참 유지 +1.5초(단당 +0.3초) · 200연참 붉은 검기 잔영.",
+          "detailDesc": "공격+기동 장착 시 발동 · 연참 유지 +1.5초.\n200연참 도달 시 붉은 검기 파동 색감 해금.",
+          "effect": {
+            "comboKeepAddSecMax": 1.5,
+            "streakAuraMinStreak": 200,
+            "visualAccentHex": "#ff5268"
+          }
+        },
+        {
+          "id": "res_iron_tide",
+          "name": "철벽 파도 공명",
+          "requiredBranches": [
+            "survival",
+            "attack"
+          ],
+          "unlockAtChapter": "ch10",
+          "desc": "정예 막타 파동·명예 칭호",
+          "maxEffectDesc": "정예 막타 타격감·화면 파동 강화 · 명예 칭호.",
+          "detailDesc": "생존+공격 장착 시 발동 · 정예 막타 파동 강화.\n전투 피해 변화 없이 묵직한 타격 연출과 칭호 해금.",
+          "effect": {
+            "eliteFinisherWaveTier": 1,
+            "honorTitle": "철벽의 파도",
+            "visualAccentHex": "#ffbe55"
+          }
+        },
+        {
+          "id": "res_wind_harvest",
+          "name": "질풍 수확 공명",
+          "requiredBranches": [
+            "mobility",
+            "collect"
+          ],
+          "unlockAtChapter": "ch10",
+          "desc": "자석 흡입 +35%·금빛 궤적",
+          "maxEffectDesc": "자석 구슬 흡입 속도 +35%(단당 +7%) · 금빛 궤적.",
+          "detailDesc": "기동+수집 장착 시 발동 · 자석 구슬 흡입 속도 +35%.\n전맵 은자 진공 없이 쾌적한 수확과 금빛 궤적 해금.",
+          "effect": {
+            "magnetPullSpeedBonusMax": 0.35,
+            "visualAccentHex": "#ffd86b"
+          }
+        },
+        {
+          "id": "res_jade_surge",
+          "name": "비취 연쇄 공명",
+          "requiredBranches": [
+            "survival",
+            "mobility"
+          ],
+          "unlockAtChapter": "ch10",
+          "desc": "경공 첫 타 비취 잔영·칭호",
+          "maxEffectDesc": "경공 직후 첫 타격 비취 잔영 연출 · 명예 칭호.",
+          "detailDesc": "생존+기동 장착 시 발동 · 경공 후 첫 타격 잔영 연출.\n피해 변화 없이 경쾌한 기동 손맛과 칭호 해금.",
+          "effect": {
+            "dashFirstHitVfx": true,
+            "honorTitle": "비취 연쇄",
+            "visualAccentHex": "#5ef2c2"
+          }
+        },
+        {
+          "id": "res_gold_vault",
+          "name": "호문 비장 공명",
+          "requiredBranches": [
+            "attack",
+            "collect"
+          ],
+          "unlockAtChapter": "ch10",
+          "desc": "상자 금빛 폭죽·도감 휘장",
+          "maxEffectDesc": "보물 상자 개봉 금빛 폭죽 연출 · 도감 휘장.",
+          "detailDesc": "공격+수집 장착 시 발동 · 상자 개봉 금빛 폭죽 연출.\n전투 수치 변화 없이 도감 휘장 해금.",
+          "effect": {
+            "chestFireworkVfx": true,
+            "honorTitle": "호문 비장",
+            "visualAccentHex": "#ffe066"
+          }
+        },
+        {
+          "id": "res_bloodmoon_crest",
+          "name": "혈월 종결 공명",
+          "requiredBranches": [
+            "survival",
+            "collect"
+          ],
+          "unlockAtChapter": "ch11",
+          "desc": "11장 문파 휘장·입장 연출",
+          "maxEffectDesc": "11장 돌파 전용 문파 휘장 · 전장 입장 연출.",
+          "detailDesc": "11장 돌파 해금 · 생존+수집 장착 시 발동.\n전투 수치 변화 없이 종결 문파 휘장과 입장 연출 해금.",
+          "effect": {
+            "entryCrestVfx": true,
+            "honorTitle": "혈월 종결자",
+            "visualAccentHex": "#e63956"
+          }
+        }
+      ]
     }
   }
 }

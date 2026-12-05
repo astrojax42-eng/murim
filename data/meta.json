@@ -26,7 +26,10 @@
     "haomunBloodmoonElixirs": true,
     "haomunTrinketResonance": false,
     "slashFeelV4LowSpec": true,
-    "slashFeelV4Escalation": true
+    "slashFeelV4Escalation": true,
+    "hitFeelHeavyV1": true,
+    "antiStandstillV1": true,
+    "combatReadabilityV1": false
   },
   "upgrades": [
     {
@@ -2839,7 +2842,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-144825-088e4a",
+  "build": "20261205-184226-4f4b4c",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -4036,5 +4039,11 @@
         }
       ]
     }
+  },
+  "antiStandstill": {
+    "strikeIntervalSec": 2.8,
+    "strikeDamagePctMaxHp": 0.2,
+    "strikeEscalateAfterSec": 14,
+    "strikeEscalateDamagePctMaxHp": 0.4
   }
 }

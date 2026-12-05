@@ -72,21 +72,21 @@
         },
         {
           "enemy": "jiangshi",
-          "perSec": 15.84,
+          "perSec": 14.57,
           "hpMult": 0.64,
-          "cap": 54
+          "cap": 50
         },
         {
           "enemy": "wolf",
-          "perSec": 14.16,
+          "perSec": 13.03,
           "hpMult": 3.52,
-          "cap": 54
+          "cap": 50
         },
         {
           "enemy": "grunt",
-          "perSec": 11.66,
+          "perSec": 10.73,
           "hpMult": 3.35,
-          "cap": 54
+          "cap": 50
         }
       ]
     },
@@ -131,21 +131,21 @@
         },
         {
           "enemy": "jiangshi",
-          "perSec": 15.84,
+          "perSec": 14.57,
           "hpMult": 0.68,
-          "cap": 56
+          "cap": 52
         },
         {
           "enemy": "wolf",
-          "perSec": 14.16,
+          "perSec": 13.03,
           "hpMult": 3.75,
-          "cap": 56
+          "cap": 52
         },
         {
           "enemy": "grunt",
-          "perSec": 11.66,
+          "perSec": 10.73,
           "hpMult": 3.57,
-          "cap": 56
+          "cap": 52
         }
       ]
     },
@@ -190,9 +190,9 @@
         },
         {
           "enemy": "jiangshi",
-          "perSec": 11.69,
+          "perSec": 10.75,
           "hpMult": 0.72,
-          "cap": 56
+          "cap": 52
         },
         {
           "enemy": "poisoner",
@@ -202,9 +202,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 10.03,
+          "perSec": 9.23,
           "hpMult": 3.78,
-          "cap": 56
+          "cap": 52
         }
       ]
     },
@@ -249,9 +249,9 @@
         },
         {
           "enemy": "jiangshi",
-          "perSec": 13.58,
+          "perSec": 12.49,
           "hpMult": 0.98,
-          "cap": 58
+          "cap": 53
         },
         {
           "enemy": "poisoner",
@@ -261,9 +261,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 11.64,
+          "perSec": 10.71,
           "hpMult": 5.17,
-          "cap": 58
+          "cap": 53
         }
       ]
     },
@@ -302,9 +302,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 15.56,
+          "perSec": 14.32,
           "hpMult": 7.33,
-          "cap": 50
+          "cap": 46
         }
       ]
     },
@@ -324,9 +324,9 @@
       "spawns": [
         {
           "enemy": "jiangshi",
-          "perSec": 22.19,
+          "perSec": 20.41,
           "hpMult": 1.74,
-          "cap": 54
+          "cap": 50
         },
         {
           "enemy": "poisoner",
@@ -342,9 +342,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 16.64,
+          "perSec": 15.31,
           "hpMult": 9.16,
-          "cap": 41
+          "cap": 38
         },
         {
           "enemy": "shaman",
@@ -371,9 +371,9 @@
       "spawns": [
         {
           "enemy": "jiangshi",
-          "perSec": 29.88,
+          "perSec": 27.49,
           "hpMult": 2.02,
-          "cap": 71
+          "cap": 65
         },
         {
           "enemy": "poisoner",
@@ -389,9 +389,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 22.41,
+          "perSec": 20.62,
           "hpMult": 10.63,
-          "cap": 53
+          "cap": 49
         },
         {
           "enemy": "shaman",
@@ -418,9 +418,9 @@
       "spawns": [
         {
           "enemy": "jiangshi",
-          "perSec": 42.45,
+          "perSec": 39.05,
           "hpMult": 2.26,
-          "cap": 72
+          "cap": 66
         },
         {
           "enemy": "poisoner",
@@ -436,9 +436,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 31.83,
+          "perSec": 29.28,
           "hpMult": 11.91,
-          "cap": 54
+          "cap": 50
         },
         {
           "enemy": "shaman",
@@ -465,9 +465,9 @@
       "spawns": [
         {
           "enemy": "jiangshi",
-          "perSec": 41.37,
+          "perSec": 38.06,
           "hpMult": 2.42,
-          "cap": 72
+          "cap": 66
         },
         {
           "enemy": "poisoner",
@@ -483,9 +483,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 31.03,
+          "perSec": 28.55,
           "hpMult": 12.7,
-          "cap": 54
+          "cap": 50
         },
         {
           "enemy": "shaman",
@@ -512,9 +512,9 @@
       "spawns": [
         {
           "enemy": "jiangshi",
-          "perSec": 46.79,
+          "perSec": 43.05,
           "hpMult": 2.57,
-          "cap": 72
+          "cap": 66
         },
         {
           "enemy": "poisoner",
@@ -530,9 +530,9 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 35.09,
+          "perSec": 32.28,
           "hpMult": 13.51,
-          "cap": 54
+          "cap": 50
         },
         {
           "enemy": "shaman",
@@ -545,64 +545,58 @@
   ],
   "elites": [
     {
-      "at": 52,
+      "at": 40,
       "enemy": "elite_ch11_a",
       "count": 1,
-      "hpMult": 0.92
+      "hpMult": 0.72
     },
     {
-      "at": 74,
+      "at": 68,
       "enemy": "elite_ch11_a",
       "count": 1,
-      "hpMult": 1.16
+      "hpMult": 0.95
     },
     {
       "at": 96,
       "enemy": "elite_ch11_a",
       "count": 1,
-      "hpMult": 1.44
+      "hpMult": 1.22
     },
     {
-      "at": 118,
+      "at": 124,
       "enemy": "elite_ch11_b",
       "count": 1,
-      "hpMult": 1.4
+      "hpMult": 1.36
     },
     {
-      "at": 140,
+      "at": 152,
       "enemy": "elite_ch11_b",
       "count": 2,
-      "hpMult": 1.72
+      "hpMult": 1.68
     },
     {
-      "at": 164,
+      "at": 182,
       "enemy": "elite_ch11_b",
       "count": 2,
-      "hpMult": 2.1
-    },
-    {
-      "at": 188,
-      "enemy": "elite_ch11_c",
-      "count": 2,
-      "hpMult": 2
+      "hpMult": 1.98
     },
     {
       "at": 212,
       "enemy": "elite_ch11_c",
       "count": 2,
-      "hpMult": 2.42
+      "hpMult": 2.28
     },
     {
-      "at": 236,
+      "at": 240,
       "enemy": "elite_ch11_c",
       "count": 2,
-      "hpMult": 2.85
+      "hpMult": 2.58
     },
     {
-      "at": 260,
+      "at": 264,
       "enemy": "elite_ch11_c",
       "count": 2,
-      "hpMult": 3.3
+      "hpMult": 2.9
     }
   ],
   "events": [
@@ -1205,21 +1199,21 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 7.76,
+              "perSec": 7.14,
               "hpMult": 0.64,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "wolf",
-              "perSec": 6.94,
+              "perSec": 6.38,
               "hpMult": 3.52,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "grunt",
-              "perSec": 5.71,
+              "perSec": 5.25,
               "hpMult": 3.35,
-              "cap": 54
+              "cap": 50
             }
           ]
         },
@@ -1264,21 +1258,21 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 7.76,
+              "perSec": 7.14,
               "hpMult": 0.68,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "wolf",
-              "perSec": 6.94,
+              "perSec": 6.38,
               "hpMult": 3.75,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "grunt",
-              "perSec": 5.71,
+              "perSec": 5.25,
               "hpMult": 3.57,
-              "cap": 56
+              "cap": 52
             }
           ]
         },
@@ -1323,9 +1317,9 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 8.07,
+              "perSec": 7.42,
               "hpMult": 0.72,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "poisoner",
@@ -1335,9 +1329,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 6.93,
+              "perSec": 6.38,
               "hpMult": 3.78,
-              "cap": 56
+              "cap": 52
             }
           ]
         },
@@ -1382,9 +1376,9 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 12.9,
+              "perSec": 11.87,
               "hpMult": 0.98,
-              "cap": 58
+              "cap": 53
             },
             {
               "enemy": "poisoner",
@@ -1394,9 +1388,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 11.05,
+              "perSec": 10.17,
               "hpMult": 5.17,
-              "cap": 58
+              "cap": 53
             }
           ]
         },
@@ -1435,9 +1429,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 14.71,
+              "perSec": 13.53,
               "hpMult": 7.33,
-              "cap": 50
+              "cap": 46
             }
           ]
         },
@@ -1457,9 +1451,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 20.98,
+              "perSec": 19.3,
               "hpMult": 1.74,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "poisoner",
@@ -1475,9 +1469,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 15.74,
+              "perSec": 14.48,
               "hpMult": 9.16,
-              "cap": 41
+              "cap": 38
             },
             {
               "enemy": "shaman",
@@ -1504,9 +1498,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 28.25,
+              "perSec": 25.99,
               "hpMult": 2.02,
-              "cap": 71
+              "cap": 65
             },
             {
               "enemy": "poisoner",
@@ -1522,9 +1516,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 21.19,
+              "perSec": 19.49,
               "hpMult": 10.63,
-              "cap": 53
+              "cap": 49
             },
             {
               "enemy": "shaman",
@@ -1551,9 +1545,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 40.13,
+              "perSec": 36.92,
               "hpMult": 2.26,
-              "cap": 72
+              "cap": 66
             },
             {
               "enemy": "poisoner",
@@ -1569,9 +1563,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 30.1,
+              "perSec": 27.69,
               "hpMult": 11.91,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "shaman",
@@ -1584,64 +1578,58 @@
       ],
       "elites": [
         {
-          "at": 52,
+          "at": 40,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.92
+          "hpMult": 0.72
         },
         {
-          "at": 74,
+          "at": 68,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.16
+          "hpMult": 0.95
         },
         {
           "at": 96,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.44
+          "hpMult": 1.22
         },
         {
-          "at": 118,
+          "at": 124,
           "enemy": "elite_ch11_b",
           "count": 1,
-          "hpMult": 1.4
+          "hpMult": 1.36
         },
         {
-          "at": 140,
+          "at": 152,
           "enemy": "elite_ch11_b",
           "count": 2,
-          "hpMult": 1.72
+          "hpMult": 1.68
         },
         {
-          "at": 164,
+          "at": 182,
           "enemy": "elite_ch11_b",
           "count": 2,
-          "hpMult": 2.1
-        },
-        {
-          "at": 188,
-          "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2
+          "hpMult": 1.98
         },
         {
           "at": 212,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 2.42
+          "hpMult": 2.28
         },
         {
-          "at": 236,
+          "at": 240,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 2.85
+          "hpMult": 2.58
         },
         {
-          "at": 260,
+          "at": 264,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 3.3
+          "hpMult": 2.9
         }
       ],
       "midBosses": [
@@ -1750,21 +1738,21 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 7.76,
+              "perSec": 7.14,
               "hpMult": 0.64,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "wolf",
-              "perSec": 6.94,
+              "perSec": 6.38,
               "hpMult": 3.52,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "grunt",
-              "perSec": 5.71,
+              "perSec": 5.25,
               "hpMult": 3.35,
-              "cap": 54
+              "cap": 50
             }
           ]
         },
@@ -1809,21 +1797,21 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 7.76,
+              "perSec": 7.14,
               "hpMult": 0.68,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "wolf",
-              "perSec": 6.94,
+              "perSec": 6.38,
               "hpMult": 3.75,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "grunt",
-              "perSec": 5.71,
+              "perSec": 5.25,
               "hpMult": 3.57,
-              "cap": 56
+              "cap": 52
             }
           ]
         },
@@ -1868,9 +1856,9 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 8.07,
+              "perSec": 7.42,
               "hpMult": 0.72,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "poisoner",
@@ -1880,9 +1868,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 6.93,
+              "perSec": 6.38,
               "hpMult": 3.78,
-              "cap": 56
+              "cap": 52
             }
           ]
         },
@@ -1927,9 +1915,9 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 13.36,
+              "perSec": 12.29,
               "hpMult": 0.98,
-              "cap": 58
+              "cap": 53
             },
             {
               "enemy": "poisoner",
@@ -1939,9 +1927,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 11.46,
+              "perSec": 10.54,
               "hpMult": 5.17,
-              "cap": 58
+              "cap": 53
             }
           ]
         },
@@ -1980,9 +1968,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 15.28,
+              "perSec": 14.06,
               "hpMult": 7.33,
-              "cap": 50
+              "cap": 46
             }
           ]
         },
@@ -2002,9 +1990,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 21.79,
+              "perSec": 20.05,
               "hpMult": 1.74,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "poisoner",
@@ -2020,9 +2008,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 16.34,
+              "perSec": 15.03,
               "hpMult": 9.16,
-              "cap": 41
+              "cap": 38
             },
             {
               "enemy": "shaman",
@@ -2049,9 +2037,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 29.34,
+              "perSec": 26.99,
               "hpMult": 2.02,
-              "cap": 71
+              "cap": 65
             },
             {
               "enemy": "poisoner",
@@ -2067,9 +2055,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 22,
+              "perSec": 20.24,
               "hpMult": 10.63,
-              "cap": 53
+              "cap": 49
             },
             {
               "enemy": "shaman",
@@ -2096,9 +2084,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 41.68,
+              "perSec": 38.35,
               "hpMult": 2.26,
-              "cap": 72
+              "cap": 66
             },
             {
               "enemy": "poisoner",
@@ -2114,9 +2102,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 31.26,
+              "perSec": 28.76,
               "hpMult": 11.91,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "shaman",
@@ -2129,64 +2117,58 @@
       ],
       "elites": [
         {
-          "at": 52,
+          "at": 40,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.93
+          "hpMult": 0.72
         },
         {
-          "at": 74,
+          "at": 68,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.17
+          "hpMult": 0.95
         },
         {
           "at": 96,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.45
+          "hpMult": 1.22
         },
         {
-          "at": 118,
+          "at": 124,
           "enemy": "elite_ch11_b",
           "count": 1,
-          "hpMult": 1.41
+          "hpMult": 1.36
         },
         {
-          "at": 140,
+          "at": 152,
           "enemy": "elite_ch11_b",
           "count": 2,
-          "hpMult": 1.74
+          "hpMult": 1.68
         },
         {
-          "at": 164,
+          "at": 182,
           "enemy": "elite_ch11_b",
           "count": 2,
-          "hpMult": 2.12
-        },
-        {
-          "at": 188,
-          "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.02
+          "hpMult": 1.98
         },
         {
           "at": 212,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 2.44
+          "hpMult": 2.28
         },
         {
-          "at": 236,
+          "at": 240,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 2.88
+          "hpMult": 2.58
         },
         {
-          "at": 260,
+          "at": 264,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 3.33
+          "hpMult": 2.9
         }
       ],
       "midBosses": [
@@ -2295,21 +2277,21 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 7.76,
+              "perSec": 7.14,
               "hpMult": 0.7,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "wolf",
-              "perSec": 6.94,
+              "perSec": 6.38,
               "hpMult": 3.85,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "grunt",
-              "perSec": 5.71,
+              "perSec": 5.25,
               "hpMult": 3.66,
-              "cap": 54
+              "cap": 50
             }
           ]
         },
@@ -2354,21 +2336,21 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 7.76,
+              "perSec": 7.14,
               "hpMult": 0.74,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "wolf",
-              "perSec": 6.94,
+              "perSec": 6.38,
               "hpMult": 4.09,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "grunt",
-              "perSec": 5.71,
+              "perSec": 5.25,
               "hpMult": 3.9,
-              "cap": 56
+              "cap": 52
             }
           ]
         },
@@ -2413,9 +2395,9 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 8.07,
+              "perSec": 7.42,
               "hpMult": 0.72,
-              "cap": 56
+              "cap": 52
             },
             {
               "enemy": "poisoner",
@@ -2425,9 +2407,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 6.93,
+              "perSec": 6.38,
               "hpMult": 3.78,
-              "cap": 56
+              "cap": 52
             }
           ]
         },
@@ -2472,9 +2454,9 @@
             },
             {
               "enemy": "jiangshi",
-              "perSec": 13.58,
+              "perSec": 12.49,
               "hpMult": 0.98,
-              "cap": 58
+              "cap": 53
             },
             {
               "enemy": "poisoner",
@@ -2484,9 +2466,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 11.64,
+              "perSec": 10.71,
               "hpMult": 5.17,
-              "cap": 58
+              "cap": 53
             }
           ]
         },
@@ -2525,9 +2507,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 15.56,
+              "perSec": 14.32,
               "hpMult": 7.33,
-              "cap": 50
+              "cap": 46
             }
           ]
         },
@@ -2547,9 +2529,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 22.19,
+              "perSec": 20.41,
               "hpMult": 1.74,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "poisoner",
@@ -2565,9 +2547,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 16.64,
+              "perSec": 15.31,
               "hpMult": 9.16,
-              "cap": 41
+              "cap": 38
             },
             {
               "enemy": "shaman",
@@ -2594,9 +2576,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 29.88,
+              "perSec": 27.49,
               "hpMult": 2.02,
-              "cap": 71
+              "cap": 65
             },
             {
               "enemy": "poisoner",
@@ -2612,9 +2594,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 22.41,
+              "perSec": 20.62,
               "hpMult": 10.63,
-              "cap": 53
+              "cap": 49
             },
             {
               "enemy": "shaman",
@@ -2641,9 +2623,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 42.45,
+              "perSec": 39.05,
               "hpMult": 2.26,
-              "cap": 72
+              "cap": 66
             },
             {
               "enemy": "poisoner",
@@ -2659,9 +2641,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 31.83,
+              "perSec": 29.28,
               "hpMult": 11.91,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "shaman",
@@ -2688,9 +2670,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 41.37,
+              "perSec": 38.06,
               "hpMult": 2.42,
-              "cap": 72
+              "cap": 66
             },
             {
               "enemy": "poisoner",
@@ -2706,9 +2688,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 31.03,
+              "perSec": 28.55,
               "hpMult": 12.7,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "shaman",
@@ -2735,9 +2717,9 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 46.79,
+              "perSec": 43.05,
               "hpMult": 2.57,
-              "cap": 72
+              "cap": 66
             },
             {
               "enemy": "poisoner",
@@ -2753,9 +2735,9 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 35.09,
+              "perSec": 32.28,
               "hpMult": 13.51,
-              "cap": 54
+              "cap": 50
             },
             {
               "enemy": "shaman",
@@ -2768,64 +2750,58 @@
       ],
       "elites": [
         {
-          "at": 52,
+          "at": 40,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.99
+          "hpMult": 0.72
         },
         {
-          "at": 74,
+          "at": 68,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.25
+          "hpMult": 0.95
         },
         {
           "at": 96,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.56
+          "hpMult": 1.22
         },
         {
-          "at": 118,
+          "at": 124,
           "enemy": "elite_ch11_b",
           "count": 1,
-          "hpMult": 1.51
+          "hpMult": 1.36
         },
         {
-          "at": 140,
+          "at": 152,
           "enemy": "elite_ch11_b",
           "count": 2,
-          "hpMult": 1.86
+          "hpMult": 1.68
         },
         {
-          "at": 164,
+          "at": 182,
           "enemy": "elite_ch11_b",
           "count": 2,
-          "hpMult": 2.27
-        },
-        {
-          "at": 188,
-          "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.16
+          "hpMult": 1.98
         },
         {
           "at": 212,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 2.61
+          "hpMult": 2.28
         },
         {
-          "at": 236,
+          "at": 240,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 3.08
+          "hpMult": 2.58
         },
         {
-          "at": 260,
+          "at": 264,
           "enemy": "elite_ch11_c",
           "count": 2,
-          "hpMult": 3.56
+          "hpMult": 2.9
         }
       ],
       "midBosses": [

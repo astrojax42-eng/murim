@@ -470,41 +470,40 @@
     "owner": "wudang",
     "name": "태극검",
     "roleTag": "생존",
-    "desc": "검기 6개 회전 밀침·피해 46",
+    "desc": "검기 4개 회전 밀침·피해 108",
     "icon": "taijiSword",
     "behavior": "orbit",
     "maxLevel": 4,
     "base": {
-      "damage": 46,
-      "cooldown": 0.24,
-      "count": 6,
-      "radius": 1.55,
-      "speed": 8.4,
-      "knockback": 0.28,
+      "damage": 108,
+      "cooldown": 0.25,
+      "count": 4,
+      "radius": 1.72,
+      "speed": 4.8,
+      "knockback": 0.2,
       "color": "#cfe2ff",
       "hitstop": 0.024,
-      "vsMinionMult": 3.3,
-      "targetHitIntervalSec": 0.2,
-      "maxHitsPerSecPerTarget": 4.8,
-      "vsBossMult": 0.52
+      "vsMinionMult": 2.6,
+      "targetHitIntervalSec": 0.25,
+      "maxHitsPerSecPerTarget": 3.6,
+      "vsBossMult": 0.78
     },
     "levels": [
       {},
       {
-        "radius": 0.18,
-        "speed": 0.35,
-        "damage": 23.5
+        "radius": 0.16,
+        "speed": 0.15,
+        "damage": 44
       },
       {
         "count": 1,
-        "speed": 0.45,
-        "damage": 18
+        "speed": 0.2,
+        "damage": 38
       },
       {
-        "count": 1,
-        "radius": 0.3,
-        "speed": 0.65,
-        "damage": 16
+        "radius": 0.22,
+        "speed": 0.25,
+        "damage": 36
       }
     ],
     "evolve": {
@@ -528,22 +527,22 @@
           {
             "id": "taiji_lv3_outer",
             "name": "외원확장",
-            "desc": "검기 +1자루 · 회전 범위 +0.38m",
+            "desc": "회전 범위 +0.32m · 피해 +18",
             "patch": {
-              "radius": 0.38,
-              "count": 1
+              "radius": 0.32,
+              "damage": 18
             },
-            "detailDesc": "검기 +1자루 · 회전 범위 +0.38m.\n검기 1자루를 더하고 회전 반경을 넓혀 넓게 벱니다."
+            "detailDesc": "회전 범위 +0.32m · 피해 +18.\n회전 반경을 넓히고 검기 피해를 높여 넓게 벱니다."
           },
           {
             "id": "taiji_lv3_inner",
             "name": "내원수비",
-            "desc": "피해 +5 · 회전 속도 빨라짐",
+            "desc": "피해 +24 · 회전 속도 빨라짐",
             "patch": {
-              "speed": 1,
-              "damage": 5
+              "speed": 0.45,
+              "damage": 24
             },
-            "detailDesc": "피해 +5 · 회전 속도 빨라짐.\n회전 속도와 피해를 높여 근접 적의 접근을 막습니다."
+            "detailDesc": "피해 +24 · 회전 속도 빨라짐.\n회전 속도와 피해를 높여 근접 적을 묵직하게 벱니다."
           }
         ]
       },
@@ -553,22 +552,22 @@
           {
             "id": "taiji_lv6_flow",
             "name": "유수연검",
-            "desc": "검기 +1자루 · 타격 간격 -0.03초",
+            "desc": "피해 +28 · 타격 간격 -0.02초",
             "patch": {
-              "count": 1,
-              "cooldown": -0.03
+              "damage": 28,
+              "cooldown": -0.02
             },
-            "detailDesc": "검기 +1자루 · 타격 간격 -0.03초.\n검기 1자루를 더하고 타격 간격을 촘촘히 줄입니다."
+            "detailDesc": "피해 +28 · 타격 간격 -0.02초.\n피해를 높이고 타격 간격을 줄여 연속 피해를 강화합니다."
           },
           {
             "id": "taiji_lv6_seek",
             "name": "태극추적",
-            "desc": "피해 +7 · 밀침 힘 강화",
+            "desc": "피해 +34 · 밀침 힘 강화",
             "patch": {
-              "damage": 7,
-              "knockback": 0.25
+              "damage": 34,
+              "knockback": 0.08
             },
-            "detailDesc": "피해 +7 · 밀침 힘 강화.\n피해와 밀침을 크게 올려 강적 돌파력을 높입니다."
+            "detailDesc": "피해 +34 · 밀침 힘 강화.\n피해와 밀침을 크게 올려 강적 돌파력을 높입니다."
           }
         ]
       }
@@ -577,34 +576,34 @@
       {
         "level": 1,
         "powerValue": 100,
-        "powerLabel": "위력 108 (4발)",
-        "changeLine": "태극검 습득 · 1성 위력 108 (4발)",
+        "powerLabel": "피해 108 (검기 4개)",
+        "changeLine": "태극검 습득 · 검기 4개 · 피해 108",
         "isEvoMaterial": true,
         "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
       },
       {
         "level": 2,
         "powerValue": 160,
-        "powerLabel": "위력 131",
-        "changeLine": "위력 108 → 131 · 궤도 2.1→2.3m · 회전 가속",
+        "powerLabel": "피해 152",
+        "changeLine": "피해 108 → 152 · 궤도 1.72→1.88m",
         "isEvoMaterial": true,
         "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
       },
       {
         "level": 3,
         "powerValue": 260,
-        "powerLabel": "위력 141.5",
-        "changeLine": "위력 131 → 141.5 · 회전 수 4→5개 · 고속 회전",
+        "powerLabel": "피해 190 (검기 5개)",
+        "changeLine": "피해 152 → 190 · 검기 4→5개",
         "isEvoMaterial": true,
         "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
       },
       {
         "level": 4,
         "powerValue": 420,
-        "powerLabel": "위력 167.7",
-        "changeLine": "위력 141.5 → 167.7 · 회전 수 5→6개 · 광역 궤도 2.6m",
+        "powerLabel": "피해 226 (검기 5개)",
+        "changeLine": "4성 완성 · 피해 226 · 궤도 2.10m · 오의 가능",
         "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 운기조식과 오의 각성 가능"
+        "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
       }
     ],
     "hitFeelKnockback": {
@@ -612,7 +611,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "기본 피해 46 · 재사용 0.24초 · 6회 · 범위 1.55m.\n검기 6개가 몸 주위를 돌며 닿은 적에게 피해와 밀쳐냄을 줍니다."
+    "detailDesc": "피해 108 · 재사용 0.25초 · 검기 4개 · 범위 1.72m.\n검기 4개가 느리고 묵직하게 돌며 닿은 적을 벱니다."
   },
   "goldenNeedle": {
     "id": "goldenNeedle",
@@ -4031,27 +4030,27 @@
     "owner": "wudang",
     "name": "태극혜검",
     "roleTag": "생존",
-    "desc": "검기 4개 흡인 회전·피해 266",
+    "desc": "검기 4개 흡인 회전·피해 385",
     "icon": "taijiComet",
     "behavior": "orbit",
     "fromWeapon": "taijiSword",
     "fromPassive": "meditation",
     "maxLevel": 1,
     "base": {
-      "damage": 266,
+      "damage": 385,
       "cooldown": 0.38,
       "count": 4,
-      "radius": 1.85,
-      "speed": 5,
+      "radius": 1.95,
+      "speed": 3.6,
       "pullForce": 1.15,
-      "knockback": 0.55,
+      "knockback": 0.26,
       "homing": true,
       "color": "#a8d4ff",
       "bossDamageMult": 0.7,
       "hitstop": 0.028,
       "targetHitIntervalSec": 0.45,
       "maxHitsPerSecPerTarget": 3.5,
-      "vsBossMult": 0.165,
+      "vsBossMult": 0.28,
       "vsMinionMult": 1.65
     },
     "descTemplate": "검기 {base.count}개 흡인 회전·피해 {base.damage}",
@@ -4066,7 +4065,7 @@
       "distanceM": 0.45,
       "impulse": 0.55
     },
-    "detailDesc": "기본 피해 266 · 재사용 0.38초 · 4회 · 범위 1.85m.\n검기 4개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다."
+    "detailDesc": "피해 385 · 재사용 0.38초 · 검기 4개 · 범위 1.95m.\n검기 4개가 숨 쉬듯 넓어졌다 좁아지며 적을 끌어당겨 벱니다."
   },
   "thousandNeedles": {
     "id": "thousandNeedles",

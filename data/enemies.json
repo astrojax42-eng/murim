@@ -235,7 +235,7 @@
     "speed": 1.93,
     "damage": 8,
     "radius": 0.62,
-    "xp": 55,
+    "xp": 30,
     "ai": "elite",
     "sprite": "elite_ch01_a",
     "weight": 18,
@@ -245,7 +245,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 50,
+    "goldAmount": 28,
     "patterns": [
       {
         "id": "charge",
@@ -280,7 +280,7 @@
         "damage": 8
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -292,7 +292,7 @@
     "speed": 1.6,
     "damage": 9,
     "radius": 0.68,
-    "xp": 68,
+    "xp": 37,
     "ai": "elite",
     "sprite": "elite_ch01_b",
     "weight": 18,
@@ -302,7 +302,7 @@
     "shape": "square",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 58,
+    "goldAmount": 32,
     "patterns": [
       {
         "id": "slam",
@@ -336,7 +336,7 @@
         "damage": 9
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -348,7 +348,7 @@
     "speed": 2.16,
     "damage": 10,
     "radius": 0.65,
-    "xp": 80,
+    "xp": 44,
     "ai": "elite",
     "sprite": "elite_ch01_c",
     "weight": 18,
@@ -358,7 +358,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 68,
+    "goldAmount": 37,
     "patterns": [
       {
         "id": "charge",
@@ -394,7 +394,7 @@
         "damage": 10
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -406,7 +406,7 @@
     "speed": 2.18,
     "damage": 16,
     "radius": 0.6,
-    "xp": 63,
+    "xp": 35,
     "ai": "elite",
     "sprite": "elite_ch02_a",
     "weight": 18,
@@ -416,7 +416,7 @@
     "shape": "triangle",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 65,
+    "goldAmount": 36,
     "patterns": [
       {
         "id": "shadowDash",
@@ -451,7 +451,7 @@
         "damage": 17
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -463,7 +463,7 @@
     "speed": 1.8,
     "damage": 17,
     "radius": 0.64,
-    "xp": 78,
+    "xp": 43,
     "ai": "elite",
     "sprite": "elite_ch02_b",
     "weight": 18,
@@ -473,7 +473,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 65,
+    "goldAmount": 36,
     "patterns": [
       {
         "id": "fireBurst",
@@ -506,7 +506,7 @@
         "damage": 19
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -518,7 +518,7 @@
     "speed": 2.26,
     "damage": 17,
     "radius": 0.66,
-    "xp": 92,
+    "xp": 51,
     "ai": "elite",
     "sprite": "elite_ch02_c",
     "weight": 18,
@@ -528,7 +528,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 65,
+    "goldAmount": 36,
     "patterns": [
       {
         "id": "mirrorRing",
@@ -563,7 +563,7 @@
         "damage": 20
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -575,7 +575,7 @@
     "speed": 1.63,
     "damage": 31,
     "radius": 0.68,
-    "xp": 72,
+    "xp": 40,
     "ai": "elite",
     "sprite": "elite_ch03_a",
     "weight": 18,
@@ -585,7 +585,7 @@
     "shape": "square",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 75,
+    "goldAmount": 41,
     "patterns": [
       {
         "id": "maceSlam",
@@ -618,7 +618,7 @@
         "damage": 33
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -630,7 +630,7 @@
     "speed": 1.5,
     "damage": 32,
     "radius": 0.72,
-    "xp": 88,
+    "xp": 48,
     "ai": "elite",
     "sprite": "elite_ch03_b",
     "weight": 18,
@@ -640,7 +640,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 75,
+    "goldAmount": 41,
     "patterns": [
       {
         "id": "bellShock",
@@ -673,7 +673,7 @@
         "damage": 35
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -685,7 +685,7 @@
     "speed": 1.91,
     "damage": 32,
     "radius": 0.72,
-    "xp": 104,
+    "xp": 57,
     "ai": "elite",
     "sprite": "elite_ch03_c",
     "weight": 18,
@@ -695,7 +695,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 75,
+    "goldAmount": 41,
     "patterns": [
       {
         "id": "axeCharge",
@@ -730,7 +730,7 @@
         "damage": 39
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -742,7 +742,7 @@
     "speed": 1.93,
     "damage": 42,
     "radius": 0.62,
-    "xp": 80,
+    "xp": 44,
     "ai": "elite",
     "sprite": "elite_ch04_a",
     "weight": 18,
@@ -752,7 +752,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 85,
+    "goldAmount": 47,
     "patterns": [
       {
         "id": "swordVolley",
@@ -787,7 +787,7 @@
         "damage": 45
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -799,7 +799,7 @@
     "speed": 1.75,
     "damage": 43,
     "radius": 0.66,
-    "xp": 99,
+    "xp": 54,
     "ai": "elite",
     "sprite": "elite_ch04_b",
     "weight": 18,
@@ -809,7 +809,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 85,
+    "goldAmount": 47,
     "patterns": [
       {
         "id": "yinRing",
@@ -844,7 +844,7 @@
         "damage": 50
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -856,7 +856,7 @@
     "speed": 2.11,
     "damage": 45,
     "radius": 0.7,
-    "xp": 116,
+    "xp": 64,
     "ai": "elite",
     "sprite": "elite_ch04_c",
     "weight": 18,
@@ -866,7 +866,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 85,
+    "goldAmount": 47,
     "patterns": [
       {
         "id": "greatSlash",
@@ -900,7 +900,7 @@
         "damage": 53
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1621,7 +1621,7 @@
     "speed": 2.03,
     "damage": 34,
     "radius": 0.62,
-    "xp": 88,
+    "xp": 48,
     "ai": "elite",
     "sprite": "elite_ch05_a",
     "weight": 18,
@@ -1631,7 +1631,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 95,
+    "goldAmount": 52,
     "patterns": [
       {
         "id": "needleFan",
@@ -1666,7 +1666,7 @@
         "damage": 38
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1678,7 +1678,7 @@
     "speed": 1.65,
     "damage": 30,
     "radius": 0.68,
-    "xp": 109,
+    "xp": 60,
     "ai": "elite",
     "sprite": "elite_ch05_b",
     "weight": 18,
@@ -1688,7 +1688,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 95,
+    "goldAmount": 52,
     "patterns": [
       {
         "id": "acidSlam",
@@ -1720,7 +1720,7 @@
         "damage": 41
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1732,7 +1732,7 @@
     "speed": 2.01,
     "damage": 38,
     "radius": 0.62,
-    "xp": 128,
+    "xp": 70,
     "ai": "elite",
     "sprite": "elite_ch05_c",
     "weight": 18,
@@ -1742,7 +1742,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 95,
+    "goldAmount": 52,
     "patterns": [
       {
         "id": "toxicCharge",
@@ -1778,7 +1778,7 @@
         "damage": 44
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1790,7 +1790,7 @@
     "speed": 1.58,
     "damage": 44,
     "radius": 0.62,
-    "xp": 96,
+    "xp": 53,
     "ai": "elite",
     "sprite": "elite_ch06_a",
     "weight": 18,
@@ -1800,7 +1800,7 @@
     "shape": "square",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 105,
+    "goldAmount": 58,
     "patterns": [
       {
         "id": "tombSlam",
@@ -1834,7 +1834,7 @@
         "damage": 48
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1846,7 +1846,7 @@
     "speed": 1.7,
     "damage": 45,
     "radius": 0.68,
-    "xp": 119,
+    "xp": 65,
     "ai": "elite",
     "sprite": "elite_ch06_b",
     "weight": 18,
@@ -1856,7 +1856,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 105,
+    "goldAmount": 58,
     "patterns": [
       {
         "id": "curseFan",
@@ -1891,7 +1891,7 @@
         "damage": 51
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1903,7 +1903,7 @@
     "speed": 1.81,
     "damage": 48,
     "radius": 0.62,
-    "xp": 140,
+    "xp": 77,
     "ai": "elite",
     "sprite": "elite_ch06_c",
     "weight": 18,
@@ -1913,7 +1913,7 @@
     "shape": "square",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 105,
+    "goldAmount": 58,
     "patterns": [
       {
         "id": "corpseLeap",
@@ -1946,7 +1946,7 @@
         "damage": 55
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -1958,7 +1958,7 @@
     "speed": 2.18,
     "damage": 63,
     "radius": 0.62,
-    "xp": 105,
+    "xp": 58,
     "ai": "elite",
     "sprite": "elite_ch07_a",
     "weight": 18,
@@ -1968,7 +1968,7 @@
     "shape": "triangle",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 115,
+    "goldAmount": 63,
     "patterns": [
       {
         "id": "bambooDash",
@@ -2003,7 +2003,7 @@
         "damage": 70
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2015,7 +2015,7 @@
     "speed": 2.15,
     "damage": 66,
     "radius": 0.68,
-    "xp": 129,
+    "xp": 71,
     "ai": "elite",
     "sprite": "elite_ch07_b",
     "weight": 18,
@@ -2025,7 +2025,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 115,
+    "goldAmount": 63,
     "patterns": [
       {
         "id": "butterflyRing",
@@ -2059,7 +2059,7 @@
         "damage": 76
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2071,7 +2071,7 @@
     "speed": 2.26,
     "damage": 69,
     "radius": 0.62,
-    "xp": 152,
+    "xp": 84,
     "ai": "elite",
     "sprite": "elite_ch07_c",
     "weight": 18,
@@ -2081,7 +2081,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 115,
+    "goldAmount": 63,
     "patterns": [
       {
         "id": "ambushSlash",
@@ -2117,7 +2117,7 @@
         "damage": 81
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2129,7 +2129,7 @@
     "speed": 1.88,
     "damage": 54,
     "radius": 0.62,
-    "xp": 113,
+    "xp": 62,
     "ai": "elite",
     "sprite": "elite_ch08_a",
     "weight": 18,
@@ -2139,7 +2139,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 125,
+    "goldAmount": 69,
     "patterns": [
       {
         "id": "pierceShot",
@@ -2174,7 +2174,7 @@
         "damage": 58
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2186,7 +2186,7 @@
     "speed": 1.8,
     "damage": 56,
     "radius": 0.68,
-    "xp": 139,
+    "xp": 76,
     "ai": "elite",
     "sprite": "elite_ch08_b",
     "weight": 18,
@@ -2196,7 +2196,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 125,
+    "goldAmount": 69,
     "patterns": [
       {
         "id": "lakeVolley",
@@ -2230,7 +2230,7 @@
         "damage": 63
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2242,7 +2242,7 @@
     "speed": 2.01,
     "damage": 58,
     "radius": 0.62,
-    "xp": 164,
+    "xp": 90,
     "ai": "elite",
     "sprite": "elite_ch08_c",
     "weight": 18,
@@ -2252,7 +2252,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 125,
+    "goldAmount": 69,
     "patterns": [
       {
         "id": "ghostArrowFan",
@@ -2287,7 +2287,7 @@
         "damage": 68
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2299,7 +2299,7 @@
     "speed": 1.68,
     "damage": 62,
     "radius": 0.62,
-    "xp": 121,
+    "xp": 67,
     "ai": "elite",
     "sprite": "elite_ch09_a",
     "weight": 18,
@@ -2309,7 +2309,7 @@
     "shape": "square",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 135,
+    "goldAmount": 74,
     "patterns": [
       {
         "id": "canyonSlam",
@@ -2342,7 +2342,7 @@
         "damage": 68
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2354,7 +2354,7 @@
     "speed": 1.9,
     "damage": 64,
     "radius": 0.68,
-    "xp": 150,
+    "xp": 83,
     "ai": "elite",
     "sprite": "elite_ch09_b",
     "weight": 18,
@@ -2364,7 +2364,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 135,
+    "goldAmount": 74,
     "patterns": [
       {
         "id": "bombRing",
@@ -2398,7 +2398,7 @@
         "damage": 73
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2410,7 +2410,7 @@
     "speed": 1.91,
     "damage": 67,
     "radius": 0.62,
-    "xp": 176,
+    "xp": 97,
     "ai": "elite",
     "sprite": "elite_ch09_c",
     "weight": 18,
@@ -2420,7 +2420,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 135,
+    "goldAmount": 74,
     "patterns": [
       {
         "id": "quakeSlam",
@@ -2454,7 +2454,7 @@
         "damage": 79
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2466,7 +2466,7 @@
     "speed": 2.08,
     "damage": 87,
     "radius": 0.62,
-    "xp": 129,
+    "xp": 71,
     "ai": "elite",
     "sprite": "elite_ch10_a",
     "weight": 18,
@@ -2476,7 +2476,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 145,
+    "goldAmount": 80,
     "patterns": [
       {
         "id": "iceCharge",
@@ -2511,7 +2511,7 @@
         "damage": 96
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2523,7 +2523,7 @@
     "speed": 1.85,
     "damage": 92,
     "radius": 0.68,
-    "xp": 160,
+    "xp": 88,
     "ai": "elite",
     "sprite": "elite_ch10_b",
     "weight": 18,
@@ -2533,7 +2533,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 145,
+    "goldAmount": 80,
     "patterns": [
       {
         "id": "snowRing",
@@ -2566,7 +2566,7 @@
         "damage": 104
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2578,7 +2578,7 @@
     "speed": 2.11,
     "damage": 96,
     "radius": 0.62,
-    "xp": 188,
+    "xp": 103,
     "ai": "elite",
     "sprite": "elite_ch10_c",
     "weight": 18,
@@ -2588,7 +2588,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 145,
+    "goldAmount": 80,
     "patterns": [
       {
         "id": "guardCharge",
@@ -2624,7 +2624,7 @@
         "damage": 112
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2636,7 +2636,7 @@
     "speed": 1.93,
     "damage": 97,
     "radius": 0.62,
-    "xp": 138,
+    "xp": 76,
     "ai": "elite",
     "sprite": "elite_ch11_a",
     "weight": 18,
@@ -2646,7 +2646,7 @@
     "shape": "hex",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 155,
+    "goldAmount": 85,
     "patterns": [
       {
         "id": "altarRing",
@@ -2681,7 +2681,7 @@
         "damage": 106
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2693,7 +2693,7 @@
     "speed": 2.15,
     "damage": 101,
     "radius": 0.68,
-    "xp": 170,
+    "xp": 94,
     "ai": "elite",
     "sprite": "elite_ch11_b",
     "weight": 18,
@@ -2703,7 +2703,7 @@
     "shape": "diamond",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 155,
+    "goldAmount": 85,
     "patterns": [
       {
         "id": "echoFan",
@@ -2736,7 +2736,7 @@
         "damage": 115
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true
@@ -2748,7 +2748,7 @@
     "speed": 2.06,
     "damage": 105,
     "radius": 0.62,
-    "xp": 200,
+    "xp": 110,
     "ai": "elite",
     "sprite": "elite_ch11_c",
     "weight": 18,
@@ -2758,7 +2758,7 @@
     "shape": "pentagon",
     "xpOrb": "gold",
     "goldChance": 1,
-    "goldAmount": 155,
+    "goldAmount": 85,
     "patterns": [
       {
         "id": "lordGuardDash",
@@ -2794,7 +2794,7 @@
         "damage": 123
       }
     ],
-    "knockbackResistance": 0.97,
+    "knockbackResistance": 0.99,
     "meleeWindup": 0.55,
     "attackCooldown": 1.2,
     "stunImmune": true

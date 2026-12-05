@@ -90,7 +90,7 @@
   "tierSummaryKB": {
     "boot": 765.4,
     "ch01": 1215.4,
-    "lazy": 9292.3
+    "lazy": 9291.9
   },
   "stageLazyBundles": {
     "ch01": [
@@ -201,8 +201,8 @@
     "ch02": 765.3,
     "ch04": 697.6
   },
-  "totalSprites": 73,
-  "totalKB": 11273.1,
+  "totalSprites": 83,
+  "totalKB": 19128.2,
   "sprites": {
     "archer": {
       "image": "archer/archer.webp",
@@ -521,7 +521,7 @@
     "diancang": {
       "image": "diancang/diancang.webp",
       "json": "diancang/diancang.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -625,7 +625,7 @@
     "emei": {
       "image": "emei/emei.webp",
       "json": "emei/emei.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -657,7 +657,7 @@
     "gaibang": {
       "image": "gaibang/gaibang.webp",
       "json": "gaibang/gaibang.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -714,7 +714,7 @@
     "huashan": {
       "image": "huashan/huashan.webp",
       "json": "huashan/huashan.json",
-      "priority": "boot",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -771,7 +771,7 @@
     "kongtong": {
       "image": "kongtong/kongtong.webp",
       "json": "kongtong/kongtong.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -803,7 +803,7 @@
     "kunlun": {
       "image": "kunlun/kunlun.webp",
       "json": "kunlun/kunlun.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -835,7 +835,7 @@
     "qingcheng": {
       "image": "qingcheng/qingcheng.webp",
       "json": "qingcheng/qingcheng.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -886,12 +886,12 @@
       ],
       "static": false,
       "bytes": 66536,
-      "kb": 65.0
+      "kb": 65
     },
     "shaolin": {
       "image": "shaolin/shaolin.webp",
       "json": "shaolin/shaolin.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -967,12 +967,12 @@
       ],
       "static": false,
       "bytes": 94168,
-      "kb": 92.0
+      "kb": 92
     },
     "wudang": {
       "image": "wudang/wudang.webp",
       "json": "wudang/wudang.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -1004,7 +1004,7 @@
     "zhongnan": {
       "image": "zhongnan/zhongnan.webp",
       "json": "zhongnan/zhongnan.json",
-      "priority": "lazy",
+      "priority": "rollback",
       "tier": "hero",
       "stage": null,
       "targetHeightPx": 192,
@@ -1361,7 +1361,7 @@
       ],
       "static": false,
       "bytes": 132064,
-      "kb": 129.0
+      "kb": 129
     },
     "miniboss_ch08_b": {
       "image": "miniboss_ch08_b/miniboss_ch08_b.webp",
@@ -1383,7 +1383,7 @@
       ],
       "static": false,
       "bytes": 152576,
-      "kb": 149.0
+      "kb": 149
     },
     "miniboss_ch09_a": {
       "image": "miniboss_ch09_a/miniboss_ch09_a.webp",
@@ -1561,7 +1561,7 @@
       ],
       "static": false,
       "bytes": 80922,
-      "kb": 79.0,
+      "kb": 79,
       "stage": "ch03"
     },
     "grunt_ch05": {
@@ -1873,7 +1873,7 @@
       ],
       "static": false,
       "bytes": 90156,
-      "kb": 88.0,
+      "kb": 88,
       "stage": "ch02"
     },
     "grunt_ch04": {
@@ -1971,6 +1971,336 @@
       "bytes": 71748,
       "kb": 70.1,
       "stage": "ch11"
+    },
+    "huashan_p35": {
+      "image": "huashan_p35/huashan_p35.webp",
+      "json": "huashan_p35/huashan_p35.json",
+      "priority": "boot",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 747666,
+      "kb": 730.1
+    },
+    "shaolin_p35": {
+      "image": "shaolin_p35/shaolin_p35.webp",
+      "json": "shaolin_p35/shaolin_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 804336,
+      "kb": 785.5
+    },
+    "wudang_p35": {
+      "image": "wudang_p35/wudang_p35.webp",
+      "json": "wudang_p35/wudang_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 803988,
+      "kb": 785.1
+    },
+    "emei_p35": {
+      "image": "emei_p35/emei_p35.webp",
+      "json": "emei_p35/emei_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 789922,
+      "kb": 771.4
+    },
+    "kunlun_p35": {
+      "image": "kunlun_p35/kunlun_p35.webp",
+      "json": "kunlun_p35/kunlun_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 910890,
+      "kb": 889.5
+    },
+    "kongtong_p35": {
+      "image": "kongtong_p35/kongtong_p35.webp",
+      "json": "kongtong_p35/kongtong_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 612470,
+      "kb": 598.1
+    },
+    "diancang_p35": {
+      "image": "diancang_p35/diancang_p35.webp",
+      "json": "diancang_p35/diancang_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 705256,
+      "kb": 688.7
+    },
+    "qingcheng_p35": {
+      "image": "qingcheng_p35/qingcheng_p35.webp",
+      "json": "qingcheng_p35/qingcheng_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 958714,
+      "kb": 936.2
+    },
+    "zhongnan_p35": {
+      "image": "zhongnan_p35/zhongnan_p35.webp",
+      "json": "zhongnan_p35/zhongnan_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 872686,
+      "kb": 852.2
+    },
+    "gaibang_p35": {
+      "image": "gaibang_p35/gaibang_p35.webp",
+      "json": "gaibang_p35/gaibang_p35.json",
+      "priority": "lazy",
+      "tier": "hero",
+      "stage": null,
+      "targetHeightPx": 192,
+      "static": false,
+      "atlasSize": [
+        2900,
+        2164
+      ],
+      "cell": [
+        358,
+        236
+      ],
+      "anims": [
+        "idle",
+        "run",
+        "attack",
+        "attack2",
+        "attack3",
+        "dash",
+        "die",
+        "ult",
+        "ult4",
+        "ult5",
+        "ult6",
+        "ult7"
+      ],
+      "bytes": 838100,
+      "kb": 818.5
     }
   }
 }

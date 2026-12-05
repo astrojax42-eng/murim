@@ -5,7 +5,7 @@
   "sect": "all",
   "duration": 480,
   "bossAt": 480,
-  "bossHpMult": 1.583,
+  "bossHpMult": 2.61,
   "map": "bloodMoonSeal",
   "boss": "boss_bloodlord",
   "floorColor": "#5c4b59",
@@ -25,12 +25,12 @@
   "hazard": {
     "type": "sealPillars",
     "name": "봉인 기둥",
-    "desc": "네 방향 봉인 기둥에서 22초마다 혈월 파동이 퍼진다. 1.2초 예고 고리를 피해 기둥 곁을 지나면 파동이 약해진다.",
-    "interval": 22,
+    "desc": "네 방향 봉인 기둥에서 혈월 파동이 퍼진다. 1.2초 예고 고리를 피해 기둥 곁을 지나면 파동이 약해진다.",
+    "interval": 13,
     "telegraph": 1.2,
     "pillars": 4,
-    "radius": 3.4,
-    "damage": 25
+    "radius": 4.2,
+    "damage": 90
   },
   "waves": [
     {
@@ -48,13 +48,13 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 14,
+          "perSec": 3.3,
           "hpMult": 1.55,
           "cap": 108
         },
         {
           "enemy": "netter",
-          "perSec": 3.2,
+          "perSec": 0.89,
           "hpMult": 4.7,
           "cap": 104
         },
@@ -107,13 +107,13 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 17.5,
+          "perSec": 4.12,
           "hpMult": 1.65,
           "cap": 110
         },
         {
           "enemy": "netter",
-          "perSec": 3.2,
+          "perSec": 0.89,
           "hpMult": 5,
           "cap": 106
         },
@@ -166,13 +166,13 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 17.5,
+          "perSec": 4.12,
           "hpMult": 1.74,
           "cap": 112
         },
         {
           "enemy": "netter",
-          "perSec": 3.2,
+          "perSec": 0.89,
           "hpMult": 5.29,
           "cap": 108
         },
@@ -193,12 +193,6 @@
           "perSec": 10.75,
           "hpMult": 0.72,
           "cap": 52
-        },
-        {
-          "enemy": "poisoner",
-          "perSec": 10.87,
-          "hpMult": 0.74,
-          "cap": 56
         },
         {
           "enemy": "grunt",
@@ -225,13 +219,13 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 17.5,
+          "perSec": 4.79,
           "hpMult": 2.38,
           "cap": 114
         },
         {
           "enemy": "netter",
-          "perSec": 3.2,
+          "perSec": 1.03,
           "hpMult": 7.23,
           "cap": 110
         },
@@ -252,12 +246,6 @@
           "perSec": 12.49,
           "hpMult": 0.98,
           "cap": 53
-        },
-        {
-          "enemy": "poisoner",
-          "perSec": 12.61,
-          "hpMult": 1.01,
-          "cap": 58
         },
         {
           "enemy": "grunt",
@@ -284,25 +272,25 @@
       "spawns": [
         {
           "enemy": "shaman",
-          "perSec": 12,
+          "perSec": 13.5,
           "hpMult": 2.48,
           "cap": 110
         },
         {
           "enemy": "poisoner",
-          "perSec": 15.56,
+          "perSec": 17.5,
           "hpMult": 1.43,
           "cap": 26
         },
         {
           "enemy": "shield",
-          "perSec": 14.37,
+          "perSec": 22.45,
           "hpMult": 1.1,
           "cap": 30
         },
         {
           "enemy": "grunt",
-          "perSec": 14.32,
+          "perSec": 22.38,
           "hpMult": 7.33,
           "cap": 46
         }
@@ -324,33 +312,33 @@
       "spawns": [
         {
           "enemy": "jiangshi",
-          "perSec": 20.41,
+          "perSec": 31.89,
           "hpMult": 1.74,
           "cap": 50
         },
         {
           "enemy": "poisoner",
-          "perSec": 20.34,
+          "perSec": 57.85,
           "hpMult": 1.78,
-          "cap": 26
+          "cap": 30
         },
         {
           "enemy": "shield",
-          "perSec": 16.64,
+          "perSec": 26,
           "hpMult": 1.38,
           "cap": 30
         },
         {
           "enemy": "grunt",
-          "perSec": 15.31,
+          "perSec": 23.93,
           "hpMult": 9.16,
           "cap": 38
         },
         {
           "enemy": "shaman",
-          "perSec": 16.64,
+          "perSec": 47.31,
           "hpMult": 1.6,
-          "cap": 16
+          "cap": 18
         }
       ]
     },
@@ -377,9 +365,9 @@
         },
         {
           "enemy": "poisoner",
-          "perSec": 27.39,
+          "perSec": 49.85,
           "hpMult": 2.07,
-          "cap": 26
+          "cap": 30
         },
         {
           "enemy": "shield",
@@ -395,9 +383,9 @@
         },
         {
           "enemy": "shaman",
-          "perSec": 22.41,
+          "perSec": 40.79,
           "hpMult": 1.86,
-          "cap": 16
+          "cap": 18
         }
       ]
     },
@@ -424,9 +412,9 @@
         },
         {
           "enemy": "poisoner",
-          "perSec": 38.91,
+          "perSec": 70.82,
           "hpMult": 2.32,
-          "cap": 26
+          "cap": 30
         },
         {
           "enemy": "shield",
@@ -442,9 +430,9 @@
         },
         {
           "enemy": "shaman",
-          "perSec": 31.83,
+          "perSec": 57.93,
           "hpMult": 2.08,
-          "cap": 16
+          "cap": 18
         }
       ]
     },
@@ -548,55 +536,55 @@
       "at": 40,
       "enemy": "elite_ch11_a",
       "count": 1,
-      "hpMult": 0.72
+      "hpMult": 1.508
     },
     {
       "at": 68,
       "enemy": "elite_ch11_a",
       "count": 1,
-      "hpMult": 0.95
+      "hpMult": 1.989
     },
     {
       "at": 96,
       "enemy": "elite_ch11_a",
       "count": 1,
-      "hpMult": 1.22
+      "hpMult": 2.555
     },
     {
       "at": 124,
       "enemy": "elite_ch11_b",
       "count": 1,
-      "hpMult": 1.36
+      "hpMult": 2.849
     },
     {
       "at": 152,
       "enemy": "elite_ch11_b",
-      "count": 2,
-      "hpMult": 1.68
+      "count": 3,
+      "hpMult": 3.52
     },
     {
       "at": 182,
       "enemy": "elite_ch11_b",
-      "count": 2,
-      "hpMult": 1.98
+      "count": 3,
+      "hpMult": 4.147
     },
     {
       "at": 212,
       "enemy": "elite_ch11_c",
-      "count": 2,
-      "hpMult": 2.28
+      "count": 3,
+      "hpMult": 4.775
     },
     {
       "at": 240,
       "enemy": "elite_ch11_c",
-      "count": 2,
-      "hpMult": 2.58
+      "count": 3,
+      "hpMult": 5.404
     },
     {
       "at": 264,
       "enemy": "elite_ch11_c",
-      "count": 2,
-      "hpMult": 2.9
+      "count": 3,
+      "hpMult": 6.073
     }
   ],
   "events": [
@@ -1137,14 +1125,14 @@
     {
       "night": 1,
       "id": "ch11_n1",
-      "name": "제1밤",
+      "name": "첫째 밤",
       "storyIntroKey": "night.ch11_n1.intro",
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch11_n1",
-      "bossHpMult": 1.583,
+      "bossHpMult": 2.61,
       "silverMult": 2.579,
-      "enrageStartSec": 50,
+      "enrageStartSec": 45,
       "freeRevivals": 0,
       "preBossHeal": {
         "atSec": 288,
@@ -1175,13 +1163,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 14,
+              "perSec": 3.3,
               "hpMult": 1.55,
               "cap": 108
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 4.7,
               "cap": 104
             },
@@ -1234,13 +1222,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.12,
               "hpMult": 1.65,
               "cap": 110
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5,
               "cap": 106
             },
@@ -1293,13 +1281,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.12,
               "hpMult": 1.74,
               "cap": 112
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5.29,
               "cap": 108
             },
@@ -1320,12 +1308,6 @@
               "perSec": 7.42,
               "hpMult": 0.72,
               "cap": 52
-            },
-            {
-              "enemy": "poisoner",
-              "perSec": 7.49,
-              "hpMult": 0.74,
-              "cap": 56
             },
             {
               "enemy": "grunt",
@@ -1352,13 +1334,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.79,
               "hpMult": 2.38,
               "cap": 114
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 1.03,
               "hpMult": 7.23,
               "cap": 110
             },
@@ -1379,12 +1361,6 @@
               "perSec": 11.87,
               "hpMult": 0.98,
               "cap": 53
-            },
-            {
-              "enemy": "poisoner",
-              "perSec": 11.98,
-              "hpMult": 1.01,
-              "cap": 58
             },
             {
               "enemy": "grunt",
@@ -1411,25 +1387,25 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 12,
+              "perSec": 13.5,
               "hpMult": 2.48,
               "cap": 110
             },
             {
               "enemy": "poisoner",
-              "perSec": 14.71,
+              "perSec": 16.55,
               "hpMult": 1.43,
               "cap": 26
             },
             {
               "enemy": "shield",
-              "perSec": 13.58,
+              "perSec": 21.23,
               "hpMult": 1.1,
               "cap": 30
             },
             {
               "enemy": "grunt",
-              "perSec": 13.53,
+              "perSec": 21.14,
               "hpMult": 7.33,
               "cap": 46
             }
@@ -1451,33 +1427,33 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 19.3,
+              "perSec": 30.16,
               "hpMult": 1.74,
               "cap": 50
             },
             {
               "enemy": "poisoner",
-              "perSec": 19.23,
+              "perSec": 54.69,
               "hpMult": 1.78,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
-              "perSec": 15.74,
+              "perSec": 24.6,
               "hpMult": 1.38,
               "cap": 30
             },
             {
               "enemy": "grunt",
-              "perSec": 14.48,
+              "perSec": 22.63,
               "hpMult": 9.16,
               "cap": 38
             },
             {
               "enemy": "shaman",
-              "perSec": 15.74,
+              "perSec": 44.76,
               "hpMult": 1.6,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -1504,9 +1480,9 @@
             },
             {
               "enemy": "poisoner",
-              "perSec": 25.9,
+              "perSec": 47.14,
               "hpMult": 2.07,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
@@ -1522,9 +1498,9 @@
             },
             {
               "enemy": "shaman",
-              "perSec": 21.19,
+              "perSec": 38.57,
               "hpMult": 1.86,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -1551,9 +1527,9 @@
             },
             {
               "enemy": "poisoner",
-              "perSec": 36.79,
+              "perSec": 66.96,
               "hpMult": 2.32,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
@@ -1569,9 +1545,9 @@
             },
             {
               "enemy": "shaman",
-              "perSec": 30.1,
+              "perSec": 54.78,
               "hpMult": 2.08,
-              "cap": 16
+              "cap": 18
             }
           ]
         }
@@ -1581,55 +1557,55 @@
           "at": 40,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.72
+          "hpMult": 1.508
         },
         {
           "at": 68,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.95
+          "hpMult": 1.989
         },
         {
           "at": 96,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.22
+          "hpMult": 2.555
         },
         {
           "at": 124,
           "enemy": "elite_ch11_b",
           "count": 1,
-          "hpMult": 1.36
+          "hpMult": 2.849
         },
         {
           "at": 152,
           "enemy": "elite_ch11_b",
-          "count": 2,
-          "hpMult": 1.68
+          "count": 3,
+          "hpMult": 3.52
         },
         {
           "at": 182,
           "enemy": "elite_ch11_b",
-          "count": 2,
-          "hpMult": 1.98
+          "count": 3,
+          "hpMult": 4.147
         },
         {
           "at": 212,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.28
+          "count": 3,
+          "hpMult": 4.775
         },
         {
           "at": 240,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.58
+          "count": 3,
+          "hpMult": 5.404
         },
         {
           "at": 264,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.9
+          "count": 3,
+          "hpMult": 6.073
         }
       ],
       "midBosses": [
@@ -1671,19 +1647,81 @@
         "lethalRatio": 1
       },
       "firstClearBonusSilver": 8177,
-      "damageMult": 2.1
+      "damageMult": 2.1,
+      "climaxPlan": [
+        {
+          "slotIndex": 1,
+          "baseAtSec": 46,
+          "jitterSec": 4,
+          "type": "beacon_quick",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1.05
+        },
+        {
+          "slotIndex": 2,
+          "baseAtSec": 98,
+          "jitterSec": 4,
+          "type": "horde_stampede",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 0.75
+        },
+        {
+          "slotIndex": 3,
+          "baseAtSec": 148,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 1.24
+        },
+        {
+          "slotIndex": 4,
+          "baseAtSec": 190,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1
+        },
+        {
+          "slotIndex": 5,
+          "baseAtSec": 226,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 1.32
+        },
+        {
+          "slotIndex": 6,
+          "baseAtSec": 260,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1.1
+        }
+      ]
     },
     {
       "night": 2,
       "id": "ch11_n2",
-      "name": "제2밤",
+      "name": "둘째 밤",
       "storyIntroKey": "night.ch11_n2.intro",
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch11_n2",
-      "bossHpMult": 1.665,
+      "bossHpMult": 3.056,
       "silverMult": 2.909,
-      "enrageStartSec": 50,
+      "enrageStartSec": 45,
       "freeRevivals": 0,
       "preBossHeal": {
         "atSec": 288,
@@ -1714,13 +1752,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 14,
+              "perSec": 3.3,
               "hpMult": 1.55,
               "cap": 108
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 4.7,
               "cap": 104
             },
@@ -1773,13 +1811,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.12,
               "hpMult": 1.65,
               "cap": 110
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5,
               "cap": 106
             },
@@ -1832,13 +1870,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.12,
               "hpMult": 1.74,
               "cap": 112
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5.29,
               "cap": 108
             },
@@ -1859,12 +1897,6 @@
               "perSec": 7.42,
               "hpMult": 0.72,
               "cap": 52
-            },
-            {
-              "enemy": "poisoner",
-              "perSec": 7.49,
-              "hpMult": 0.74,
-              "cap": 56
             },
             {
               "enemy": "grunt",
@@ -1891,13 +1923,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.79,
               "hpMult": 2.38,
               "cap": 114
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 1.03,
               "hpMult": 7.23,
               "cap": 110
             },
@@ -1918,12 +1950,6 @@
               "perSec": 12.29,
               "hpMult": 0.98,
               "cap": 53
-            },
-            {
-              "enemy": "poisoner",
-              "perSec": 12.41,
-              "hpMult": 1.01,
-              "cap": 58
             },
             {
               "enemy": "grunt",
@@ -1950,25 +1976,25 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 12,
+              "perSec": 13.5,
               "hpMult": 2.48,
               "cap": 110
             },
             {
               "enemy": "poisoner",
-              "perSec": 15.28,
+              "perSec": 17.19,
               "hpMult": 1.43,
               "cap": 26
             },
             {
               "enemy": "shield",
-              "perSec": 14.11,
+              "perSec": 22.05,
               "hpMult": 1.1,
               "cap": 30
             },
             {
               "enemy": "grunt",
-              "perSec": 14.06,
+              "perSec": 21.96,
               "hpMult": 7.33,
               "cap": 46
             }
@@ -1990,33 +2016,33 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 20.05,
+              "perSec": 31.32,
               "hpMult": 1.74,
               "cap": 50
             },
             {
               "enemy": "poisoner",
-              "perSec": 19.97,
+              "perSec": 56.8,
               "hpMult": 1.78,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
-              "perSec": 16.34,
+              "perSec": 25.54,
               "hpMult": 1.38,
               "cap": 30
             },
             {
               "enemy": "grunt",
-              "perSec": 15.03,
+              "perSec": 23.49,
               "hpMult": 9.16,
               "cap": 38
             },
             {
               "enemy": "shaman",
-              "perSec": 16.34,
+              "perSec": 46.46,
               "hpMult": 1.6,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -2043,9 +2069,9 @@
             },
             {
               "enemy": "poisoner",
-              "perSec": 26.89,
+              "perSec": 48.94,
               "hpMult": 2.07,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
@@ -2061,9 +2087,9 @@
             },
             {
               "enemy": "shaman",
-              "perSec": 22,
+              "perSec": 40.04,
               "hpMult": 1.86,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -2090,9 +2116,9 @@
             },
             {
               "enemy": "poisoner",
-              "perSec": 38.2,
+              "perSec": 69.52,
               "hpMult": 2.32,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
@@ -2108,9 +2134,9 @@
             },
             {
               "enemy": "shaman",
-              "perSec": 31.26,
+              "perSec": 56.89,
               "hpMult": 2.08,
-              "cap": 16
+              "cap": 18
             }
           ]
         }
@@ -2120,55 +2146,55 @@
           "at": 40,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.72
+          "hpMult": 1.508
         },
         {
           "at": 68,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.95
+          "hpMult": 1.989
         },
         {
           "at": 96,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.22
+          "hpMult": 2.555
         },
         {
           "at": 124,
           "enemy": "elite_ch11_b",
           "count": 1,
-          "hpMult": 1.36
+          "hpMult": 2.849
         },
         {
           "at": 152,
           "enemy": "elite_ch11_b",
-          "count": 2,
-          "hpMult": 1.68
+          "count": 3,
+          "hpMult": 3.52
         },
         {
           "at": 182,
           "enemy": "elite_ch11_b",
-          "count": 2,
-          "hpMult": 1.98
+          "count": 3,
+          "hpMult": 4.147
         },
         {
           "at": 212,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.28
+          "count": 3,
+          "hpMult": 4.775
         },
         {
           "at": 240,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.58
+          "count": 3,
+          "hpMult": 5.404
         },
         {
           "at": 264,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.9
+          "count": 3,
+          "hpMult": 6.073
         }
       ],
       "midBosses": [
@@ -2210,19 +2236,81 @@
         "lethalRatio": 1
       },
       "firstClearBonusSilver": 9226,
-      "damageMult": 2.1
+      "damageMult": 2.1,
+      "climaxPlan": [
+        {
+          "slotIndex": 1,
+          "baseAtSec": 46,
+          "jitterSec": 4,
+          "type": "beacon_quick",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1.05
+        },
+        {
+          "slotIndex": 2,
+          "baseAtSec": 98,
+          "jitterSec": 4,
+          "type": "horde_stampede",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 0.75
+        },
+        {
+          "slotIndex": 3,
+          "baseAtSec": 148,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 1.24
+        },
+        {
+          "slotIndex": 4,
+          "baseAtSec": 190,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1
+        },
+        {
+          "slotIndex": 5,
+          "baseAtSec": 226,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 1.32
+        },
+        {
+          "slotIndex": 6,
+          "baseAtSec": 260,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1.1
+        }
+      ]
     },
     {
       "night": 3,
       "id": "ch11_n3",
-      "name": "제3밤 · 최종 결전",
+      "name": "셋째 밤 · 최종 결전",
       "storyIntroKey": "night.ch11_n3.intro",
       "duration": 480,
       "bossAt": 480,
       "boss": "boss_bloodlord",
-      "bossHpMult": 1.694,
+      "bossHpMult": 3.11,
       "silverMult": 2.975,
-      "enrageStartSec": 52,
+      "enrageStartSec": 45,
       "freeRevivals": 0,
       "preBossHeal": {
         "atSec": 468,
@@ -2253,13 +2341,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 14,
+              "perSec": 3.3,
               "hpMult": 1.69,
               "cap": 108
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5.13,
               "cap": 104
             },
@@ -2312,13 +2400,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.12,
               "hpMult": 1.79,
               "cap": 110
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5.46,
               "cap": 106
             },
@@ -2371,13 +2459,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.12,
               "hpMult": 1.74,
               "cap": 112
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 0.89,
               "hpMult": 5.29,
               "cap": 108
             },
@@ -2398,12 +2486,6 @@
               "perSec": 7.42,
               "hpMult": 0.72,
               "cap": 52
-            },
-            {
-              "enemy": "poisoner",
-              "perSec": 7.49,
-              "hpMult": 0.74,
-              "cap": 56
             },
             {
               "enemy": "grunt",
@@ -2430,13 +2512,13 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 17.5,
+              "perSec": 4.79,
               "hpMult": 2.38,
               "cap": 114
             },
             {
               "enemy": "netter",
-              "perSec": 3.2,
+              "perSec": 1.03,
               "hpMult": 7.23,
               "cap": 110
             },
@@ -2457,12 +2539,6 @@
               "perSec": 12.49,
               "hpMult": 0.98,
               "cap": 53
-            },
-            {
-              "enemy": "poisoner",
-              "perSec": 12.61,
-              "hpMult": 1.01,
-              "cap": 58
             },
             {
               "enemy": "grunt",
@@ -2489,25 +2565,25 @@
           "spawns": [
             {
               "enemy": "shaman",
-              "perSec": 12,
+              "perSec": 13.5,
               "hpMult": 2.48,
               "cap": 110
             },
             {
               "enemy": "poisoner",
-              "perSec": 15.56,
+              "perSec": 17.5,
               "hpMult": 1.43,
               "cap": 26
             },
             {
               "enemy": "shield",
-              "perSec": 14.37,
+              "perSec": 22.45,
               "hpMult": 1.1,
               "cap": 30
             },
             {
               "enemy": "grunt",
-              "perSec": 14.32,
+              "perSec": 22.38,
               "hpMult": 7.33,
               "cap": 46
             }
@@ -2529,33 +2605,33 @@
           "spawns": [
             {
               "enemy": "jiangshi",
-              "perSec": 20.41,
+              "perSec": 31.89,
               "hpMult": 1.74,
               "cap": 50
             },
             {
               "enemy": "poisoner",
-              "perSec": 20.34,
+              "perSec": 57.85,
               "hpMult": 1.78,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
-              "perSec": 16.64,
+              "perSec": 26,
               "hpMult": 1.38,
               "cap": 30
             },
             {
               "enemy": "grunt",
-              "perSec": 15.31,
+              "perSec": 23.93,
               "hpMult": 9.16,
               "cap": 38
             },
             {
               "enemy": "shaman",
-              "perSec": 16.64,
+              "perSec": 47.31,
               "hpMult": 1.6,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -2582,9 +2658,9 @@
             },
             {
               "enemy": "poisoner",
-              "perSec": 27.39,
+              "perSec": 49.85,
               "hpMult": 2.07,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
@@ -2600,9 +2676,9 @@
             },
             {
               "enemy": "shaman",
-              "perSec": 22.41,
+              "perSec": 40.79,
               "hpMult": 1.86,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -2629,9 +2705,9 @@
             },
             {
               "enemy": "poisoner",
-              "perSec": 38.91,
+              "perSec": 70.82,
               "hpMult": 2.32,
-              "cap": 26
+              "cap": 30
             },
             {
               "enemy": "shield",
@@ -2647,9 +2723,9 @@
             },
             {
               "enemy": "shaman",
-              "perSec": 31.83,
+              "perSec": 57.93,
               "hpMult": 2.08,
-              "cap": 16
+              "cap": 18
             }
           ]
         },
@@ -2753,55 +2829,55 @@
           "at": 40,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.72
+          "hpMult": 1.508
         },
         {
           "at": 68,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 0.95
+          "hpMult": 1.989
         },
         {
           "at": 96,
           "enemy": "elite_ch11_a",
           "count": 1,
-          "hpMult": 1.22
+          "hpMult": 2.555
         },
         {
           "at": 124,
           "enemy": "elite_ch11_b",
           "count": 1,
-          "hpMult": 1.36
+          "hpMult": 2.849
         },
         {
           "at": 152,
           "enemy": "elite_ch11_b",
-          "count": 2,
-          "hpMult": 1.68
+          "count": 3,
+          "hpMult": 3.52
         },
         {
           "at": 182,
           "enemy": "elite_ch11_b",
-          "count": 2,
-          "hpMult": 1.98
+          "count": 3,
+          "hpMult": 4.147
         },
         {
           "at": 212,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.28
+          "count": 3,
+          "hpMult": 4.775
         },
         {
           "at": 240,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.58
+          "count": 3,
+          "hpMult": 5.404
         },
         {
           "at": 264,
           "enemy": "elite_ch11_c",
-          "count": 2,
-          "hpMult": 2.9
+          "count": 3,
+          "hpMult": 6.073
         }
       ],
       "midBosses": [
@@ -2850,8 +2926,70 @@
         "lethalRatio": 1
       },
       "firstClearBonusSilver": 9435,
-      "damageMult": 2.1
+      "damageMult": 2.1,
+      "climaxPlan": [
+        {
+          "slotIndex": 1,
+          "baseAtSec": 46,
+          "jitterSec": 4,
+          "type": "beacon_quick",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1.05
+        },
+        {
+          "slotIndex": 2,
+          "baseAtSec": 98,
+          "jitterSec": 4,
+          "type": "horde_stampede",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 0.75
+        },
+        {
+          "slotIndex": 3,
+          "baseAtSec": 148,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 1.24
+        },
+        {
+          "slotIndex": 4,
+          "baseAtSec": 190,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1
+        },
+        {
+          "slotIndex": 5,
+          "baseAtSec": 226,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 1.32
+        },
+        {
+          "slotIndex": 6,
+          "baseAtSec": 260,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "elite_duel"
+          ],
+          "intensity": 1.1
+        }
+      ]
     }
   ],
-  "enrageStartSec": 50
+  "enrageStartSec": 45
 }

@@ -1,5 +1,5 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261205-193921-3aec57";
+const BUILD_VERSION = "20261206-035616-bd79df";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 // E1_115: In-flight dedupe + per-session revalidation throttle for story/ending images (0 duplicate requests on Fast 3G!)
@@ -14,6 +14,7 @@ const CORE_SHELL = [
   './assets/pwa/icon-512.png',
   './assets/manifest.json',
   './assets/audio/manifest.json',
+  './assets/sprites/manifest.json',
   './data/characters.json',
   './data/skills.json',
   './data/enemies.json',
@@ -23,6 +24,8 @@ const CORE_SHELL = [
   './data/audio.json',
   './data/controls.json',
 ];
+// E1_264: Legacy 2.5-head hero sprites are rollback-only — NEVER precached in CORE_SHELL or stored in SW offline cache!
+const LEGACY_HERO_SPRITE_RE = /^assets\/sprites\/(huashan|shaolin|wudang|emei|kunlun|kongtong|diancang|qingcheng|zhongnan|gaibang)\//i;
 
 function canonicalUrl(rawUrl) {
   const u = new URL(rawUrl, self.location.href);
@@ -95,7 +98,13 @@ self.addEventListener('fetch', (event) => {
   const isDataOrManifest =
     (relPath.startsWith('data/') && relPath.endsWith('.json')) ||
     relPath === 'assets/manifest.json' ||
-    relPath === 'assets/audio/manifest.json';
+    relPath === 'assets/audio/manifest.json' ||
+    relPath === 'assets/sprites/manifest.json';
+
+  // E1_264: Rollback-only legacy 2.5-head hero sprites bypass SW offline cache (fetched on-demand ONLY if heroP35All=false!)
+  if (LEGACY_HERO_SPRITE_RE.test(relPath)) {
+    return;
+  }
 
   // 1) Network-First (cache only on network failure / offline): HTML, data/*.json, manifests
   if (isNavOrHtml || isDataOrManifest) {

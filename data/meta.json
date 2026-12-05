@@ -29,7 +29,15 @@
     "slashFeelV4Escalation": true,
     "hitFeelHeavyV1": true,
     "antiStandstillV1": true,
-    "combatReadabilityV1": false
+    "combatReadabilityV1": false,
+    "firstRunSilverFloor": true,
+    "climaxDirectorV1": true,
+    "handFeelV1": true,
+    "haomunCollection": true,
+    "companionSynergyV2": true,
+    "treasureGuideV1": true,
+    "heroP35All": true,
+    "antiKiteNarrowV1": true
   },
   "upgrades": [
     {
@@ -1000,9 +1008,9 @@
     "magnetChance": 0.016,
     "firecrackerChance": 0,
     "redOrbChance": 0.06,
-    "earlyDumplingMult": 1.5,
+    "earlyDumplingMult": 1.45,
     "earlyDumplingSec": 120,
-    "dumplingHealPercent": 0.22,
+    "dumplingHealPercent": 0.2,
     "dumplingLowHpThreshold": 0.35,
     "dumplingLowHpMult": 1.5,
     "dumplingPitySec": 68,
@@ -1073,13 +1081,15 @@
     "archerLeadFactor": 0.96,
     "armorFormula": "ratio",
     "armorRatioK": 15,
-    "normalMobDamagePerChapter": 0.24,
-    "normalMobScaleMaxBaseDamage": 8,
-    "normalMobScaledDamageCap": 21,
+    "normalMobDamagePerChapter": 0.23,
+    "normalMobScaleMaxBaseDamage": 24,
+    "normalMobScaledDamageCap": 30,
     "armorRatioInvulnSec": 0.41,
     "spawnAheadBiasCh01": 0,
     "spawnAheadBiasLate": 0.24,
-    "enemyZoneDamagePerChapter": 0.08
+    "enemyZoneDamagePerChapter": 0.13,
+    "enemyZoneScaledDamageCap": 46,
+    "enemyZoneScaleMaxBaseDamage": 8
   },
   "solo": {
     "greed": 0,
@@ -1120,7 +1130,8 @@
       "minElapsedSec": 15,
       "minKills": 25,
       "floorSilver": 20,
-      "mode": "maxFloor"
+      "mode": "maxFloor",
+      "firstRunFloorSilver": 45
     }
   },
   "enemyAggression": {
@@ -1494,12 +1505,12 @@
     "arenaMinRadius": 8,
     "pursuitFarDist": 4.8,
     "pursuitFarSec": 1.4,
-    "pursuitTelegraphSec": 0.78,
+    "pursuitTelegraphSec": 1,
     "pursuitLagSec": 0.35,
     "pursuitRadius": 3.3,
     "pursuitOpenSec": 1.5,
-    "pursuitDamageMult": 1.35,
-    "pursuitCooldownSec": 2.3,
+    "pursuitDamageMult": 1.25,
+    "pursuitCooldownSec": 2.6,
     "edgePullRatio": 0.72,
     "proximityRadius": 4,
     "proximityBonus": 0.25,
@@ -1702,9 +1713,9 @@
     }
   },
   "healPaths": {
-    "levelUpHealPercent": 0.06,
-    "eliteKillHealPercent": 0.035,
-    "midBossKillHealPercent": 0.12,
+    "levelUpHealPercent": 0.032,
+    "eliteKillHealPercent": 0.025,
+    "midBossKillHealPercent": 0.1,
     "xpBurstHeal": false,
     "note": "체력 회복은 위기 만두·레벨업(2%)·정예(4%)·소두목(15%)·조식 수련으로 절제해 긴장감을 유지한다."
   },
@@ -2205,7 +2216,7 @@
   ],
   "beaconHealZone": {
     "radius": 3.5,
-    "healPctPerSec": 0.036,
+    "healPctPerSec": 0.017,
     "durationSec": 32
   },
   "daily": {
@@ -2833,7 +2844,7 @@
       "regenPctPerSec": 0.022
     },
     "extraSpawnRewardMult": 1,
-    "aheadInterceptRewardMult": 0.56,
+    "aheadInterceptRewardMult": 0.46,
     "xpRewardMult": 1,
     "silverRewardMult": 1,
     "wolfHowlLeadSec": 0.48,
@@ -2842,7 +2853,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-193921-3aec57",
+  "build": "20261206-035616-bd79df",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3054,10 +3065,11 @@
         "tier": "beompum",
         "name": "무명 호신패",
         "stats": {
-          "maxHp": 5
+          "maxHp": 6,
+          "armor": 0.12
         },
-        "desc": "최대 체력 +5",
-        "detailDesc": "최대 체력 +5.\n초반 생존을 돕는 기본 생존 장신구."
+        "desc": "체력 +6 · 피해 약 -0.8%",
+        "detailDesc": "최대 체력 +6, 받는 피해 약 -0.8%(방어 +0.12).\n초반 생존을 돕는 기본 생존 보물."
       },
       {
         "id": "surv_2",
@@ -3065,11 +3077,12 @@
         "tier": "sangpum",
         "name": "청동 심갑패",
         "stats": {
-          "maxHp": 8,
-          "armor": 0.2
+          "maxHp": 14,
+          "armor": 1,
+          "regen": 0.08
         },
-        "desc": "체력 +8 · 방어 +0.2",
-        "detailDesc": "최대 체력 +8, 방어 +0.2.\n스치는 피해를 줄여 초반 포위를 버팁니다."
+        "desc": "체력 +14 · 피해 약 -6.3% · 분당 회복 +5",
+        "detailDesc": "최대 체력 +14, 받는 피해 약 -6.3%(방어 +1.0), 분당 체력 +4.8 회복.\n스치는 피해를 줄여 초반 포위를 버팁니다."
       },
       {
         "id": "surv_3",
@@ -3077,12 +3090,12 @@
         "tier": "jinpum",
         "name": "백옥 연명주",
         "stats": {
-          "maxHp": 10,
-          "armor": 0.35,
-          "regen": 0.02
+          "maxHp": 19,
+          "armor": 2,
+          "regen": 0.11
         },
-        "desc": "체력+10·방어+0.35·회복+0.02",
-        "detailDesc": "최대 체력 +10, 방어 +0.35, 매초 체력 +0.02 회복.\n중반 장기전 체력 유지에 유리합니다."
+        "desc": "체력 +19 · 피해 약 -11.8% · 분당 회복 +7",
+        "detailDesc": "최대 체력 +19, 받는 피해 약 -11.8%(방어 +2.0), 분당 체력 +6.6 회복.\n중반 장기전과 독·화살비 구간 체력 유지에 유리합니다."
       },
       {
         "id": "surv_4",
@@ -3091,11 +3104,11 @@
         "name": "천년 설련옥",
         "stats": {
           "maxHp": 20,
-          "armor": 0.55,
-          "regen": 0.04
+          "armor": 2.2,
+          "regen": 0.12
         },
-        "desc": "체력+20·방어+0.55·회복+0.04",
-        "detailDesc": "최대 체력 +20, 방어 +0.55, 매초 체력 +0.04 회복.\n후반 고난도 보스전을 버티는 최상위 생존 장신구."
+        "desc": "체력 +20 · 피해 약 -12.8% · 분당 회복 +7",
+        "detailDesc": "최대 체력 +20, 받는 피해 약 -12.8%(방어 +2.2), 분당 체력 +7.2 회복.\n후반 고난도 보스전을 버티는 최상위 생존 보물."
       },
       {
         "id": "atk_1",
@@ -3103,10 +3116,12 @@
         "tier": "beompum",
         "name": "무쇠 검수",
         "stats": {
-          "might": 0.02
+          "might": 0.025,
+          "critChance": 0.01,
+          "cooldown": -0.008
         },
-        "desc": "모든 공격 피해 +2%",
-        "detailDesc": "모든 공격 피해 +2%.\n초반 적 무리 정리를 돕는 기본 공격 장신구."
+        "desc": "공격 +2.5% · 치명 +1% · 대기 -0.8%",
+        "detailDesc": "모든 공격 피해 +2.5%, 치명타 확률 +1%, 무공 재사용 대기 -0.8%.\n초반 적 무리 정리를 돕는 기본 공격 보물."
       },
       {
         "id": "atk_2",
@@ -3114,11 +3129,12 @@
         "tier": "sangpum",
         "name": "적동 패도장",
         "stats": {
-          "might": 0.03,
-          "critChance": 0.008
+          "might": 0.048,
+          "critChance": 0.022,
+          "cooldown": -0.018
         },
-        "desc": "공격 +3% · 치명 +0.8%",
-        "detailDesc": "모든 공격 피해 +3%, 치명타 확률 +0.8%.\n급소 일격 비중을 높이는 공격 장신구."
+        "desc": "공격 +4.8% · 치명 +2.2% · 대기 -1.8%",
+        "detailDesc": "모든 공격 피해 +4.8%, 치명타 확률 +2.2%, 무공 재사용 대기 -1.8%.\n급소 일격 비중을 높이는 공격 보물."
       },
       {
         "id": "atk_3",
@@ -3126,12 +3142,12 @@
         "tier": "jinpum",
         "name": "흑철 파군인",
         "stats": {
-          "might": 0.04,
-          "critChance": 0.01,
-          "cooldown": -0.005
+          "might": 0.072,
+          "critChance": 0.038,
+          "cooldown": -0.032
         },
-        "desc": "공격+4%·치명+1%·대기-0.5%",
-        "detailDesc": "공격 +4%, 치명 +1%, 무공 재사용 대기 -0.5%.\n공격 회전과 일격 화력을 함께 끌어올립니다."
+        "desc": "공격 +7.2% · 치명 +3.8% · 대기 -3.2%",
+        "detailDesc": "모든 공격 피해 +7.2%, 치명타 확률 +3.8%, 무공 재사용 대기 -3.2%.\n공격 회전과 일격 화력을 함께 끌어올립니다."
       },
       {
         "id": "atk_4",
@@ -3140,11 +3156,11 @@
         "name": "혈옥 무극인",
         "stats": {
           "might": 0.1,
-          "critChance": 0.015,
-          "cooldown": -0.01
+          "critChance": 0.052,
+          "cooldown": -0.042
         },
-        "desc": "공격+10%·치명+1.5%·대기-1%",
-        "detailDesc": "공격 +10%, 치명 +1.5%, 무공 재사용 대기 -1%.\n전투 화력을 극대화하는 최상위 공격 장신구."
+        "desc": "공격 +10% · 치명 +5.2% · 대기 -4.2%",
+        "detailDesc": "모든 공격 피해 +10%, 치명타 확률 +5.2%, 무공 재사용 대기 -4.2%.\n전투 화력을 극대화하는 최상위 공격 보물."
       },
       {
         "id": "mob_1",
@@ -3152,10 +3168,11 @@
         "tier": "beompum",
         "name": "가죽 경공띠",
         "stats": {
-          "moveSpeed": 0.025
+          "moveSpeed": 0.028,
+          "dashCooldownMult": 0.96
         },
-        "desc": "이동 속도 +2.5%",
-        "detailDesc": "이동 속도 +2.5%.\n포위망 이탈을 돕는 기본 기동 장신구."
+        "desc": "이동 +2.8% · 경공 대기 -4%",
+        "detailDesc": "이동 속도 +2.8%, 경공(회피) 재사용 대기 -4%.\n포위망 이탈을 돕는 기본 기동 보물."
       },
       {
         "id": "mob_2",
@@ -3163,11 +3180,11 @@
         "tier": "sangpum",
         "name": "청풍 비연패",
         "stats": {
-          "moveSpeed": 0.04,
-          "dashCooldownMult": 0.96
+          "moveSpeed": 0.046,
+          "dashCooldownMult": 0.92
         },
-        "desc": "이동 +4% · 경공 대기 -4%",
-        "detailDesc": "이동 속도 +4%, 경공(회피) 재사용 대기 -4%.\n빠른 자리 이동과 회피에 유리합니다."
+        "desc": "이동 +4.6% · 경공 대기 -8%",
+        "detailDesc": "이동 속도 +4.6%, 경공(회피) 재사용 대기 -8%.\n빠른 자리 이동과 회피에 유리합니다."
       },
       {
         "id": "mob_3",
@@ -3175,11 +3192,11 @@
         "tier": "jinpum",
         "name": "운무 답설령",
         "stats": {
-          "moveSpeed": 0.055,
-          "dashCooldownMult": 0.93
+          "moveSpeed": 0.062,
+          "dashCooldownMult": 0.87
         },
-        "desc": "이동 +5.5% · 경공 대기 -7%",
-        "detailDesc": "이동 속도 +5.5%, 경공(회피) 재사용 대기 -7%.\n보스 예고 장판과 추격을 피하기 좋습니다."
+        "desc": "이동 +6.2% · 경공 대기 -13%",
+        "detailDesc": "이동 속도 +6.2%, 경공(회피) 재사용 대기 -13%.\n보스 예고 장판과 추격을 피하기 좋습니다."
       },
       {
         "id": "mob_4",
@@ -3188,10 +3205,10 @@
         "name": "신행 축지부",
         "stats": {
           "moveSpeed": 0.07,
-          "dashCooldownMult": 0.9
+          "dashCooldownMult": 0.82
         },
-        "desc": "이동 +7% · 경공 대기 -10%",
-        "detailDesc": "이동 속도 +7%, 경공(회피) 재사용 대기 -10%.\n전장을 자유롭게 누비는 최상위 기동 장신구."
+        "desc": "이동 +7% · 경공 대기 -18%",
+        "detailDesc": "이동 속도 +7%, 경공(회피) 재사용 대기 -18%.\n전장을 자유롭게 누비는 최상위 기동 보물."
       },
       {
         "id": "col_1",
@@ -3199,11 +3216,12 @@
         "tier": "beompum",
         "name": "낡은 은자 주머니",
         "stats": {
-          "pickup": 0.08,
-          "greed": 0.04
+          "pickup": 0.09,
+          "growth": 0.02,
+          "greed": 0.05
         },
-        "desc": "자석 범위 +8% · 은자 +4%",
-        "detailDesc": "구슬 자석 범위 +8%, 획득 은자 +4%.\n초반 은자 수급을 돕는 기본 수집 장신구."
+        "desc": "은자 +5% · 경험 +2% · 자석 +9%",
+        "detailDesc": "획득 은자 +5%, 경험치 +2%, 구슬 자석 범위 +9%.\n초반 은자 수급을 돕는 기본 수집 보물."
       },
       {
         "id": "col_2",
@@ -3211,12 +3229,12 @@
         "tier": "sangpum",
         "name": "자석 구슬고리",
         "stats": {
-          "pickup": 0.12,
-          "growth": 0.03,
-          "greed": 0.06
+          "pickup": 0.14,
+          "growth": 0.05,
+          "greed": 0.08
         },
-        "desc": "은자+6%·경험+3%·자석+12%",
-        "detailDesc": "획득 은자 +6%, 경험치 +3%, 구슬 자석 범위 +12%.\n성장과 은자 수급을 고르게 보조합니다."
+        "desc": "은자 +8% · 경험 +5% · 자석 +14%",
+        "detailDesc": "획득 은자 +8%, 경험치 +5%, 구슬 자석 범위 +14%.\n성장과 은자 수급을 고르게 보조합니다."
       },
       {
         "id": "col_3",
@@ -3224,12 +3242,12 @@
         "tier": "jinpum",
         "name": "황금 취보함",
         "stats": {
-          "pickup": 0.17,
-          "growth": 0.055,
-          "greed": 0.09
+          "pickup": 0.19,
+          "growth": 0.08,
+          "greed": 0.11
         },
-        "desc": "은자+9%·경험+5.5%·자석+17%",
-        "detailDesc": "획득 은자 +9%, 경험치 +5.5%, 구슬 자석 범위 +17%.\n빠른 레벨업과 후반 은자 파밍에 유리합니다."
+        "desc": "은자 +11% · 경험 +8% · 자석 +19%",
+        "detailDesc": "획득 은자 +11%, 경험치 +8%, 구슬 자석 범위 +19%.\n빠른 레벨업과 후반 은자 파밍에 유리합니다."
       },
       {
         "id": "col_4",
@@ -3238,11 +3256,11 @@
         "name": "하오문 만보패",
         "stats": {
           "pickup": 0.22,
-          "growth": 0.08,
-          "greed": 0.12
+          "growth": 0.1,
+          "greed": 0.14
         },
-        "desc": "은자+12%·경험+8%·자석+22%",
-        "detailDesc": "획득 은자 +12%, 경험치 +8%, 구슬 자석 범위 +22%.\n전장 재화와 성장을 극대화하는 최상위 수집 장신구."
+        "desc": "은자 +14% · 경험 +10% · 자석 +22%",
+        "detailDesc": "획득 은자 +14%, 경험치 +10%, 구슬 자석 범위 +22%.\n전장 재화와 성장을 극대화하는 최상위 수집 보물."
       }
     ],
     "elixirs": [
@@ -4041,11 +4059,44 @@
     }
   },
   "antiStandstill": {
-    "strikeIntervalSec": 2.8,
-    "strikeDamagePctMaxHp": 0.2,
-    "strikeEscalateAfterSec": 14,
-    "strikeEscalateDamagePctMaxHp": 0.4,
+    "triggerAfterSec": 9.2,
+    "strikeIntervalSec": 10,
+    "strikeDamagePctMaxHp": 0.15,
+    "strikeEscalateAfterSec": 22,
+    "strikeEscalateDamagePctMaxHp": 0.45,
+    "eliteConvergeAfterSec": 20,
     "ch01WarnOnlySec": 60,
     "firstRunWarnOnly": true
+  },
+  "climaxDirector": {
+    "warnSec": 3,
+    "minBreatherSec": 12,
+    "midBossDeferStepSec": 8,
+    "midBossDeferMaxSec": 24,
+    "bossLockoutBeforeSec": 20,
+    "hardActiveEnemyCap": 320,
+    "altSwapChance": 0.15
+  },
+  "handFeel": {
+    "dashSlashWidthM": 1.7,
+    "dashSlashDamageMult": 1.15,
+    "dashSlashMinKillsForRefund": 3,
+    "dashSlashBaseMultiKillRefundSec": 0.45,
+    "dashSlashKillCdRefundSec": 0.22,
+    "dashSlashMaxCdRefundPerDashSec": 1.05,
+    "dashBundleMinGapSec": 0.9,
+    "dashInvulnWindowSec": 30,
+    "dashInvulnMaxSecInWindow": 4.5,
+    "dashReturnWindowSec": 0.62,
+    "dashReturnMaxChains": 2,
+    "dashReturnDamageMult": 1.25,
+    "frenzyRepeatStep": 320,
+    "frenzyMinCooldownSec": 36,
+    "frenzyDurationSec": 2.3,
+    "frenzyAreaBonus": 0.18,
+    "frenzyCooldownMult": 0.84,
+    "bossOpenMinSec": 1.2,
+    "bossOpenPunishDamageMult": 2.1,
+    "bossOpenPunishMaxHpPct": 0.045
   }
 }

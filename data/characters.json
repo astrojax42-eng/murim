@@ -458,7 +458,7 @@
       "maxHp": 106,
       "moveSpeed": 3.18,
       "regen": 0.38,
-      "damageTakenMult": 0.968,
+      "damageTakenMult": 1,
       "pickup": 2.6
     },
     "startSkill": "goldenNeedle",

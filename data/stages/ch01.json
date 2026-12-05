@@ -5,7 +5,7 @@
   "sect": "huashan",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 0.88,
+  "bossHpMult": 0.986,
   "map": "plumForest",
   "boss": "boss_ch01_n1",
   "floorColor": "#566070",
@@ -25,141 +25,66 @@
     {
       "from": 0,
       "to": 10,
-      "theme": "초반 즉시 압박 (사방 진입·예고 시작)",
-      "spawnPattern": "allAround",
-      "formationChance": 0,
-      "formation": {
-        "type": "none",
-        "interval": 0,
-        "enemy": "grunt",
-        "count": 0
-      },
       "spawns": [
         {
-          "enemy": "archer",
-          "perSec": 0.78,
-          "hpMult": 1.2,
-          "cap": 76
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 0.32,
-          "hpMult": 1.2,
-          "cap": 76
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 4.9,
-          "hpMult": 1.32,
-          "cap": 68
-        },
-        {
           "enemy": "grunt",
-          "perSec": 15,
-          "hpMult": 1.42,
-          "cap": 66
+          "perSec": 0.8,
+          "hpMult": 0.38,
+          "cap": 8
         }
       ]
     },
     {
       "from": 10,
       "to": 20,
-      "theme": "0:10~0:20 사방 물량·예고 압박 유지",
-      "spawnPattern": "allAround",
-      "formationChance": 1,
-      "formation": {
-        "type": "surroundGap",
-        "interval": 13,
-        "enemy": "wolf",
-        "count": 8,
-        "gapAngleDeg": 85,
-        "radius": 6.6,
-        "hpMult": 1.35
-      },
       "spawns": [
         {
-          "enemy": "archer",
-          "perSec": 1.04,
-          "hpMult": 1.32,
-          "cap": 80
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 0.38,
-          "hpMult": 1.32,
-          "cap": 80
-        },
-        {
-          "enemy": "wolf",
-          "perSec": 6.2,
-          "hpMult": 1.4,
-          "cap": 72
-        },
-        {
           "enemy": "grunt",
-          "perSec": 16.5,
-          "hpMult": 1.46,
-          "cap": 68
+          "perSec": 1.2,
+          "hpMult": 0.44,
+          "cap": 10
         }
       ]
     },
     {
       "from": 20,
       "to": 30,
-      "theme": "0:20~0:30 완만한 오르막 교전",
-      "spawnPattern": "allAround",
-      "formationChance": 1,
-      "formation": {
-        "type": "surroundGap",
-        "interval": 13,
-        "enemy": "grunt",
-        "count": 10,
-        "gapAngleDeg": 85,
-        "radius": 6.7,
-        "hpMult": 1.5
-      },
       "spawns": [
         {
-          "enemy": "archer",
-          "perSec": 1.04,
-          "hpMult": 1.45,
-          "cap": 82
-        },
-        {
-          "enemy": "assassin",
-          "perSec": 0.36,
-          "hpMult": 1.45,
-          "cap": 82
+          "enemy": "grunt",
+          "perSec": 1.8,
+          "hpMult": 0.52,
+          "cap": 14
         },
         {
           "enemy": "wolf",
-          "perSec": 6.4,
-          "hpMult": 1.54,
-          "cap": 74
-        },
-        {
-          "enemy": "grunt",
-          "perSec": 17,
-          "hpMult": 1.58,
-          "cap": 70
+          "perSec": 0.4,
+          "hpMult": 0.48,
+          "cap": 4
         }
       ]
     },
     {
       "from": 30,
+      "to": 45,
+      "spawns": [
+        {
+          "enemy": "grunt",
+          "perSec": 2.8,
+          "hpMult": 0.65,
+          "cap": 18
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 0.8,
+          "hpMult": 0.62,
+          "cap": 8
+        }
+      ]
+    },
+    {
+      "from": 45,
       "to": 60,
-      "theme": "0:30~1:00 본격 썰기·무빙 리듬",
-      "spawnPattern": "allAround",
-      "formationChance": 1,
-      "formation": {
-        "type": "surroundGap",
-        "interval": 14,
-        "enemy": "grunt",
-        "count": 12,
-        "gapAngleDeg": 84,
-        "radius": 6.9,
-        "hpMult": 1.65
-      },
       "spawns": [
         {
           "enemy": "archer",
@@ -356,43 +281,43 @@
       "at": 50,
       "enemy": "elite_ch01_a",
       "count": 1,
-      "hpMult": 0.58
+      "hpMult": 0.493
     },
     {
       "at": 86,
       "enemy": "elite_ch01_a",
       "count": 1,
-      "hpMult": 0.8
+      "hpMult": 0.68
     },
     {
       "at": 122,
       "enemy": "elite_ch01_a",
       "count": 1,
-      "hpMult": 0.98
+      "hpMult": 0.833
     },
     {
       "at": 156,
       "enemy": "elite_ch01_b",
       "count": 1,
-      "hpMult": 1.15
+      "hpMult": 0.977
     },
     {
       "at": 190,
       "enemy": "elite_ch01_b",
       "count": 1,
-      "hpMult": 1.32
+      "hpMult": 1.122
     },
     {
       "at": 224,
       "enemy": "elite_ch01_c",
       "count": 1,
-      "hpMult": 1.48
+      "hpMult": 1.258
     },
     {
       "at": 256,
       "enemy": "elite_ch01_c",
       "count": 2,
-      "hpMult": 1.7
+      "hpMult": 1.445
     }
   ],
   "events": [
@@ -926,12 +851,12 @@
   "nights": [
     {
       "id": "ch01_n1",
-      "name": "제1밤",
+      "name": "첫째 밤",
       "order": 1,
       "sect": "huashan",
       "duration": 300,
       "bossAt": 300,
-      "bossHpMult": 0.88,
+      "bossHpMult": 0.986,
       "map": "plumForest",
       "boss": "boss_ch01_n1",
       "floorColor": "#566070",
@@ -951,141 +876,66 @@
         {
           "from": 0,
           "to": 10,
-          "theme": "초반 즉시 압박 (사방 진입·예고 시작)",
-          "spawnPattern": "allAround",
-          "formationChance": 0,
-          "formation": {
-            "type": "none",
-            "interval": 0,
-            "enemy": "grunt",
-            "count": 0
-          },
           "spawns": [
             {
-              "enemy": "archer",
-              "perSec": 0.78,
-              "hpMult": 1.2,
-              "cap": 76
-            },
-            {
-              "enemy": "assassin",
-              "perSec": 0.32,
-              "hpMult": 1.2,
-              "cap": 76
-            },
-            {
-              "enemy": "wolf",
-              "perSec": 4.9,
-              "hpMult": 1.32,
-              "cap": 68
-            },
-            {
               "enemy": "grunt",
-              "perSec": 15,
-              "hpMult": 1.42,
-              "cap": 66
+              "perSec": 0.8,
+              "hpMult": 0.38,
+              "cap": 8
             }
           ]
         },
         {
           "from": 10,
           "to": 20,
-          "theme": "0:10~0:20 사방 물량·예고 압박 유지",
-          "spawnPattern": "allAround",
-          "formationChance": 1,
-          "formation": {
-            "type": "surroundGap",
-            "interval": 13,
-            "enemy": "wolf",
-            "count": 8,
-            "gapAngleDeg": 85,
-            "radius": 6.6,
-            "hpMult": 1.35
-          },
           "spawns": [
             {
-              "enemy": "archer",
-              "perSec": 1.04,
-              "hpMult": 1.32,
-              "cap": 80
-            },
-            {
-              "enemy": "assassin",
-              "perSec": 0.38,
-              "hpMult": 1.32,
-              "cap": 80
-            },
-            {
-              "enemy": "wolf",
-              "perSec": 6.2,
-              "hpMult": 1.4,
-              "cap": 72
-            },
-            {
               "enemy": "grunt",
-              "perSec": 16.5,
-              "hpMult": 1.46,
-              "cap": 68
+              "perSec": 1.2,
+              "hpMult": 0.44,
+              "cap": 10
             }
           ]
         },
         {
           "from": 20,
           "to": 30,
-          "theme": "0:20~0:30 완만한 오르막 교전",
-          "spawnPattern": "allAround",
-          "formationChance": 1,
-          "formation": {
-            "type": "surroundGap",
-            "interval": 13,
-            "enemy": "grunt",
-            "count": 10,
-            "gapAngleDeg": 85,
-            "radius": 6.7,
-            "hpMult": 1.5
-          },
           "spawns": [
             {
-              "enemy": "archer",
-              "perSec": 1.04,
-              "hpMult": 1.45,
-              "cap": 82
-            },
-            {
-              "enemy": "assassin",
-              "perSec": 0.36,
-              "hpMult": 1.45,
-              "cap": 82
+              "enemy": "grunt",
+              "perSec": 1.8,
+              "hpMult": 0.52,
+              "cap": 14
             },
             {
               "enemy": "wolf",
-              "perSec": 6.4,
-              "hpMult": 1.54,
-              "cap": 74
-            },
-            {
-              "enemy": "grunt",
-              "perSec": 17,
-              "hpMult": 1.58,
-              "cap": 70
+              "perSec": 0.4,
+              "hpMult": 0.48,
+              "cap": 4
             }
           ]
         },
         {
           "from": 30,
+          "to": 45,
+          "spawns": [
+            {
+              "enemy": "grunt",
+              "perSec": 2.8,
+              "hpMult": 0.65,
+              "cap": 18
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 0.8,
+              "hpMult": 0.62,
+              "cap": 8
+            }
+          ]
+        },
+        {
+          "from": 45,
           "to": 60,
-          "theme": "0:30~1:00 본격 썰기·무빙 리듬",
-          "spawnPattern": "allAround",
-          "formationChance": 1,
-          "formation": {
-            "type": "surroundGap",
-            "interval": 14,
-            "enemy": "grunt",
-            "count": 12,
-            "gapAngleDeg": 84,
-            "radius": 6.9,
-            "hpMult": 1.65
-          },
           "spawns": [
             {
               "enemy": "archer",
@@ -1282,43 +1132,43 @@
           "at": 50,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.58
+          "hpMult": 0.493
         },
         {
           "at": 86,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.8
+          "hpMult": 0.68
         },
         {
           "at": 122,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.98
+          "hpMult": 0.833
         },
         {
           "at": 156,
           "enemy": "elite_ch01_b",
           "count": 1,
-          "hpMult": 1.15
+          "hpMult": 0.977
         },
         {
           "at": 190,
           "enemy": "elite_ch01_b",
           "count": 1,
-          "hpMult": 1.32
+          "hpMult": 1.122
         },
         {
           "at": 224,
           "enemy": "elite_ch01_c",
           "count": 1,
-          "hpMult": 1.48
+          "hpMult": 1.258
         },
         {
           "at": 256,
           "enemy": "elite_ch01_c",
           "count": 2,
-          "hpMult": 1.7
+          "hpMult": 1.445
         }
       ],
       "events": [
@@ -1848,16 +1698,68 @@
       "silverMult": 0.157,
       "night": 1,
       "storyIntroKey": "night.ch01_n1.intro",
-      "enrageStartSec": 58
+      "enrageStartSec": 58,
+      "climaxPlan": [
+        {
+          "slotIndex": 1,
+          "baseAtSec": 54,
+          "jitterSec": 4,
+          "type": "horde_stampede",
+          "altPool": [
+            "treasure_cart"
+          ],
+          "intensity": 0.42
+        },
+        {
+          "slotIndex": 2,
+          "baseAtSec": 108,
+          "jitterSec": 4,
+          "type": "beacon_quick",
+          "altPool": [
+            "ally_rescue_quick"
+          ],
+          "intensity": 0.92
+        },
+        {
+          "slotIndex": 3,
+          "baseAtSec": 162,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "treasure_cart"
+          ],
+          "intensity": 0.98
+        },
+        {
+          "slotIndex": 4,
+          "baseAtSec": 204,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 0.5
+        },
+        {
+          "slotIndex": 5,
+          "baseAtSec": 248,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "ally_rescue_quick"
+          ],
+          "intensity": 1.02
+        }
+      ]
     },
     {
       "id": "ch01_n2",
-      "name": "제2밤",
+      "name": "둘째 밤",
       "order": 1,
       "sect": "huashan",
       "duration": 300,
       "bossAt": 300,
-      "bossHpMult": 0.82,
+      "bossHpMult": 0.918,
       "map": "plumForest",
       "boss": "boss_ch01_n2",
       "floorColor": "#566070",
@@ -1887,18 +1789,6 @@
             "count": 0
           },
           "spawns": [
-            {
-              "enemy": "archer",
-              "perSec": 0.78,
-              "hpMult": 1.2,
-              "cap": 76
-            },
-            {
-              "enemy": "assassin",
-              "perSec": 0.32,
-              "hpMult": 1.2,
-              "cap": 76
-            },
             {
               "enemy": "wolf",
               "perSec": 4.9,
@@ -2208,43 +2098,43 @@
           "at": 50,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.58
+          "hpMult": 0.493
         },
         {
           "at": 86,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.8
+          "hpMult": 0.68
         },
         {
           "at": 122,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.98
+          "hpMult": 0.833
         },
         {
           "at": 156,
           "enemy": "elite_ch01_b",
           "count": 1,
-          "hpMult": 1.15
+          "hpMult": 0.977
         },
         {
           "at": 190,
           "enemy": "elite_ch01_b",
           "count": 1,
-          "hpMult": 1.32
+          "hpMult": 1.122
         },
         {
           "at": 224,
           "enemy": "elite_ch01_c",
           "count": 1,
-          "hpMult": 1.48
+          "hpMult": 1.258
         },
         {
           "at": 256,
           "enemy": "elite_ch01_c",
           "count": 2,
-          "hpMult": 1.7
+          "hpMult": 1.445
         }
       ],
       "events": [
@@ -2774,16 +2664,68 @@
       "silverMult": 0.145,
       "night": 2,
       "storyIntroKey": "night.ch01_n2.intro",
-      "enrageStartSec": 52
+      "enrageStartSec": 52,
+      "climaxPlan": [
+        {
+          "slotIndex": 1,
+          "baseAtSec": 54,
+          "jitterSec": 4,
+          "type": "horde_stampede",
+          "altPool": [
+            "treasure_cart"
+          ],
+          "intensity": 0.42
+        },
+        {
+          "slotIndex": 2,
+          "baseAtSec": 108,
+          "jitterSec": 4,
+          "type": "beacon_quick",
+          "altPool": [
+            "ally_rescue_quick"
+          ],
+          "intensity": 0.92
+        },
+        {
+          "slotIndex": 3,
+          "baseAtSec": 162,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "treasure_cart"
+          ],
+          "intensity": 0.98
+        },
+        {
+          "slotIndex": 4,
+          "baseAtSec": 204,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 0.5
+        },
+        {
+          "slotIndex": 5,
+          "baseAtSec": 248,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "ally_rescue_quick"
+          ],
+          "intensity": 1.02
+        }
+      ]
     },
     {
       "id": "ch01_n3",
-      "name": "제3밤",
+      "name": "셋째 밤",
       "order": 1,
       "sect": "huashan",
       "duration": 300,
       "bossAt": 300,
-      "bossHpMult": 0.68,
+      "bossHpMult": 0.762,
       "map": "plumForest",
       "boss": "boss_blackwind",
       "floorColor": "#566070",
@@ -2813,18 +2755,6 @@
             "count": 0
           },
           "spawns": [
-            {
-              "enemy": "archer",
-              "perSec": 0.78,
-              "hpMult": 1.2,
-              "cap": 76
-            },
-            {
-              "enemy": "assassin",
-              "perSec": 0.32,
-              "hpMult": 1.2,
-              "cap": 76
-            },
             {
               "enemy": "wolf",
               "perSec": 4.9,
@@ -3134,43 +3064,43 @@
           "at": 50,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.58
+          "hpMult": 0.493
         },
         {
           "at": 86,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.8
+          "hpMult": 0.68
         },
         {
           "at": 122,
           "enemy": "elite_ch01_a",
           "count": 1,
-          "hpMult": 0.98
+          "hpMult": 0.833
         },
         {
           "at": 156,
           "enemy": "elite_ch01_b",
           "count": 1,
-          "hpMult": 1.15
+          "hpMult": 0.977
         },
         {
           "at": 190,
           "enemy": "elite_ch01_b",
           "count": 1,
-          "hpMult": 1.32
+          "hpMult": 1.122
         },
         {
           "at": 224,
           "enemy": "elite_ch01_c",
           "count": 1,
-          "hpMult": 1.48
+          "hpMult": 1.258
         },
         {
           "at": 256,
           "enemy": "elite_ch01_c",
           "count": 2,
-          "hpMult": 1.7
+          "hpMult": 1.445
         }
       ],
       "events": [
@@ -3700,7 +3630,59 @@
       "silverMult": 0.173,
       "night": 3,
       "storyIntroKey": "night.ch01_n3.intro",
-      "enrageStartSec": 52
+      "enrageStartSec": 52,
+      "climaxPlan": [
+        {
+          "slotIndex": 1,
+          "baseAtSec": 54,
+          "jitterSec": 4,
+          "type": "horde_stampede",
+          "altPool": [
+            "treasure_cart"
+          ],
+          "intensity": 0.42
+        },
+        {
+          "slotIndex": 2,
+          "baseAtSec": 108,
+          "jitterSec": 4,
+          "type": "beacon_quick",
+          "altPool": [
+            "ally_rescue_quick"
+          ],
+          "intensity": 0.92
+        },
+        {
+          "slotIndex": 3,
+          "baseAtSec": 162,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "treasure_cart"
+          ],
+          "intensity": 0.98
+        },
+        {
+          "slotIndex": 4,
+          "baseAtSec": 204,
+          "jitterSec": 4,
+          "type": "bloodmoon_frenzy",
+          "altPool": [
+            "beacon_quick"
+          ],
+          "intensity": 0.5
+        },
+        {
+          "slotIndex": 5,
+          "baseAtSec": 248,
+          "jitterSec": 4,
+          "type": "elite_duel",
+          "altPool": [
+            "ally_rescue_quick"
+          ],
+          "intensity": 1.02
+        }
+      ]
     }
   ]
 }

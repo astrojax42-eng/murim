@@ -13,6 +13,8 @@
       "name": { "type": "string", "minLength": 1 },
       "desc": { "type": "string", "minLength": 1 },
       "descTemplate": { "type": "string", "minLength": 1 },
+      "detailDesc": { "type": "string", "minLength": 1 },
+      "roleTag": { "type": "string", "enum": ["광역", "단일", "보스", "생존", "이동"] },
       "icon": { "type": "string", "minLength": 1 },
       "behavior": {
         "type": "string",

@@ -24,13 +24,15 @@
     "haomunUpperTier": true,
     "haomunTrinketRefine": true,
     "haomunBloodmoonElixirs": true,
-    "haomunTrinketResonance": false
+    "haomunTrinketResonance": false,
+    "slashFeelV4LowSpec": true,
+    "slashFeelV4Escalation": true
   },
   "upgrades": [
     {
       "id": "hp",
       "name": "최대 체력",
-      "desc": "최대 체력 +9",
+      "desc": "체력 +9",
       "stat": "maxHp",
       "maxLevel": 20,
       "perLevel": 9,
@@ -56,12 +58,13 @@
         6000,
         7500
       ],
-      "descTemplate": "최대 체력 {perLevel:signed}"
+      "descTemplate": "체력 {perLevel:signed}",
+      "detailDesc": "단계당 최대 체력 +9.\n초반 생존 여유를 넓히는 기본 수련."
     },
     {
       "id": "might",
       "name": "공격력",
-      "desc": "모든 피해 +6.5%",
+      "desc": "공격 +6.5%",
       "stat": "might",
       "maxLevel": 18,
       "perLevel": 0.065,
@@ -85,12 +88,13 @@
         6000,
         8000
       ],
-      "descTemplate": "모든 피해 {perLevel:signedPct}"
+      "descTemplate": "공격 {perLevel:signedPct}",
+      "detailDesc": "단계당 모든 공격 피해 +6.5%.\n전 무공 화력을 함께 끌어올림."
     },
     {
       "id": "armor",
       "name": "방어력",
-      "desc": "방어력 +0.55",
+      "desc": "방어 +0.55",
       "stat": "armor",
       "maxLevel": 16,
       "perLevel": 0.55,
@@ -112,12 +116,13 @@
         4800,
         6500
       ],
-      "descTemplate": "방어력 {perLevel:signed}"
+      "descTemplate": "방어 {perLevel:signed}",
+      "detailDesc": "단계당 방어 +0.55.\n적에게 받는 피해를 꾸준히 줄임."
     },
     {
       "id": "speed",
       "name": "이동 속도",
-      "desc": "이동 속도 +0.04m/초",
+      "desc": "이동 +0.04m/초",
       "stat": "moveSpeed",
       "maxLevel": 15,
       "perLevel": 0.045,
@@ -138,12 +143,13 @@
         2900,
         3800
       ],
-      "descTemplate": "이동 속도 {perLevel:signedMeterPerSec}"
+      "descTemplate": "이동 {perLevel:signedMeterPerSec}",
+      "detailDesc": "단계당 이동 +0.045m/초.\n포위망 이탈과 예고 회피에 유리."
     },
     {
       "id": "pickup",
       "name": "구슬 획득 범위",
-      "desc": "흡수 범위 +0.08m",
+      "desc": "자석 +0.08m",
       "stat": "pickup",
       "maxLevel": 15,
       "perLevel": 0.08,
@@ -164,12 +170,13 @@
         2000,
         2700
       ],
-      "descTemplate": "흡수 범위 {perLevel:signedMeter}"
+      "descTemplate": "자석 {perLevel:signedMeter}",
+      "detailDesc": "단계당 구슬 자석 범위 +0.08m.\n경험 구슬과 은자 회수를 빠르게 도움."
     },
     {
       "id": "growth",
       "name": "경험치 획득",
-      "desc": "경험 획득 +3.5%",
+      "desc": "경험 +3.5%",
       "stat": "growth",
       "maxLevel": 15,
       "perLevel": 0.035,
@@ -190,12 +197,13 @@
         2900,
         3800
       ],
-      "descTemplate": "경험 획득 {perLevel:signedPct}"
+      "descTemplate": "경험 {perLevel:signedPct}",
+      "detailDesc": "단계당 경험 획득 +3.5%.\n무공 레벨업과 오의 각성 속도를 앞당김."
     },
     {
       "id": "greed",
       "name": "은자 획득",
-      "desc": "은자 획득 +5%",
+      "desc": "은자 +5%",
       "stat": "greed",
       "maxLevel": 15,
       "perLevel": 0.05,
@@ -216,12 +224,13 @@
         2200,
         2900
       ],
-      "descTemplate": "은자 획득 {perLevel:signedPct}"
+      "descTemplate": "은자 {perLevel:signedPct}",
+      "detailDesc": "단계당 은자 획득 +5%.\n수련과 하오문 재화 수급을 늘림."
     },
     {
       "id": "regen",
       "name": "체력 재생",
-      "desc": "초당 체력 재생 +0.04",
+      "desc": "회복 +0.04/초",
       "stat": "regen",
       "maxLevel": 16,
       "perLevel": 0.04,
@@ -243,12 +252,13 @@
         3100,
         4000
       ],
-      "descTemplate": "초당 체력 재생 {perLevel:signed}"
+      "descTemplate": "회복 {perLevel:signed}/초",
+      "detailDesc": "단계당 초당 체력 회복 +0.04.\n장기전 체력 유지를 돕는 수련."
     },
     {
       "id": "cooldown",
       "name": "재사용 단축",
-      "desc": "재사용 대기 -2%",
+      "desc": "재사용 -2%",
       "stat": "cooldown",
       "maxLevel": 15,
       "perLevel": -0.02,
@@ -269,12 +279,13 @@
         4500,
         6000
       ],
-      "descTemplate": "재사용 대기 {perLevel:signedPct}"
+      "descTemplate": "재사용 {perLevel:signedPct}",
+      "detailDesc": "단계당 모든 무공 재사용 -2%.\n공격 빈도와 연타 밀도를 높임."
     },
     {
       "id": "area",
       "name": "무공 범위",
-      "desc": "무공 범위 +2.5%",
+      "desc": "범위 +2.5%",
       "stat": "area",
       "maxLevel": 15,
       "perLevel": 0.025,
@@ -295,7 +306,8 @@
         4000,
         5500
       ],
-      "descTemplate": "무공 범위 {perLevel:signedPct}"
+      "descTemplate": "범위 {perLevel:signedPct}",
+      "detailDesc": "단계당 모든 무공 범위 +2.5%.\n광역 정리와 써는 맛을 강화."
     },
     {
       "id": "projSpeed",
@@ -318,12 +330,13 @@
         1800,
         2400
       ],
-      "descTemplate": "투사체 속도 {perLevel:signedPct}"
+      "descTemplate": "투사체 속도 {perLevel:signedPct}",
+      "detailDesc": "단계당 투사체 속도 +3.5%.\n원거리 무공의 명중 속도를 높임."
     },
     {
       "id": "crit",
       "name": "치명타 확률",
-      "desc": "치명타 확률 +1.8%",
+      "desc": "치명 +1.8%",
       "stat": "critChance",
       "maxLevel": 16,
       "perLevel": 0.018,
@@ -345,12 +358,13 @@
         6000,
         8000
       ],
-      "descTemplate": "치명타 확률 {perLevel:signedPct}"
+      "descTemplate": "치명 {perLevel:signedPct}",
+      "detailDesc": "단계당 치명 확률 +1.8%.\n폭발적인 일격 빈도를 끌어올림."
     },
     {
       "id": "revival",
       "name": "부활 (기사회생)",
-      "desc": "판당 부활 +1회",
+      "desc": "부활 +1회",
       "stat": "revival",
       "maxLevel": 3,
       "perLevel": 1,
@@ -359,12 +373,13 @@
         10000,
         40000
       ],
-      "descTemplate": "판당 부활 {perLevel:signed}회"
+      "descTemplate": "부활 {perLevel:signed}회",
+      "detailDesc": "판당 기사회생 부활 +1회.\n쓰러져도 체력을 회복하고 다시 일어남."
     },
     {
       "id": "reroll",
       "name": "카드 새로고침",
-      "desc": "레벨업 카드 새로고침 횟수 +1회",
+      "desc": "새로고침 +1회",
       "stat": "reroll",
       "maxLevel": 3,
       "perLevel": 1,
@@ -373,12 +388,13 @@
         3800,
         11500
       ],
-      "descTemplate": "레벨업 카드 새로고침 횟수 {perLevel:signed}회"
+      "descTemplate": "새로고침 {perLevel:signed}회",
+      "detailDesc": "레벨업 카드 새로고침 +1회.\n원하는 무공과 오의 재료를 찾기 쉬움."
     },
     {
       "id": "banish",
       "name": "카드 제외",
-      "desc": "판당 제외 +1회",
+      "desc": "카드 제외 +1회",
       "stat": "banish",
       "maxLevel": 3,
       "perLevel": 1,
@@ -387,7 +403,8 @@
         3200,
         9500
       ],
-      "descTemplate": "판당 제외 {perLevel:signed}회"
+      "descTemplate": "카드 제외 {perLevel:signed}회",
+      "detailDesc": "판당 원치 않는 카드 제외 +1회.\n핵심 무공 조합 집중에 유리."
     },
     {
       "id": "startLevel",
@@ -401,13 +418,14 @@
         4800,
         15000
       ],
-      "descTemplate": "시작 레벨 {perLevel:signed}"
+      "descTemplate": "시작 레벨 {perLevel:signed}",
+      "detailDesc": "출진 시 시작 레벨 +1.\n첫 웨이브부터 무공을 빠르게 갖춤."
     },
     {
       "id": "ultCharge",
       "name": "절초 충전 속도",
-      "desc": "절초 충전 속도 +8%",
-      "descTemplate": "절초 충전 속도 {perLevel:signedPct}",
+      "desc": "절초 +8%",
+      "descTemplate": "절초 {perLevel:signedPct}",
       "stat": "ultCharge",
       "maxLevel": 4,
       "perLevel": 0.08,
@@ -416,13 +434,14 @@
         5500,
         17000,
         50000
-      ]
+      ],
+      "detailDesc": "단계당 절초 기운 충전 +8%.\n절초를 더 자주 펼쳐 위기를 돌파."
     },
     {
       "id": "ultMaxBars",
       "name": "절초 최대 칸",
-      "desc": "절초 최대 칸 +1칸 · 다음 초식 개방",
-      "descTemplate": "절초 최대 칸 {perLevel:signed}칸 · 다음 초식 개방",
+      "desc": "절초 칸 +1·초식",
+      "descTemplate": "절초 칸 {perLevel:signed}·초식",
       "nextStageDescTemplate": "절초 최대 칸 {fromBars} → {toBars}칸 · {toBars}번째 초식: {stageName}",
       "stat": "ultMaxBars",
       "maxLevel": 4,
@@ -438,7 +457,8 @@
         60000,
         160000,
         400000
-      ]
+      ],
+      "detailDesc": "단계당 절초 최대 칸 +1.\n다음 절초 초식을 함께 개방."
     }
   ],
   "difficulties": {
@@ -2819,7 +2839,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261205-122422-456f09",
+  "build": "20261205-131522-e9c50e",
   "hitFeelKnockback": {
     "tiers": {
       "none": {

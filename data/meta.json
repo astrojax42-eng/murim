@@ -52,7 +52,8 @@
     "mobDeathFramesV2": false,
     "slashMotionLabV1": false,
     "heroAttackFramesV2": false,
-    "earlyOrbGatherV1": false
+    "earlyOrbGatherV1": false,
+    "treasureBatch100V1": false
   },
   "upgrades": [
     {
@@ -2868,7 +2869,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261207-020516-573e73",
+  "build": "20261207-051329-cbd532",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -9092,6 +9093,740 @@
     "bossDropConfig": {
       "victoryDropChance": 0.15,
       "pityWins": 10
+    },
+    "stagedBatches": {
+      "treasureBatch100V1": {
+        "featureFlag": "treasureBatch100V1",
+        "atlas": {
+          "id": "atlas_trinkets_batch100",
+          "url": "/assets/icons/collection_v2/trinkets_batch100_128.webp",
+          "lowUrl": "/assets/icons/collection_v2/trinkets_batch100_64.webp",
+          "tileSize": 128,
+          "lowTileSize": 64,
+          "columns": 6,
+          "rows": 3
+        },
+        "entries": [
+          {
+            "id": "midboss_ch01",
+            "category": "trinket",
+            "name": "약탈 철도장",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 0,
+            "stats": {
+              "might": 0.002,
+              "greed": 0.006
+            },
+            "stackable": true,
+            "uiLine": "공격 +0.2% · 은자 +0.6%",
+            "desc": "산적 두목이 전리품을 챙길 때 쓰던 무쇠 도장"
+          },
+          {
+            "id": "midboss_ch02",
+            "category": "trinket",
+            "name": "화약 청동탄",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 1,
+            "stats": {
+              "might": 0.002,
+              "critChance": 0.001
+            },
+            "stackable": true,
+            "uiLine": "공격 +0.2% · 치명 +0.1%",
+            "desc": "화약을 꽉 채워 만든 묵직한 청동 폭탄"
+          },
+          {
+            "id": "midboss_ch03",
+            "category": "trinket",
+            "name": "파계 쇠사슬",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 2,
+            "stats": {
+              "maxHp": 2,
+              "armor": 0.05
+            },
+            "stackable": true,
+            "uiLine": "체력 +2 · 피해 약 -0.3%",
+            "desc": "난폭한 파계승이 휘두르던 굵은 쇠사슬"
+          },
+          {
+            "id": "midboss_ch04",
+            "category": "trinket",
+            "name": "양염 화령패",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 3,
+            "stats": {
+              "might": 0.002,
+              "cooldown": -0.001
+            },
+            "stackable": true,
+            "uiLine": "공격 +0.2% · 대기 -0.1%",
+            "desc": "뜨거운 불기운이 깃든 붉은 금속 패"
+          },
+          {
+            "id": "midboss_ch05",
+            "category": "trinket",
+            "name": "녹독 약낭",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 4,
+            "stats": {
+              "maxHp": 2,
+              "growth": 0.004
+            },
+            "stackable": true,
+            "uiLine": "체력 +2 · 경험 +0.4%",
+            "desc": "독초와 해독 가루가 함께 담긴 작은 주머니"
+          },
+          {
+            "id": "midboss_ch06",
+            "category": "trinket",
+            "name": "석관 수릉인",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 5,
+            "stats": {
+              "armor": 0.05,
+              "maxHp": 2
+            },
+            "stackable": true,
+            "uiLine": "피해 약 -0.3% · 체력 +2",
+            "desc": "오랜 능숲의 돌관을 지키던 단단한 인장"
+          },
+          {
+            "id": "midboss_ch07",
+            "category": "trinket",
+            "name": "대숲 독침통",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 6,
+            "stats": {
+              "moveSpeed": 0.002,
+              "critChance": 0.001
+            },
+            "stackable": true,
+            "uiLine": "이동 +0.2% · 치명 +0.1%",
+            "desc": "대나무 마디를 깎아 만든 가벼운 침 보관통"
+          },
+          {
+            "id": "midboss_ch08",
+            "category": "trinket",
+            "name": "강궁 철화살촉",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 7,
+            "stats": {
+              "critChance": 0.001,
+              "might": 0.002
+            },
+            "stackable": true,
+            "uiLine": "치명 +0.1% · 공격 +0.2%",
+            "desc": "두꺼운 갑옷도 뚫을 만큼 날카로운 무쇠 화살촉"
+          },
+          {
+            "id": "midboss_ch09",
+            "category": "trinket",
+            "name": "황토 파쇄추",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 8,
+            "stats": {
+              "maxHp": 3,
+              "armor": 0.05
+            },
+            "stackable": true,
+            "uiLine": "체력 +3 · 피해 약 -0.3%",
+            "desc": "바위도 부술 만큼 무거운 황토빛 쇠망치"
+          },
+          {
+            "id": "midboss_ch10",
+            "category": "trinket",
+            "name": "한빙 설검장",
+            "tier": "jinpum",
+            "branch": "boss",
+            "sources": [
+              "bossDrop"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 9,
+            "stats": {
+              "cooldown": -0.001,
+              "armor": 0.05
+            },
+            "stackable": true,
+            "uiLine": "대기 -0.1% · 피해 약 -0.3%",
+            "desc": "눈보라 속에서도 얼지 않는 차가운 손보호대"
+          },
+          {
+            "id": "crit_1",
+            "category": "trinket",
+            "name": "무쇠 비침묶음",
+            "tier": "beompum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 10,
+            "stats": {
+              "critChance": 0.001
+            },
+            "stackable": true,
+            "uiLine": "치명 +0.1%",
+            "desc": "작은 침 여러 개를 묶어 둔 호신용 암기",
+            "achievementId": "ach_mass_kill"
+          },
+          {
+            "id": "crit_2",
+            "category": "trinket",
+            "name": "흑철 쌍월비도",
+            "tier": "sangpum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 11,
+            "stats": {
+              "critChance": 0.001,
+              "moveSpeed": 0.002
+            },
+            "stackable": true,
+            "uiLine": "치명 +0.1% · 이동 +0.2%",
+            "desc": "초승달 모양의 날렵한 검은 단도 한 쌍",
+            "achievementId": "ach_clears_10"
+          },
+          {
+            "id": "crit_3",
+            "category": "trinket",
+            "name": "흑요 금문륜",
+            "tier": "jinpum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 12,
+            "stats": {
+              "critChance": 0.002,
+              "might": 0.002
+            },
+            "stackable": true,
+            "uiLine": "치명 +0.2% · 공격 +0.2%",
+            "desc": "금빛 무늬를 새긴 묵직한 검은 고리 무기",
+            "achievementId": "ach_event_total_20"
+          },
+          {
+            "id": "crit_4",
+            "category": "trinket",
+            "name": "용수 혈옥단도",
+            "tier": "sinpum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 13,
+            "stats": {
+              "critChance": 0.002,
+              "might": 0.003
+            },
+            "stackable": true,
+            "uiLine": "치명 +0.2% · 공격 +0.3%",
+            "desc": "붉은 옥 손잡이에 용 무늬가 담긴 명품 단도",
+            "achievementId": "ach_kills_total_50000"
+          },
+          {
+            "id": "qi_1",
+            "category": "trinket",
+            "name": "소나무 기공향",
+            "tier": "beompum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 14,
+            "stats": {
+              "cooldown": -0.001
+            },
+            "stackable": true,
+            "uiLine": "대기 -0.1%",
+            "desc": "은은한 솔향으로 호흡을 가다듬는 수련용 향",
+            "achievementId": "ach_evolve_first"
+          },
+          {
+            "id": "qi_2",
+            "category": "trinket",
+            "name": "청동 내공기주",
+            "tier": "sangpum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 15,
+            "stats": {
+              "cooldown": -0.001,
+              "growth": 0.004
+            },
+            "stackable": true,
+            "uiLine": "대기 -0.1% · 경험 +0.4%",
+            "desc": "맑은 기운이 모이는 묵직한 청동 구슬",
+            "achievementId": "ach_train_20"
+          },
+          {
+            "id": "qi_3",
+            "category": "trinket",
+            "name": "청옥 단전옥",
+            "tier": "jinpum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 16,
+            "stats": {
+              "cooldown": -0.002,
+              "maxHp": 2
+            },
+            "stackable": true,
+            "uiLine": "대기 -0.2% · 체력 +2",
+            "desc": "몸속 기운의 흐름을 부드럽게 해 주는 푸른 옥",
+            "achievementId": "ach_mastery_rank4"
+          },
+          {
+            "id": "qi_4",
+            "category": "trinket",
+            "name": "황금 태극인",
+            "tier": "sinpum",
+            "branch": "achievement",
+            "sources": [
+              "achievement"
+            ],
+            "iconAtlasId": "atlas_trinkets_batch100",
+            "iconCell": 17,
+            "stats": {
+              "cooldown": -0.002,
+              "armor": 0.05
+            },
+            "stackable": true,
+            "uiLine": "대기 -0.2% · 피해 약 -0.3%",
+            "desc": "둥근 태극 문양이 새겨진 고수의 황금 도장",
+            "achievementId": "ach_evolve_5_run"
+          }
+        ],
+        "sets": [
+          {
+            "id": "set_branch_crit",
+            "name": "암기 급소결",
+            "group": "보물",
+            "requires": [
+              "crit_1",
+              "crit_2",
+              "crit_3",
+              "crit_4"
+            ],
+            "stats": {
+              "critChance": 0.004,
+              "might": 0.004
+            },
+            "uiLine": "치명 +0.4% · 공격 +0.4%"
+          },
+          {
+            "id": "set_branch_qi",
+            "name": "단전 기공록",
+            "group": "보물",
+            "requires": [
+              "qi_1",
+              "qi_2",
+              "qi_3",
+              "qi_4"
+            ],
+            "stats": {
+              "cooldown": -0.004,
+              "maxHp": 4
+            },
+            "uiLine": "대기 -0.4% · 체력 +4"
+          },
+          {
+            "id": "set_mix_crit_qi_1",
+            "name": "입문 쌍보",
+            "group": "혼합",
+            "requires": [
+              "crit_1",
+              "qi_1"
+            ],
+            "stats": {
+              "critChance": 0.001,
+              "cooldown": -0.001
+            },
+            "uiLine": "치명 +0.1% · 대기 -0.1%"
+          },
+          {
+            "id": "set_mix_crit_qi_2",
+            "name": "중수 쌍보",
+            "group": "혼합",
+            "requires": [
+              "crit_2",
+              "qi_2"
+            ],
+            "stats": {
+              "moveSpeed": 0.003,
+              "growth": 0.005
+            },
+            "uiLine": "이동 +0.3% · 경험 +0.5%"
+          },
+          {
+            "id": "set_mix_crit_qi_3",
+            "name": "고수 쌍보",
+            "group": "혼합",
+            "requires": [
+              "crit_3",
+              "qi_3",
+              "crit_4",
+              "qi_4"
+            ],
+            "stats": {
+              "might": 0.005,
+              "armor": 0.08
+            },
+            "uiLine": "공격 +0.5% · 피해 약 -0.5%"
+          },
+          {
+            "id": "set_midboss_ch01_02",
+            "name": "초입 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch01",
+              "midboss_ch02"
+            ],
+            "stats": {
+              "might": 0.003,
+              "greed": 0.008
+            },
+            "uiLine": "공격 +0.3% · 은자 +0.8%"
+          },
+          {
+            "id": "set_midboss_ch03_04",
+            "name": "명산 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch03",
+              "midboss_ch04"
+            ],
+            "stats": {
+              "maxHp": 3,
+              "cooldown": -0.001
+            },
+            "uiLine": "체력 +3 · 대기 -0.1%"
+          },
+          {
+            "id": "set_midboss_ch05_06",
+            "name": "독능 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch05",
+              "midboss_ch06"
+            ],
+            "stats": {
+              "maxHp": 3,
+              "armor": 0.06
+            },
+            "uiLine": "체력 +3 · 피해 약 -0.4%"
+          },
+          {
+            "id": "set_midboss_ch07_08",
+            "name": "산수 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch07",
+              "midboss_ch08"
+            ],
+            "stats": {
+              "moveSpeed": 0.003,
+              "critChance": 0.002
+            },
+            "uiLine": "이동 +0.3% · 치명 +0.2%"
+          },
+          {
+            "id": "set_midboss_ch09_10",
+            "name": "험지 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch09",
+              "midboss_ch10"
+            ],
+            "stats": {
+              "maxHp": 4,
+              "armor": 0.08
+            },
+            "uiLine": "체력 +4 · 피해 약 -0.5%"
+          },
+          {
+            "id": "set_midboss_early5",
+            "name": "전반 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch01",
+              "midboss_ch02",
+              "midboss_ch03",
+              "midboss_ch04",
+              "midboss_ch05"
+            ],
+            "stats": {
+              "might": 0.004,
+              "maxHp": 4
+            },
+            "uiLine": "공격 +0.4% · 체력 +4"
+          },
+          {
+            "id": "set_midboss_late6",
+            "name": "후반 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch06",
+              "midboss_ch07",
+              "midboss_ch08",
+              "midboss_ch09",
+              "midboss_ch10",
+              "midboss_ch11"
+            ],
+            "stats": {
+              "might": 0.005,
+              "armor": 0.1
+            },
+            "uiLine": "공격 +0.5% · 피해 약 -0.6%"
+          },
+          {
+            "id": "set_midboss_all11",
+            "name": "십일 중마두",
+            "group": "마두",
+            "requires": [
+              "midboss_ch01",
+              "midboss_ch02",
+              "midboss_ch03",
+              "midboss_ch04",
+              "midboss_ch05",
+              "midboss_ch06",
+              "midboss_ch07",
+              "midboss_ch08",
+              "midboss_ch09",
+              "midboss_ch10",
+              "midboss_ch11"
+            ],
+            "stats": {
+              "might": 0.006,
+              "maxHp": 6,
+              "armor": 0.1
+            },
+            "uiLine": "공격 +0.6% · 체력 +6 · 피해 약 -0.6%"
+          },
+          {
+            "id": "set_ch_complete_01",
+            "name": "매화림 완정",
+            "group": "장별",
+            "requires": [
+              "ch01_clr",
+              "ch01_drp",
+              "boss_ch01",
+              "midboss_ch01"
+            ],
+            "stats": {
+              "greed": 0.01,
+              "maxHp": 2
+            },
+            "uiLine": "은자 +1.0% · 체력 +2"
+          },
+          {
+            "id": "set_ch_complete_02",
+            "name": "낙양성 완정",
+            "group": "장별",
+            "requires": [
+              "ch02_clr",
+              "ch02_drp",
+              "boss_ch02",
+              "midboss_ch02"
+            ],
+            "stats": {
+              "might": 0.003,
+              "critChance": 0.001
+            },
+            "uiLine": "공격 +0.3% · 치명 +0.1%"
+          },
+          {
+            "id": "set_ch_complete_03",
+            "name": "소림사 완정",
+            "group": "장별",
+            "requires": [
+              "ch03_clr",
+              "ch03_drp",
+              "boss_ch03",
+              "midboss_ch03"
+            ],
+            "stats": {
+              "maxHp": 4,
+              "armor": 0.06
+            },
+            "uiLine": "체력 +4 · 피해 약 -0.4%"
+          },
+          {
+            "id": "set_ch_complete_05",
+            "name": "아미산 완정",
+            "group": "장별",
+            "requires": [
+              "ch05_clr",
+              "ch05_drp",
+              "boss_ch05",
+              "midboss_ch05"
+            ],
+            "stats": {
+              "maxHp": 4,
+              "growth": 0.006
+            },
+            "uiLine": "체력 +4 · 경험 +0.6%"
+          },
+          {
+            "id": "set_ch_complete_08",
+            "name": "점창호 완정",
+            "group": "장별",
+            "requires": [
+              "ch08_clr",
+              "ch08_drp",
+              "boss_ch08",
+              "midboss_ch08"
+            ],
+            "stats": {
+              "critChance": 0.002,
+              "might": 0.003
+            },
+            "uiLine": "치명 +0.2% · 공격 +0.3%"
+          },
+          {
+            "id": "set_ch_complete_10",
+            "name": "곤륜설 완정",
+            "group": "장별",
+            "requires": [
+              "ch10_clr",
+              "ch10_drp",
+              "boss_ch10",
+              "midboss_ch10"
+            ],
+            "stats": {
+              "cooldown": -0.002,
+              "armor": 0.08
+            },
+            "uiLine": "대기 -0.2% · 피해 약 -0.5%"
+          },
+          {
+            "id": "set_trinket_100_master",
+            "name": "무림 백보완",
+            "group": "기연",
+            "requires": [
+              "crit_4",
+              "qi_4",
+              "midboss_ch01",
+              "midboss_ch05",
+              "midboss_ch10",
+              "midboss_ch11"
+            ],
+            "stats": {
+              "might": 0.008,
+              "maxHp": 8,
+              "armor": 0.12
+            },
+            "uiLine": "공격 +0.8% · 체력 +8 · 피해 약 -0.8%"
+          }
+        ],
+        "acquisitionRules": {
+          "bossDrop": {
+            "byChapter": {
+              "ch01": [
+                "midboss_ch01"
+              ],
+              "ch02": [
+                "midboss_ch02"
+              ],
+              "ch03": [
+                "midboss_ch03"
+              ],
+              "ch04": [
+                "midboss_ch04"
+              ],
+              "ch05": [
+                "midboss_ch05"
+              ],
+              "ch06": [
+                "midboss_ch06"
+              ],
+              "ch07": [
+                "midboss_ch07"
+              ],
+              "ch08": [
+                "midboss_ch08"
+              ],
+              "ch09": [
+                "midboss_ch09"
+              ],
+              "ch10": [
+                "midboss_ch10"
+              ]
+            }
+          },
+          "achievement": {
+            "byAchievementId": {
+              "ach_mass_kill": "crit_1",
+              "ach_clears_10": "crit_2",
+              "ach_event_total_20": "crit_3",
+              "ach_kills_total_50000": "crit_4",
+              "ach_evolve_first": "qi_1",
+              "ach_train_20": "qi_2",
+              "ach_mastery_rank4": "qi_3",
+              "ach_evolve_5_run": "qi_4"
+            }
+          }
+        }
+      }
     }
   },
   "combatDensityLabPresets": {

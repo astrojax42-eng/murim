@@ -3,7 +3,7 @@
   "title": "AchievementsData",
   "type": "array",
   "minItems": 60,
-  "maxItems": 60,
+  "maxItems": 64,
   "items": {
     "type": "object",
     "required": [

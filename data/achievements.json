@@ -974,5 +974,69 @@
     },
     "storyLine": "숨이 턱끝에 찬 순간 마두를 베다",
     "detailDesc": "숨이 턱끝에 찬 순간 보스를 베다\n달성 조건: 체력 25% 이하로 돌파."
+  },
+  {
+    "id": "ach_runs_30",
+    "category": "meta",
+    "name": "강호 역전",
+    "desc": "전투 30번 출전하기",
+    "condition": {
+      "type": "totalRuns",
+      "target": 30
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 300
+    },
+    "storyLine": "수십 번의 밤을 넘어 강호에 이름을 새기다",
+    "detailDesc": "수십 번의 밤을 넘어 강호에 이름을 새기다\n달성 조건: 전투 30번 출전하기."
+  },
+  {
+    "id": "ach_train_60",
+    "category": "meta",
+    "name": "내공 축적",
+    "desc": "수련 단계 합계 60 달성",
+    "condition": {
+      "type": "trainingLevelsTotal",
+      "target": 60
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 400
+    },
+    "storyLine": "기초를 쌓고 또 쌓아 반석 같은 내공을 이루다",
+    "detailDesc": "기초를 쌓고 또 쌓아 반석 같은 내공을 이루다\n달성 조건: 수련 단계 합계 60 달성."
+  },
+  {
+    "id": "ach_silver_50k",
+    "category": "meta",
+    "name": "강호 거상",
+    "desc": "누적 은자 50,000냥 획득",
+    "condition": {
+      "type": "totalGoldEarned",
+      "target": 50000
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 500
+    },
+    "storyLine": "하오문 상단도 고개를 숙일 재력을 모으다",
+    "detailDesc": "하오문 상단도 고개를 숙일 재력을 모으다\n달성 조건: 누적 은자 50,000냥 획득."
+  },
+  {
+    "id": "ach_clears_25",
+    "category": "survival",
+    "name": "백전 노장",
+    "desc": "누적 25회 장 완주하기",
+    "condition": {
+      "type": "totalClears",
+      "target": 25
+    },
+    "reward": {
+      "type": "gold",
+      "amount": 450
+    },
+    "storyLine": "스물다섯 번의 혈월을 베고 살아 돌아오다",
+    "detailDesc": "스물다섯 번의 혈월을 베고 살아 돌아오다\n달성 조건: 누적 25회 장 완주하기."
   }
 ]

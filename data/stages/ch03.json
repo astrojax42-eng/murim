@@ -5,7 +5,7 @@
   "sect": "shaolin",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.647,
+  "bossHpMult": 3.282,
   "map": "shaolinGate",
   "boss": "boss_ironrakshasa",
   "floorColor": "#635c52",
@@ -921,7 +921,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch03_n1",
-      "bossHpMult": 2.647,
+      "bossHpMult": 3.282,
       "silverMult": 0.157,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -1444,21 +1444,21 @@
           "slotIndex": 1,
           "baseAtSec": 54,
           "jitterSec": 3,
-          "type": "beacon_quick",
+          "type": "treasure_cart",
           "altPool": [
-            "elite_duel"
+            "horde_stampede"
           ],
-          "intensity": 1
+          "intensity": 0.9
         },
         {
           "slotIndex": 2,
           "baseAtSec": 100,
           "jitterSec": 4,
-          "type": "horde_stampede",
+          "type": "beacon_quick",
           "altPool": [
             "elite_duel"
           ],
-          "intensity": 0.75
+          "intensity": 1
         },
         {
           "slotIndex": 3,
@@ -1510,7 +1510,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch03_n2",
-      "bossHpMult": 1.64,
+      "bossHpMult": 2.034,
       "silverMult": 0.16,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -2003,21 +2003,21 @@
           "slotIndex": 1,
           "baseAtSec": 54,
           "jitterSec": 3,
-          "type": "beacon_quick",
+          "type": "treasure_cart",
           "altPool": [
-            "elite_duel"
+            "horde_stampede"
           ],
-          "intensity": 1
+          "intensity": 0.9
         },
         {
           "slotIndex": 2,
           "baseAtSec": 100,
           "jitterSec": 4,
-          "type": "horde_stampede",
+          "type": "beacon_quick",
           "altPool": [
             "elite_duel"
           ],
-          "intensity": 0.75
+          "intensity": 1
         },
         {
           "slotIndex": 3,
@@ -2069,7 +2069,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ironrakshasa",
-      "bossHpMult": 1.807,
+      "bossHpMult": 2.85,
       "silverMult": 0.18,
       "enrageStartSec": 45,
       "freeRevivals": 0,

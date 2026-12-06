@@ -5,7 +5,7 @@
   "sect": "wudang",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.138,
+  "bossHpMult": 2.608,
   "map": "wudangPond",
   "boss": "boss_yinyangtwins",
   "floorColor": "#4c5b6e",
@@ -487,6 +487,12 @@
       "hpMult": 2.336
     },
     {
+      "at": 82,
+      "enemy": "elite_ch04_a",
+      "count": 1,
+      "hpMult": 2.55
+    },
+    {
       "at": 96,
       "enemy": "elite_ch04_a",
       "count": 1,
@@ -558,7 +564,9 @@
       "enemy": "miniboss_ch04_a",
       "hpMult": 1,
       "spawnRateMult": 0.12,
-      "reward": "chest_ult_wipe"
+      "reward": "chest_ult_wipe",
+      "ignoreBossSpawnRateCap": true,
+      "spawnRateMultOverride": 0.3
     }
   ],
   "winCondition": "boss",
@@ -955,7 +963,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch04_n1",
-      "bossHpMult": 2.138,
+      "bossHpMult": 2.608,
       "silverMult": 0.201,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -1437,6 +1445,12 @@
           "hpMult": 2.336
         },
         {
+          "at": 82,
+          "enemy": "elite_ch04_a",
+          "count": 1,
+          "hpMult": 2.55
+        },
+        {
           "at": 96,
           "enemy": "elite_ch04_a",
           "count": 1,
@@ -1485,7 +1499,9 @@
           "enemy": "miniboss_ch04_a",
           "hpMult": 1,
           "spawnRateMult": 0.12,
-          "reward": "chest_ult_wipe"
+          "reward": "chest_ult_wipe",
+          "ignoreBossSpawnRateCap": true,
+          "spawnRateMultOverride": 0.3
         }
       ],
       "events": [
@@ -1580,7 +1596,8 @@
           ],
           "intensity": 1.05
         }
-      ]
+      ],
+      "bossDamageMult": 1.06
     },
     {
       "night": 2,
@@ -1590,7 +1607,7 @@
       "duration": 300,
       "bossAt": 300,
       "boss": "boss_ch04_n2",
-      "bossHpMult": 2.461,
+      "bossHpMult": 3.002,
       "silverMult": 0.236,
       "enrageStartSec": 45,
       "freeRevivals": 0,
@@ -2072,6 +2089,12 @@
           "hpMult": 2.336
         },
         {
+          "at": 82,
+          "enemy": "elite_ch04_a",
+          "count": 1,
+          "hpMult": 2.55
+        },
+        {
           "at": 96,
           "enemy": "elite_ch04_a",
           "count": 1,
@@ -2120,7 +2143,9 @@
           "enemy": "miniboss_ch04_a",
           "hpMult": 1,
           "spawnRateMult": 0.12,
-          "reward": "chest_ult_wipe"
+          "reward": "chest_ult_wipe",
+          "ignoreBossSpawnRateCap": true,
+          "spawnRateMultOverride": 0.3
         }
       ],
       "events": [
@@ -2215,7 +2240,8 @@
           ],
           "intensity": 1.05
         }
-      ]
+      ],
+      "bossDamageMult": 1.06
     },
     {
       "night": 3,
@@ -2853,5 +2879,6 @@
       ]
     }
   ],
-  "enrageStartSec": 45
+  "enrageStartSec": 45,
+  "bossDamageMult": 1.06
 }

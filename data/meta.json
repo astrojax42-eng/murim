@@ -40,7 +40,17 @@
     "antiKiteNarrowV1": true,
     "ultFinisherWeightV1": true,
     "combatReadableV1": true,
-    "collectionV2": true
+    "collectionV2": true,
+    "combatDensityLab": "off",
+    "telegraphReadabilityV2": true,
+    "combatDensityLabUserToggle": true,
+    "defeatHitBreakdownV1": true,
+    "heavyHitDirCueV1": false,
+    "earlyLevelGoalCueV1": false,
+    "mobDeathFramesV2": false,
+    "slashMotionLabV1": false,
+    "heroAttackFramesV2": false,
+    "earlyOrbGatherV1": false
   },
   "upgrades": [
     {
@@ -2856,7 +2866,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261206-171447-02c2c4",
+  "build": "20261206-203233-5fd0b2",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -9080,6 +9090,188 @@
     "bossDropConfig": {
       "victoryDropChance": 0.15,
       "pityWins": 10
+    }
+  },
+  "combatDensityLabPresets": {
+    "A": {
+      "ch01": {
+        "normalSpawnMult": 0.5,
+        "normalCapMult": 0.5,
+        "earlyNormalSpawnMult": 1.4,
+        "earlyNormalUntilSec": 30,
+        "normalHpMult": 1.58,
+        "normalContactDmgMult": 1.3,
+        "threatSpawnMult": 3.4,
+        "threatHpMult": 1.12,
+        "activeThreatCap": 7,
+        "threatTelegraphCdMult": 0.35,
+        "telegraphOverlapMinGapSec": 0.65,
+        "maxConcurrentTelegraphsNearPlayer": 2,
+        "telegraphDmgMult": 1.35,
+        "telegraphMaxHpFloorPct": 0.525,
+        "telegraphMinSec": 1.05,
+        "xpRewardMult": 2,
+        "goldRewardMult": 2,
+        "threatRewardMult": 3.5,
+        "gapAngleDeg": 125,
+        "earlyThreatAtSec": 9,
+        "earlyThreatEverySec": 2,
+        "earlyThreatEnemy": "shaman",
+        "earlyThreatPool": [
+          "shaman",
+          "archer",
+          "charger",
+          "archer"
+        ],
+        "normalPackSize": 3,
+        "normalPackSpreadM": 1.35
+      },
+      "ch02": {
+        "normalSpawnMult": 0.5,
+        "normalCapMult": 0.5,
+        "normalHpMult": 1.75,
+        "normalContactDmgMult": 1.35,
+        "threatSpawnMult": 2.8,
+        "threatHpMult": 1.75,
+        "activeThreatCap": 9,
+        "threatTelegraphCdMult": 0.35,
+        "telegraphOverlapMinGapSec": 0.65,
+        "maxConcurrentTelegraphsNearPlayer": 2,
+        "telegraphDmgMult": 1.65,
+        "telegraphMaxHpFloorPct": 0.55,
+        "telegraphMinSec": 1.05,
+        "xpRewardMult": 2,
+        "goldRewardMult": 2,
+        "threatRewardMult": 2,
+        "gapAngleDeg": 125,
+        "earlyThreatAtSec": 3,
+        "earlyThreatEverySec": 2,
+        "earlyThreatEnemy": "shaman",
+        "earlyThreatPool": [
+          "shaman",
+          "charger",
+          "archer"
+        ],
+        "normalPackSize": 3,
+        "normalPackSpreadM": 1.35
+      },
+      "ch03": {
+        "normalSpawnMult": 0.5,
+        "normalCapMult": 0.5,
+        "normalHpMult": 1.85,
+        "normalContactDmgMult": 1.35,
+        "threatSpawnMult": 3.2,
+        "threatHpMult": 1.7,
+        "activeThreatCap": 10,
+        "threatTelegraphCdMult": 0.35,
+        "telegraphOverlapMinGapSec": 0.65,
+        "maxConcurrentTelegraphsNearPlayer": 2,
+        "telegraphDmgMult": 1.8,
+        "telegraphMaxHpFloorPct": 0.58,
+        "telegraphMinSec": 1.05,
+        "xpRewardMult": 2,
+        "goldRewardMult": 2,
+        "threatRewardMult": 2,
+        "gapAngleDeg": 125,
+        "earlyThreatAtSec": 3,
+        "earlyThreatEverySec": 2,
+        "earlyThreatEnemy": "charger",
+        "earlyThreatPool": [
+          "charger",
+          "shaman",
+          "archer"
+        ],
+        "normalPackSize": 3,
+        "normalPackSpreadM": 1.35
+      }
+    },
+    "B": {
+      "ch01": {
+        "normalSpawnMult": 1,
+        "normalCapMult": 1,
+        "normalHpMult": 1,
+        "normalContactDmgMult": 0.35,
+        "threatSpawnMult": 3.6,
+        "threatHpMult": 1.5,
+        "activeThreatCap": 7,
+        "threatTelegraphCdMult": 0.35,
+        "telegraphOverlapMinGapSec": 0.65,
+        "maxConcurrentTelegraphsNearPlayer": 2,
+        "telegraphDmgMult": 1.4,
+        "telegraphMaxHpFloorPct": 0.51,
+        "telegraphMinSec": 1.1,
+        "xpRewardMult": 1,
+        "goldRewardMult": 1,
+        "threatRewardMult": 3.5,
+        "gapAngleDeg": 120,
+        "earlyThreatAtSec": 11,
+        "earlyThreatEverySec": 2,
+        "earlyThreatEnemy": "archer",
+        "earlyThreatPool": [
+          "archer",
+          "charger",
+          "archer",
+          "charger",
+          "shaman"
+        ],
+        "stillSurroundCount": 0
+      },
+      "ch02": {
+        "normalSpawnMult": 1,
+        "normalCapMult": 1,
+        "normalHpMult": 1,
+        "normalContactDmgMult": 0.35,
+        "threatSpawnMult": 2.9,
+        "threatHpMult": 1.75,
+        "activeThreatCap": 9,
+        "threatTelegraphCdMult": 0.35,
+        "telegraphOverlapMinGapSec": 0.65,
+        "maxConcurrentTelegraphsNearPlayer": 2,
+        "telegraphDmgMult": 1.7,
+        "telegraphMaxHpFloorPct": 0.56,
+        "telegraphMinSec": 1.1,
+        "xpRewardMult": 1,
+        "goldRewardMult": 1,
+        "threatRewardMult": 2,
+        "gapAngleDeg": 120,
+        "earlyThreatAtSec": 3,
+        "earlyThreatEverySec": 2,
+        "earlyThreatEnemy": "shaman",
+        "earlyThreatPool": [
+          "shaman",
+          "charger",
+          "archer"
+        ],
+        "stillSurroundCount": 0
+      },
+      "ch03": {
+        "normalSpawnMult": 1,
+        "normalCapMult": 1,
+        "normalHpMult": 1,
+        "normalContactDmgMult": 0.35,
+        "threatSpawnMult": 3.35,
+        "threatHpMult": 1.84,
+        "activeThreatCap": 11,
+        "threatTelegraphCdMult": 0.35,
+        "telegraphOverlapMinGapSec": 0.65,
+        "maxConcurrentTelegraphsNearPlayer": 2,
+        "telegraphDmgMult": 1.89,
+        "telegraphMaxHpFloorPct": 0.61,
+        "telegraphMinSec": 1.1,
+        "xpRewardMult": 1,
+        "goldRewardMult": 1,
+        "threatRewardMult": 2,
+        "gapAngleDeg": 120,
+        "earlyThreatAtSec": 3,
+        "earlyThreatEverySec": 2,
+        "earlyThreatEnemy": "charger",
+        "earlyThreatPool": [
+          "charger",
+          "shaman",
+          "archer"
+        ],
+        "stillSurroundCount": 0
+      }
     }
   }
 }

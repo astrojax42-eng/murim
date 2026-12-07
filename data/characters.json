@@ -38,7 +38,7 @@
       "rank2": {
         "rank": "이류",
         "name": "쾌검 연성",
-        "desc": "매화검 대기 -11%, 피해 +11%, 정예·마두 피해 +13%",
+        "desc": "매화검 대기 11% 단축, 피해 +11%, 정예·마두 피해 +13%",
         "effect": {
           "type": "capstoneStat",
           "startSkillCdMult": 0.89,
@@ -49,7 +49,7 @@
       "rank3": {
         "rank": "일류",
         "name": "자하 호체",
-        "desc": "최대 체력 +21, 받는 피해 -7%",
+        "desc": "최대 체력 +21, 받는 피해 7% 감소",
         "effect": {
           "type": "capstoneDefense",
           "maxHpAdd": 21,
@@ -68,7 +68,7 @@
       "rank5": {
         "rank": "초절정",
         "name": "매화 만개",
-        "desc": "낙화 폭발 범위 +29%, 치명타 피해 +28%",
+        "desc": "꽃잎 폭발 범위 +29%, 치명 피해 +28%",
         "effect": {
           "type": "sectAreaAndCritMult",
           "areaAdd": 0.29,
@@ -87,7 +87,7 @@
       "rank7": {
         "rank": "현경",
         "name": "자하 검선",
-        "desc": "치명타 +8%, 매화검 대기 -16%, 마두 피해 +20%, 방어 +1.1 (현경 칭호)",
+        "desc": "치명타 +8%, 매화검 대기 16% 단축, 마두 피해 +20%, 방어 +1.1 (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
           "critAdd": 0.08,
@@ -150,7 +150,7 @@
       "rank2": {
         "rank": "이류",
         "name": "나한 활보",
-        "desc": "나한권 범위 +26%, 대기 -17%, 피해 +20%, 정예·마두 피해 +22%",
+        "desc": "나한권 범위 +26%, 대기 17% 단축, 피해 +20%, 정예·마두 피해 +22%",
         "effect": {
           "type": "capstoneStat",
           "areaAdd": 0.26,
@@ -181,7 +181,7 @@
       "rank5": {
         "rank": "초절정",
         "name": "금강 불괴",
-        "desc": "최대 체력 +30, 받는 피해 추가 -11%",
+        "desc": "최대 체력 +30, 받는 피해 11% 추가 감소",
         "effect": {
           "type": "capstoneDefense",
           "maxHpAdd": 30,
@@ -230,7 +230,7 @@
     "sect": "개방",
     "title": "취걸",
     "gender": "m",
-    "weaponName": "타구봉·술병",
+    "weaponName": "대나무봉·술병",
     "playstyle": "불 장판·행운·은자",
     "difficulty": 1,
     "color": "#7ab356",
@@ -338,7 +338,7 @@
     "sect": "무당파",
     "title": "도사",
     "gender": "m",
-    "weaponName": "송문검",
+    "weaponName": "태극 장검",
     "playstyle": "느리지만 오래 가는 도는 검기·태극 장판",
     "difficulty": 2,
     "color": "#e8eef5",
@@ -401,7 +401,7 @@
       "rank5": {
         "rank": "초절정",
         "name": "태극 유전",
-        "desc": "재사용 대기 -3%, 모든 지속 시간 +6%",
+        "desc": "무공 대기 3% 단축, 모든 지속 시간 +6%",
         "effect": {
           "type": "capstoneCdDuration",
           "cooldownAdd": -0.03,
@@ -861,7 +861,7 @@
       "rank7": {
         "rank": "현경",
         "name": "점창 사일성",
-        "desc": "사일검 재사용 대기 -4%, 치명타 피해 +5% (현경 칭호)",
+        "desc": "사일검 대기 4% 단축, 치명타 피해 +5% (현경 칭호)",
         "effect": {
           "type": "capstoneStat",
           "startSkillCdMult": 0.96,
@@ -923,7 +923,7 @@
       "rank2": {
         "rank": "이류",
         "name": "광폭 진동",
-        "desc": "파심권 범위 +28%, 대기 -22%, 피해 +30%, 정예·마두 피해 +44%",
+        "desc": "파심권 범위 +28%, 대기 22% 단축, 피해 +30%, 정예·마두 피해 +44%",
         "effect": {
           "type": "capstoneStat",
           "areaAdd": 0.28,

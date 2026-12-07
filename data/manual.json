@@ -4,7 +4,7 @@
       "summary": "맑고 날 선 매화검으로 빈틈을 꿰뚫어 꽃잎처럼 베어 내는 화산파 제자.",
       "traits": [
         "넓은 부채꼴 쾌검과 치명타 연쇄",
-        "매화흔 출혈 중첩 뒤 낙화 폭발",
+        "꽃잎 출혈 중첩 후 폭발",
         "기동과 화력이 균형 잡힌 입문 문파"
       ],
       "combo3": [
@@ -16,7 +16,7 @@
       "burst2Flavor": "피어난 꽃잎이 한순간에 흩어지며 사방의 어둠을 가른다."
     },
     "shaolin": {
-      "summary": "묵직한 나한권과 금종조로 산문 앞을 바위처럼 지켜 내는 소림사 무승.",
+      "summary": "묵직한 나한권과 금종조 보호막으로 산문 앞을 바위처럼 지켜 내는 소림사 무승.",
       "traits": [
         "묵직한 나한권과 금빛 충격파로 사방 포위 돌파",
         "받는 피해 감소와 금종조 주기 보호막",
@@ -418,8 +418,8 @@
     "ui.result.nextGoalLabel": "다음 서원",
     "ui.training.subheading": "어젯밤의 은자로 내일의 호흡을 다듬으시오",
     "ui.companion.noneName": "독행",
-    "ui.companion.noneSub": "내 문파 스킬만 나옵니다 (전부 1.5배)",
-    "companion.solo.desc": "혼자 출전 · 내 문파 스킬만 나옵니다 (전부 1.5배)",
+    "ui.companion.noneSub": "내 문파 무공만 나옵니다 (전부 1.5배)",
+    "companion.solo.desc": "혼자 출전 · 내 문파 무공만 나옵니다 (전부 1.5배)",
     "ui.stageSelect.subheading": "등불이 꺼져 가는 열 산문을 향해",
     "ui.stageSelect.startRun": "밤을 지키러 가기",
     "ui.charSelect.subheading": "오늘 밤 산문을 지킬 제자를 고르시오",
@@ -511,7 +511,7 @@
     "story.ch11.bossPhase3Line": "혈천교주: \"백 년의 원한을 이 제단 위에 남김없이 쏟아 붓겠다.\"",
     "story.ch11.bossDeathLine": "혈천교주: \"백 년을 기다린 밤이 이리 허무히 저무는가.\"",
     "story.ch11.outro": "검은 구름이 흩어진 하늘 아래, 열 산문 위로 맑은 아침 해가 떠올랐다.",
-    "ui.companion.modeDesc": "다른 문파와 함께 출전 · 그 문파 스킬도 나옵니다 (다른 스킬 1배) · 3분마다 함께 공격"
+    "ui.companion.modeDesc": "다른 문파와 함께 출전 · 그 문파 무공도 나옵니다 (다른 무공 1배) · 3분마다 함께 공격"
   },
   "sectVoices": {
     "huashan": {
@@ -524,7 +524,7 @@
       "defeatLine": "검이 아직 무뎠구나. 다시 벼려서 돌아오마."
     },
     "shaolin": {
-      "intro": "묵직한 나한권과 금종조로 산문 앞을 바위처럼 지켜 내는 소림사 무승.",
+      "intro": "묵직한 나한권과 금종조 보호막으로 산문 앞을 바위처럼 지켜 내는 소림사 무승.",
       "quote": "\"자비는 산문을 지킨 뒤에 베풀어도 늦지 않다.\"",
       "selectLine": "아미타불. 소승이 먼저 앞길을 열겠다.",
       "levelUpLine": "내공이 깊어지니 마음도 고요하다.",

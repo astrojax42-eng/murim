@@ -156,7 +156,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "기본 피해 18.4 · 재사용 0.46초 · 범위 3.95m.\n바라보는 쪽 부채꼴(220도)을 빠르게 베어 매화흔 출혈을 남깁니다."
+    "detailDesc": "기본 피해 18.4 · 재사용 0.46초 · 범위 3.95m.\n바라보는 쪽 부채꼴(220도)을 빠르게 베어 출혈을 남깁니다."
   },
   "arhatStaff": {
     "id": "arhatStaff",
@@ -1589,7 +1589,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "매화검 표식(매화흔) 2중첩 이상 적을 처치하면 폭발.\n주변 1.45m 적에게 꽃잎 피해 6을 줍니다."
+    "detailDesc": "출혈 2중첩 이상 적 처치 시 폭발.\n주변 1.45m 적에게 꽃잎 피해 6."
   },
   "goldenBell": {
     "id": "goldenBell",
@@ -4845,7 +4845,7 @@
       "distanceM": 0.9,
       "impulse": 1.05
     },
-    "detailDesc": "11m 화면 전체 꽃잎 폭풍(피해 340).\n모든 적 매화흔 5중첩 부여."
+    "detailDesc": "11m 화면 전체 꽃잎 폭풍(피해 340).\n모든 적 출혈 5중첩."
   },
   "goldenPalm": {
     "id": "goldenPalm",
@@ -9000,7 +9000,7 @@
       "distanceM": 0.45,
       "impulse": 0.55
     },
-    "detailDesc": "기본 피해 47 · 재사용 1.4초.\n땅을 갈라 7.4m 직선 균열 생성. 경로 위의 모든 적에게 묵직한 피해"
+    "detailDesc": "기본 피해 47 · 재사용 1.4초.\n땅을 갈라 7.4m 직선 균열. 경로 위의 모든 적에게 묵직한 피해"
   },
   "canyonRift": {
     "id": "canyonRift",

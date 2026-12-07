@@ -14,7 +14,7 @@
   },
   "bgm": {
     "bgm_title": {
-      "volume": 1,
+      "volume": 0.92,
       "where": "타이틀 · 문파 선택 · 수련장 · 도감 화면"
     },
     "bgm_battle_a": {

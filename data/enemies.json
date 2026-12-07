@@ -699,7 +699,7 @@
     "patterns": [
       {
         "id": "axeCharge",
-        "name": "적혈 광부 돌진",
+        "name": "적혈 도끼 돌진",
         "type": "chargeSlash",
         "cooldown": 3.04,
         "telegraph": 0.85,
@@ -978,7 +978,7 @@
       },
       {
         "id": "bw_p2_donut",
-        "name": "흑풍 도넛 충격파",
+        "name": "흑풍 고리 충격파",
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
@@ -1302,7 +1302,7 @@
       },
       {
         "id": "ir_p1_donut",
-        "name": "강철 도넛 충격파",
+        "name": "강철 고리 충격파",
         "type": "donutShock",
         "phase": 1,
         "minPhase": 1,
@@ -1528,7 +1528,7 @@
       },
       {
         "id": "yy_p2_donut",
-        "name": "태극 도넛 파동",
+        "name": "태극 고리 파동",
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
@@ -2830,7 +2830,7 @@
     "patterns": [
       {
         "id": "pm_p1_cone",
-        "name": "독무 120도 부채꼴",
+        "name": "독안개 120도 부채꼴",
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
@@ -2901,7 +2901,7 @@
       },
       {
         "id": "pm_p2_donut",
-        "name": "독기 도넛 확산",
+        "name": "독기 고리 확산",
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
@@ -2930,7 +2930,7 @@
       },
       {
         "id": "pm_p3_half",
-        "name": "독무 절반 휩쓸기",
+        "name": "독안개 절반 휩쓸기",
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
@@ -3115,7 +3115,7 @@
       },
       {
         "id": "ck_p3_donut",
-        "name": "사령 도넛 충격파",
+        "name": "사령 고리 충격파",
         "type": "donutShock",
         "phase": 3,
         "minPhase": 3,
@@ -3313,7 +3313,7 @@
       },
       {
         "id": "bb_p3_cross",
-        "name": "혈광 십자 X자 베기",
+        "name": "혈광 십자 베기",
         "type": "crossXBeams",
         "phase": 3,
         "minPhase": 3,
@@ -3453,7 +3453,7 @@
       },
       {
         "id": "gb_p2_cross",
-        "name": "관통 십자 X자 저격",
+        "name": "관통 십자 저격",
         "type": "crossXBeams",
         "phase": 2,
         "minPhase": 2,
@@ -3652,7 +3652,7 @@
       },
       {
         "id": "mb_p2_donut",
-        "name": "대지 도넛 충격파",
+        "name": "대지 고리 충격파",
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
@@ -3819,7 +3819,7 @@
       },
       {
         "id": "le_p1_cross",
-        "name": "혈광 십자 X자",
+        "name": "혈광 십자참",
         "type": "crossXBeams",
         "phase": 1,
         "minPhase": 1,
@@ -3861,7 +3861,7 @@
       },
       {
         "id": "le_p2_donut",
-        "name": "혈기 도넛 파동",
+        "name": "혈기 고리 파동",
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
@@ -4078,7 +4078,7 @@
       },
       {
         "id": "bl_p2_cross",
-        "name": "혈월 십자 X자 광선",
+        "name": "혈월 십자 검광",
         "type": "crossXBeams",
         "phase": 2,
         "minPhase": 2,
@@ -4092,7 +4092,7 @@
       },
       {
         "id": "bl_p2_donut",
-        "name": "혈해 도넛 충격파",
+        "name": "혈해 고리 충격파",
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
@@ -4379,7 +4379,7 @@
       },
       {
         "id": "mb1b_donut",
-        "name": "외곽 도넛 충격파",
+        "name": "외곽 고리 충격파",
         "type": "donutShock",
         "phase": 1,
         "minPhase": 1,

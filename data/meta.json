@@ -2874,7 +2874,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261208-020609-78a1fe",
+  "build": "20261208-065318-e044c1",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3953,23 +3953,23 @@
         "collect": 0.2
       },
       "perTrinketRefineBonusCaps": {
-        "maxHp": 2,
-        "armor": 0.05,
-        "regen": 0.005,
-        "might": 0.008,
-        "critChance": 0.003,
-        "cooldown": -0.002,
-        "moveSpeed": 0.014,
-        "pickup": 0.045,
-        "growth": 0.016,
-        "greed": 0.024
+        "maxHp": 4.2,
+        "armor": 0.36,
+        "regen": 0.016,
+        "might": 0.013,
+        "critChance": 0.007,
+        "cooldown": -0.007,
+        "moveSpeed": 0.015,
+        "pickup": 0.046,
+        "growth": 0.021,
+        "greed": 0.029
       },
       "globalAdditiveCapsWithRefine": {
         "maxHpBonus": 45,
         "damageReductionPct": 0.22,
-        "mightBonus": 0.105,
+        "mightBonus": 0.115,
         "eliteDamageBonus": 0.18,
-        "moveSpeedBonus": 0.075,
+        "moveSpeedBonus": 0.085,
         "xpGainBonus": 0.26,
         "totalRevivalsPerRun": 2
       },
@@ -4039,7 +4039,7 @@
           ]
         }
       },
-      "detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 확정 강화.\n실패·하락 없이 전투 +2.5%, 기동·수집 +4%씩 상승."
+      "detailDesc": "5장 돌파 해금 · 은자와 조각으로 +5강까지 확정 강화.\n실패·하락 없이 전투 +2.5%, 기동·수집 +4%씩 매 단계 상승."
     },
     "trinketResonance": {
       "id": "haomun_trinket_resonance",

@@ -53,7 +53,12 @@
     "slashMotionLabV1": false,
     "heroAttackFramesV2": false,
     "earlyOrbGatherV1": false,
-    "treasureBatch100V1": false
+    "treasureBatch100V1": false,
+    "telegraphCircleContrastV1": true,
+    "telegraphWeakLineOutlineV1": true,
+    "combatDensityLabEnemyReadV1": true,
+    "telegraphCcSyncV1": false,
+    "bossOnHitCcGuardV1": false
   },
   "upgrades": [
     {
@@ -2869,7 +2874,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261207-051329-cbd532",
+  "build": "20261207-134316-2e70fb",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -4288,7 +4293,8 @@
           "maxHp": 2
         },
         "stackable": true,
-        "uiLine": "체력 +2"
+        "uiLine": "체력 +2",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "surv_2",
@@ -4305,7 +4311,8 @@
           "maxHp": 3
         },
         "stackable": true,
-        "uiLine": "체력 +3"
+        "uiLine": "체력 +3",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "surv_3",
@@ -4323,7 +4330,8 @@
           "armor": 0.08
         },
         "stackable": true,
-        "uiLine": "체력 +5 · 피해 약 -0.5%"
+        "uiLine": "체력 +5 · 피해 약 -0.5%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "surv_4",
@@ -4341,7 +4349,8 @@
           "armor": 0.12
         },
         "stackable": true,
-        "uiLine": "체력 +6 · 피해 약 -0.8%"
+        "uiLine": "체력 +6 · 피해 약 -0.8%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "atk_1",
@@ -4358,7 +4367,8 @@
           "might": 0.003
         },
         "stackable": true,
-        "uiLine": "공격 +0.3%"
+        "uiLine": "공격 +0.3%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "atk_2",
@@ -4375,7 +4385,8 @@
           "might": 0.005
         },
         "stackable": true,
-        "uiLine": "공격 +0.5%"
+        "uiLine": "공격 +0.5%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "atk_3",
@@ -4392,7 +4403,8 @@
           "might": 0.006
         },
         "stackable": true,
-        "uiLine": "공격 +0.6%"
+        "uiLine": "공격 +0.6%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "atk_4",
@@ -4410,7 +4422,8 @@
           "critChance": 0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.8% · 치명 +0.2%"
+        "uiLine": "공격 +0.8% · 치명 +0.2%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "mob_1",
@@ -4427,7 +4440,8 @@
           "moveSpeed": 0.004
         },
         "stackable": true,
-        "uiLine": "이동 +0.4%"
+        "uiLine": "이동 +0.4%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "mob_2",
@@ -4444,7 +4458,8 @@
           "moveSpeed": 0.005
         },
         "stackable": true,
-        "uiLine": "이동 +0.5%"
+        "uiLine": "이동 +0.5%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "mob_3",
@@ -4461,7 +4476,8 @@
           "moveSpeed": 0.006
         },
         "stackable": true,
-        "uiLine": "이동 +0.6%"
+        "uiLine": "이동 +0.6%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "mob_4",
@@ -4478,7 +4494,8 @@
           "moveSpeed": 0.007
         },
         "stackable": true,
-        "uiLine": "이동 +0.7%"
+        "uiLine": "이동 +0.7%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "col_1",
@@ -4495,7 +4512,8 @@
           "greed": 0.008
         },
         "stackable": true,
-        "uiLine": "은자 +0.8%"
+        "uiLine": "은자 +0.8%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "col_2",
@@ -4512,7 +4530,8 @@
           "growth": 0.008
         },
         "stackable": true,
-        "uiLine": "경험 +0.8%"
+        "uiLine": "경험 +0.8%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "col_3",
@@ -4530,7 +4549,8 @@
           "greed": 0.012
         },
         "stackable": true,
-        "uiLine": "자석 +2% · 은자 +1.2%"
+        "uiLine": "자석 +2% · 은자 +1.2%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "col_4",
@@ -4548,7 +4568,8 @@
           "greed": 0.016
         },
         "stackable": true,
-        "uiLine": "경험 +1.2% · 은자 +1.6%"
+        "uiLine": "경험 +1.2% · 은자 +1.6%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ult_1",
@@ -4565,7 +4586,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.2%"
+        "uiLine": "공격 +0.2%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ult_2",
@@ -4582,7 +4604,8 @@
           "might": 0.003
         },
         "stackable": true,
-        "uiLine": "공격 +0.3%"
+        "uiLine": "공격 +0.3%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ult_3",
@@ -4600,7 +4623,8 @@
           "cooldown": -0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.4% · 대기 -0.2%"
+        "uiLine": "공격 +0.4% · 대기 -0.2%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ult_4",
@@ -4618,7 +4642,8 @@
           "critChance": 0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.5% · 치명 +0.2%"
+        "uiLine": "공격 +0.5% · 치명 +0.2%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ally_1",
@@ -4635,7 +4660,8 @@
           "maxHp": 1
         },
         "stackable": true,
-        "uiLine": "체력 +1"
+        "uiLine": "체력 +1",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ally_2",
@@ -4653,7 +4679,8 @@
           "might": 0.001
         },
         "stackable": true,
-        "uiLine": "체력 +2 · 공격 +0.1%"
+        "uiLine": "체력 +2 · 공격 +0.1%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ally_3",
@@ -4671,7 +4698,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "체력 +2 · 공격 +0.2%"
+        "uiLine": "체력 +2 · 공격 +0.2%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ally_4",
@@ -4689,7 +4717,8 @@
           "might": 0.003
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 공격 +0.3%"
+        "uiLine": "체력 +3 · 공격 +0.3%",
+        "sourceText": "하오문 보물 상자 (조각 교환)"
       },
       {
         "id": "ch01_clr",
@@ -4706,7 +4735,8 @@
           "maxHp": 1
         },
         "stackable": true,
-        "uiLine": "체력 +1"
+        "uiLine": "체력 +1",
+        "sourceText": "1장(매화림) 첫 승리"
       },
       {
         "id": "ch01_drp",
@@ -4723,7 +4753,8 @@
           "might": 0.003
         },
         "stackable": true,
-        "uiLine": "공격 +0.3%"
+        "uiLine": "공격 +0.3%",
+        "sourceText": "1장 승리 보상"
       },
       {
         "id": "ch02_clr",
@@ -4740,7 +4771,8 @@
           "greed": 0.008
         },
         "stackable": true,
-        "uiLine": "은자 +0.8%"
+        "uiLine": "은자 +0.8%",
+        "sourceText": "2장(낙양) 첫 승리"
       },
       {
         "id": "ch02_drp",
@@ -4757,7 +4789,8 @@
           "moveSpeed": 0.004
         },
         "stackable": true,
-        "uiLine": "이동 +0.4%"
+        "uiLine": "이동 +0.4%",
+        "sourceText": "2장 승리 보상"
       },
       {
         "id": "ch03_clr",
@@ -4774,7 +4807,8 @@
           "maxHp": 2
         },
         "stackable": true,
-        "uiLine": "체력 +2"
+        "uiLine": "체력 +2",
+        "sourceText": "3장(소림) 첫 승리"
       },
       {
         "id": "ch03_drp",
@@ -4791,7 +4825,8 @@
           "armor": 0.1
         },
         "stackable": true,
-        "uiLine": "피해 약 -0.7%"
+        "uiLine": "피해 약 -0.7%",
+        "sourceText": "3장 승리 보상"
       },
       {
         "id": "ch04_clr",
@@ -4808,7 +4843,8 @@
           "cooldown": -0.002
         },
         "stackable": true,
-        "uiLine": "대기 -0.2%"
+        "uiLine": "대기 -0.2%",
+        "sourceText": "4장(무당) 첫 승리"
       },
       {
         "id": "ch04_drp",
@@ -4826,7 +4862,8 @@
           "cooldown": -0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.3% · 대기 -0.2%"
+        "uiLine": "공격 +0.3% · 대기 -0.2%",
+        "sourceText": "4장 승리 보상"
       },
       {
         "id": "ch05_clr",
@@ -4843,7 +4880,8 @@
           "maxHp": 2
         },
         "stackable": true,
-        "uiLine": "체력 +2"
+        "uiLine": "체력 +2",
+        "sourceText": "5장(아미) 첫 승리"
       },
       {
         "id": "ch05_drp",
@@ -4861,7 +4899,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "체력 +2 · 공격 +0.2%"
+        "uiLine": "체력 +2 · 공격 +0.2%",
+        "sourceText": "5장 승리 보상"
       },
       {
         "id": "ch06_clr",
@@ -4878,7 +4917,8 @@
           "pickup": 0.015
         },
         "stackable": true,
-        "uiLine": "자석 +1.5%"
+        "uiLine": "자석 +1.5%",
+        "sourceText": "6장(종남) 첫 승리"
       },
       {
         "id": "ch06_drp",
@@ -4895,7 +4935,8 @@
           "armor": 0.1
         },
         "stackable": true,
-        "uiLine": "피해 약 -0.7%"
+        "uiLine": "피해 약 -0.7%",
+        "sourceText": "6장 승리 보상"
       },
       {
         "id": "boss_ch01",
@@ -4912,7 +4953,8 @@
           "might": 0.003
         },
         "stackable": true,
-        "uiLine": "공격 +0.3%"
+        "uiLine": "공격 +0.3%",
+        "sourceText": "1장 승리 보상"
       },
       {
         "id": "boss_ch02",
@@ -4929,7 +4971,8 @@
           "critChance": 0.002
         },
         "stackable": true,
-        "uiLine": "치명 +0.2%"
+        "uiLine": "치명 +0.2%",
+        "sourceText": "2장 승리 보상"
       },
       {
         "id": "boss_ch03",
@@ -4947,7 +4990,8 @@
           "armor": 0.12
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 피해 약 -0.8%"
+        "uiLine": "체력 +3 · 피해 약 -0.8%",
+        "sourceText": "3장 승리 보상"
       },
       {
         "id": "boss_ch04",
@@ -4965,7 +5009,8 @@
           "cooldown": -0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.4% · 대기 -0.2%"
+        "uiLine": "공격 +0.4% · 대기 -0.2%",
+        "sourceText": "4장 승리 보상"
       },
       {
         "id": "boss_ch05",
@@ -4983,7 +5028,8 @@
           "armor": 0.1
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 피해 약 -0.7%"
+        "uiLine": "체력 +3 · 피해 약 -0.7%",
+        "sourceText": "5장 승리 보상"
       },
       {
         "id": "boss_ch06",
@@ -5001,7 +5047,8 @@
           "maxHp": 2
         },
         "stackable": true,
-        "uiLine": "공격 +0.5% · 체력 +2"
+        "uiLine": "공격 +0.5% · 체력 +2",
+        "sourceText": "6장 승리 보상"
       },
       {
         "id": "sect_huashan",
@@ -5018,7 +5065,8 @@
           "might": 0.004
         },
         "stackable": true,
-        "uiLine": "공격 +0.4%"
+        "uiLine": "공격 +0.4%",
+        "sourceText": "화산으로 승리"
       },
       {
         "id": "sect_shaolin",
@@ -5036,7 +5084,8 @@
           "armor": 0.12
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 피해 약 -0.8%"
+        "uiLine": "체력 +3 · 피해 약 -0.8%",
+        "sourceText": "소림으로 승리"
       },
       {
         "id": "sect_gaibang",
@@ -5054,7 +5103,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "은자 +1.2% · 공격 +0.2%"
+        "uiLine": "은자 +1.2% · 공격 +0.2%",
+        "sourceText": "개방으로 승리"
       },
       {
         "id": "sect_wudang",
@@ -5072,7 +5122,8 @@
           "armor": 0.1
         },
         "stackable": true,
-        "uiLine": "대기 -0.2% · 피해 약 -0.7%"
+        "uiLine": "대기 -0.2% · 피해 약 -0.7%",
+        "sourceText": "무당으로 승리"
       },
       {
         "id": "ach_kills_1k",
@@ -5091,7 +5142,8 @@
         },
         "stackable": true,
         "uiLine": "경험 +0.8% · 공격 +0.2%",
-        "achievementId": "ach_kills_run_2000"
+        "achievementId": "ach_kills_run_2000",
+        "sourceText": "업적: 한 판 적 1,200마리 처치"
       },
       {
         "id": "ach_streak_500",
@@ -5110,7 +5162,8 @@
         },
         "stackable": true,
         "uiLine": "이동 +0.4% · 치명 +0.2%",
-        "achievementId": "ach_kills_run_500"
+        "achievementId": "ach_kills_run_500",
+        "sourceText": "업적: 한 판 적 400마리 처치"
       },
       {
         "id": "ch07_clr",
@@ -5127,7 +5180,8 @@
           "moveSpeed": 0.004
         },
         "stackable": true,
-        "uiLine": "이동 +0.4%"
+        "uiLine": "이동 +0.4%",
+        "sourceText": "7장(청성) 첫 승리"
       },
       {
         "id": "ch07_drp",
@@ -5145,7 +5199,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "치명 +0.2% · 공격 +0.2%"
+        "uiLine": "치명 +0.2% · 공격 +0.2%",
+        "sourceText": "7장 승리 보상"
       },
       {
         "id": "ch08_clr",
@@ -5162,7 +5217,8 @@
           "cooldown": -0.002
         },
         "stackable": true,
-        "uiLine": "대기 -0.2%"
+        "uiLine": "대기 -0.2%",
+        "sourceText": "8장(점창) 첫 승리"
       },
       {
         "id": "ch08_drp",
@@ -5180,7 +5236,8 @@
           "critChance": 0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.3% · 치명 +0.2%"
+        "uiLine": "공격 +0.3% · 치명 +0.2%",
+        "sourceText": "8장 승리 보상"
       },
       {
         "id": "ch09_clr",
@@ -5198,7 +5255,8 @@
           "armor": 0.06
         },
         "stackable": true,
-        "uiLine": "체력 +2 · 피해 약 -0.4%"
+        "uiLine": "체력 +2 · 피해 약 -0.4%",
+        "sourceText": "9장(공동) 첫 승리"
       },
       {
         "id": "ch09_drp",
@@ -5216,7 +5274,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "피해 약 -0.7% · 공격 +0.2%"
+        "uiLine": "피해 약 -0.7% · 공격 +0.2%",
+        "sourceText": "9장 승리 보상"
       },
       {
         "id": "ch10_clr",
@@ -5234,7 +5293,8 @@
           "cooldown": -0.002
         },
         "stackable": true,
-        "uiLine": "체력 +2 · 대기 -0.2%"
+        "uiLine": "체력 +2 · 대기 -0.2%",
+        "sourceText": "10장(곤륜) 첫 승리"
       },
       {
         "id": "ch10_drp",
@@ -5252,7 +5312,8 @@
           "armor": 0.08
         },
         "stackable": true,
-        "uiLine": "공격 +0.4% · 피해 약 -0.5%"
+        "uiLine": "공격 +0.4% · 피해 약 -0.5%",
+        "sourceText": "10장 승리 보상"
       },
       {
         "id": "ch11_clr",
@@ -5270,7 +5331,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 공격 +0.2%"
+        "uiLine": "체력 +3 · 공격 +0.2%",
+        "sourceText": "11장(혈월) 첫 승리"
       },
       {
         "id": "ch11_drp",
@@ -5288,7 +5350,8 @@
           "critChance": 0.002
         },
         "stackable": true,
-        "uiLine": "공격 +0.4% · 치명 +0.2%"
+        "uiLine": "공격 +0.4% · 치명 +0.2%",
+        "sourceText": "11장 승리 보상"
       },
       {
         "id": "midboss_ch11",
@@ -5306,7 +5369,8 @@
           "armor": 0.08
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 피해 약 -0.5%"
+        "uiLine": "체력 +3 · 피해 약 -0.5%",
+        "sourceText": "11장 승리 보상"
       },
       {
         "id": "boss_ch07",
@@ -5324,7 +5388,8 @@
           "critChance": 0.002
         },
         "stackable": true,
-        "uiLine": "이동 +0.5% · 치명 +0.2%"
+        "uiLine": "이동 +0.5% · 치명 +0.2%",
+        "sourceText": "7장 승리 보상"
       },
       {
         "id": "boss_ch08",
@@ -5342,7 +5407,8 @@
           "critChance": 0.003
         },
         "stackable": true,
-        "uiLine": "공격 +0.5% · 치명 +0.3%"
+        "uiLine": "공격 +0.5% · 치명 +0.3%",
+        "sourceText": "8장 승리 보상"
       },
       {
         "id": "boss_ch09",
@@ -5360,7 +5426,8 @@
           "armor": 0.12
         },
         "stackable": true,
-        "uiLine": "체력 +4 · 피해 약 -0.8%"
+        "uiLine": "체력 +4 · 피해 약 -0.8%",
+        "sourceText": "9장 승리 보상"
       },
       {
         "id": "boss_ch10",
@@ -5378,7 +5445,8 @@
           "cooldown": -0.003
         },
         "stackable": true,
-        "uiLine": "공격 +0.5% · 대기 -0.3%"
+        "uiLine": "공격 +0.5% · 대기 -0.3%",
+        "sourceText": "10장 승리 보상"
       },
       {
         "id": "boss_ch11",
@@ -5397,7 +5465,8 @@
           "armor": 0.1
         },
         "stackable": true,
-        "uiLine": "공격 +0.6% · 체력 +4 · 피해 약 -0.7%"
+        "uiLine": "공격 +0.6% · 체력 +4 · 피해 약 -0.7%",
+        "sourceText": "11장 승리 보상"
       },
       {
         "id": "sect_emei",
@@ -5413,7 +5482,8 @@
           "cooldown": -0.001
         },
         "stackable": true,
-        "uiLine": "체력 +2 · 대기 -0.1%"
+        "uiLine": "체력 +2 · 대기 -0.1%",
+        "sourceText": "아미로 승리"
       },
       {
         "id": "sect_zhongnan",
@@ -5429,7 +5499,8 @@
           "armor": 0.05
         },
         "stackable": true,
-        "uiLine": "대기 -0.1% · 피해 약 -0.3%"
+        "uiLine": "대기 -0.1% · 피해 약 -0.3%",
+        "sourceText": "종남으로 승리"
       },
       {
         "id": "sect_qingcheng",
@@ -5445,7 +5516,8 @@
           "critChance": 0.001
         },
         "stackable": true,
-        "uiLine": "이동 +0.2% · 치명 +0.1%"
+        "uiLine": "이동 +0.2% · 치명 +0.1%",
+        "sourceText": "청성으로 승리"
       },
       {
         "id": "sect_diancang",
@@ -5461,7 +5533,8 @@
           "might": 0.002
         },
         "stackable": true,
-        "uiLine": "치명 +0.1% · 공격 +0.2%"
+        "uiLine": "치명 +0.1% · 공격 +0.2%",
+        "sourceText": "점창으로 승리"
       },
       {
         "id": "sect_kongtong",
@@ -5477,7 +5550,8 @@
           "armor": 0.06
         },
         "stackable": true,
-        "uiLine": "체력 +3 · 피해 약 -0.4%"
+        "uiLine": "체력 +3 · 피해 약 -0.4%",
+        "sourceText": "공동으로 승리"
       },
       {
         "id": "sect_kunlun",
@@ -5493,7 +5567,8 @@
           "cooldown": -0.001
         },
         "stackable": true,
-        "uiLine": "피해 약 -0.4% · 대기 -0.1%"
+        "uiLine": "피해 약 -0.4% · 대기 -0.1%",
+        "sourceText": "곤륜으로 승리"
       },
       {
         "id": "ach_kills_10k",
@@ -5510,7 +5585,8 @@
         },
         "stackable": true,
         "uiLine": "공격 +0.2% · 경험 +0.4%",
-        "achievementId": "ach_kills_total_10000"
+        "achievementId": "ach_kills_total_10000",
+        "sourceText": "업적: 누적 적 1만 마리 처치"
       },
       {
         "id": "ach_streak_1k",
@@ -5527,7 +5603,8 @@
         },
         "stackable": true,
         "uiLine": "치명 +0.1% · 이동 +0.2%",
-        "achievementId": "ach_kills_run_5000"
+        "achievementId": "ach_kills_run_5000",
+        "sourceText": "업적: 한 판 적 2,500마리 처치"
       },
       {
         "id": "ach_nohit",
@@ -5544,7 +5621,8 @@
         },
         "stackable": true,
         "uiLine": "피해 약 -0.5% · 이동 +0.2%",
-        "achievementId": "ach_no_revive_clear"
+        "achievementId": "ach_no_revive_clear",
+        "sourceText": "업적: 부활 없이 1번 승리"
       },
       {
         "id": "ach_refine_5",
@@ -5561,7 +5639,8 @@
         },
         "stackable": true,
         "uiLine": "공격 +0.2% · 피해 약 -0.3%",
-        "achievementId": "ach_train_max_one"
+        "achievementId": "ach_train_max_one",
+        "sourceText": "업적: 수련 1종 끝까지 강화"
       },
       {
         "id": "ach_chest_50",
@@ -5578,7 +5657,8 @@
         },
         "stackable": true,
         "uiLine": "은자 +0.8% · 체력 +2",
-        "achievementId": "ach_runs_30"
+        "achievementId": "ach_runs_30",
+        "sourceText": "업적: 전투 30번 출전"
       },
       {
         "id": "ach_collect_50",
@@ -5595,7 +5675,8 @@
         },
         "stackable": true,
         "uiLine": "경험 +0.5% · 은자 +0.8%",
-        "achievementId": "ach_train_60"
+        "achievementId": "ach_train_60",
+        "sourceText": "업적: 수련 합계 60단계 달성"
       },
       {
         "id": "ach_silver_100k",
@@ -5612,7 +5693,8 @@
         },
         "stackable": true,
         "uiLine": "은자 +1.0% · 이동 +0.2%",
-        "achievementId": "ach_silver_50k"
+        "achievementId": "ach_silver_50k",
+        "sourceText": "업적: 누적 은자 5만 냥 획득"
       },
       {
         "id": "ach_elixir_all",
@@ -5629,7 +5711,8 @@
         },
         "stackable": true,
         "uiLine": "체력 +2 · 경험 +0.4%",
-        "achievementId": "ach_clears_25"
+        "achievementId": "ach_clears_25",
+        "sourceText": "업적: 누적 25번 승리"
       },
       {
         "id": "ach_boss_all",
@@ -5646,7 +5729,8 @@
         },
         "stackable": true,
         "uiLine": "공격 +0.3% · 치명 +0.1%",
-        "achievementId": "ach_boss_fast"
+        "achievementId": "ach_boss_fast",
+        "sourceText": "업적: 마두 45초 안에 처치"
       },
       {
         "id": "ach_ten_sects",
@@ -5664,7 +5748,8 @@
         },
         "stackable": true,
         "uiLine": "공격 +0.3% · 체력 +2 · 대기 -0.1%",
-        "achievementId": "ach_sect_all10"
+        "achievementId": "ach_sect_all10",
+        "sourceText": "업적: 10개 문파 모두 승리"
       },
       {
         "id": "ach_bloodmoon",
@@ -5681,7 +5766,8 @@
         },
         "stackable": true,
         "uiLine": "공격 +0.3% · 피해 약 -0.4%",
-        "achievementId": "ach_clear_ch11"
+        "achievementId": "ach_clear_ch11",
+        "sourceText": "업적: 11장 승리"
       },
       {
         "id": "ach_mastery",
@@ -5698,7 +5784,8 @@
         },
         "stackable": true,
         "uiLine": "대기 -0.2% · 치명 +0.1%",
-        "achievementId": "ach_mastery_rank7"
+        "achievementId": "ach_mastery_rank7",
+        "sourceText": "업적: 문파 숙련 '현경' 달성"
       },
       {
         "id": "cosmetic:robe_ink",
@@ -9124,7 +9211,8 @@
             },
             "stackable": true,
             "uiLine": "공격 +0.2% · 은자 +0.6%",
-            "desc": "산적 두목이 전리품을 챙길 때 쓰던 무쇠 도장"
+            "desc": "산적 두목이 전리품을 챙길 때 쓰던 무쇠 도장",
+            "sourceText": "1장 승리 보상"
           },
           {
             "id": "midboss_ch02",
@@ -9143,7 +9231,8 @@
             },
             "stackable": true,
             "uiLine": "공격 +0.2% · 치명 +0.1%",
-            "desc": "화약을 꽉 채워 만든 묵직한 청동 폭탄"
+            "desc": "화약을 꽉 채워 만든 묵직한 청동 폭탄",
+            "sourceText": "2장 승리 보상"
           },
           {
             "id": "midboss_ch03",
@@ -9162,7 +9251,8 @@
             },
             "stackable": true,
             "uiLine": "체력 +2 · 피해 약 -0.3%",
-            "desc": "난폭한 파계승이 휘두르던 굵은 쇠사슬"
+            "desc": "난폭한 파계승이 휘두르던 굵은 쇠사슬",
+            "sourceText": "3장 승리 보상"
           },
           {
             "id": "midboss_ch04",
@@ -9181,7 +9271,8 @@
             },
             "stackable": true,
             "uiLine": "공격 +0.2% · 대기 -0.1%",
-            "desc": "뜨거운 불기운이 깃든 붉은 금속 패"
+            "desc": "뜨거운 불기운이 깃든 붉은 금속 패",
+            "sourceText": "4장 승리 보상"
           },
           {
             "id": "midboss_ch05",
@@ -9200,7 +9291,8 @@
             },
             "stackable": true,
             "uiLine": "체력 +2 · 경험 +0.4%",
-            "desc": "독초와 해독 가루가 함께 담긴 작은 주머니"
+            "desc": "독초와 해독 가루가 함께 담긴 작은 주머니",
+            "sourceText": "5장 승리 보상"
           },
           {
             "id": "midboss_ch06",
@@ -9219,7 +9311,8 @@
             },
             "stackable": true,
             "uiLine": "피해 약 -0.3% · 체력 +2",
-            "desc": "오랜 능숲의 돌관을 지키던 단단한 인장"
+            "desc": "오랜 능숲의 돌관을 지키던 단단한 인장",
+            "sourceText": "6장 승리 보상"
           },
           {
             "id": "midboss_ch07",
@@ -9238,7 +9331,8 @@
             },
             "stackable": true,
             "uiLine": "이동 +0.2% · 치명 +0.1%",
-            "desc": "대나무 마디를 깎아 만든 가벼운 침 보관통"
+            "desc": "대나무 마디를 깎아 만든 가벼운 침 보관통",
+            "sourceText": "7장 승리 보상"
           },
           {
             "id": "midboss_ch08",
@@ -9257,7 +9351,8 @@
             },
             "stackable": true,
             "uiLine": "치명 +0.1% · 공격 +0.2%",
-            "desc": "두꺼운 갑옷도 뚫을 만큼 날카로운 무쇠 화살촉"
+            "desc": "두꺼운 갑옷도 뚫을 만큼 날카로운 무쇠 화살촉",
+            "sourceText": "8장 승리 보상"
           },
           {
             "id": "midboss_ch09",
@@ -9276,7 +9371,8 @@
             },
             "stackable": true,
             "uiLine": "체력 +3 · 피해 약 -0.3%",
-            "desc": "바위도 부술 만큼 무거운 황토빛 쇠망치"
+            "desc": "바위도 부술 만큼 무거운 황토빛 쇠망치",
+            "sourceText": "9장 승리 보상"
           },
           {
             "id": "midboss_ch10",
@@ -9295,7 +9391,8 @@
             },
             "stackable": true,
             "uiLine": "대기 -0.1% · 피해 약 -0.3%",
-            "desc": "눈보라 속에서도 얼지 않는 차가운 손보호대"
+            "desc": "눈보라 속에서도 얼지 않는 차가운 손보호대",
+            "sourceText": "10장 승리 보상"
           },
           {
             "id": "crit_1",
@@ -9314,7 +9411,8 @@
             "stackable": true,
             "uiLine": "치명 +0.1%",
             "desc": "작은 침 여러 개를 묶어 둔 호신용 암기",
-            "achievementId": "ach_mass_kill"
+            "achievementId": "ach_mass_kill",
+            "sourceText": "업적: 한 번에 적 20마리 처치"
           },
           {
             "id": "crit_2",
@@ -9334,7 +9432,8 @@
             "stackable": true,
             "uiLine": "치명 +0.1% · 이동 +0.2%",
             "desc": "초승달 모양의 날렵한 검은 단도 한 쌍",
-            "achievementId": "ach_clears_10"
+            "achievementId": "ach_clears_10",
+            "sourceText": "업적: 누적 10번 승리"
           },
           {
             "id": "crit_3",
@@ -9354,7 +9453,8 @@
             "stackable": true,
             "uiLine": "치명 +0.2% · 공격 +0.2%",
             "desc": "금빛 무늬를 새긴 묵직한 검은 고리 무기",
-            "achievementId": "ach_event_total_20"
+            "achievementId": "ach_event_total_20",
+            "sourceText": "업적: 방어 사건 20번 성공"
           },
           {
             "id": "crit_4",
@@ -9374,7 +9474,8 @@
             "stackable": true,
             "uiLine": "치명 +0.2% · 공격 +0.3%",
             "desc": "붉은 옥 손잡이에 용 무늬가 담긴 명품 단도",
-            "achievementId": "ach_kills_total_50000"
+            "achievementId": "ach_kills_total_50000",
+            "sourceText": "업적: 누적 적 5만 마리 처치"
           },
           {
             "id": "qi_1",
@@ -9393,7 +9494,8 @@
             "stackable": true,
             "uiLine": "대기 -0.1%",
             "desc": "은은한 솔향으로 호흡을 가다듬는 수련용 향",
-            "achievementId": "ach_evolve_first"
+            "achievementId": "ach_evolve_first",
+            "sourceText": "업적: 첫 오의 각성"
           },
           {
             "id": "qi_2",
@@ -9413,7 +9515,8 @@
             "stackable": true,
             "uiLine": "대기 -0.1% · 경험 +0.4%",
             "desc": "맑은 기운이 모이는 묵직한 청동 구슬",
-            "achievementId": "ach_train_20"
+            "achievementId": "ach_train_20",
+            "sourceText": "업적: 수련 합계 20단계 달성"
           },
           {
             "id": "qi_3",
@@ -9433,7 +9536,8 @@
             "stackable": true,
             "uiLine": "대기 -0.2% · 체력 +2",
             "desc": "몸속 기운의 흐름을 부드럽게 해 주는 푸른 옥",
-            "achievementId": "ach_mastery_rank4"
+            "achievementId": "ach_mastery_rank4",
+            "sourceText": "업적: 문파 숙련 '절정' 달성"
           },
           {
             "id": "qi_4",
@@ -9453,7 +9557,8 @@
             "stackable": true,
             "uiLine": "대기 -0.2% · 피해 약 -0.3%",
             "desc": "둥근 태극 문양이 새겨진 고수의 황금 도장",
-            "achievementId": "ach_evolve_5_run"
+            "achievementId": "ach_evolve_5_run",
+            "sourceText": "업적: 한 판에 오의 2번 각성"
           }
         ],
         "sets": [

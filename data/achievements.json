@@ -229,7 +229,7 @@
     "id": "ach_boss_fast",
     "category": "combat",
     "name": "기선 제압",
-    "desc": "보스 45초 안에 처치",
+    "desc": "마두 45초 안에 처치",
     "condition": {
       "type": "bossKillUnderSec",
       "target": 45

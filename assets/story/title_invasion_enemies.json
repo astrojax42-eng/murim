@@ -1,0 +1,193 @@
+{
+  "sheets": {
+    "full": {
+      "file": "title_invasion_enemies.webp",
+      "size": [
+        640,
+        640
+      ],
+      "cell": [
+        80,
+        80
+      ]
+    },
+    "half": {
+      "file": "title_invasion_enemies_half.webp",
+      "size": [
+        320,
+        320
+      ],
+      "cell": [
+        40,
+        40
+      ]
+    },
+    "quarter": {
+      "file": "title_invasion_enemies_quarter.webp",
+      "size": [
+        160,
+        160
+      ],
+      "cell": [
+        20,
+        20
+      ]
+    }
+  },
+  "cols": 6,
+  "totalCols": 8,
+  "runFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "chargeFrames": [
+    6,
+    7
+  ],
+  "rows": 8,
+  "anchor": [
+    0.5,
+    0.94
+  ],
+  "fps": 9,
+  "enemies": [
+    {
+      "id": "grunt",
+      "name": "잡졸",
+      "row": 0,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "normal",
+      "eyeAnchor": [
+        0.54,
+        0.24
+      ],
+      "lightAnchor": null
+    },
+    {
+      "id": "spearman",
+      "name": "창병",
+      "row": 1,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "normal",
+      "eyeAnchor": [
+        0.53,
+        0.23
+      ],
+      "lightAnchor": null
+    },
+    {
+      "id": "archer",
+      "name": "궁수",
+      "row": 2,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "normal",
+      "eyeAnchor": [
+        0.53,
+        0.24
+      ],
+      "lightAnchor": null
+    },
+    {
+      "id": "shield",
+      "name": "방패병",
+      "row": 3,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "normal",
+      "eyeAnchor": [
+        0.52,
+        0.22
+      ],
+      "lightAnchor": null
+    },
+    {
+      "id": "elite_ch01_b",
+      "name": "정예 철퇴병",
+      "row": 4,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "normal",
+      "eyeAnchor": [
+        0.52,
+        0.21
+      ],
+      "lightAnchor": null
+    },
+    {
+      "id": "charger",
+      "name": "돌격병",
+      "row": 5,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "normal",
+      "eyeAnchor": [
+        0.56,
+        0.25
+      ],
+      "lightAnchor": null
+    },
+    {
+      "id": "grunt_lantern",
+      "name": "등불 잡졸",
+      "row": 6,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "lantern",
+      "eyeAnchor": [
+        0.54,
+        0.24
+      ],
+      "lightAnchor": [
+        0.76,
+        0.4
+      ]
+    },
+    {
+      "id": "spearman_torch",
+      "name": "횃불 창병",
+      "row": 7,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "variant": "torch",
+      "eyeAnchor": [
+        0.53,
+        0.23
+      ],
+      "lightAnchor": [
+        0.74,
+        0.23
+      ]
+    }
+  ]
+}

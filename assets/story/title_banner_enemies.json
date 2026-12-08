@@ -1,0 +1,124 @@
+{
+  "file": "title_banner_enemies.webp",
+  "size": [
+    640,
+    224
+  ],
+  "cell": [
+    80,
+    112
+  ],
+  "cols": 6,
+  "totalCols": 8,
+  "runFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "chargeFrames": [
+    6,
+    7
+  ],
+  "rows": 2,
+  "anchor": [
+    0.5,
+    0.96
+  ],
+  "fps": 9,
+  "clothSheet": "title_banner_cloths.json",
+  "enemies": [
+    {
+      "id": "grunt_banner",
+      "name": "잡졸 기수",
+      "row": 0,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "defaultClothIdx": 0,
+      "poleTipAnchors": [
+        [
+          0.425,
+          0.1429
+        ],
+        [
+          0.425,
+          0.1607
+        ],
+        [
+          0.425,
+          0.1607
+        ],
+        [
+          0.425,
+          0.1429
+        ],
+        [
+          0.425,
+          0.125
+        ],
+        [
+          0.425,
+          0.125
+        ],
+        [
+          0.3125,
+          0.1786
+        ],
+        [
+          0.3125,
+          0.1964
+        ]
+      ]
+    },
+    {
+      "id": "elite_banner",
+      "name": "정예 기수",
+      "row": 1,
+      "frames": 6,
+      "chargeFrames": [
+        6,
+        7
+      ],
+      "defaultClothIdx": 1,
+      "poleTipAnchors": [
+        [
+          0.425,
+          0.1429
+        ],
+        [
+          0.425,
+          0.1607
+        ],
+        [
+          0.425,
+          0.1607
+        ],
+        [
+          0.425,
+          0.1429
+        ],
+        [
+          0.425,
+          0.125
+        ],
+        [
+          0.425,
+          0.125
+        ],
+        [
+          0.3125,
+          0.1786
+        ],
+        [
+          0.3125,
+          0.1964
+        ]
+      ]
+    }
+  ]
+}

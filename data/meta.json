@@ -2905,7 +2905,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261209-020219-a91a07",
+  "build": "20261209-050123-786623",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -9232,7 +9232,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 0,
@@ -9243,7 +9243,8 @@
             "stackable": true,
             "uiLine": "공격 +0.2% · 은자 +0.6%",
             "desc": "산적 두목이 전리품을 챙길 때 쓰던 무쇠 도장",
-            "sourceText": "1장 승리 보상"
+            "sourceText": "1장 소두목 처치 보상",
+            "chapter": "ch01"
           },
           {
             "id": "midboss_ch02",
@@ -9252,7 +9253,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 1,
@@ -9263,7 +9264,8 @@
             "stackable": true,
             "uiLine": "공격 +0.2% · 치명 +0.1%",
             "desc": "화약을 꽉 채워 만든 묵직한 청동 폭탄",
-            "sourceText": "2장 승리 보상"
+            "sourceText": "2장 소두목 처치 보상",
+            "chapter": "ch02"
           },
           {
             "id": "midboss_ch03",
@@ -9272,7 +9274,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 2,
@@ -9283,7 +9285,8 @@
             "stackable": true,
             "uiLine": "체력 +2 · 받는 피해 0.3% 감소",
             "desc": "난폭한 파계승이 휘두르던 굵은 쇠사슬",
-            "sourceText": "3장 승리 보상"
+            "sourceText": "3장 소두목 처치 보상",
+            "chapter": "ch03"
           },
           {
             "id": "midboss_ch04",
@@ -9292,7 +9295,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 3,
@@ -9303,7 +9306,8 @@
             "stackable": true,
             "uiLine": "공격 +0.2% · 대기 0.1% 단축",
             "desc": "뜨거운 불기운이 깃든 붉은 금속 패",
-            "sourceText": "4장 승리 보상"
+            "sourceText": "4장 소두목 처치 보상",
+            "chapter": "ch04"
           },
           {
             "id": "midboss_ch05",
@@ -9312,7 +9316,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 4,
@@ -9323,7 +9327,8 @@
             "stackable": true,
             "uiLine": "체력 +2 · 경험 +0.4%",
             "desc": "독초와 해독 가루가 함께 담긴 작은 주머니",
-            "sourceText": "5장 승리 보상"
+            "sourceText": "5장 소두목 처치 보상",
+            "chapter": "ch05"
           },
           {
             "id": "midboss_ch06",
@@ -9332,7 +9337,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 5,
@@ -9343,7 +9348,8 @@
             "stackable": true,
             "uiLine": "받는 피해 0.3% 감소 · 체력 +2",
             "desc": "오랜 능숲의 돌관을 지키던 단단한 인장",
-            "sourceText": "6장 승리 보상"
+            "sourceText": "6장 소두목 처치 보상",
+            "chapter": "ch06"
           },
           {
             "id": "midboss_ch07",
@@ -9352,7 +9358,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 6,
@@ -9363,7 +9369,8 @@
             "stackable": true,
             "uiLine": "이동 +0.2% · 치명 +0.1%",
             "desc": "대나무 마디를 깎아 만든 가벼운 침 보관통",
-            "sourceText": "7장 승리 보상"
+            "sourceText": "7장 소두목 처치 보상",
+            "chapter": "ch07"
           },
           {
             "id": "midboss_ch08",
@@ -9372,7 +9379,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 7,
@@ -9383,7 +9390,8 @@
             "stackable": true,
             "uiLine": "치명 +0.1% · 공격 +0.2%",
             "desc": "두꺼운 갑옷도 뚫을 만큼 날카로운 무쇠 화살촉",
-            "sourceText": "8장 승리 보상"
+            "sourceText": "8장 소두목 처치 보상",
+            "chapter": "ch08"
           },
           {
             "id": "midboss_ch09",
@@ -9392,7 +9400,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 8,
@@ -9403,7 +9411,8 @@
             "stackable": true,
             "uiLine": "체력 +3 · 받는 피해 0.3% 감소",
             "desc": "바위도 부술 만큼 무거운 황토빛 쇠망치",
-            "sourceText": "9장 승리 보상"
+            "sourceText": "9장 소두목 처치 보상",
+            "chapter": "ch09"
           },
           {
             "id": "midboss_ch10",
@@ -9412,7 +9421,7 @@
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
-              "bossDrop"
+              "midBossKill"
             ],
             "iconAtlasId": "atlas_trinkets_batch100",
             "iconCell": 9,
@@ -9423,7 +9432,8 @@
             "stackable": true,
             "uiLine": "대기 0.1% 단축 · 받는 피해 0.3% 감소",
             "desc": "눈보라 속에서도 얼지 않는 차가운 손보호대",
-            "sourceText": "10장 승리 보상"
+            "sourceText": "10장 소두목 처치 보상",
+            "chapter": "ch10"
           },
           {
             "id": "crit_1",
@@ -9915,7 +9925,23 @@
           }
         ],
         "acquisitionRules": {
-          "bossDrop": {
+          "achievement": {
+            "byAchievementId": {
+              "ach_mass_kill": "crit_1",
+              "ach_clears_10": "crit_2",
+              "ach_event_total_20": "crit_3",
+              "ach_kills_total_50000": "crit_4",
+              "ach_evolve_first": "qi_1",
+              "ach_train_20": "qi_2",
+              "ach_mastery_rank4": "qi_3",
+              "ach_evolve_5_run": "qi_4"
+            }
+          },
+          "midBossKill": {
+            "dropRate": 0.25,
+            "pityKills": 5,
+            "allowOnDefeat": true,
+            "retroactive": false,
             "byChapter": {
               "ch01": [
                 "midboss_ch01"
@@ -9948,20 +9974,35 @@
                 "midboss_ch10"
               ]
             }
-          },
-          "achievement": {
-            "byAchievementId": {
-              "ach_mass_kill": "crit_1",
-              "ach_clears_10": "crit_2",
-              "ach_event_total_20": "crit_3",
-              "ach_kills_total_50000": "crit_4",
-              "ach_evolve_first": "qi_1",
-              "ach_train_20": "qi_2",
-              "ach_mastery_rank4": "qi_3",
-              "ach_evolve_5_run": "qi_4"
-            }
           }
-        }
+        },
+        "milestones": [
+          {
+            "count": 136,
+            "pct": 84,
+            "category": "all",
+            "name": "강호 백보록",
+            "stats": {
+              "maxHp": 8,
+              "might": 0.01,
+              "pickup": 0.015
+            },
+            "uiLine": "체력 +8 · 공격 +1.0% · 자석 +1.5%"
+          },
+          {
+            "count": 162,
+            "pct": 100,
+            "category": "all",
+            "name": "천하 백보 대종사",
+            "stats": {
+              "maxHp": 12,
+              "might": 0.015,
+              "armor": 0.25,
+              "pickup": 0.02
+            },
+            "uiLine": "체력 +12 · 공격 +1.5% · 받는 피해 1.6% 감소 · 자석 +2.0%"
+          }
+        ]
       }
     }
   },

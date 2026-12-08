@@ -1,0 +1,43 @@
+{
+  "file": "title_torch_glows.webp",
+  "size": [
+    192,
+    64
+  ],
+  "cell": [
+    64,
+    64
+  ],
+  "spots": [
+    {
+      "id": "pin_distant",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "blend": "lighter"
+    },
+    {
+      "id": "orb_mid",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "blend": "lighter"
+    },
+    {
+      "id": "halo_crimson",
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "blend": "screen"
+    }
+  ]
+}

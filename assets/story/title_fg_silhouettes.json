@@ -1,0 +1,48 @@
+{
+  "file": "title_fg_silhouettes.webp",
+  "size": [
+    768,
+    280
+  ],
+  "cell": [
+    256,
+    280
+  ],
+  "anchor": [
+    0.5,
+    1.0
+  ],
+  "note": "Pre-darkened backlit upper-bodies with subtle blood-moon top rim; apply blur in U1 code",
+  "silhouettes": [
+    {
+      "id": "fg_elite_horned",
+      "name": "근경 정예 뿔투구",
+      "rect": [
+        0,
+        0,
+        256,
+        280
+      ]
+    },
+    {
+      "id": "fg_charger_brute",
+      "name": "근경 돌격 거한",
+      "rect": [
+        256,
+        0,
+        256,
+        280
+      ]
+    },
+    {
+      "id": "fg_spearman_hat",
+      "name": "근경 삿갓 창병",
+      "rect": [
+        512,
+        0,
+        256,
+        280
+      ]
+    }
+  ]
+}

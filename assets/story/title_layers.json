@@ -1,0 +1,341 @@
+{
+  "pc": {
+    "size": [
+      810,
+      1440
+    ],
+    "layers": [
+      {
+        "id": "1_sky",
+        "file": "title_layer_1_sky.webp",
+        "bytes": 15288,
+        "px": 0.1,
+        "py": 0.08,
+        "role": "sky_clouds"
+      },
+      {
+        "id": "2_moon",
+        "file": "title_layer_2_moon.webp",
+        "bytes": 43260,
+        "px": 0.22,
+        "py": 0.18,
+        "role": "blood_moon",
+        "center": [
+          405.0,
+          767.0
+        ],
+        "radius": 251.0
+      },
+      {
+        "id": "3_mountains",
+        "file": "title_layer_3_mountains.webp",
+        "bytes": 12398,
+        "px": 0.35,
+        "py": 0.2,
+        "role": "distant_mountains"
+      },
+      {
+        "id": "4_ridge",
+        "file": "title_layer_4_ridge.webp",
+        "bytes": 22138,
+        "px": 0.55,
+        "py": 0.3,
+        "role": "midground_ridge"
+      },
+      {
+        "id": "5a_heroes_left",
+        "file": "title_layer_5a_heroes_left.webp",
+        "bytes": 12216,
+        "px": 0.62,
+        "py": 0.32,
+        "role": "heroes_group_left",
+        "pivot": [
+          155,
+          1002
+        ]
+      },
+      {
+        "id": "5b_heroes_center",
+        "file": "title_layer_5b_heroes_center.webp",
+        "bytes": 16582,
+        "px": 0.65,
+        "py": 0.34,
+        "role": "heroes_group_center",
+        "pivot": [
+          412,
+          958
+        ]
+      },
+      {
+        "id": "5c_heroes_right",
+        "file": "title_layer_5c_heroes_right.webp",
+        "bytes": 10890,
+        "px": 0.62,
+        "py": 0.32,
+        "role": "heroes_group_right",
+        "pivot": [
+          660,
+          1004
+        ]
+      },
+      {
+        "id": "6_fg",
+        "file": "title_layer_6_fg.webp",
+        "bytes": 62542,
+        "px": 1.0,
+        "py": 0.55,
+        "role": "foreground_plum_pavilion"
+      }
+    ]
+  },
+  "mobile": {
+    "size": [
+      720,
+      1280
+    ],
+    "layers": [
+      {
+        "id": "1_sky",
+        "file": "title_layer_m_1_sky.webp",
+        "bytes": 11900,
+        "px": 0.1,
+        "py": 0.08,
+        "role": "sky_clouds"
+      },
+      {
+        "id": "2_moon",
+        "file": "title_layer_m_2_moon.webp",
+        "bytes": 43592,
+        "px": 0.22,
+        "py": 0.18,
+        "role": "blood_moon",
+        "center": [
+          360.0,
+          681.8
+        ],
+        "radius": 223.1
+      },
+      {
+        "id": "3_mountains",
+        "file": "title_layer_m_3_mountains.webp",
+        "bytes": 13684,
+        "px": 0.35,
+        "py": 0.2,
+        "role": "distant_mountains"
+      },
+      {
+        "id": "4_ridge",
+        "file": "title_layer_m_4_ridge.webp",
+        "bytes": 21636,
+        "px": 0.55,
+        "py": 0.3,
+        "role": "midground_ridge"
+      },
+      {
+        "id": "5a_heroes_left",
+        "file": "title_layer_m_5a_heroes_left.webp",
+        "bytes": 14162,
+        "px": 0.62,
+        "py": 0.32,
+        "role": "heroes_group_left",
+        "pivot": [
+          137.8,
+          890.7
+        ]
+      },
+      {
+        "id": "5b_heroes_center",
+        "file": "title_layer_m_5b_heroes_center.webp",
+        "bytes": 19352,
+        "px": 0.65,
+        "py": 0.34,
+        "role": "heroes_group_center",
+        "pivot": [
+          366.2,
+          851.6
+        ]
+      },
+      {
+        "id": "5c_heroes_right",
+        "file": "title_layer_m_5c_heroes_right.webp",
+        "bytes": 12612,
+        "px": 0.62,
+        "py": 0.32,
+        "role": "heroes_group_right",
+        "pivot": [
+          586.7,
+          892.4
+        ]
+      },
+      {
+        "id": "6_fg",
+        "file": "title_layer_m_6_fg.webp",
+        "bytes": 61748,
+        "px": 1.0,
+        "py": 0.55,
+        "role": "foreground_plum_pavilion"
+      }
+    ]
+  },
+  "heroes10_pc": [
+    {
+      "idx": 1,
+      "group": "5a_heroes_left",
+      "x": 34,
+      "y": 896,
+      "w": 90,
+      "h": 118,
+      "foot": [
+        86,
+        1011
+      ]
+    },
+    {
+      "idx": 2,
+      "group": "5a_heroes_left",
+      "x": 122,
+      "y": 888,
+      "w": 90,
+      "h": 118,
+      "foot": [
+        156,
+        1004
+      ]
+    },
+    {
+      "idx": 3,
+      "group": "5a_heroes_left",
+      "x": 192,
+      "y": 884,
+      "w": 74,
+      "h": 114,
+      "foot": [
+        224,
+        995
+      ]
+    },
+    {
+      "idx": 4,
+      "group": "5b_heroes_center",
+      "x": 264,
+      "y": 868,
+      "w": 80,
+      "h": 108,
+      "foot": [
+        296,
+        972
+      ]
+    },
+    {
+      "idx": 5,
+      "group": "5b_heroes_center",
+      "x": 340,
+      "y": 858,
+      "w": 68,
+      "h": 108,
+      "foot": [
+        366,
+        961
+      ]
+    },
+    {
+      "idx": 6,
+      "group": "5b_heroes_center",
+      "x": 400,
+      "y": 854,
+      "w": 98,
+      "h": 110,
+      "foot": [
+        442,
+        959
+      ]
+    },
+    {
+      "idx": 7,
+      "group": "5b_heroes_center",
+      "x": 478,
+      "y": 866,
+      "w": 76,
+      "h": 114,
+      "foot": [
+        520,
+        978
+      ]
+    },
+    {
+      "idx": 8,
+      "group": "5c_heroes_right",
+      "x": 550,
+      "y": 882,
+      "w": 86,
+      "h": 110,
+      "foot": [
+        584,
+        989
+      ]
+    },
+    {
+      "idx": 9,
+      "group": "5c_heroes_right",
+      "x": 618,
+      "y": 898,
+      "w": 72,
+      "h": 112,
+      "foot": [
+        650,
+        1006
+      ]
+    },
+    {
+      "idx": 10,
+      "group": "5c_heroes_right",
+      "x": 686,
+      "y": 898,
+      "w": 88,
+      "h": 118,
+      "foot": [
+        724,
+        1013
+      ]
+    }
+  ],
+  "fallback": {
+    "pc": "title.webp",
+    "mobile": "title_m.webp"
+  },
+  "clouds": [
+    {
+      "id": "cloud_1",
+      "file": "title_cloud_1.webp",
+      "size": [
+        512,
+        160
+      ],
+      "bytes": 15248
+    },
+    {
+      "id": "cloud_2",
+      "file": "title_cloud_2.webp",
+      "size": [
+        512,
+        160
+      ],
+      "bytes": 15302
+    },
+    {
+      "id": "cloud_3",
+      "file": "title_cloud_3.webp",
+      "size": [
+        512,
+        160
+      ],
+      "bytes": 15156
+    }
+  ],
+  "auxSheets": {
+    "invasionEnemies": "title_invasion_enemies.json",
+    "particles": "title_particles.json",
+    "dustMist": "title_dust_mist.json",
+    "torchFlame": "title_torch_flame.json"
+  }
+}

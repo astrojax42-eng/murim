@@ -1,0 +1,89 @@
+{
+  "size": [
+    2200,
+    1080
+  ],
+  "viewport": [
+    1920,
+    1080
+  ],
+  "centerRect": [
+    796,
+    0,
+    608,
+    1080
+  ],
+  "centerScaleFrom810x1440": 0.75,
+  "moonCenter": [
+    1099.8,
+    575.2
+  ],
+  "moonRadius": 188.2,
+  "layers": [
+    {
+      "id": "pano_sky",
+      "file": "title_pano_1_sky.webp",
+      "px": 0.1,
+      "py": 0.06,
+      "bytes": 28108
+    },
+    {
+      "id": "center_moon",
+      "file": "title_layer_2_moon.webp",
+      "px": 0.22,
+      "py": 0.14,
+      "rect": [
+        796,
+        0,
+        608,
+        1080
+      ],
+      "note": "Reuse P1_114 moon layer centered"
+    },
+    {
+      "id": "pano_mountains",
+      "file": "title_pano_2_mountains.webp",
+      "px": 0.35,
+      "py": 0.16,
+      "bytes": 67246
+    },
+    {
+      "id": "pano_ridge",
+      "file": "title_pano_3_ridge.webp",
+      "px": 0.55,
+      "py": 0.24,
+      "bytes": 63466
+    },
+    {
+      "id": "center_heroes",
+      "files": [
+        "title_layer_5a_heroes_left.webp",
+        "title_layer_5b_heroes_center.webp",
+        "title_layer_5c_heroes_right.webp"
+      ],
+      "px": 0.62,
+      "py": 0.26,
+      "rect": [
+        796,
+        0,
+        608,
+        1080
+      ],
+      "note": "Reuse P1_114 3 hero groups centered"
+    },
+    {
+      "id": "pano_mist",
+      "file": "title_pano_4_mist.webp",
+      "px": 0.78,
+      "py": 0.36,
+      "bytes": 118436
+    },
+    {
+      "id": "pano_fg",
+      "file": "title_pano_5_fg.webp",
+      "px": 1.0,
+      "py": 0.48,
+      "bytes": 165394
+    }
+  ]
+}

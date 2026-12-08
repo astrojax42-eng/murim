@@ -2874,7 +2874,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261208-065318-e044c1",
+  "build": "20261208-112321-401763",
   "hitFeelKnockback": {
     "tiers": {
       "none": {

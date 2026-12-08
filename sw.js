@@ -1,5 +1,5 @@
 /* E1_66 Versioned Network-First Data & SWR Asset PWA Service Worker (구파일방: 혈월의 밤) */
-const BUILD_VERSION = "20261208-065318-e044c1";
+const BUILD_VERSION = "20261208-112321-401763";
 const CACHE_NAME = 'gupa-survivors-' + BUILD_VERSION;
 const SCOPE_PREFIX = new URL('./', self.location.href).pathname;
 // E1_115: In-flight dedupe + per-session revalidation throttle for story/ending images (0 duplicate requests on Fast 3G!)

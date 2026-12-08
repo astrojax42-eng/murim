@@ -8,8 +8,9 @@
     "minDistanceShortSideRatio": 0.08,
     "maxDurationMs": 250,
     "joystickFlickEnabled": true,
-    "joystickFlickDistanceRatio": 0.11,
-    "joystickFlickMaxDurationMs": 170,
+    "joystickFlickDistanceRatio": 0.18,
+    "joystickFlickMaxDurationMs": 140,
+    "joystickFlickMinSpeedPxPerMs": 0.52,
     "rightClickMaxMovePx": 14,
     "sensitivityMultipliers": {
       "low": 1.35,

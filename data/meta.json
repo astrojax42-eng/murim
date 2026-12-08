@@ -2905,7 +2905,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261209-050123-786623",
+  "build": "20261209-083222-c58707",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3160,7 +3160,7 @@
           "regen": 0.12
         },
         "desc": "체력 +32 · 받는 피해 15.3% 감소 · 분당 회복 +7",
-        "detailDesc": "체력 +20, 받는 피해 12.8% 감소(방어 +2.2).\n분당 회복 +7.2 · 후반 보스전 최상위 보물."
+        "detailDesc": "체력 +32, 받는 피해 15.3% 감소(방어 +2.7).\n분당 회복 +7.2 · 후반 보스전 최상위 보물."
       },
       {
         "id": "atk_1",
@@ -10460,7 +10460,12 @@
     "ch11": {
       "enemyAttackCdMult": 0.8,
       "bossHpMult": 1.1,
-      "bossDamageMult": 1.14
+      "bossDamageMult": 1.14,
+      "earlyWindow": {
+        "fromSec": 30,
+        "toSec": 150,
+        "enemyDamageMult": 1.1
+      }
     },
     "ch07": {
       "enemyAttackCdMult": 1.02,

@@ -4,7 +4,7 @@
     "name": "혈천 마졸",
     "hp": 68,
     "speed": 1.46,
-    "damage": 5.5,
+    "damage": 6.6,
     "radius": 0.32,
     "xp": 3,
     "ai": "chase",
@@ -26,7 +26,7 @@
     "name": "혈랑",
     "hp": 62,
     "speed": 2.22,
-    "damage": 6.5,
+    "damage": 7.8,
     "radius": 0.28,
     "xp": 3,
     "ai": "chase",
@@ -44,9 +44,9 @@
     "meleeWindup": 0.4,
     "howlSprintEnabled": true,
     "howlTelegraphSec": 0.78,
-    "howlSprintSpeed": 4.65,
+    "howlSprintSpeed": 5.12,
     "howlSprintDurSec": 0.78,
-    "howlCooldownSec": 4.5,
+    "howlCooldownSec": 3.78,
     "howlTriggerDist": 5
   },
   "jiangshi": {
@@ -54,7 +54,7 @@
     "name": "강시",
     "hp": 340,
     "speed": 1.48,
-    "damage": 19,
+    "damage": 22.5,
     "radius": 0.38,
     "xp": 3,
     "ai": "hop",
@@ -76,7 +76,7 @@
     "name": "귀궁수",
     "hp": 74,
     "speed": 1.92,
-    "damage": 16,
+    "damage": 19.5,
     "radius": 0.32,
     "xp": 3,
     "ai": "ranged",
@@ -90,9 +90,9 @@
     "goldChance": 0.07,
     "goldAmount": 6,
     "attackRange": 6.2,
-    "attackCooldown": 1.85,
+    "attackCooldown": 1.55,
     "telegraphTime": 1.05,
-    "projectileSpeed": 5.6,
+    "projectileSpeed": 6.27,
     "projectileCount": 1,
     "knockbackResistance": 0.1,
     "projectileRadius": 0.28,
@@ -104,7 +104,7 @@
     "name": "화약병",
     "hp": 220,
     "speed": 2.55,
-    "damage": 24,
+    "damage": 26,
     "radius": 0.33,
     "xp": 3,
     "ai": "bomber",
@@ -126,7 +126,7 @@
     "name": "철갑 방패병",
     "hp": 300,
     "speed": 1.42,
-    "damage": 18,
+    "damage": 21.5,
     "radius": 0.44,
     "xp": 4,
     "ai": "shield",
@@ -149,7 +149,7 @@
     "name": "혈의 자객",
     "hp": 98,
     "speed": 2.5,
-    "damage": 17,
+    "damage": 20.5,
     "radius": 0.3,
     "xp": 4,
     "ai": "telegraphCharge",
@@ -163,12 +163,12 @@
     "goldChance": 0.1,
     "goldAmount": 8,
     "attackRange": 4.6,
-    "attackCooldown": 2.1,
+    "attackCooldown": 1.75,
     "telegraphTime": 1.08,
     "knockbackResistance": 0.05,
     "meleeWindup": 0.55,
     "chargeTelegraphSec": 0.9,
-    "chargeSpeed": 10.6,
+    "chargeSpeed": 11.66,
     "chargeDuration": 0.56,
     "chargeRange": 5.6,
     "chargeWidth": 0.65,
@@ -179,7 +179,7 @@
     "name": "주술사",
     "hp": 400,
     "speed": 1.5,
-    "damage": 25,
+    "damage": 29.5,
     "radius": 0.38,
     "xp": 4,
     "ai": "shaman",
@@ -193,9 +193,9 @@
     "goldChance": 0.12,
     "goldAmount": 10,
     "attackRange": 6.8,
-    "attackCooldown": 2.35,
+    "attackCooldown": 1.95,
     "telegraphTime": 1.12,
-    "projectileSpeed": 5.9,
+    "projectileSpeed": 6.61,
     "projectileCount": 3,
     "buffRadius": 3.5,
     "buffSpeedMult": 1.22,
@@ -207,7 +207,7 @@
     "name": "독인",
     "hp": 360,
     "speed": 1.64,
-    "damage": 14,
+    "damage": 16.5,
     "radius": 0.36,
     "xp": 4,
     "ai": "poisoner",
@@ -251,33 +251,36 @@
         "id": "charge",
         "name": "혈풍 돌진",
         "type": "chargeSlash",
-        "cooldown": 4.15,
+        "cooldown": 3.49,
         "telegraph": 0.95,
-        "damage": 8,
+        "damage": 10,
         "range": 5.8,
         "width": 1.2,
-        "speed": 13
+        "speed": 14.3,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "fan",
         "name": "칼바람 세 갈래",
         "type": "bladeFan",
-        "cooldown": 4.95,
+        "cooldown": 4.16,
         "telegraph": 0.95,
-        "damage": 8,
+        "damage": 10,
         "count": 3,
         "spreadDeg": 45,
-        "speed": 7.2
+        "speed": 8.06,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "plumDrop",
         "name": "혈풍 낙하",
         "type": "trackingZones",
-        "cooldown": 4.81,
+        "cooldown": 4.04,
         "telegraph": 0.95,
         "radius": 1.55,
         "count": 2,
-        "damage": 8
+        "damage": 10,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -310,19 +313,20 @@
         "type": "slam",
         "cooldown": 3.78,
         "telegraph": 0.92,
-        "damage": 9,
+        "damage": 11,
         "radius": 2.8
       },
       {
         "id": "charge",
         "name": "강시 돌격",
         "type": "chargeSlash",
-        "cooldown": 4.67,
+        "cooldown": 3.92,
         "telegraph": 0.92,
-        "damage": 9,
+        "damage": 11,
         "range": 5.4,
         "width": 1.4,
-        "speed": 11
+        "speed": 12.1,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "ironGuard",
@@ -333,7 +337,7 @@
         "radius": 2.8,
         "summonEnemy": "grunt",
         "summonCount": 2,
-        "damage": 9
+        "damage": 11
       }
     ],
     "knockbackResistance": 0.99,
@@ -364,23 +368,25 @@
         "id": "charge",
         "name": "쌍도 급습",
         "type": "chargeSlash",
-        "cooldown": 4.84,
+        "cooldown": 4.07,
         "telegraph": 0.92,
-        "damage": 10,
+        "damage": 12,
         "range": 6.4,
         "width": 1.2,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "fan",
         "name": "쌍도 칼바람",
         "type": "bladeFan",
-        "cooldown": 4.84,
+        "cooldown": 4.07,
         "telegraph": 0.92,
-        "damage": 10,
+        "damage": 12,
         "count": 3,
         "spreadDeg": 60,
-        "speed": 7.8
+        "speed": 8.74,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "bloodCall",
@@ -391,7 +397,7 @@
         "radius": 3.1,
         "summonEnemy": "wolf",
         "summonCount": 4,
-        "damage": 10
+        "damage": 12
       }
     ],
     "knockbackResistance": 0.99,
@@ -422,33 +428,36 @@
         "id": "shadowDash",
         "name": "암영 급습",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 17,
+        "damage": 21,
         "range": 6.2,
         "width": 1.1,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "daggerFan",
         "name": "독비도 부채꼴",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 17,
+        "damage": 21,
         "count": 4,
         "spreadDeg": 52,
-        "speed": 8
+        "speed": 8.96,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "ambushLeap",
         "name": "암습 도약",
         "type": "leapSlam",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 2.3,
         "range": 6,
-        "damage": 17
+        "damage": 21,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -481,29 +490,31 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.8,
-        "damage": 19,
+        "damage": 23,
         "radius": 3
       },
       {
         "id": "sparkFan",
         "name": "불꽃 화살비",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 19,
+        "damage": 23,
         "count": 5,
         "spreadDeg": 65,
-        "speed": 7.4
+        "speed": 8.29,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "powderRain",
         "name": "화약 폭우",
         "type": "meteorBarrage",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 1.65,
         "count": 3,
-        "damage": 19
+        "damage": 23,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -536,7 +547,7 @@
         "type": "spinRing",
         "cooldown": 3.09,
         "telegraph": 0.85,
-        "damage": 20,
+        "damage": 24,
         "radius": 4,
         "innerSafeRadius": 1.6
       },
@@ -544,12 +555,13 @@
         "id": "crossCharge",
         "name": "쌍면 돌진",
         "type": "chargeSlash",
-        "cooldown": 3.09,
+        "cooldown": 2.6,
         "telegraph": 0.8,
-        "damage": 20,
+        "damage": 24,
         "range": 6.5,
         "width": 1.25,
-        "speed": 15
+        "speed": 16.5,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "marketRally",
@@ -560,7 +572,7 @@
         "radius": 3.1,
         "summonEnemy": "wolf",
         "summonCount": 4,
-        "damage": 20
+        "damage": 24
       }
     ],
     "knockbackResistance": 0.99,
@@ -573,7 +585,7 @@
     "name": "철퇴 파문승",
     "hp": 1430,
     "speed": 1.63,
-    "damage": 79,
+    "damage": 64,
     "radius": 0.68,
     "xp": 40,
     "ai": "elite",
@@ -593,29 +605,31 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 33,
+        "damage": 40,
         "radius": 3
       },
       {
         "id": "bullCharge",
         "name": "돌격 박치기",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.8,
-        "damage": 33,
+        "damage": 40,
         "range": 5.6,
         "width": 1.5,
-        "speed": 11.5
+        "speed": 12.65,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "maceQuake",
         "name": "철퇴 진동",
         "type": "trackingZones",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 1.65,
         "count": 2,
-        "damage": 33
+        "damage": 40,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -628,7 +642,7 @@
     "name": "혈종 구리강시",
     "hp": 1886,
     "speed": 1.5,
-    "damage": 82,
+    "damage": 66,
     "radius": 0.72,
     "xp": 48,
     "ai": "elite",
@@ -648,7 +662,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.9,
-        "damage": 35,
+        "damage": 43,
         "radius": 4.2,
         "innerSafeRadius": 1.7
       },
@@ -658,7 +672,7 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.8,
-        "damage": 35,
+        "damage": 43,
         "radius": 2.9
       },
       {
@@ -670,7 +684,7 @@
         "radius": 2.9,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 35
+        "damage": 43
       }
     ],
     "knockbackResistance": 0.99,
@@ -683,7 +697,7 @@
     "name": "적혈 도끼장수",
     "hp": 2403,
     "speed": 1.91,
-    "damage": 82,
+    "damage": 68,
     "radius": 0.72,
     "xp": 57,
     "ai": "elite",
@@ -701,33 +715,36 @@
         "id": "axeCharge",
         "name": "적혈 도끼 돌진",
         "type": "chargeSlash",
-        "cooldown": 3.04,
+        "cooldown": 2.55,
         "telegraph": 0.85,
-        "damage": 39,
+        "damage": 48,
         "range": 6.4,
         "width": 1.45,
-        "speed": 13.5
+        "speed": 14.85,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "axeWave",
         "name": "도끼 바람 다섯 갈래",
         "type": "bladeFan",
-        "cooldown": 3.09,
+        "cooldown": 2.6,
         "telegraph": 0.8,
-        "damage": 39,
+        "damage": 48,
         "count": 3,
         "spreadDeg": 64,
-        "speed": 7.8
+        "speed": 8.74,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "axeLeap",
         "name": "적혈 도약참",
         "type": "leapSlam",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 2.4,
         "range": 6,
-        "damage": 39
+        "damage": 48,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -758,33 +775,36 @@
         "id": "swordVolley",
         "name": "타락 검기 다섯 줄기",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 45,
+        "damage": 55,
         "count": 5,
         "spreadDeg": 58,
-        "speed": 8.2
+        "speed": 9.18,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "thrustDash",
         "name": "혈검 직선 찌르기",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 45,
+        "damage": 55,
         "range": 6.6,
         "width": 1.15,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "bloodCross",
         "name": "혈검 십자",
         "type": "crossBeam",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "range": 7.5,
         "width": 1.05,
-        "damage": 45
+        "damage": 55,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -817,7 +837,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 50,
+        "damage": 61,
         "radius": 4.4,
         "innerSafeRadius": 1.75
       },
@@ -825,12 +845,13 @@
         "id": "orbFan",
         "name": "원령 탄막 일곱 갈래",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 50,
+        "damage": 61,
         "count": 7,
         "spreadDeg": 78,
-        "speed": 6.8
+        "speed": 7.62,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "yinCall",
@@ -841,7 +862,7 @@
         "radius": 3.2,
         "summonEnemy": "grunt",
         "summonCount": 4,
-        "damage": 50
+        "damage": 61
       }
     ],
     "knockbackResistance": 0.99,
@@ -872,12 +893,13 @@
         "id": "greatSlash",
         "name": "거검 일섬 돌진",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.85,
-        "damage": 53,
+        "damage": 65,
         "range": 6.8,
         "width": 1.5,
-        "speed": 14
+        "speed": 15.4,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "sunSlam",
@@ -885,7 +907,7 @@
         "type": "slam",
         "cooldown": 3.09,
         "telegraph": 0.82,
-        "damage": 53,
+        "damage": 65,
         "radius": 3.2
       },
       {
@@ -897,7 +919,7 @@
         "radius": 2.9,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 53
+        "damage": 65
       }
     ],
     "knockbackResistance": 0.99,
@@ -908,7 +930,7 @@
   "boss_blackwind": {
     "id": "boss_blackwind",
     "name": "흑풍도객",
-    "hp": 215000,
+    "hp": 268750,
     "speed": 2.98,
     "damage": 24,
     "radius": 0.95,
@@ -940,7 +962,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 0.9,
         "cooldown": 1.96,
         "recovery": 0.54,
@@ -954,12 +976,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 0.9,
-        "cooldown": 2.03,
+        "cooldown": 1.73,
         "recovery": 0.54,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bw_p2_fanSweep",
@@ -967,14 +990,15 @@
         "type": "bladeFan",
         "phase": 2,
         "minPhase": 2,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 0.97,
-        "cooldown": 2.1,
+        "cooldown": 1.79,
         "recovery": 0.54,
         "spreadDeg": 180,
         "count": 6,
         "repeat": 2,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bw_p2_donut",
@@ -982,13 +1006,15 @@
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 1.13,
         "cooldown": 2.38,
         "recovery": 0.54,
         "radius": 6.2,
         "innerSafeRadius": 2.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bw_p2_multiDrop",
@@ -996,13 +1022,14 @@
         "type": "meteorBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 1.05,
-        "cooldown": 2.17,
+        "cooldown": 1.84,
         "recovery": 0.54,
         "zones": 6,
         "radius": 1.55,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bw_p3_combo",
@@ -1010,15 +1037,16 @@
         "type": "tripleCharge",
         "phase": 3,
         "minPhase": 3,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 0.92,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.54,
         "repeat": 2,
         "range": 7.5,
         "chainFollowup": "coneSlam",
-        "chainDelaySec": 0.4,
-        "telegraphColor": "#ff4d4d"
+        "chainDelaySec": 0.45,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bw_p3_halfSweep",
@@ -1026,13 +1054,15 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 1.22,
         "cooldown": 2.24,
         "recovery": 0.54,
         "radius": 9,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bw_p3_stunRoar",
@@ -1040,14 +1070,16 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 19,
+        "damage": 23,
         "telegraph": 1.22,
         "cooldown": 2.52,
         "recovery": 0.54,
         "radius": 4.5,
         "playerStunSec": 0.6,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -1117,13 +1149,15 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.4,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "tf_p1_drops",
@@ -1131,13 +1165,14 @@
         "type": "meteorBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "zones": 6,
         "radius": 1.6,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "tf_p2_clones",
@@ -1145,13 +1180,14 @@
         "type": "cloneAmbush",
         "phase": 2,
         "minPhase": 2,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "cloneCount": 3,
         "range": 7.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "tf_p2_fan3",
@@ -1159,14 +1195,15 @@
         "type": "bladeFan",
         "phase": 2,
         "minPhase": 2,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "spreadDeg": 150,
         "count": 6,
         "repeat": 3,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "tf_p2_ring",
@@ -1174,12 +1211,13 @@
         "type": "ringBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "count": 10,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "tf_p3_track",
@@ -1187,15 +1225,16 @@
         "type": "trackingZones",
         "phase": 3,
         "minPhase": 3,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "zones": 3,
         "radius": 1.8,
-        "chainFollowup": "coneSlam",
-        "chainDelaySec": 0.4,
-        "telegraphColor": "#b366ff"
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45,
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "tf_p3_half",
@@ -1203,13 +1242,15 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 9,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "tf_p3_stun",
@@ -1217,14 +1258,16 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 36,
+        "damage": 44,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 4.5,
         "playerStunSec": 0.65,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -1292,7 +1335,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -1306,7 +1349,7 @@
         "type": "donutShock",
         "phase": 1,
         "minPhase": 1,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -1320,7 +1363,7 @@
         "type": "sweep360",
         "phase": 2,
         "minPhase": 2,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -1333,13 +1376,16 @@
         "type": "crossXBeams",
         "phase": 2,
         "minPhase": 2,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
-        "cooldown": 1.6,
+        "cooldown": 1.36,
         "recovery": 0.58,
         "range": 10,
         "width": 1.6,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ir_p2_charge",
@@ -1347,12 +1393,13 @@
         "type": "chargeSlash",
         "phase": 2,
         "minPhase": 2,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
-        "cooldown": 1.6,
+        "cooldown": 1.36,
         "recovery": 0.58,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "ir_p3_pull",
@@ -1360,14 +1407,16 @@
         "type": "pullExplode",
         "phase": 3,
         "minPhase": 3,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
         "radius": 5,
         "pullStrength": 3.4,
         "isUnique": true,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ir_p3_half",
@@ -1375,12 +1424,14 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
         "radius": 9,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ir_p3_stun",
@@ -1388,14 +1439,16 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 96,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
         "radius": 4.6,
         "playerStunSec": 0.7,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -1463,12 +1516,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "yy_p1_cross",
@@ -1476,13 +1530,14 @@
         "type": "crossXBeams",
         "phase": 1,
         "minPhase": 1,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "range": 10,
         "width": 1.5,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "yy_p1_cone",
@@ -1490,7 +1545,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -1504,13 +1559,16 @@
         "type": "tripleCharge",
         "phase": 2,
         "minPhase": 2,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "repeat": 3,
         "range": 8,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "yy_p2_spiral",
@@ -1518,13 +1576,14 @@
         "type": "spiralBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "count": 8,
         "repeat": 4,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "yy_p2_donut",
@@ -1532,13 +1591,15 @@
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 6.4,
         "innerSafeRadius": 2.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "yy_p3_clone",
@@ -1546,14 +1607,17 @@
         "type": "cloneAmbush",
         "phase": 3,
         "minPhase": 3,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "cloneCount": 3,
         "range": 8,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "yy_p3_half",
@@ -1561,12 +1625,14 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 9,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "yy_p3_stun",
@@ -1574,14 +1640,16 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 76,
+        "damage": 93,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 4.6,
         "playerStunSec": 0.7,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -1637,23 +1705,25 @@
         "id": "needleFan",
         "name": "독침 세 갈래",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 38,
+        "damage": 45,
         "count": 3,
         "spreadDeg": 48,
-        "speed": 7.8
+        "speed": 8.74,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "venomDash",
         "name": "맹독 돌진",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.8,
-        "damage": 38,
+        "damage": 45,
         "range": 5.8,
         "width": 1.2,
-        "speed": 13
+        "speed": 14.3,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "venomMist",
@@ -1696,7 +1766,7 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 41,
+        "damage": 48,
         "radius": 3.1
       },
       {
@@ -1705,7 +1775,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.9,
-        "damage": 41,
+        "damage": 48,
         "radius": 4.2,
         "innerSafeRadius": 1.7
       },
@@ -1748,23 +1818,25 @@
         "id": "toxicCharge",
         "name": "독기 쇄도",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.85,
-        "damage": 44,
+        "damage": 52,
         "range": 6.2,
         "width": 1.25,
-        "speed": 13.5
+        "speed": 14.85,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "venomVolley",
         "name": "독탄 세 줄기",
         "type": "bladeFan",
-        "cooldown": 3.09,
+        "cooldown": 2.6,
         "telegraph": 0.8,
-        "damage": 44,
+        "damage": 52,
         "count": 3,
         "spreadDeg": 52,
-        "speed": 7.6
+        "speed": 8.51,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "toxicCall",
@@ -1775,7 +1847,7 @@
         "radius": 3.2,
         "summonEnemy": "wolf",
         "summonCount": 4,
-        "damage": 44
+        "damage": 52
       }
     ],
     "knockbackResistance": 0.99,
@@ -1788,7 +1860,7 @@
     "name": "옛 무덤 수문장",
     "hp": 2926,
     "speed": 2.15,
-    "damage": 235,
+    "damage": 195,
     "radius": 0.62,
     "xp": 53,
     "ai": "elite",
@@ -1808,19 +1880,20 @@
         "type": "slam",
         "cooldown": 1.85,
         "telegraph": 0.85,
-        "damage": 132,
+        "damage": 145,
         "radius": 2.9
       },
       {
         "id": "boneCharge",
         "name": "무덤 돌격",
         "type": "chargeSlash",
-        "cooldown": 1.85,
+        "cooldown": 1.55,
         "telegraph": 0.82,
-        "damage": 132,
+        "damage": 145,
         "range": 5.5,
         "width": 1.4,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "tombGuard",
@@ -1831,7 +1904,7 @@
         "radius": 3,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 132
+        "damage": 145
       }
     ],
     "knockbackResistance": 0.99,
@@ -1844,7 +1917,7 @@
     "name": "주술 관지기",
     "hp": 3858,
     "speed": 2.25,
-    "damage": 240,
+    "damage": 202,
     "radius": 0.68,
     "xp": 65,
     "ai": "elite",
@@ -1862,12 +1935,13 @@
         "id": "curseFan",
         "name": "음부 네 갈래",
         "type": "bladeFan",
-        "cooldown": 1.85,
+        "cooldown": 1.55,
         "telegraph": 0.78,
-        "damage": 142,
+        "damage": 145,
         "count": 6,
         "spreadDeg": 56,
-        "speed": 7.4
+        "speed": 8.29,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "soulRing",
@@ -1875,7 +1949,7 @@
         "type": "spinRing",
         "cooldown": 1.85,
         "telegraph": 0.9,
-        "damage": 142,
+        "damage": 145,
         "radius": 4.3,
         "innerSafeRadius": 1.8
       },
@@ -1888,7 +1962,7 @@
         "radius": 3.2,
         "summonEnemy": "grunt",
         "summonCount": 5,
-        "damage": 142
+        "damage": 145
       }
     ],
     "knockbackResistance": 0.99,
@@ -1901,7 +1975,7 @@
     "name": "혈부 대강시",
     "hp": 4917,
     "speed": 2.3,
-    "damage": 250,
+    "damage": 210,
     "radius": 0.62,
     "xp": 77,
     "ai": "elite",
@@ -1921,29 +1995,31 @@
         "type": "slam",
         "cooldown": 2.1,
         "telegraph": 0.88,
-        "damage": 128,
+        "damage": 145,
         "radius": 3.1
       },
       {
         "id": "corpseRush",
         "name": "관짝 쇄도",
         "type": "chargeSlash",
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "telegraph": 0.85,
-        "damage": 128,
+        "damage": 145,
         "range": 6,
         "width": 1.35,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "bloodSealZone",
         "name": "혈부 낙인",
         "type": "trackingZones",
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "telegraph": 0.78,
         "radius": 1.7,
         "count": 4,
-        "damage": 128
+        "damage": 145,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -1974,33 +2050,36 @@
         "id": "bambooDash",
         "name": "대숲 쾌검 돌진",
         "type": "chargeSlash",
-        "cooldown": 1.9,
+        "cooldown": 1.6,
         "telegraph": 0.78,
-        "damage": 145,
+        "damage": 171,
         "range": 6.4,
         "width": 1.15,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "windFan",
         "name": "배신 풍인",
         "type": "bladeFan",
-        "cooldown": 1.9,
+        "cooldown": 1.6,
         "telegraph": 0.78,
-        "damage": 145,
+        "damage": 171,
         "count": 6,
         "spreadDeg": 54,
-        "speed": 8.2
+        "speed": 9.18,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "galeLeap",
         "name": "질풍 낙하",
         "type": "leapSlam",
-        "cooldown": 1.9,
+        "cooldown": 1.6,
         "telegraph": 0.78,
         "radius": 2.4,
         "range": 6.2,
-        "damage": 145
+        "damage": 171,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2033,7 +2112,7 @@
         "type": "spinRing",
         "cooldown": 1.9,
         "telegraph": 0.85,
-        "damage": 155,
+        "damage": 183,
         "radius": 4.1,
         "innerSafeRadius": 1.65
       },
@@ -2041,22 +2120,24 @@
         "id": "needleBurst",
         "name": "분진 암기",
         "type": "bladeFan",
-        "cooldown": 1.9,
+        "cooldown": 1.6,
         "telegraph": 0.78,
-        "damage": 155,
+        "damage": 183,
         "count": 6,
         "spreadDeg": 60,
-        "speed": 8.4
+        "speed": 9.41,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "butterflyMark",
         "name": "혈접 표식",
         "type": "trackingZones",
-        "cooldown": 1.9,
+        "cooldown": 1.6,
         "telegraph": 0.78,
         "radius": 1.65,
         "count": 4,
-        "damage": 155
+        "damage": 183,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2087,23 +2168,25 @@
         "id": "ambushSlash",
         "name": "안개 기습 베기",
         "type": "chargeSlash",
-        "cooldown": 2,
+        "cooldown": 1.68,
         "telegraph": 0.85,
-        "damage": 152,
+        "damage": 179,
         "range": 6.5,
         "width": 1.2,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "shadowFan",
         "name": "삼중 그림자 침",
         "type": "bladeFan",
-        "cooldown": 2,
+        "cooldown": 1.68,
         "telegraph": 0.8,
-        "damage": 152,
+        "damage": 179,
         "count": 6,
         "spreadDeg": 50,
-        "speed": 8.4
+        "speed": 9.41,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "shadowCall",
@@ -2114,7 +2197,7 @@
         "radius": 3.2,
         "summonEnemy": "wolf",
         "summonCount": 5,
-        "damage": 152
+        "damage": 179
       }
     ],
     "knockbackResistance": 0.99,
@@ -2145,33 +2228,36 @@
         "id": "pierceShot",
         "name": "관통 저격시",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.8,
-        "damage": 58,
+        "damage": 68,
         "range": 7,
         "width": 1.1,
-        "speed": 15
+        "speed": 16.5,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "tripleArrow",
         "name": "삼연 발사",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 58,
+        "damage": 68,
         "count": 3,
         "spreadDeg": 40,
-        "speed": 8.8
+        "speed": 9.86,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "arrowRain",
         "name": "화살비",
         "type": "trackingZones",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 1.7,
         "count": 3,
-        "damage": 58
+        "damage": 68,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2202,12 +2288,13 @@
         "id": "lakeVolley",
         "name": "호수 일제 사격",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 63,
+        "damage": 74,
         "count": 5,
         "spreadDeg": 66,
-        "speed": 8.2
+        "speed": 9.18,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "waveSlam",
@@ -2215,7 +2302,7 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 63,
+        "damage": 74,
         "radius": 3.1
       },
       {
@@ -2227,7 +2314,7 @@
         "radius": 3,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 63
+        "damage": 74
       }
     ],
     "knockbackResistance": 0.99,
@@ -2258,33 +2345,36 @@
         "id": "ghostArrowFan",
         "name": "귀화살 삼연",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.8,
-        "damage": 68,
+        "damage": 80,
         "count": 3,
         "spreadDeg": 46,
-        "speed": 8.8
+        "speed": 9.86,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "ghostRush",
         "name": "수면 활주 돌격",
         "type": "chargeSlash",
-        "cooldown": 3.04,
+        "cooldown": 2.55,
         "telegraph": 0.85,
-        "damage": 68,
+        "damage": 80,
         "range": 6.4,
         "width": 1.2,
-        "speed": 13.8
+        "speed": 15.18,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "ghostBarrage",
         "name": "귀시 포화",
         "type": "meteorBarrage",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 1.7,
         "count": 3,
-        "damage": 68
+        "damage": 80,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2317,29 +2407,31 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 68,
+        "damage": 80,
         "radius": 3.2
       },
       {
         "id": "boulderRush",
         "name": "바위 돌진",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.85,
-        "damage": 68,
+        "damage": 80,
         "range": 5.8,
         "width": 1.5,
-        "speed": 12
+        "speed": 13.2,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "canyonLeap",
         "name": "협곡 낙석",
         "type": "leapSlam",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 2.5,
         "range": 6.2,
-        "damage": 68
+        "damage": 80,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2372,7 +2464,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.88,
-        "damage": 73,
+        "damage": 86,
         "radius": 4.4,
         "innerSafeRadius": 1.75
       },
@@ -2380,22 +2472,24 @@
         "id": "sparkFan",
         "name": "파편 다섯 갈래",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 73,
+        "damage": 86,
         "count": 4,
         "spreadDeg": 62,
-        "speed": 7.8
+        "speed": 8.74,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "powderChain",
         "name": "화약 연쇄폭",
         "type": "meteorBarrage",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 1.75,
         "count": 3,
-        "damage": 73
+        "damage": 86,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2428,19 +2522,20 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.88,
-        "damage": 79,
+        "damage": 93,
         "radius": 3.2
       },
       {
         "id": "ironCharge",
         "name": "철권 쇄도",
         "type": "chargeSlash",
-        "cooldown": 3.04,
+        "cooldown": 2.55,
         "telegraph": 0.85,
-        "damage": 79,
+        "damage": 93,
         "range": 6,
         "width": 1.4,
-        "speed": 12.8
+        "speed": 14.08,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "ironFistGuard",
@@ -2451,7 +2546,7 @@
         "radius": 3,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 79
+        "damage": 93
       }
     ],
     "knockbackResistance": 0.99,
@@ -2482,33 +2577,36 @@
         "id": "iceCharge",
         "name": "빙결 일섬 돌진",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.8,
-        "damage": 96,
+        "damage": 113,
         "range": 6.6,
         "width": 1.25,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "frostFan",
         "name": "서리 검기 네 줄기",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 96,
+        "damage": 113,
         "count": 4,
         "spreadDeg": 58,
-        "speed": 8.4
+        "speed": 9.41,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "frostCross",
         "name": "한빙 십자참",
         "type": "crossBeam",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "range": 7.8,
         "width": 1.1,
-        "damage": 96
+        "damage": 113,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2541,7 +2639,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.88,
-        "damage": 104,
+        "damage": 123,
         "radius": 4.5,
         "innerSafeRadius": 1.8
       },
@@ -2551,7 +2649,7 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.88,
-        "damage": 104,
+        "damage": 123,
         "radius": 3.2
       },
       {
@@ -2563,7 +2661,7 @@
         "radius": 3.3,
         "summonEnemy": "wolf",
         "summonCount": 5,
-        "damage": 104
+        "damage": 123
       }
     ],
     "knockbackResistance": 0.99,
@@ -2594,23 +2692,25 @@
         "id": "guardCharge",
         "name": "친위 돌격참",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.85,
-        "damage": 112,
+        "damage": 132,
         "range": 6.5,
         "width": 1.3,
-        "speed": 14.2
+        "speed": 15.62,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "guardFan",
         "name": "혈월 삼중파",
         "type": "bladeFan",
-        "cooldown": 3.04,
+        "cooldown": 2.55,
         "telegraph": 0.8,
-        "damage": 112,
+        "damage": 132,
         "count": 3,
         "spreadDeg": 52,
-        "speed": 8.6
+        "speed": 9.63,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "guardShield",
@@ -2621,7 +2721,7 @@
         "radius": 3.1,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 112
+        "damage": 132
       }
     ],
     "knockbackResistance": 0.99,
@@ -2654,7 +2754,7 @@
         "type": "spinRing",
         "cooldown": 3,
         "telegraph": 0.88,
-        "damage": 106,
+        "damage": 125,
         "radius": 4.6,
         "innerSafeRadius": 1.85
       },
@@ -2662,12 +2762,13 @@
         "id": "altarCharge",
         "name": "제단 돌파 돌진",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.82,
-        "damage": 106,
+        "damage": 125,
         "range": 6.6,
         "width": 1.35,
-        "speed": 14
+        "speed": 15.4,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "altarGuard",
@@ -2678,7 +2779,7 @@
         "radius": 3.1,
         "summonEnemy": "grunt",
         "summonCount": 3,
-        "damage": 106
+        "damage": 125
       }
     ],
     "knockbackResistance": 0.99,
@@ -2709,12 +2810,13 @@
         "id": "echoFan",
         "name": "마두 검기 다섯 줄기",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
-        "damage": 115,
+        "damage": 136,
         "count": 4,
         "spreadDeg": 64,
-        "speed": 8.6
+        "speed": 9.63,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "echoSlam",
@@ -2722,18 +2824,19 @@
         "type": "slam",
         "cooldown": 3,
         "telegraph": 0.85,
-        "damage": 115,
+        "damage": 136,
         "radius": 3.3
       },
       {
         "id": "bloodMeteor",
         "name": "혈월 낙성",
         "type": "meteorBarrage",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.78,
         "radius": 1.8,
         "count": 3,
-        "damage": 115
+        "damage": 136,
+        "postPatternCooldown": 1.55
       }
     ],
     "knockbackResistance": 0.99,
@@ -2764,23 +2867,25 @@
         "id": "lordGuardDash",
         "name": "혈천 직격참",
         "type": "chargeSlash",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.85,
-        "damage": 123,
+        "damage": 145,
         "range": 6.8,
         "width": 1.35,
-        "speed": 14.5
+        "speed": 15.95,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "lordGuardFan",
         "name": "적월 사방파",
         "type": "bladeFan",
-        "cooldown": 3,
+        "cooldown": 2.52,
         "telegraph": 0.82,
-        "damage": 123,
+        "damage": 145,
         "count": 4,
         "spreadDeg": 60,
-        "speed": 8.5
+        "speed": 9.52,
+        "postPatternCooldown": 1.55
       },
       {
         "id": "cultGuardCall",
@@ -2791,7 +2896,7 @@
         "radius": 3.3,
         "summonEnemy": "wolf",
         "summonCount": 5,
-        "damage": 123
+        "damage": 145
       }
     ],
     "knockbackResistance": 0.99,
@@ -2834,7 +2939,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -2863,13 +2968,14 @@
         "type": "lineVolley",
         "phase": 1,
         "minPhase": 1,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "count": 6,
         "range": 8.5,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "pm_p2_track",
@@ -2877,13 +2983,14 @@
         "type": "trackingZones",
         "phase": 2,
         "minPhase": 2,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "zones": 3,
         "radius": 1.9,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "pm_p2_pull",
@@ -2891,13 +2998,15 @@
         "type": "pullExplode",
         "phase": 2,
         "minPhase": 2,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 5.2,
         "pullStrength": 3.5,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "pm_p2_donut",
@@ -2905,13 +3014,15 @@
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 6.5,
         "innerSafeRadius": 2.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "pm_p3_drops",
@@ -2919,14 +3030,17 @@
         "type": "meteorBarrage",
         "phase": 3,
         "minPhase": 3,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "zones": 7,
         "radius": 1.65,
         "isUnique": true,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "pm_p3_half",
@@ -2934,12 +3048,14 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 9,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "pm_p3_stun",
@@ -2947,14 +3063,16 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 58,
+        "damage": 68,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "radius": 4.6,
         "playerStunSec": 0.75,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -3022,13 +3140,15 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
         "spreadDeg": 180,
         "range": 4.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ck_p1_charge",
@@ -3036,12 +3156,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "ck_p1_sweep",
@@ -3049,7 +3170,7 @@
         "type": "sweep360",
         "phase": 1,
         "minPhase": 1,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -3062,7 +3183,7 @@
         "type": "summonShield",
         "phase": 2,
         "minPhase": 2,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -3077,12 +3198,14 @@
         "type": "halfArenaSweep",
         "phase": 2,
         "minPhase": 2,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
         "radius": 9,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ck_p2_drops",
@@ -3090,13 +3213,14 @@
         "type": "meteorBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
         "zones": 6,
         "radius": 1.65,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "ck_p3_clone",
@@ -3104,14 +3228,17 @@
         "type": "cloneAmbush",
         "phase": 3,
         "minPhase": 3,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
         "cloneCount": 3,
         "range": 8,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ck_p3_donut",
@@ -3119,13 +3246,15 @@
         "type": "donutShock",
         "phase": 3,
         "minPhase": 3,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
         "radius": 6.5,
         "innerSafeRadius": 2.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "ck_p3_stun",
@@ -3133,23 +3262,28 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
         "radius": 4.8,
         "playerStunSec": 0.75,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "boss_corpseking_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 109,
+        "damage": 174,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -3217,13 +3351,14 @@
         "type": "bladeFan",
         "phase": 1,
         "minPhase": 1,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "spreadDeg": 120,
         "count": 6,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bb_p1_charge",
@@ -3231,12 +3366,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bb_p1_ring",
@@ -3244,12 +3380,13 @@
         "type": "ringBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "count": 12,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bb_p2_cone3",
@@ -3257,14 +3394,16 @@
         "type": "coneSlam",
         "phase": 2,
         "minPhase": 2,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
         "cooldown": 1.35,
         "recovery": 0.58,
         "spreadDeg": 140,
         "range": 4.5,
         "repeat": 3,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bb_p2_spiral",
@@ -3272,13 +3411,14 @@
         "type": "spiralBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "count": 8,
         "repeat": 4,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bb_p2_clone",
@@ -3286,13 +3426,16 @@
         "type": "cloneAmbush",
         "phase": 2,
         "minPhase": 2,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "cloneCount": 3,
         "range": 8,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bb_p3_triple",
@@ -3300,16 +3443,17 @@
         "type": "tripleCharge",
         "phase": 3,
         "minPhase": 3,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "repeat": 3,
         "range": 8.5,
-        "chainFollowup": "bladeFan",
-        "chainDelaySec": 0.4,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bb_p3_cross",
@@ -3317,13 +3461,16 @@
         "type": "crossXBeams",
         "phase": 3,
         "minPhase": 3,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "range": 10,
         "width": 1.6,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bb_p3_stun",
@@ -3331,23 +3478,28 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
         "cooldown": 1.35,
         "recovery": 0.58,
         "radius": 4.8,
         "playerStunSec": 0.8,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "boss_bloodbutterfly_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 152,
+        "damage": 179,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -3415,13 +3567,14 @@
         "type": "lineVolley",
         "phase": 1,
         "minPhase": 1,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "count": 6,
         "range": 9.5,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "gb_p1_rain",
@@ -3429,13 +3582,14 @@
         "type": "meteorBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "zones": 7,
         "radius": 1.6,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "gb_p1_cone",
@@ -3443,7 +3597,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
         "cooldown": 1.62,
         "recovery": 0.58,
@@ -3457,13 +3611,16 @@
         "type": "crossXBeams",
         "phase": 2,
         "minPhase": 2,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "range": 11,
         "width": 1.5,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "gb_p2_ring",
@@ -3471,12 +3628,13 @@
         "type": "ringBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "count": 14,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "gb_p2_track",
@@ -3484,13 +3642,16 @@
         "type": "trackingZones",
         "phase": 2,
         "minPhase": 2,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "zones": 3,
         "radius": 1.85,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "gb_p3_half",
@@ -3498,13 +3659,15 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
         "cooldown": 1.62,
         "recovery": 0.58,
         "radius": 9.5,
         "isUnique": true,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "gb_p3_leap",
@@ -3512,14 +3675,15 @@
         "type": "leapSlam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "radius": 3.4,
-        "chainFollowup": "bladeFan",
-        "chainDelaySec": 0.4,
-        "telegraphColor": "#ff4d4d"
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "gb_p3_stun",
@@ -3527,14 +3691,16 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 76,
+        "damage": 90,
         "telegraph": 0.76,
         "cooldown": 1.62,
         "recovery": 0.58,
         "radius": 4.8,
         "playerStunSec": 0.8,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -3602,7 +3768,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
@@ -3616,12 +3782,13 @@
         "type": "leapSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
-        "cooldown": 1.42,
+        "cooldown": 1.21,
         "recovery": 0.58,
         "radius": 3.8,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "mb_p1_charge",
@@ -3629,12 +3796,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
-        "cooldown": 1.42,
+        "cooldown": 1.21,
         "recovery": 0.58,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "mb_p2_rocks",
@@ -3642,13 +3810,14 @@
         "type": "meteorBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
-        "cooldown": 1.42,
+        "cooldown": 1.21,
         "recovery": 0.58,
         "zones": 8,
         "radius": 1.65,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "mb_p2_donut",
@@ -3656,13 +3825,15 @@
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
         "radius": 6.6,
         "innerSafeRadius": 2.7,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "mb_p2_pull",
@@ -3670,13 +3841,15 @@
         "type": "pullExplode",
         "phase": 2,
         "minPhase": 2,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
         "radius": 5.2,
         "pullStrength": 3.6,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "mb_p3_half",
@@ -3684,13 +3857,15 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
         "radius": 9.5,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "mb_p3_triple",
@@ -3698,13 +3873,16 @@
         "type": "tripleCharge",
         "phase": 3,
         "minPhase": 3,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
-        "cooldown": 1.42,
+        "cooldown": 1.21,
         "recovery": 0.58,
         "repeat": 3,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "mb_p3_stun",
@@ -3712,23 +3890,28 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
         "cooldown": 1.42,
         "recovery": 0.58,
         "radius": 4.9,
         "playerStunSec": 0.85,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "boss_mountainbear_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 136,
+        "damage": 160,
         "telegraph": 0.76,
-        "cooldown": 1.42,
+        "cooldown": 1.21,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -3796,12 +3979,15 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
         "range": 9,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "le_p1_fan180",
@@ -3809,13 +3995,14 @@
         "type": "bladeFan",
         "phase": 1,
         "minPhase": 1,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
         "spreadDeg": 180,
         "count": 7,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "le_p1_cross",
@@ -3823,13 +4010,14 @@
         "type": "crossXBeams",
         "phase": 1,
         "minPhase": 1,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
         "range": 10.5,
         "width": 1.6,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "le_p2_clone",
@@ -3837,13 +4025,16 @@
         "type": "cloneAmbush",
         "phase": 2,
         "minPhase": 2,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
         "cloneCount": 3,
         "range": 8.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "le_p2_spiral",
@@ -3851,13 +4042,14 @@
         "type": "spiralBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
         "count": 9,
         "repeat": 4,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "le_p2_donut",
@@ -3865,13 +4057,15 @@
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
         "radius": 6.6,
         "innerSafeRadius": 2.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "le_p3_combo",
@@ -3879,16 +4073,17 @@
         "type": "tripleCharge",
         "phase": 3,
         "minPhase": 3,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
         "repeat": 3,
         "range": 8.5,
         "chainFollowup": "coneSlam",
         "chainDelaySec": 0.4,
         "isUnique": true,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "le_p3_half",
@@ -3896,12 +4091,14 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
         "radius": 9.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "le_p3_stun",
@@ -3909,23 +4106,28 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
         "radius": 4.9,
         "playerStunSec": 0.85,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "boss_leftenvoy_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 272,
+        "damage": 321,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -4041,13 +4243,15 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
         "spreadDeg": 180,
         "range": 5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bl_p1_charge",
@@ -4055,12 +4259,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
         "range": 9.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bl_p1_drops",
@@ -4068,13 +4273,14 @@
         "type": "meteorBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
         "zones": 7,
         "radius": 1.7,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bl_p2_cross",
@@ -4082,13 +4288,14 @@
         "type": "crossXBeams",
         "phase": 2,
         "minPhase": 2,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
         "range": 11.5,
         "width": 1.7,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bl_p2_donut",
@@ -4096,13 +4303,15 @@
         "type": "donutShock",
         "phase": 2,
         "minPhase": 2,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
         "radius": 7,
         "innerSafeRadius": 2.8,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bl_p2_spiral",
@@ -4110,13 +4319,14 @@
         "type": "spiralBarrage",
         "phase": 2,
         "minPhase": 2,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
         "count": 10,
         "repeat": 4,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bl_p2_shield",
@@ -4124,14 +4334,16 @@
         "type": "summonShield",
         "phase": 2,
         "minPhase": 2,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
         "summonEnemy": "shaman",
         "summonCount": 4,
         "shieldSummon": true,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       },
       {
         "id": "bl_p3_half",
@@ -4139,7 +4351,7 @@
         "type": "halfArenaSweep",
         "phase": 3,
         "minPhase": 3,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -4153,15 +4365,16 @@
         "type": "cloneAmbush",
         "phase": 3,
         "minPhase": 3,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
         "cloneCount": 3,
         "range": 9,
-        "chainFollowup": "coneSlam",
-        "chainDelaySec": 0.4,
-        "telegraphColor": "#ff4d4d"
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "bl_p3_stun",
@@ -4169,23 +4382,28 @@
         "type": "slam",
         "phase": 3,
         "minPhase": 3,
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
         "radius": 5.2,
         "playerStunSec": 0.9,
         "stunMaxFollowupHits": 1,
-        "telegraphColor": "#ffd93d"
+        "telegraphColor": "#ffd93d",
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       },
       {
         "id": "boss_bloodlord_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 326,
+        "damage": 431,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "knockbackResistance": 0.95,
@@ -4222,7 +4440,7 @@
     "id": "miniboss_ch01_a",
     "name": "혈풍 선봉장",
     "title": "화산 입구 약탈대장",
-    "hp": 4930,
+    "hp": 6163,
     "speed": 2.65,
     "damage": 13,
     "radius": 0.72,
@@ -4251,13 +4469,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 0.92,
         "cooldown": 2.46,
         "recovery": 0.7,
         "spreadDeg": 110,
         "range": 4,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       },
       {
         "id": "mb1a_charge",
@@ -4265,12 +4484,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 0.92,
-        "cooldown": 2.64,
+        "cooldown": 2.22,
         "recovery": 0.7,
         "range": 7.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       },
       {
         "id": "mb1a_sweep",
@@ -4278,12 +4498,13 @@
         "type": "sweep360",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 1.1,
         "cooldown": 2.9,
         "recovery": 0.7,
         "radius": 3.6,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       },
       {
         "id": "mb1a_drops",
@@ -4291,13 +4512,14 @@
         "type": "meteorBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 1.06,
-        "cooldown": 2.82,
+        "cooldown": 2.37,
         "recovery": 0.7,
         "zones": 5,
         "radius": 1.5,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -4326,7 +4548,7 @@
     "id": "miniboss_ch01_b",
     "name": "흑도 부관",
     "title": "흑풍도객의 오른팔",
-    "hp": 6090,
+    "hp": 7613,
     "speed": 2.7,
     "damage": 14,
     "radius": 0.72,
@@ -4355,14 +4577,15 @@
         "type": "bladeFan",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 0.92,
-        "cooldown": 2.46,
+        "cooldown": 2.07,
         "recovery": 0.7,
         "count": 5,
         "spreadDeg": 120,
         "repeat": 2,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.05
       },
       {
         "id": "mb1b_charge",
@@ -4370,12 +4593,13 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 0.92,
-        "cooldown": 2.55,
+        "cooldown": 2.14,
         "recovery": 0.7,
         "range": 7.8,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       },
       {
         "id": "mb1b_donut",
@@ -4383,13 +4607,14 @@
         "type": "donutShock",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 1.14,
         "cooldown": 2.9,
         "recovery": 0.7,
         "radius": 5.4,
         "innerSafeRadius": 2.5,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       },
       {
         "id": "mb1b_volley",
@@ -4397,13 +4622,14 @@
         "type": "lineVolley",
         "phase": 1,
         "minPhase": 1,
-        "damage": 14,
+        "damage": 17,
         "telegraph": 1.01,
-        "cooldown": 2.73,
+        "cooldown": 2.29,
         "recovery": 0.7,
         "count": 6,
         "range": 7.5,
-        "telegraphColor": "#ff944d"
+        "telegraphColor": "#ff944d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -4458,28 +4684,31 @@
       {
         "id": "miniboss_ch02_a_p1",
         "type": "cloneAmbush",
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
-        "cooldown": 2.1,
-        "recovery": 0.68
+        "cooldown": 1.76,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch02_a_p2",
         "type": "bladeFan",
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch02_a_p3",
         "type": "chargeSlash",
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch02_a_p4",
@@ -4487,13 +4716,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -4548,29 +4778,32 @@
       {
         "id": "miniboss_ch02_b_p1",
         "type": "meteorBarrage",
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch02_b_p2",
         "type": "spinRing",
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch02_b_p3",
         "type": "nova",
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch02_b_p4",
@@ -4578,13 +4811,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -4639,29 +4873,32 @@
       {
         "id": "miniboss_ch03_a_p1",
         "type": "slam",
-        "damage": 42,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch03_a_p2",
         "type": "nova",
-        "damage": 42,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch03_a_p3",
         "type": "chargeSlash",
-        "damage": 42,
+        "damage": 51,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch03_a_p4",
@@ -4669,13 +4906,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 42,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -4730,29 +4968,32 @@
       {
         "id": "miniboss_ch03_b_p1",
         "type": "slam",
-        "damage": 47,
+        "damage": 57,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch03_b_p2",
         "type": "spinRing",
-        "damage": 47,
+        "damage": 57,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch03_b_p3",
         "type": "pullVortex",
-        "damage": 47,
+        "damage": 57,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch03_b_p4",
@@ -4760,13 +5001,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 47,
+        "damage": 57,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -4821,30 +5063,33 @@
       {
         "id": "miniboss_ch04_a_p1",
         "type": "spiralOrb",
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch04_a_p2",
         "type": "spinRing",
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch04_a_p3",
         "type": "lineVolley",
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
         "range": 7.5,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch04_a_p4",
@@ -4852,13 +5097,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -4913,28 +5159,31 @@
       {
         "id": "miniboss_ch04_b_p1",
         "type": "crossBeam",
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
-        "cooldown": 2.1,
-        "recovery": 0.68
+        "cooldown": 1.76,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch04_b_p2",
         "type": "bladeFan",
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch04_b_p3",
         "type": "nova",
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch04_b_p4",
@@ -4942,13 +5191,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 50,
+        "damage": 61,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -5007,25 +5257,28 @@
         "telegraph": 0.8,
         "cooldown": 2.6,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch05_a_p2",
         "type": "bladeFan",
-        "damage": 43,
+        "damage": 51,
         "telegraph": 0.8,
-        "cooldown": 2.6,
+        "cooldown": 2.18,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch05_a_p3",
         "type": "spiralOrb",
-        "damage": 43,
+        "damage": 51,
         "telegraph": 0.8,
-        "cooldown": 2.6,
+        "cooldown": 2.18,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch05_a_p4",
@@ -5033,13 +5286,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 43,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.6,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -5098,25 +5352,28 @@
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch05_b_p2",
         "type": "pullVortex",
-        "damage": 43,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch05_b_p3",
         "type": "nova",
-        "damage": 43,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch05_b_p4",
@@ -5124,13 +5381,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 43,
+        "damage": 51,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -5185,29 +5443,32 @@
       {
         "id": "miniboss_ch06_a_p1",
         "type": "slam",
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch06_a_p2",
         "type": "summonEnrage",
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
-        "summonCount": 5
+        "summonCount": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch06_a_p3",
         "type": "chargeSlash",
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
-        "cooldown": 1.7,
+        "cooldown": 1.43,
         "recovery": 0.68,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch06_a_p4",
@@ -5215,13 +5476,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -5276,29 +5538,32 @@
       {
         "id": "miniboss_ch06_b_p1",
         "type": "pillarWave",
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch06_b_p2",
         "type": "summonEnrage",
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
-        "summonCount": 5
+        "summonCount": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch06_b_p3",
         "type": "spinRing",
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch06_b_p4",
@@ -5306,13 +5571,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 108,
+        "damage": 127,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -5343,7 +5609,7 @@
     "title": "청성 내응 검수",
     "hp": 20358,
     "speed": 2.77,
-    "damage": 105,
+    "damage": 82,
     "radius": 0.72,
     "xp": 87,
     "ai": "elite",
@@ -5367,29 +5633,32 @@
       {
         "id": "miniboss_ch07_a_p1",
         "type": "cloneAmbush",
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
-        "cooldown": 1.7,
-        "recovery": 0.68
+        "cooldown": 1.43,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch07_a_p2",
         "type": "chargeSlash",
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
-        "cooldown": 1.7,
+        "cooldown": 1.43,
         "recovery": 0.68,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch07_a_p3",
         "type": "lineVolley",
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
-        "cooldown": 1.7,
+        "cooldown": 1.43,
         "recovery": 0.68,
         "range": 7.5,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch07_a_p4",
@@ -5397,13 +5666,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -5434,7 +5704,7 @@
     "title": "혈접부인의 친위 검객",
     "hp": 20358,
     "speed": 2.82,
-    "damage": 105,
+    "damage": 82,
     "radius": 0.72,
     "xp": 87,
     "ai": "elite",
@@ -5458,28 +5728,31 @@
       {
         "id": "miniboss_ch07_b_p1",
         "type": "spiralOrb",
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
-        "cooldown": 1.7,
+        "cooldown": 1.43,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch07_b_p2",
         "type": "cloneAmbush",
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
-        "cooldown": 1.7,
-        "recovery": 0.68
+        "cooldown": 1.43,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch07_b_p3",
         "type": "bladeFan",
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
-        "cooldown": 1.7,
+        "cooldown": 1.43,
         "recovery": 0.68,
-        "count": 6
+        "count": 6,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch07_b_p4",
@@ -5487,13 +5760,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 136,
+        "damage": 138,
         "telegraph": 0.8,
         "cooldown": 1.7,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -5548,30 +5822,33 @@
       {
         "id": "miniboss_ch08_a_p1",
         "type": "lineVolley",
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
         "range": 7.5,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch08_a_p2",
         "type": "meteorBarrage",
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch08_a_p3",
         "type": "bladeFan",
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch08_a_p4",
@@ -5579,13 +5856,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -5640,28 +5918,31 @@
       {
         "id": "miniboss_ch08_b_p1",
         "type": "crossBeam",
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
-        "cooldown": 2.1,
-        "recovery": 0.68
+        "cooldown": 1.76,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch08_b_p2",
         "type": "meteorBarrage",
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch08_b_p3",
         "type": "spinRing",
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch08_b_p4",
@@ -5669,13 +5950,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 59,
+        "damage": 70,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -5730,29 +6012,32 @@
       {
         "id": "miniboss_ch09_a_p1",
         "type": "slam",
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch09_a_p2",
         "type": "meteorBarrage",
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch09_a_p3",
         "type": "chargeSlash",
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch09_a_p4",
@@ -5760,13 +6045,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -5821,29 +6107,32 @@
       {
         "id": "miniboss_ch09_b_p1",
         "type": "slam",
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch09_b_p2",
         "type": "pillarWave",
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch09_b_p3",
         "type": "nova",
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch09_b_p4",
@@ -5851,13 +6140,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 61,
+        "damage": 72,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -5912,28 +6202,31 @@
       {
         "id": "miniboss_ch10_a_p1",
         "type": "crossBeam",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
-        "cooldown": 2.1,
-        "recovery": 0.68
+        "cooldown": 1.76,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch10_a_p2",
         "type": "chargeSlash",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch10_a_p3",
         "type": "spiralOrb",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch10_a_p4",
@@ -5941,13 +6234,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -6002,28 +6296,31 @@
       {
         "id": "miniboss_ch10_b_p1",
         "type": "pullVortex",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch10_b_p2",
         "type": "crossBeam",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
-        "cooldown": 2.1,
-        "recovery": 0.68
+        "cooldown": 1.76,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch10_b_p3",
         "type": "spinRing",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch10_b_p4",
@@ -6031,13 +6328,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -6092,28 +6390,31 @@
       {
         "id": "miniboss_ch11_a_p1",
         "type": "pillarWave",
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch11_a_p2",
         "type": "crossBeam",
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
-        "cooldown": 2.1,
-        "recovery": 0.68
+        "cooldown": 1.76,
+        "recovery": 0.68,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch11_a_p3",
         "type": "nova",
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch11_a_p4",
@@ -6121,13 +6422,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 5,
@@ -6182,29 +6484,32 @@
       {
         "id": "miniboss_ch11_b_p1",
         "type": "pillarWave",
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch11_b_p2",
         "type": "pullVortex",
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
-        "radius": 3.8
+        "radius": 3.8,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch11_b_p3",
         "type": "meteorBarrage",
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
-        "cooldown": 2.1,
+        "cooldown": 1.76,
         "recovery": 0.68,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.05
       },
       {
         "id": "miniboss_ch11_b_p4",
@@ -6212,13 +6517,14 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 110,
+        "damage": 130,
         "telegraph": 0.8,
         "cooldown": 2.1,
         "recovery": 0.68,
         "spreadDeg": 120,
         "range": 4.2,
-        "telegraphColor": "#ff4d4d"
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.05
       }
     ],
     "armor": 4,
@@ -6247,7 +6553,7 @@
     "id": "boss_ch01_n1",
     "name": "혈풍 약탈총장",
     "title": "매화림 첫밤 선봉총장",
-    "hp": 114000,
+    "hp": 142500,
     "speed": 2.8,
     "damage": 20,
     "radius": 0.72,
@@ -6275,7 +6581,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 21,
+        "damage": 26,
         "telegraph": 0.92,
         "cooldown": 1.96,
         "recovery": 0.65,
@@ -6289,13 +6595,14 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 21,
+        "damage": 26,
         "telegraph": 0.92,
-        "cooldown": 1.96,
+        "cooldown": 1.67,
         "recovery": 0.65,
         "range": 8.8,
-        "speed": 14.5,
-        "telegraphColor": "#ff4d4d"
+        "speed": 15.95,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch01_n1_sweep",
@@ -6303,7 +6610,7 @@
         "type": "sweep360",
         "phase": 1,
         "minPhase": 1,
-        "damage": 21,
+        "damage": 26,
         "telegraph": 0.92,
         "cooldown": 2.12,
         "recovery": 0.65,
@@ -6316,13 +6623,49 @@
         "type": "meteorBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 21,
+        "damage": 26,
         "telegraph": 0.92,
-        "cooldown": 2.08,
+        "cooldown": 1.77,
         "recovery": 0.65,
         "zones": 6,
         "radius": 1.8,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "boss_ch01_n1_cone_p2chain_1",
+        "name": "혈풍 횡베기",
+        "type": "coneSlam",
+        "phase": 2,
+        "minPhase": 2,
+        "damage": 26,
+        "telegraph": 0.92,
+        "cooldown": 1.96,
+        "recovery": 0.65,
+        "spreadDeg": 116,
+        "range": 4.5,
+        "telegraphColor": "#ff4d4d",
+        "hpThreshold": 0.5,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "boss_ch01_n1_charge_p2chain_2",
+        "name": "직선 돌진 베기",
+        "type": "chargeSlash",
+        "phase": 2,
+        "minPhase": 2,
+        "damage": 26,
+        "telegraph": 0.92,
+        "cooldown": 1.67,
+        "recovery": 0.65,
+        "range": 8.8,
+        "speed": 15.95,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -6358,7 +6701,7 @@
     "id": "boss_ch01_n2",
     "name": "흑도 부관",
     "title": "흑풍도객의 오른팔",
-    "hp": 148000,
+    "hp": 185000,
     "speed": 2.88,
     "damage": 24,
     "radius": 0.72,
@@ -6386,7 +6729,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.9,
         "cooldown": 1.9,
         "recovery": 0.6,
@@ -6400,13 +6743,14 @@
         "type": "chargeSlash",
         "phase": 1,
         "minPhase": 1,
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.9,
-        "cooldown": 1.9,
+        "cooldown": 1.62,
         "recovery": 0.6,
         "range": 9,
-        "speed": 15,
-        "telegraphColor": "#ff4d4d"
+        "speed": 16.5,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch01_n2_sweep",
@@ -6414,7 +6758,7 @@
         "type": "sweep360",
         "phase": 1,
         "minPhase": 1,
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.9,
         "cooldown": 2.04,
         "recovery": 0.6,
@@ -6427,13 +6771,49 @@
         "type": "meteorBarrage",
         "phase": 1,
         "minPhase": 1,
-        "damage": 24,
+        "damage": 29,
         "telegraph": 0.9,
-        "cooldown": 2,
+        "cooldown": 1.7,
         "recovery": 0.6,
         "zones": 7,
         "radius": 1.82,
-        "telegraphColor": "#b366ff"
+        "telegraphColor": "#b366ff",
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "boss_ch01_n2_cone_p2chain_1",
+        "name": "혈풍 횡베기",
+        "type": "coneSlam",
+        "phase": 2,
+        "minPhase": 2,
+        "damage": 29,
+        "telegraph": 0.9,
+        "cooldown": 1.9,
+        "recovery": 0.6,
+        "spreadDeg": 118,
+        "range": 4.6,
+        "telegraphColor": "#ff4d4d",
+        "hpThreshold": 0.5,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "boss_ch01_n2_charge_p2chain_2",
+        "name": "직선 돌진 베기",
+        "type": "chargeSlash",
+        "phase": 2,
+        "minPhase": 2,
+        "damage": 29,
+        "telegraph": 0.9,
+        "cooldown": 1.62,
+        "recovery": 0.6,
+        "range": 9,
+        "speed": 16.5,
+        "telegraphColor": "#ff4d4d",
+        "postPatternCooldown": 1.57,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -6494,28 +6874,31 @@
       {
         "id": "miniboss_ch02_a_p1",
         "type": "cloneAmbush",
-        "damage": 35,
+        "damage": 43,
         "telegraph": 0.76,
-        "cooldown": 1.8,
-        "recovery": 0.58
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch02_a_p2",
         "type": "bladeFan",
-        "damage": 35,
+        "damage": 43,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch02_a_p3",
         "type": "chargeSlash",
-        "damage": 35,
+        "damage": 43,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch02_a_p4",
@@ -6523,13 +6906,42 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 35,
+        "damage": 43,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch02_a_p1_p2chain_1",
+        "type": "cloneAmbush",
+        "damage": 43,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch02_a_p2_p2chain_2",
+        "type": "bladeFan",
+        "damage": 43,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -6590,16 +7002,17 @@
       {
         "id": "miniboss_ch02_b_p1",
         "type": "meteorBarrage",
-        "damage": 34,
+        "damage": 41,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch02_b_p2",
         "type": "spinRing",
-        "damage": 34,
+        "damage": 41,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -6608,7 +7021,7 @@
       {
         "id": "miniboss_ch02_b_p3",
         "type": "nova",
-        "damage": 34,
+        "damage": 41,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -6620,13 +7033,42 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 34,
+        "damage": 41,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch02_b_p1_p2chain_1",
+        "type": "meteorBarrage",
+        "damage": 41,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch02_b_p2_p2chain_2",
+        "type": "spinRing",
+        "damage": 41,
+        "telegraph": 0.76,
+        "cooldown": 1.8,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -6687,7 +7129,7 @@
       {
         "id": "miniboss_ch03_a_p1",
         "type": "slam",
-        "damage": 70,
+        "damage": 85,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6696,7 +7138,7 @@
       {
         "id": "miniboss_ch03_a_p2",
         "type": "nova",
-        "damage": 70,
+        "damage": 85,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6705,11 +7147,12 @@
       {
         "id": "miniboss_ch03_a_p3",
         "type": "chargeSlash",
-        "damage": 70,
+        "damage": 85,
         "telegraph": 0.76,
-        "cooldown": 1.6,
+        "cooldown": 1.36,
         "recovery": 0.58,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch03_a_p4",
@@ -6717,13 +7160,41 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 70,
+        "damage": 85,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch03_a_p1_p2chain_1",
+        "type": "slam",
+        "damage": 85,
+        "telegraph": 0.76,
+        "cooldown": 1.6,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch03_a_p2_p2chain_2",
+        "type": "nova",
+        "damage": 85,
+        "telegraph": 0.76,
+        "cooldown": 1.6,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -6784,7 +7255,7 @@
       {
         "id": "miniboss_ch03_b_p1",
         "type": "slam",
-        "damage": 90,
+        "damage": 110,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6793,7 +7264,7 @@
       {
         "id": "miniboss_ch03_b_p2",
         "type": "spinRing",
-        "damage": 90,
+        "damage": 110,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6802,7 +7273,7 @@
       {
         "id": "miniboss_ch03_b_p3",
         "type": "pullVortex",
-        "damage": 90,
+        "damage": 110,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
@@ -6814,13 +7285,41 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 90,
+        "damage": 110,
         "telegraph": 0.76,
         "cooldown": 1.6,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch03_b_p1_p2chain_1",
+        "type": "slam",
+        "damage": 110,
+        "telegraph": 0.76,
+        "cooldown": 1.6,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch03_b_p2_p2chain_2",
+        "type": "spinRing",
+        "damage": 110,
+        "telegraph": 0.76,
+        "cooldown": 1.6,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -6881,16 +7380,17 @@
       {
         "id": "miniboss_ch04_a_p1",
         "type": "spiralOrb",
-        "damage": 72,
+        "damage": 88,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch04_a_p2",
         "type": "spinRing",
-        "damage": 72,
+        "damage": 88,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -6899,12 +7399,13 @@
       {
         "id": "miniboss_ch04_a_p3",
         "type": "lineVolley",
-        "damage": 72,
+        "damage": 88,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
         "range": 7.5,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch04_a_p4",
@@ -6912,13 +7413,42 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 72,
+        "damage": 88,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch04_a_p1_p2chain_1",
+        "type": "spiralOrb",
+        "damage": 88,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch04_a_p2_p2chain_2",
+        "type": "spinRing",
+        "damage": 88,
+        "telegraph": 0.76,
+        "cooldown": 1.8,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -6979,24 +7509,26 @@
       {
         "id": "miniboss_ch04_b_p1",
         "type": "crossBeam",
-        "damage": 84,
+        "damage": 102,
         "telegraph": 0.76,
-        "cooldown": 1.8,
-        "recovery": 0.58
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch04_b_p2",
         "type": "bladeFan",
-        "damage": 84,
+        "damage": 102,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch04_b_p3",
         "type": "nova",
-        "damage": 84,
+        "damage": 102,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7008,13 +7540,42 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 84,
+        "damage": 102,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch04_b_p1_p2chain_1",
+        "type": "crossBeam",
+        "damage": 102,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch04_b_p2_p2chain_2",
+        "type": "bladeFan",
+        "damage": 102,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -7084,20 +7645,22 @@
       {
         "id": "miniboss_ch05_a_p2",
         "type": "bladeFan",
-        "damage": 40,
+        "damage": 47,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch05_a_p3",
         "type": "spiralOrb",
-        "damage": 40,
+        "damage": 47,
         "telegraph": 0.76,
-        "cooldown": 1.8,
+        "cooldown": 1.53,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch05_a_p4",
@@ -7105,13 +7668,43 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 40,
+        "damage": 47,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch05_a_p2_p2chain_1",
+        "type": "bladeFan",
+        "damage": 47,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch05_a_p3_p2chain_2",
+        "type": "spiralOrb",
+        "damage": 47,
+        "telegraph": 0.76,
+        "cooldown": 1.53,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -7181,7 +7774,7 @@
       {
         "id": "miniboss_ch05_b_p2",
         "type": "pullVortex",
-        "damage": 50,
+        "damage": 59,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7190,7 +7783,7 @@
       {
         "id": "miniboss_ch05_b_p3",
         "type": "nova",
-        "damage": 50,
+        "damage": 59,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
@@ -7202,13 +7795,41 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 50,
+        "damage": 59,
         "telegraph": 0.76,
         "cooldown": 1.8,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch05_b_p2_p2chain_1",
+        "type": "pullVortex",
+        "damage": 59,
+        "telegraph": 0.76,
+        "cooldown": 1.8,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch05_b_p3_p2chain_2",
+        "type": "nova",
+        "damage": 59,
+        "telegraph": 0.76,
+        "cooldown": 1.8,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -7269,7 +7890,7 @@
       {
         "id": "miniboss_ch06_a_p1",
         "type": "slam",
-        "damage": 74,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7278,7 +7899,7 @@
       {
         "id": "miniboss_ch06_a_p2",
         "type": "summonEnrage",
-        "damage": 74,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7287,11 +7908,12 @@
       {
         "id": "miniboss_ch06_a_p3",
         "type": "chargeSlash",
-        "damage": 74,
+        "damage": 117,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch06_a_p4",
@@ -7299,7 +7921,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 74,
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7310,20 +7932,50 @@
       {
         "id": "boss_ch06_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 74,
+        "damage": 117,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch06_n1_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 74,
+        "damage": 117,
+        "telegraph": 0.76,
+        "cooldown": 1.17,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch06_a_p1_p2chain_1",
+        "type": "slam",
+        "damage": 117,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch06_a_p2_p2chain_2",
+        "type": "summonEnrage",
+        "damage": 117,
+        "telegraph": 0.76,
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "summonCount": 5,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -7384,7 +8036,7 @@
       {
         "id": "miniboss_ch06_b_p1",
         "type": "pillarWave",
-        "damage": 97,
+        "damage": 154,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7393,7 +8045,7 @@
       {
         "id": "miniboss_ch06_b_p2",
         "type": "summonEnrage",
-        "damage": 97,
+        "damage": 154,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7402,7 +8054,7 @@
       {
         "id": "miniboss_ch06_b_p3",
         "type": "spinRing",
-        "damage": 97,
+        "damage": 154,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7414,7 +8066,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 97,
+        "damage": 154,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
@@ -7425,20 +8077,50 @@
       {
         "id": "boss_ch06_n2_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 97,
+        "damage": 154,
         "telegraph": 0.76,
-        "cooldown": 1.38,
+        "cooldown": 1.17,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch06_n2_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 97,
+        "damage": 154,
+        "telegraph": 0.76,
+        "cooldown": 1.17,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch06_b_p1_p2chain_1",
+        "type": "pillarWave",
+        "damage": 154,
         "telegraph": 0.76,
         "cooldown": 1.38,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch06_b_p2_p2chain_2",
+        "type": "summonEnrage",
+        "damage": 154,
+        "telegraph": 0.76,
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "summonCount": 5,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -7499,29 +8181,32 @@
       {
         "id": "miniboss_ch07_a_p1",
         "type": "cloneAmbush",
-        "damage": 179,
+        "damage": 152,
         "telegraph": 0.76,
-        "cooldown": 1.35,
-        "recovery": 0.58
+        "cooldown": 1.15,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch07_a_p2",
         "type": "chargeSlash",
-        "damage": 179,
+        "damage": 152,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch07_a_p3",
         "type": "lineVolley",
-        "damage": 179,
+        "damage": 152,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
         "range": 7.5,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch07_a_p4",
@@ -7529,7 +8214,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 179,
+        "damage": 152,
         "telegraph": 0.76,
         "cooldown": 1.35,
         "recovery": 0.58,
@@ -7540,20 +8225,51 @@
       {
         "id": "boss_ch07_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 179,
+        "damage": 152,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch07_n1_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 179,
+        "damage": 152,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch07_a_p1_p2chain_1",
+        "type": "cloneAmbush",
+        "damage": 152,
+        "telegraph": 0.76,
+        "cooldown": 1.15,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch07_a_p2_p2chain_2",
+        "type": "chargeSlash",
+        "damage": 152,
+        "telegraph": 0.76,
+        "cooldown": 1.15,
+        "recovery": 0.58,
+        "range": 7.5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -7614,28 +8330,31 @@
       {
         "id": "miniboss_ch07_b_p1",
         "type": "spiralOrb",
-        "damage": 147,
+        "damage": 173,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch07_b_p2",
         "type": "cloneAmbush",
-        "damage": 147,
+        "damage": 173,
         "telegraph": 0.76,
-        "cooldown": 1.35,
-        "recovery": 0.58
+        "cooldown": 1.15,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch07_b_p3",
         "type": "bladeFan",
-        "damage": 147,
+        "damage": 173,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch07_b_p4",
@@ -7643,7 +8362,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 147,
+        "damage": 173,
         "telegraph": 0.76,
         "cooldown": 1.35,
         "recovery": 0.58,
@@ -7654,11 +8373,41 @@
       {
         "id": "boss_ch07_n2_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 147,
+        "damage": 173,
         "telegraph": 0.76,
-        "cooldown": 1.35,
+        "cooldown": 1.15,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch07_b_p1_p2chain_1",
+        "type": "spiralOrb",
+        "damage": 173,
+        "telegraph": 0.76,
+        "cooldown": 1.15,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch07_b_p2_p2chain_2",
+        "type": "cloneAmbush",
+        "damage": 173,
+        "telegraph": 0.76,
+        "cooldown": 1.15,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -7719,30 +8468,33 @@
       {
         "id": "miniboss_ch08_a_p1",
         "type": "lineVolley",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
         "range": 7.5,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch08_a_p2",
         "type": "meteorBarrage",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch08_a_p3",
         "type": "bladeFan",
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch08_a_p4",
@@ -7750,13 +8502,44 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 95,
+        "damage": 112,
         "telegraph": 0.76,
         "cooldown": 1.62,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch08_a_p1_p2chain_1",
+        "type": "lineVolley",
+        "damage": 112,
+        "telegraph": 0.76,
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "range": 7.5,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "meteorBarrage",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch08_a_p2_p2chain_2",
+        "type": "meteorBarrage",
+        "damage": 112,
+        "telegraph": 0.76,
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "bladeFan",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -7817,24 +8600,26 @@
       {
         "id": "miniboss_ch08_b_p1",
         "type": "crossBeam",
-        "damage": 103,
+        "damage": 122,
         "telegraph": 0.76,
-        "cooldown": 1.62,
-        "recovery": 0.58
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch08_b_p2",
         "type": "meteorBarrage",
-        "damage": 103,
+        "damage": 122,
         "telegraph": 0.76,
-        "cooldown": 1.62,
+        "cooldown": 1.38,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch08_b_p3",
         "type": "spinRing",
-        "damage": 103,
+        "damage": 122,
         "telegraph": 0.76,
         "cooldown": 1.62,
         "recovery": 0.58,
@@ -7846,13 +8631,42 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 103,
+        "damage": 122,
         "telegraph": 0.76,
         "cooldown": 1.62,
         "recovery": 0.58,
         "spreadDeg": 120,
         "range": 4.2,
         "telegraphColor": "#ff4d4d"
+      },
+      {
+        "id": "miniboss_ch08_b_p1_p2chain_1",
+        "type": "crossBeam",
+        "damage": 122,
+        "telegraph": 0.76,
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch08_b_p2_p2chain_2",
+        "type": "meteorBarrage",
+        "damage": 122,
+        "telegraph": 0.76,
+        "cooldown": 1.38,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -7913,7 +8727,7 @@
       {
         "id": "miniboss_ch09_a_p1",
         "type": "slam",
-        "damage": 150,
+        "damage": 177,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -7922,20 +8736,22 @@
       {
         "id": "miniboss_ch09_a_p2",
         "type": "meteorBarrage",
-        "damage": 150,
+        "damage": 177,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch09_a_p3",
         "type": "chargeSlash",
-        "damage": 150,
+        "damage": 177,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch09_a_p4",
@@ -7943,7 +8759,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 150,
+        "damage": 177,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -7954,11 +8770,41 @@
       {
         "id": "boss_ch09_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 150,
+        "damage": 177,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch09_a_p1_p2chain_1",
+        "type": "slam",
+        "damage": 177,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch09_a_p2_p2chain_2",
+        "type": "meteorBarrage",
+        "damage": 177,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "chargeSlash",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -8019,7 +8865,7 @@
       {
         "id": "miniboss_ch09_b_p1",
         "type": "slam",
-        "damage": 241,
+        "damage": 284,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8028,7 +8874,7 @@
       {
         "id": "miniboss_ch09_b_p2",
         "type": "pillarWave",
-        "damage": 241,
+        "damage": 284,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8037,7 +8883,7 @@
       {
         "id": "miniboss_ch09_b_p3",
         "type": "nova",
-        "damage": 241,
+        "damage": 284,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8049,7 +8895,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 241,
+        "damage": 284,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8060,11 +8906,40 @@
       {
         "id": "boss_ch09_n2_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 241,
+        "damage": 284,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch09_b_p1_p2chain_1",
+        "type": "slam",
+        "damage": 284,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch09_b_p2_p2chain_2",
+        "type": "pillarWave",
+        "damage": 284,
+        "telegraph": 0.76,
+        "cooldown": 1.3,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -8125,28 +9000,31 @@
       {
         "id": "miniboss_ch10_a_p1",
         "type": "crossBeam",
-        "damage": 278,
+        "damage": 328,
         "telegraph": 0.76,
-        "cooldown": 1.3,
-        "recovery": 0.58
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch10_a_p2",
         "type": "chargeSlash",
-        "damage": 278,
+        "damage": 328,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "range": 7.5
+        "range": 7.5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch10_a_p3",
         "type": "spiralOrb",
-        "damage": 278,
+        "damage": 328,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch10_a_p4",
@@ -8154,7 +9032,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 278,
+        "damage": 328,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8165,20 +9043,51 @@
       {
         "id": "boss_ch10_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 278,
+        "damage": 328,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch10_n1_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 278,
+        "damage": 328,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch10_a_p1_p2chain_1",
+        "type": "crossBeam",
+        "damage": 328,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch10_a_p2_p2chain_2",
+        "type": "chargeSlash",
+        "damage": 328,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "range": 7.5,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -8239,7 +9148,7 @@
       {
         "id": "miniboss_ch10_b_p1",
         "type": "pullVortex",
-        "damage": 297,
+        "damage": 350,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8248,15 +9157,16 @@
       {
         "id": "miniboss_ch10_b_p2",
         "type": "crossBeam",
-        "damage": 297,
+        "damage": 350,
         "telegraph": 0.76,
-        "cooldown": 1.3,
-        "recovery": 0.58
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch10_b_p3",
         "type": "spinRing",
-        "damage": 297,
+        "damage": 350,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8268,7 +9178,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 297,
+        "damage": 350,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
@@ -8279,20 +9189,50 @@
       {
         "id": "boss_ch10_n2_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 297,
+        "damage": 350,
         "telegraph": 0.76,
-        "cooldown": 1.3,
+        "cooldown": 1.11,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch10_n2_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 297,
+        "damage": 350,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch10_b_p1_p2chain_1",
+        "type": "pullVortex",
+        "damage": 350,
         "telegraph": 0.76,
         "cooldown": 1.3,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch10_b_p2_p2chain_2",
+        "type": "crossBeam",
+        "damage": 350,
+        "telegraph": 0.76,
+        "cooldown": 1.11,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -8353,7 +9293,7 @@
       {
         "id": "miniboss_ch11_a_p1",
         "type": "pillarWave",
-        "damage": 338,
+        "damage": 447,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8362,15 +9302,16 @@
       {
         "id": "miniboss_ch11_a_p2",
         "type": "crossBeam",
-        "damage": 338,
+        "damage": 447,
         "telegraph": 0.76,
-        "cooldown": 1.28,
-        "recovery": 0.58
+        "cooldown": 1.09,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch11_a_p3",
         "type": "nova",
-        "damage": 338,
+        "damage": 447,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8382,7 +9323,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 338,
+        "damage": 447,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8393,20 +9334,50 @@
       {
         "id": "boss_ch11_n1_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 338,
+        "damage": 447,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "boss_ch11_n1_p6_meteor",
         "type": "meteorBarrage",
-        "damage": 338,
+        "damage": 447,
+        "telegraph": 0.76,
+        "cooldown": 1.09,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch11_a_p1_p2chain_1",
+        "type": "pillarWave",
+        "damage": 447,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch11_a_p2_p2chain_2",
+        "type": "crossBeam",
+        "damage": 447,
+        "telegraph": 0.76,
+        "cooldown": 1.09,
+        "recovery": 0.58,
+        "postPatternCooldown": 1.57,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 5,
@@ -8467,7 +9438,7 @@
       {
         "id": "miniboss_ch11_b_p1",
         "type": "pillarWave",
-        "damage": 330,
+        "damage": 436,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8476,7 +9447,7 @@
       {
         "id": "miniboss_ch11_b_p2",
         "type": "pullVortex",
-        "damage": 330,
+        "damage": 436,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8485,11 +9456,12 @@
       {
         "id": "miniboss_ch11_b_p3",
         "type": "meteorBarrage",
-        "damage": 330,
+        "damage": 436,
         "telegraph": 0.76,
-        "cooldown": 1.28,
+        "cooldown": 1.09,
         "recovery": 0.58,
-        "count": 5
+        "count": 5,
+        "postPatternCooldown": 1.57
       },
       {
         "id": "miniboss_ch11_b_p4",
@@ -8497,7 +9469,7 @@
         "type": "coneSlam",
         "phase": 1,
         "minPhase": 1,
-        "damage": 330,
+        "damage": 436,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
@@ -8508,11 +9480,40 @@
       {
         "id": "boss_ch11_n2_p5_bladeFan",
         "type": "bladeFan",
-        "damage": 330,
+        "damage": 436,
+        "telegraph": 0.76,
+        "cooldown": 1.09,
+        "recovery": 0.58,
+        "count": 5,
+        "postPatternCooldown": 1.57
+      },
+      {
+        "id": "miniboss_ch11_b_p1_p2chain_1",
+        "type": "pillarWave",
+        "damage": 436,
         "telegraph": 0.76,
         "cooldown": 1.28,
         "recovery": 0.58,
-        "count": 5
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
+      },
+      {
+        "id": "miniboss_ch11_b_p2_p2chain_2",
+        "type": "pullVortex",
+        "damage": 436,
+        "telegraph": 0.76,
+        "cooldown": 1.28,
+        "recovery": 0.58,
+        "radius": 3.8,
+        "phase": 2,
+        "minPhase": 2,
+        "hpThreshold": 0.5,
+        "chainFollowup": "coneSlam",
+        "chainDelaySec": 0.45
       }
     ],
     "armor": 4,
@@ -8603,7 +9604,7 @@
     "name": "투망수",
     "hp": 74,
     "speed": 1.85,
-    "damage": 16,
+    "damage": 19,
     "radius": 0.32,
     "xp": 4,
     "ai": "netter",
@@ -8619,7 +9620,7 @@
     "goldAmount": 7,
     "knockbackResistance": 0.1,
     "attackRange": 6.8,
-    "attackCooldown": 5,
+    "attackCooldown": 4.2,
     "netTelegraphSec": 0.78,
     "netRadius": 1.35,
     "netDuration": 1.4,

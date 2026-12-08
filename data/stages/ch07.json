@@ -5,7 +5,7 @@
   "sect": "qingcheng",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.097,
+  "bossHpMult": 2.15,
   "map": "qingchengBamboo",
   "boss": "boss_bloodbutterfly",
   "floorColor": "#4c6356",
@@ -26,10 +26,10 @@
     "type": "ambushMist",
     "name": "배신자 매복 안개",
     "desc": "주기적으로 대숲 안개 속에서 혈의 자객 6명이 예고선과 함께 측면 기습한다.",
-    "interval": 9,
+    "interval": 13,
     "telegraph": 1,
     "enemy": "assassin",
-    "count": 6
+    "count": 4
   },
   "waves": [
     {
@@ -241,13 +241,13 @@
         },
         {
           "enemy": "assassin",
-          "perSec": 22.6,
+          "perSec": 14,
           "hpMult": 4.64,
           "cap": 22
         },
         {
           "enemy": "archer",
-          "perSec": 22.6,
+          "perSec": 14,
           "hpMult": 5.23,
           "cap": 18
         },
@@ -901,14 +901,6 @@
     "healPercent": 0,
     "labelKey": "bossFight.preBossHeal"
   },
-  "bossFight": {
-    "spawnRateMult": 0.08,
-    "maxAdds": 14,
-    "noElites": true,
-    "wardDamageMult": 0.85,
-    "guaranteedDumplingsDuringBoss": 0,
-    "dumplingOnPhaseChange": 0
-  },
   "nights": [
     {
       "night": 1,
@@ -926,14 +918,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {
@@ -1512,14 +1496,6 @@
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
-      },
       "waves": [
         {
           "from": 0,
@@ -2096,14 +2072,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {

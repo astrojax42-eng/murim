@@ -5,7 +5,7 @@
   "sect": "all",
   "duration": 480,
   "bossAt": 480,
-  "bossHpMult": 2.61,
+  "bossHpMult": 3,
   "map": "bloodMoonSeal",
   "boss": "boss_bloodlord",
   "floorColor": "#5c4b59",
@@ -1113,14 +1113,6 @@
     "healPercent": 0,
     "labelKey": "bossFight.preBossHeal"
   },
-  "bossFight": {
-    "spawnRateMult": 0.08,
-    "maxAdds": 14,
-    "noElites": true,
-    "wardDamageMult": 0.85,
-    "guaranteedDumplingsDuringBoss": 0,
-    "dumplingOnPhaseChange": 0
-  },
   "nights": [
     {
       "night": 1,
@@ -1138,14 +1130,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {
@@ -1728,14 +1712,6 @@
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
-      },
       "waves": [
         {
           "from": 0,
@@ -2316,14 +2292,6 @@
         "atSec": 468,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {

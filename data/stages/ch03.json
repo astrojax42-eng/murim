@@ -39,25 +39,25 @@
         {
           "enemy": "shaman",
           "perSec": 0.19,
-          "hpMult": 0.34,
+          "hpMult": 0.28,
           "cap": 82
         },
         {
           "enemy": "archer",
           "perSec": 0.57,
-          "hpMult": 1.36,
+          "hpMult": 1.12,
           "cap": 74
         },
         {
           "enemy": "jiangshi",
           "perSec": 6.7,
-          "hpMult": 0.29,
+          "hpMult": 0.24,
           "cap": 50
         },
         {
           "enemy": "grunt",
           "perSec": 5.74,
-          "hpMult": 1.55,
+          "hpMult": 1.27,
           "cap": 50
         }
       ]
@@ -80,31 +80,31 @@
         {
           "enemy": "shaman",
           "perSec": 0.24,
-          "hpMult": 0.36,
+          "hpMult": 0.3,
           "cap": 84
         },
         {
           "enemy": "archer",
           "perSec": 0.67,
-          "hpMult": 1.45,
+          "hpMult": 1.19,
           "cap": 76
         },
         {
           "enemy": "assassin",
           "perSec": 0.79,
-          "hpMult": 1.38,
+          "hpMult": 1.13,
           "cap": 76
         },
         {
           "enemy": "jiangshi",
           "perSec": 6.7,
-          "hpMult": 0.31,
+          "hpMult": 0.25,
           "cap": 52
         },
         {
           "enemy": "grunt",
           "perSec": 5.74,
-          "hpMult": 1.65,
+          "hpMult": 1.35,
           "cap": 52
         }
       ]
@@ -127,37 +127,37 @@
         {
           "enemy": "shaman",
           "perSec": 0.24,
-          "hpMult": 0.48,
+          "hpMult": 0.39,
           "cap": 86
         },
         {
           "enemy": "archer",
           "perSec": 0.67,
-          "hpMult": 1.91,
+          "hpMult": 1.57,
           "cap": 78
         },
         {
           "enemy": "assassin",
           "perSec": 0.42,
-          "hpMult": 1.82,
+          "hpMult": 1.49,
           "cap": 78
         },
         {
           "enemy": "shield",
           "perSec": 7.85,
-          "hpMult": 0.33,
+          "hpMult": 0.27,
           "cap": 56
         },
         {
           "enemy": "jiangshi",
           "perSec": 6.77,
-          "hpMult": 0.41,
+          "hpMult": 0.34,
           "cap": 52
         },
         {
           "enemy": "grunt",
           "perSec": 5.86,
-          "hpMult": 2.18,
+          "hpMult": 1.79,
           "cap": 52
         }
       ]
@@ -904,14 +904,6 @@
     "healPercent": 0,
     "labelKey": "bossFight.preBossHeal"
   },
-  "bossFight": {
-    "spawnRateMult": 0.08,
-    "maxAdds": 14,
-    "noElites": true,
-    "wardDamageMult": 0.85,
-    "guaranteedDumplingsDuringBoss": 0,
-    "dumplingOnPhaseChange": 0
-  },
   "nights": [
     {
       "night": 1,
@@ -929,14 +921,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.25,
-        "maxAdds": 26,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {
@@ -1519,14 +1503,6 @@
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
-      },
       "waves": [
         {
           "from": 0,
@@ -2077,14 +2053,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {

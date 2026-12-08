@@ -1223,8 +1223,8 @@
         "dumplingOnPhaseChange": 0,
         "overtimeEnrageStartSec": 120,
         "bossDamageRatioRange": [
-          0.14,
-          0.18
+          0.18,
+          0.24
         ]
       },
       "firstClearBonusSilver": 650,
@@ -2189,8 +2189,8 @@
         "dumplingOnPhaseChange": 0,
         "overtimeEnrageStartSec": 120,
         "bossDamageRatioRange": [
-          0.14,
-          0.18
+          0.18,
+          0.24
         ]
       },
       "firstClearBonusSilver": 650,
@@ -3155,8 +3155,8 @@
         "dumplingOnPhaseChange": 0,
         "overtimeEnrageStartSec": 120,
         "bossDamageRatioRange": [
-          0.14,
-          0.18
+          0.18,
+          0.24
         ]
       },
       "firstClearBonusSilver": 650,

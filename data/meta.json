@@ -58,7 +58,10 @@
     "telegraphWeakLineOutlineV1": true,
     "combatDensityLabEnemyReadV1": true,
     "telegraphCcSyncV1": false,
-    "bossOnHitCcGuardV1": false
+    "bossOnHitCcGuardV1": false,
+    "midBossFirstAttackFastV1": true,
+    "telegraphCrowdCapV1": true,
+    "chapterTuningV1": true
   },
   "upgrades": [
     {
@@ -1103,8 +1106,8 @@
     "armorFormula": "ratio",
     "armorRatioK": 15,
     "normalMobDamagePerChapter": 0.23,
-    "normalMobScaleMaxBaseDamage": 24,
-    "normalMobScaledDamageCap": 30,
+    "normalMobScaleMaxBaseDamage": 29,
+    "normalMobScaledDamageCap": 36,
     "armorRatioInvulnSec": 0.41,
     "spawnAheadBiasCh01": 0,
     "spawnAheadBiasLate": 0.24,
@@ -1552,8 +1555,8 @@
       "enrageMaxStacks": 6,
       "guaranteedDumplingsDuringBoss": 0,
       "bossDamageRatioRange": [
-        0.1,
-        0.12
+        0.14,
+        0.18
       ],
       "mobDamageRatioRange": [
         0.06,
@@ -1677,7 +1680,14 @@
     "pursuitLeadSec": 0.62,
     "orbitLeadSec": 0.72,
     "orbitLeadMinSpeed": 2,
-    "tightCirclePursuitDist": 2.6
+    "tightCirclePursuitDist": 2.6,
+    "chapterOverrides": {
+      "ch01": {
+        "maxAdds": 24,
+        "minAddsFloor": 10,
+        "spawnRateMult": 1.35
+      }
+    }
   },
   "overtime": {
     "winCondition": "boss",
@@ -2874,7 +2884,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261208-151119-06b3f2",
+  "build": "20261208-183924-ce1704",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -3098,12 +3108,12 @@
         "tier": "sangpum",
         "name": "청동 심갑패",
         "stats": {
-          "maxHp": 22,
-          "armor": 1.6,
-          "regen": 0.1
+          "maxHp": 26,
+          "armor": 2,
+          "regen": 0.11
         },
-        "desc": "체력 +22 · 받는 피해 9.6% 감소 · 분당 회복 +6",
-        "detailDesc": "체력 +14, 받는 피해 6.3% 감소(방어 +1.0).\n분당 회복 +4.8 · 초반 포위를 버팁니다."
+        "desc": "체력 +26 · 받는 피해 11.8% 감소 · 분당 회복 +7",
+        "detailDesc": "체력 +26, 받는 피해 11.8% 감소(방어 +2.0).\n분당 회복 +6.6 · 초반 포위를 버팁니다."
       },
       {
         "id": "surv_3",
@@ -3111,12 +3121,12 @@
         "tier": "jinpum",
         "name": "백옥 연명주",
         "stats": {
-          "maxHp": 30,
-          "armor": 2.6,
+          "maxHp": 31,
+          "armor": 2.66,
           "regen": 0.115
         },
-        "desc": "체력 +30 · 받는 피해 14.8% 감소 · 분당 회복 +7",
-        "detailDesc": "체력 +19, 받는 피해 11.8% 감소(방어 +2.0).\n분당 회복 +6.6 · 장기전 체력 유지에 유리."
+        "desc": "체력 +31 · 받는 피해 15.1% 감소 · 분당 회복 +7",
+        "detailDesc": "체력 +31, 받는 피해 15.1% 감소(방어 +2.66).\n분당 회복 +6.9 · 장기전 체력 유지에 유리."
       },
       {
         "id": "surv_4",
@@ -4263,8 +4273,8 @@
     "perRankBonusPct": 0.06,
     "caps": {
       "might": 0.21,
-      "maxHp": 120,
-      "armor": 1.55,
+      "maxHp": 130,
+      "armor": 1.75,
       "critChance": 0.045,
       "moveSpeed": 0.075,
       "cooldown": -0.05,
@@ -8682,12 +8692,12 @@
         "category": "all",
         "name": "천하 만보록",
         "stats": {
-          "maxHp": 10,
+          "maxHp": 16,
           "might": 0.02,
-          "armor": 0.18,
+          "armor": 0.35,
           "critChance": 0.005
         },
-        "uiLine": "체력 +10 · 공격 +2.0% · 받는 피해 1.2% 감소 · 치명 +0.5%"
+        "uiLine": "체력 +16 · 공격 +2.0% · 받는 피해 2.3% 감소 · 치명 +0.5%"
       }
     ],
     "permanentElixirs": {
@@ -10358,6 +10368,40 @@
         ],
         "stillSurroundCount": 0
       }
+    }
+  },
+  "chapterPressureOverrides": {
+    "ch01": {
+      "earlyWindow": {
+        "endSec": 60,
+        "spawnRateMult": 1.15,
+        "enemySpeedMult": 1.06,
+        "enemyDamageMult": 1.06
+      },
+      "bossHpMult": 0.56,
+      "bossDamageMult": 1.32
+    },
+    "ch03": {
+      "enemyAttackCdMult": 1.04,
+      "bossHpMult": 0.92
+    },
+    "ch06": {
+      "enemyAttackCdMult": 0.84,
+      "bossHpMult": 1.12,
+      "bossDamageMult": 1.12
+    },
+    "ch09": {
+      "enemyAttackCdMult": 1.05,
+      "bossDamageMult": 0.93
+    },
+    "ch11": {
+      "enemyAttackCdMult": 0.85,
+      "bossHpMult": 1.08,
+      "bossDamageMult": 1.12
+    },
+    "ch07": {
+      "enemyAttackCdMult": 1.06,
+      "bossDamageMult": 0.94
     }
   }
 }

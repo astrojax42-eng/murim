@@ -5,7 +5,7 @@
   "sect": "zhongnan",
   "duration": 300,
   "bossAt": 300,
-  "bossHpMult": 2.05,
+  "bossHpMult": 2.4,
   "map": "zhongnanTombs",
   "boss": "boss_corpseking",
   "floorColor": "#4c5c59",
@@ -930,14 +930,6 @@
     "healPercent": 0,
     "labelKey": "bossFight.preBossHeal"
   },
-  "bossFight": {
-    "spawnRateMult": 0.08,
-    "maxAdds": 14,
-    "noElites": true,
-    "wardDamageMult": 0.85,
-    "guaranteedDumplingsDuringBoss": 0,
-    "dumplingOnPhaseChange": 0
-  },
   "nights": [
     {
       "night": 1,
@@ -955,14 +947,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {
@@ -1559,14 +1543,6 @@
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
       },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
-      },
       "waves": [
         {
           "from": 0,
@@ -2161,14 +2137,6 @@
         "atSec": 288,
         "healPercent": 0,
         "labelKey": "bossFight.preBossHeal"
-      },
-      "bossFight": {
-        "spawnRateMult": 0.08,
-        "maxAdds": 14,
-        "noElites": true,
-        "wardDamageMult": 0.85,
-        "guaranteedDumplingsDuringBoss": 0,
-        "dumplingOnPhaseChange": 0
       },
       "waves": [
         {

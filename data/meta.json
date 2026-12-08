@@ -61,7 +61,8 @@
     "bossOnHitCcGuardV1": false,
     "midBossFirstAttackFastV1": true,
     "telegraphCrowdCapV1": true,
-    "chapterTuningV1": true
+    "chapterTuningV1": true,
+    "earlyChapterDefeatFloorV1": true
   },
   "upgrades": [
     {
@@ -1156,6 +1157,26 @@
       "floorSilver": 20,
       "mode": "maxFloor",
       "firstRunFloorSilver": 45
+    },
+    "earlyChapterFloors": {
+      "enabled": true,
+      "mode": "maxFloor",
+      "applyBeforeClearOnly": true,
+      "minElapsedSec": 60,
+      "minKills": 80,
+      "maxClaimsPerChapter": 5,
+      "minIntervalSec": 55,
+      "byChapter": {
+        "ch02": {
+          "floorSilver": 35
+        },
+        "ch03": {
+          "floorSilver": 40
+        },
+        "ch04": {
+          "floorSilver": 40
+        }
+      }
     }
   },
   "enemyAggression": {
@@ -2884,7 +2905,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261208-224223-4e7ae9",
+  "build": "20261209-020219-a91a07",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -10382,26 +10403,41 @@
       "bossDamageMult": 1.32
     },
     "ch03": {
-      "enemyAttackCdMult": 1.04,
-      "bossHpMult": 0.92
+      "enemyAttackCdMult": 1.02,
+      "bossHpMult": 0.98,
+      "bossDamageMult": 1.02
     },
     "ch06": {
-      "enemyAttackCdMult": 0.84,
-      "bossHpMult": 1.12,
-      "bossDamageMult": 1.12
+      "enemyAttackCdMult": 0.82,
+      "bossHpMult": 1.15,
+      "bossDamageMult": 1.16
     },
     "ch09": {
       "enemyAttackCdMult": 1.05,
       "bossDamageMult": 0.93
     },
     "ch11": {
-      "enemyAttackCdMult": 0.85,
-      "bossHpMult": 1.08,
-      "bossDamageMult": 1.12
+      "enemyAttackCdMult": 0.8,
+      "bossHpMult": 1.1,
+      "bossDamageMult": 1.14
     },
     "ch07": {
-      "enemyAttackCdMult": 1.06,
-      "bossDamageMult": 0.94
+      "enemyAttackCdMult": 1.02,
+      "bossHpMult": 1.06,
+      "bossDamageMult": 1.02
+    },
+    "ch08": {
+      "enemyAttackCdMult": 0.9,
+      "bossHpMult": 1.1,
+      "bossDamageMult": 1.08
+    },
+    "ch04": {
+      "bossHpMult": 1.06,
+      "bossDamageMult": 1.04
+    },
+    "ch02": {
+      "bossHpMult": 1.05,
+      "bossDamageMult": 1.05
     }
   }
 }

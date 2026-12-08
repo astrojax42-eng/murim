@@ -26,7 +26,7 @@
     "type": "corpseRevive",
     "name": "강시 부활",
     "desc": "쓰러진 강시가 25% 확률로 2초 뒤 절반 체력으로 한 번 더 일어난다.",
-    "reviveChance": 0.2,
+    "reviveChance": 0.23,
     "reviveDelay": 2,
     "reviveHpRatio": 0.4
   },

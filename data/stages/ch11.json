@@ -26,11 +26,11 @@
     "type": "sealPillars",
     "name": "봉인 기둥",
     "desc": "네 방향 봉인 기둥에서 혈월 파동이 퍼진다. 1.2초 예고 고리를 피해 기둥 곁을 지나면 파동이 약해진다.",
-    "interval": 13,
+    "interval": 10.5,
     "telegraph": 1.2,
     "pillars": 4,
     "radius": 4.2,
-    "damage": 90
+    "damage": 108
   },
   "waves": [
     {

@@ -26,11 +26,11 @@
     "type": "arrowRain",
     "name": "화살비",
     "desc": "주기적으로 4곳에 1.35초 붉은 원 예고 뒤 화살비가 쏟아진다.",
-    "interval": 13.5,
+    "interval": 12,
     "telegraph": 1.35,
     "zones": 4,
     "radius": 2.35,
-    "damage": 52
+    "damage": 60
   },
   "waves": [
     {

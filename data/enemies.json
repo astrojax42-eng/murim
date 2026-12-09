@@ -9749,5 +9749,27 @@
     "goldAmount": 6,
     "knockbackResistance": 0.05,
     "ignoreObstacles": true
+  },
+  "grunt_ch01_early": {
+    "id": "grunt_ch01_early",
+    "name": "혈천 마졸",
+    "hp": 68,
+    "speed": 1.46,
+    "damage": 6.6,
+    "radius": 0.32,
+    "xp": 4,
+    "ai": "chase",
+    "sprite": "grunt",
+    "weight": 1,
+    "armor": 0,
+    "tier": "normal",
+    "color": "#c94b53",
+    "shape": "circle",
+    "xpOrb": "blue",
+    "goldChance": 0.04,
+    "goldAmount": 5,
+    "knockbackResistance": 0.1,
+    "attackCooldown": 0.86,
+    "meleeWindup": 0.4
   }
 }

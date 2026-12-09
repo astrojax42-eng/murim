@@ -105,10 +105,10 @@
     },
     "companionDesc": "적 처치 시 매화 꽃잎이 흩날려 주위에 60% 위력 연쇄 피해를 준다",
     "displayBars": {
-      "hp": 52,
-      "bossDps": 78,
-      "waveClear": 76,
-      "speed": 74
+      "hp": 68,
+      "bossDps": 42,
+      "waveClear": 70,
+      "speed": 62
     }
   },
   "shaolin": {
@@ -219,9 +219,9 @@
     "companionDesc": "일정 시간마다 피격 한 번을 막아 내고 60% 충격파로 주위를 밀어낸다",
     "displayBars": {
       "hp": 96,
-      "bossDps": 58,
-      "waveClear": 74,
-      "speed": 46
+      "bossDps": 63,
+      "waveClear": 66,
+      "speed": 42
     }
   },
   "gaibang": {
@@ -326,10 +326,10 @@
     },
     "companionDesc": "전장에서 얻는 은자와 회복 만두가 함께 늘어난다",
     "displayBars": {
-      "hp": 86,
-      "bossDps": 72,
-      "waveClear": 74,
-      "speed": 64
+      "hp": 92,
+      "bossDps": 48,
+      "waveClear": 56,
+      "speed": 56
     }
   },
   "wudang": {
@@ -437,10 +437,10 @@
     },
     "companionDesc": "주기적으로 태극 진을 펼쳐 적을 늦추고 60% 위력으로 투사체를 튕겨 낸다",
     "displayBars": {
-      "hp": 28,
-      "bossDps": 92,
-      "waveClear": 90,
-      "speed": 54
+      "hp": 42,
+      "bossDps": 70,
+      "waveClear": 42,
+      "speed": 53
     }
   },
   "emei": {
@@ -547,9 +547,9 @@
     "companionDesc": "일정 처치마다 60% 위력으로 체력을 회복하고 보호막을 두른다",
     "displayBars": {
       "hp": 66,
-      "bossDps": 74,
-      "waveClear": 82,
-      "speed": 60
+      "bossDps": 82,
+      "waveClear": 58,
+      "speed": 59
     }
   },
   "zhongnan": {
@@ -657,10 +657,10 @@
     },
     "companionDesc": "진영 안에 머물거나 합격할 때 60% 위력으로 피해와 방어가 함께 오른다",
     "displayBars": {
-      "hp": 66,
-      "bossDps": 76,
-      "waveClear": 78,
-      "speed": 60
+      "hp": 72,
+      "bossDps": 54,
+      "waveClear": 55,
+      "speed": 53
     }
   },
   "qingcheng": {
@@ -766,10 +766,10 @@
     },
     "companionDesc": "주기적으로 적을 끌어모으는 60% 위력 청풍 회오리를 일으킨다",
     "displayBars": {
-      "hp": 50,
-      "bossDps": 74,
-      "waveClear": 72,
-      "speed": 70
+      "hp": 60,
+      "bossDps": 84,
+      "waveClear": 83,
+      "speed": 93
     }
   },
   "diancang": {
@@ -877,10 +877,10 @@
     },
     "companionDesc": "같은 적을 거듭 맞힐수록 60% 비율로 약점 피해가 쌓인다",
     "displayBars": {
-      "hp": 58,
-      "bossDps": 82,
-      "waveClear": 78,
-      "speed": 64
+      "hp": 68,
+      "bossDps": 73,
+      "waveClear": 96,
+      "speed": 68
     }
   },
   "kongtong": {
@@ -991,10 +991,10 @@
     },
     "companionDesc": "잃은 체력에 비례해 60% 비율로 공격력과 공격 속도가 오른다",
     "displayBars": {
-      "hp": 58,
-      "bossDps": 80,
-      "waveClear": 70,
-      "speed": 64
+      "hp": 75,
+      "bossDps": 66,
+      "waveClear": 68,
+      "speed": 62
     }
   },
   "kunlun": {
@@ -1100,10 +1100,10 @@
     },
     "companionDesc": "경공으로 스쳐 간 자리에 60% 위력 빙결 뇌전 장판을 남긴다",
     "displayBars": {
-      "hp": 58,
-      "bossDps": 72,
-      "waveClear": 76,
-      "speed": 94
+      "hp": 66,
+      "bossDps": 96,
+      "waveClear": 94,
+      "speed": 96
     }
   }
 }

@@ -4836,5 +4836,6 @@
   "collectionV2.set.set_mix_vault_king.name": "하오문 총관",
   "collectionV2.set.set_mix_vault_king.line": "은자 +1.2% · 체력 +2",
   "collectionV2.set.set_mix_qi_master.name": "내공 대성",
-  "collectionV2.set.set_mix_qi_master.line": "체력 +3 · 대기 0.1% 단축 · 경험 +0.4%"
+  "collectionV2.set.set_mix_qi_master.line": "체력 +3 · 대기 0.1% 단축 · 경험 +0.4%",
+  "codex.enemy.grunt_ch01_early": "혈천교의 가장 흔한 하급 마졸.\n약하지만 수백이 한꺼번에 에워싸면\n순식간에 위협이 된다."
 }

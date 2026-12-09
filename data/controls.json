@@ -75,7 +75,7 @@
         "ShiftRight"
       ],
       "keyboardDisplay": "Space / Shift",
-      "mouse": "왼쪽·오른쪽 단추로 빠르게 끌기 (방향 경공) · 가운데 단추",
+      "mouse": "오른쪽 단추 클릭(커서 방향) · 빠르게 끌기 · 가운데 단추",
       "touch": "화면을 원하는 방향으로 빠르게 쓸어넘기기 · 우측 하단 경공 단추",
       "gamepad": "A 단추 (버튼 0)"
     },
@@ -88,7 +88,7 @@
         "NumpadEnter"
       ],
       "keyboardDisplay": "E / Q / Enter",
-      "mouse": "오른쪽 단추 짧게 클릭",
+      "mouse": "화면 절초 단추",
       "touch": "우측 하단 절초 단추",
       "gamepad": "X 또는 Y 단추 (버튼 2 · 3)"
     },

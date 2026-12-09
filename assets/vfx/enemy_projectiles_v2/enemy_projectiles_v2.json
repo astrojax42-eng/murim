@@ -84,10 +84,11 @@
         1.08
       ],
       "colors": {
-        "ink": "#120A16",
-        "mid": "#9242B8",
-        "core": "#DF9EE8",
-        "tail": "#6E2A96"
+        "ink": "#26284A",
+        "mid": "#6266A6",
+        "core": "#ECE8F2",
+        "tail": "#484C86",
+        "rim": "#D6D2EE"
       },
       "tiers": {
         "standard_64": {
@@ -111,7 +112,7 @@
             32.0
           ],
           "hitboxRadiusPx": 13.4,
-          "kb": 2.2
+          "kb": 1.92
         },
         "low_48": {
           "image": "magic_48.webp",
@@ -134,7 +135,7 @@
             24.0
           ],
           "hitboxRadiusPx": 10.1,
-          "kb": 1.47
+          "kb": 1.42
         }
       }
     },
@@ -204,5 +205,5 @@
       }
     }
   },
-  "totalWebpKb": 10.69
+  "totalWebpKb": 11.83
 }

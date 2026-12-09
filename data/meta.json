@@ -53,7 +53,7 @@
     "slashMotionLabV1": false,
     "heroAttackFramesV2": false,
     "earlyOrbGatherV1": false,
-    "treasureBatch100V1": false,
+    "treasureBatch100V1": true,
     "telegraphCircleContrastV1": true,
     "telegraphWeakLineOutlineV1": true,
     "combatDensityLabEnemyReadV1": true,
@@ -2905,7 +2905,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261209-083222-c58707",
+  "build": "20261209-213117-c853df",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -9333,7 +9333,7 @@
           {
             "id": "midboss_ch06",
             "category": "trinket",
-            "name": "석관 수릉인",
+            "name": "능숲 석관인",
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
@@ -9417,7 +9417,7 @@
           {
             "id": "midboss_ch10",
             "category": "trinket",
-            "name": "한빙 설검장",
+            "name": "한빙 손보호대",
             "tier": "jinpum",
             "branch": "boss",
             "sources": [
@@ -9541,7 +9541,7 @@
           {
             "id": "qi_2",
             "category": "trinket",
-            "name": "청동 내공기주",
+            "name": "청동 내공구슬",
             "tier": "sangpum",
             "branch": "achievement",
             "sources": [
@@ -9617,7 +9617,11 @@
               "critChance": 0.004,
               "might": 0.004
             },
-            "uiLine": "치명 +0.4% · 공격 +0.4%"
+            "uiLine": "치명 +0.4% · 공격 +0.4% · 마두 피해 +2%",
+            "tactile": {
+              "type": "bossDamageBonus",
+              "bonusPct": 0.02
+            }
           },
           {
             "id": "set_branch_qi",
@@ -9633,7 +9637,11 @@
               "cooldown": -0.004,
               "maxHp": 4
             },
-            "uiLine": "대기 0.4% 단축 · 체력 +4"
+            "uiLine": "대기 0.4% 단축 · 체력 +4 · 시작·마두 보호막 +4",
+            "tactile": {
+              "type": "startAndBossShield",
+              "shieldAmount": 4
+            }
           },
           {
             "id": "set_mix_crit_qi_1",
@@ -9681,7 +9689,7 @@
           },
           {
             "id": "set_midboss_ch01_02",
-            "name": "초입 중마두",
+            "name": "초입 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch01",
@@ -9695,7 +9703,7 @@
           },
           {
             "id": "set_midboss_ch03_04",
-            "name": "명산 중마두",
+            "name": "명산 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch03",
@@ -9709,7 +9717,7 @@
           },
           {
             "id": "set_midboss_ch05_06",
-            "name": "독능 중마두",
+            "name": "독숲·능숲 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch05",
@@ -9723,7 +9731,7 @@
           },
           {
             "id": "set_midboss_ch07_08",
-            "name": "산수 중마두",
+            "name": "산수 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch07",
@@ -9737,7 +9745,7 @@
           },
           {
             "id": "set_midboss_ch09_10",
-            "name": "험지 중마두",
+            "name": "험지 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch09",
@@ -9751,7 +9759,7 @@
           },
           {
             "id": "set_midboss_early5",
-            "name": "전반 중마두",
+            "name": "전반 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch01",
@@ -9764,11 +9772,15 @@
               "might": 0.004,
               "maxHp": 4
             },
-            "uiLine": "공격 +0.4% · 체력 +4"
+            "uiLine": "공격 +0.4% · 체력 +4 · 정예 은자 +3%",
+            "tactile": {
+              "type": "eliteExtraSilver",
+              "bonusPct": 0.03
+            }
           },
           {
             "id": "set_midboss_late6",
-            "name": "후반 중마두",
+            "name": "후반 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch06",
@@ -9782,11 +9794,15 @@
               "might": 0.005,
               "armor": 0.1
             },
-            "uiLine": "공격 +0.5% · 받는 피해 0.6% 감소"
+            "uiLine": "공격 +0.5% · 받는 피해 0.7% 감소 · 정예 은자 +3%",
+            "tactile": {
+              "type": "eliteExtraSilver",
+              "bonusPct": 0.03
+            }
           },
           {
             "id": "set_midboss_all11",
-            "name": "십일 중마두",
+            "name": "십일 소두목",
             "group": "마두",
             "requires": [
               "midboss_ch01",
@@ -9806,11 +9822,15 @@
               "maxHp": 6,
               "armor": 0.1
             },
-            "uiLine": "공격 +0.6% · 체력 +6 · 받는 피해 0.6% 감소"
+            "uiLine": "공격 +0.6% · 체력 +6 · 받는 피해 0.7% 감소 · 시작·마두 보호막 +4",
+            "tactile": {
+              "type": "startAndBossShield",
+              "shieldAmount": 4
+            }
           },
           {
             "id": "set_ch_complete_01",
-            "name": "매화림 완정",
+            "name": "매화림 제패",
             "group": "장별",
             "requires": [
               "ch01_clr",
@@ -9826,7 +9846,7 @@
           },
           {
             "id": "set_ch_complete_02",
-            "name": "낙양성 완정",
+            "name": "낙양성 제패",
             "group": "장별",
             "requires": [
               "ch02_clr",
@@ -9842,7 +9862,7 @@
           },
           {
             "id": "set_ch_complete_03",
-            "name": "소림사 완정",
+            "name": "소림사 제패",
             "group": "장별",
             "requires": [
               "ch03_clr",
@@ -9858,7 +9878,7 @@
           },
           {
             "id": "set_ch_complete_05",
-            "name": "아미산 완정",
+            "name": "아미산 제패",
             "group": "장별",
             "requires": [
               "ch05_clr",
@@ -9874,7 +9894,7 @@
           },
           {
             "id": "set_ch_complete_08",
-            "name": "점창호 완정",
+            "name": "점창호 제패",
             "group": "장별",
             "requires": [
               "ch08_clr",
@@ -9890,7 +9910,7 @@
           },
           {
             "id": "set_ch_complete_10",
-            "name": "곤륜설 완정",
+            "name": "곤륜설 제패",
             "group": "장별",
             "requires": [
               "ch10_clr",
@@ -9906,7 +9926,7 @@
           },
           {
             "id": "set_trinket_100_master",
-            "name": "무림 백보완",
+            "name": "무림 백보 완성",
             "group": "기연",
             "requires": [
               "crit_4",
@@ -9921,7 +9941,11 @@
               "maxHp": 8,
               "armor": 0.12
             },
-            "uiLine": "공격 +0.8% · 체력 +8 · 받는 피해 0.8% 감소"
+            "uiLine": "공격 +0.8% · 체력 +8 · 받는 피해 0.8% 감소 · 마두 피해 +2%",
+            "tactile": {
+              "type": "bossDamageBonus",
+              "bonusPct": 0.02
+            }
           }
         ],
         "acquisitionRules": {
@@ -9984,10 +10008,9 @@
             "name": "강호 백보록",
             "stats": {
               "maxHp": 8,
-              "might": 0.01,
-              "pickup": 0.015
+              "might": 0.01
             },
-            "uiLine": "체력 +8 · 공격 +1.0% · 자석 +1.5%"
+            "uiLine": "체력 +8 · 공격 +1.0%"
           },
           {
             "count": 162,
@@ -9997,10 +10020,9 @@
             "stats": {
               "maxHp": 12,
               "might": 0.015,
-              "armor": 0.25,
-              "pickup": 0.02
+              "armor": 0.25
             },
-            "uiLine": "체력 +12 · 공격 +1.5% · 받는 피해 1.6% 감소 · 자석 +2.0%"
+            "uiLine": "체력 +12 · 공격 +1.5% · 받는 피해 1.6% 감소"
           }
         ]
       }

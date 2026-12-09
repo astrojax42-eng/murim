@@ -119,36 +119,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 16.0",
-        "changeLine": "매화검 습득 · 1성 위력 16.0 · 치명 +6%",
-        "isEvoMaterial": true,
-        "evoHint": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검"
+        "stat": "위력 18.4",
+        "desc": "매화검 습득 · 1성 위력 18.4 · 치명 +6%"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 32.0",
-        "changeLine": "위력 16.0 → 32.0 · 각도 236→259도 · 사거리 4.1→4.5m",
-        "isEvoMaterial": true,
-        "evoHint": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검"
+        "stat": "위력 30.4",
+        "desc": "위력 18.4 → 30.4 · 각도 220→243도 · 사거리 3.95→4.35m"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 47.0",
-        "changeLine": "위력 32.0 → 47.0 · 사거리 4.5→4.9m · 연참 가속",
-        "isEvoMaterial": true,
-        "evoHint": "매화검 4성 + 쾌검결 → 오의 이십사수 매화검"
+        "stat": "위력 42.4",
+        "desc": "위력 30.4 → 42.4 · 사거리 4.35→4.75m · 연참 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "위력 58.0",
-        "changeLine": "위력 47.0 → 58.0 · 대범위 259→283도 · 사거리 4.9→5.3m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 쾌검결과 오의 각성 가능"
+        "stat": "위력 51.4",
+        "desc": "위력 42.4 → 51.4 · 대범위 243→267도 · 사거리 4.75→5.19m"
       }
     ],
     "hitFeelKnockback": {
@@ -265,36 +249,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 62",
-        "changeLine": "나한권 습득 · 1성 위력 62",
-        "isEvoMaterial": true,
-        "evoHint": "나한권 4성 + 중검결 → 오의 달마 십팔수"
+        "stat": "위력 46.5",
+        "desc": "나한권 습득 · 1성 위력 46.5"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 73.4",
-        "changeLine": "위력 62 → 73.4 · 충격파 4→4.1m · 밀침 강화",
-        "isEvoMaterial": true,
-        "evoHint": "나한권 4성 + 중검결 → 오의 달마 십팔수"
+        "stat": "위력 66.5",
+        "desc": "위력 46.5 → 66.5 · 충격파 2.74→2.9m · 밀침 강화"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 92.6",
-        "changeLine": "위력 73.4 → 92.6 · 충격파 4.1→4.3m · 발동 가속",
-        "isEvoMaterial": true,
-        "evoHint": "나한권 4성 + 중검결 → 오의 달마 십팔수"
+        "stat": "위력 90.5",
+        "desc": "위력 66.5 → 90.5 · 충격파 2.9→3.11m · 발동 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "위력 119.8",
-        "changeLine": "위력 92.6 → 119.8 · 대충격파 4.3→4.6m · 강한 밀침",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 중검결과 오의 각성 가능"
+        "stat": "위력 114.5",
+        "desc": "위력 90.5 → 114.5 · 대충격파 3.11→3.41m · 강한 밀침"
       }
     ],
     "hitFeelKnockback": {
@@ -425,36 +393,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 38",
-        "changeLine": "취타봉 습득 · 1성 위력 38",
-        "isEvoMaterial": true,
-        "evoHint": "취타봉 4성 + 천기결 → 오의 취팔선"
+        "stat": "위력 30.5",
+        "desc": "취타봉 습득 · 1성 위력 30.5"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 46.6",
-        "changeLine": "위력 38 → 46.6 · 불 장판 2.5→2.7m · 지속 2.4→2.8초",
-        "isEvoMaterial": true,
-        "evoHint": "취타봉 4성 + 천기결 → 오의 취팔선"
+        "stat": "위력 52.5",
+        "desc": "위력 30.5 → 52.5 · 불 장판 2.45→2.7m · 지속 2.4→2.75초"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 59.9",
-        "changeLine": "위력 46.6 → 59.9 · 불 장판 2.7→3.1m · 연타 가속",
-        "isEvoMaterial": true,
-        "evoHint": "취타봉 4성 + 천기결 → 오의 취팔선"
+        "stat": "위력 62.5",
+        "desc": "위력 52.5 → 62.5 · 불 장판 2.7→3.05m · 연타 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "위력 86.1",
-        "changeLine": "위력 59.9 → 86.1 · 술병 투척 4→3타마다 · 대형 불바다 3.5m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 천기결과 오의 각성 가능"
+        "stat": "위력 71.5",
+        "desc": "위력 62.5 → 71.5 · 술병 투척 4→3타마다 · 대형 불바다 3.5m"
       }
     ],
     "hitFeelKnockback": {
@@ -574,36 +526,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "피해 108 (검기 4개)",
-        "changeLine": "태극검 습득 · 검기 4개 · 피해 108",
-        "isEvoMaterial": true,
-        "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
+        "stat": "피해 118 (검기 4개)",
+        "desc": "태극검 습득 · 검기 4개 · 피해 118"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "피해 152",
-        "changeLine": "피해 108 → 152 · 궤도 1.72→1.88m",
-        "isEvoMaterial": true,
-        "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
+        "stat": "피해 162",
+        "desc": "피해 118 → 162 · 궤도 1.72→1.88m"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "피해 190 (검기 5개)",
-        "changeLine": "피해 152 → 190 · 검기 4→5개",
-        "isEvoMaterial": true,
-        "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
+        "stat": "피해 200 (검기 5개)",
+        "desc": "피해 162 → 200 · 검기 4→5개"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "피해 226 (검기 5개)",
-        "changeLine": "4성 완성 · 피해 226 · 궤도 2.10m · 오의 가능",
-        "isEvoMaterial": true,
-        "evoHint": "태극검 4성 + 운기조식 → 오의 태극혜검"
+        "stat": "피해 236 (검기 5개)",
+        "desc": "4성 완성 · 피해 236 · 궤도 2.10m · 오의 가능"
       }
     ],
     "hitFeelKnockback": {
@@ -611,7 +547,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "피해 108 · 재사용 0.25초 · 검기 4개 · 범위 1.72m.\n검기 4개가 느리고 묵직하게 돌며 닿은 적을 벱니다."
+    "detailDesc": "피해 118 · 재사용 0.25초 · 검기 4개 · 범위 1.72m.\n검기 4개가 느리고 묵직하게 돌며 닿은 적을 벱니다."
   },
   "goldenNeedle": {
     "id": "goldenNeedle",
@@ -718,36 +654,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 28 (2발)",
-        "changeLine": "금정자 습득 · 1성 위력 28 (2발)",
-        "isEvoMaterial": true,
-        "evoHint": "금정자 4성 + 연환결 → 오의 천수 금정자"
+        "stat": "위력 31 (4발)",
+        "desc": "금정자 습득 · 4발 · 5회 튕김 · 위력 31"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 37",
-        "changeLine": "위력 28 → 37 · 튕김 4→5회 · 탄속 강화",
-        "isEvoMaterial": true,
-        "evoHint": "금정자 4성 + 연환결 → 오의 천수 금정자"
+        "stat": "위력 35.5",
+        "desc": "위력 31 → 35.5 · 탄속 강화"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 51.8",
-        "changeLine": "위력 37 → 51.8 · 튕김 5→6회 · 발사 가속",
-        "isEvoMaterial": true,
-        "evoHint": "금정자 4성 + 연환결 → 오의 천수 금정자"
+        "stat": "위력 37.5",
+        "desc": "위력 35.5 → 37.5"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "총 위력 155.4",
-        "changeLine": "총 위력 103.6 → 155.4 · 발사 수 2→3발 · 연쇄 7회",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 연환결과 오의 각성 가능"
+        "stat": "위력 38.5 (4발)",
+        "desc": "4성 완성 · 위력 37.5 → 38.5 · 4발 연쇄 5회 · 오의 가능"
       }
     ],
     "hitFeelKnockback": {
@@ -867,36 +787,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 13.5",
-        "changeLine": "검진 습득 · 1성 위력 13.5",
-        "isEvoMaterial": true,
-        "evoHint": "검진 4성 + 장생결 → 오의 북두 칠성진"
+        "stat": "위력 21.5",
+        "desc": "검진 습득 · 1성 위력 21.5"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 16",
-        "changeLine": "위력 13.5 → 16 · 범위 3.3→3.5m · 유지 8→8.8초",
-        "isEvoMaterial": true,
-        "evoHint": "검진 4성 + 장생결 → 오의 북두 칠성진"
+        "stat": "위력 47.5",
+        "desc": "위력 21.5 → 47.5 · 범위 3→3.22m · 유지 8→8.8초"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 19",
-        "changeLine": "위력 16 → 19 · 설치 수 3→4개 · 배치 가속",
-        "isEvoMaterial": true,
-        "evoHint": "검진 4성 + 장생결 → 오의 북두 칠성진"
+        "stat": "위력 54.5",
+        "desc": "위력 47.5 → 54.5 · 설치 수 3→4개 · 배치 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "위력 26.3",
-        "changeLine": "위력 19 → 26.3 · 설치 수 4→5개 · 대진영 3.9m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 장생결과 오의 각성 가능"
+        "stat": "위력 60.5",
+        "desc": "위력 54.5 → 60.5 · 설치 수 4→5개 · 대진영 3.57m · 유지 10초"
       }
     ],
     "hitFeelKnockback": {
@@ -1017,36 +921,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 18 (2발)",
-        "changeLine": "청풍인 습득 · 1성 위력 18 (2발)",
-        "isEvoMaterial": true,
-        "evoHint": "청풍인 4성 + 흡성결 → 오의 대선풍"
+        "stat": "위력 33.5 (3장)",
+        "desc": "청풍인 습득 · 1성 위력 33.5 (3장)"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 23.8",
-        "changeLine": "위력 18 → 23.8 · 사거리 4.9→5.2m · 왕복 가속",
-        "isEvoMaterial": true,
-        "evoHint": "청풍인 4성 + 흡성결 → 오의 대선풍"
+        "stat": "위력 57.5",
+        "desc": "위력 33.5 → 57.5 · 사거리 3.35→3.71m · 왕복 가속"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 33.6",
-        "changeLine": "위력 23.8 → 33.6 · 사거리 5.2→5.6m · 연사 가속",
-        "isEvoMaterial": true,
-        "evoHint": "청풍인 4성 + 흡성결 → 오의 대선풍"
+        "stat": "위력 75.5",
+        "desc": "위력 57.5 → 75.5 · 사거리 3.71→4.15m · 연사 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "총 위력 100.8",
-        "changeLine": "총 위력 67.2 → 100.8 · 칼날 수 2→3장 · 광역 회오리 6.1m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 흡성결과 오의 각성 가능"
+        "stat": "위력 93.5 (4장)",
+        "desc": "위력 75.5 → 93.5 · 칼날 수 3→4장 · 사거리 4.55m"
       }
     ],
     "hitFeelKnockback": {
@@ -1168,36 +1056,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 27 (2발)",
-        "changeLine": "사일검 습득 · 1성 위력 27 (2발)",
-        "isEvoMaterial": true,
-        "evoHint": "사일검 4성 + 내공심법 → 오의 구일 관천"
+        "stat": "위력 23.5 (3줄기)",
+        "desc": "사일검 습득 · 1성 위력 23.5 (3줄기)"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 35.6",
-        "changeLine": "위력 27 → 35.6 · 검기 폭 1→1.1m · 탄속 강화",
-        "isEvoMaterial": true,
-        "evoHint": "사일검 4성 + 내공심법 → 오의 구일 관천"
+        "stat": "위력 35",
+        "desc": "위력 23.5 → 35 · 검기 폭 1.14→1.24m · 탄속 강화"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 50.7",
-        "changeLine": "위력 35.6 → 50.7 · 검기 폭 1.1→1.2m · 발사 가속",
-        "isEvoMaterial": true,
-        "evoHint": "사일검 4성 + 내공심법 → 오의 구일 관천"
+        "stat": "위력 38.5",
+        "desc": "위력 35 → 38.5 · 검기 폭 1.24→1.36m · 발사 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "총 위력 152.1",
-        "changeLine": "총 위력 101.4 → 152.1 · 발사 수 2→3줄기 · 대관통 폭 1.4m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 내공심법과 오의 각성 가능"
+        "stat": "위력 40.5 (4줄기)",
+        "desc": "위력 38.5 → 40.5 · 발사 수 3→4줄기 · 대관통 폭 1.52m"
       }
     ],
     "hitFeelKnockback": {
@@ -1328,36 +1200,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 45.3",
-        "changeLine": "파심권 습득 · 1성 위력 45.3",
-        "isEvoMaterial": true,
-        "evoHint": "파심권 4성 + 철포삼 → 오의 칠상 파천"
+        "stat": "위력 37.5",
+        "desc": "파심권 습득 · 1성 위력 37.5"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 53.6",
-        "changeLine": "위력 45.3 → 53.6 · 각도 230→242도 · 폭발 3.9→4.1m",
-        "isEvoMaterial": true,
-        "evoHint": "파심권 4성 + 철포삼 → 오의 칠상 파천"
+        "stat": "위력 55.7",
+        "desc": "위력 37.5 → 55.7 · 각도 200→208도 · 폭발 2.1→2.35m"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 67.9",
-        "changeLine": "위력 53.6 → 67.9 · 사거리 4.2→4.6m · 폭발 4.1→4.5m",
-        "isEvoMaterial": true,
-        "evoHint": "파심권 4성 + 철포삼 → 오의 칠상 파천"
+        "stat": "위력 77.7",
+        "desc": "위력 55.7 → 77.7 · 사거리 2.75→3.1m · 폭발 2.35→2.6m"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "위력 87.5",
-        "changeLine": "위력 67.9 → 87.5 · 폭발 주기 7→6타 · 대폭발 4.5→5m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 철포삼과 오의 각성 가능"
+        "stat": "위력 90.7",
+        "desc": "위력 77.7 → 90.7 · 폭발 주기 5→4타 · 대폭발 2.6→2.85m"
       }
     ],
     "hitFeelKnockback": {
@@ -1485,36 +1341,20 @@
     ],
     "levelSteps": [
       {
-        "level": 1,
-        "powerValue": 100,
-        "powerLabel": "위력 24 (2발)",
-        "changeLine": "섬전참 습득 · 1성 위력 24 (2발)",
-        "isEvoMaterial": true,
-        "evoHint": "섬전참 4성 + 경신법 → 오의 뇌룡 구천"
+        "stat": "위력 38 (2줄기)",
+        "desc": "섬전참 습득 · 1성 위력 38 (2줄기)"
       },
       {
-        "level": 2,
-        "powerValue": 160,
-        "powerLabel": "위력 31.7",
-        "changeLine": "위력 24 → 31.7 · 검기 폭 0.7→0.8m · 탄속 강화",
-        "isEvoMaterial": true,
-        "evoHint": "섬전참 4성 + 경신법 → 오의 뇌룡 구천"
+        "stat": "위력 54",
+        "desc": "위력 38 → 54 · 검기 폭 1.28→1.38m · 탄속 강화"
       },
       {
-        "level": 3,
-        "powerValue": 260,
-        "powerLabel": "위력 43.4",
-        "changeLine": "위력 31.7 → 43.4 · 검기 폭 0.8→0.9m · 발사 가속",
-        "isEvoMaterial": true,
-        "evoHint": "섬전참 4성 + 경신법 → 오의 뇌룡 구천"
+        "stat": "위력 67",
+        "desc": "위력 54 → 67 · 검기 폭 1.38→1.5m · 발사 가속"
       },
       {
-        "level": 4,
-        "powerValue": 420,
-        "powerLabel": "총 위력 130.2",
-        "changeLine": "총 위력 86.8 → 130.2 · 발사 수 2→3줄기 · 대관통 폭 1m",
-        "isEvoMaterial": true,
-        "evoHint": "4성 완성 · 경신법과 오의 각성 가능"
+        "stat": "위력 76 (3줄기)",
+        "desc": "위력 67 → 76 · 발사 수 2→3줄기 · 대관통 폭 1.66m"
       }
     ],
     "hitFeelKnockback": {

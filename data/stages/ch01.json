@@ -27,7 +27,7 @@
       "to": 10,
       "spawns": [
         {
-          "enemy": "grunt",
+          "enemy": "grunt_ch01_early",
           "perSec": 0.8,
           "hpMult": 0.38,
           "cap": 8
@@ -39,7 +39,7 @@
       "to": 20,
       "spawns": [
         {
-          "enemy": "grunt",
+          "enemy": "grunt_ch01_early",
           "perSec": 1.2,
           "hpMult": 0.44,
           "cap": 10
@@ -878,7 +878,7 @@
           "to": 10,
           "spawns": [
             {
-              "enemy": "grunt",
+              "enemy": "grunt_ch01_early",
               "perSec": 0.8,
               "hpMult": 0.38,
               "cap": 8
@@ -890,7 +890,7 @@
           "to": 20,
           "spawns": [
             {
-              "enemy": "grunt",
+              "enemy": "grunt_ch01_early",
               "perSec": 1.2,
               "hpMult": 0.44,
               "cap": 10

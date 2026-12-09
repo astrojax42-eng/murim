@@ -83,14 +83,23 @@
       "label": "절초 (필살기)",
       "keyboardCodes": [
         "KeyE",
-        "KeyQ",
         "Enter",
         "NumpadEnter"
       ],
-      "keyboardDisplay": "E / Q / Enter",
+      "keyboardDisplay": "E / Enter",
       "mouse": "화면 절초 단추",
       "touch": "우측 하단 절초 단추",
       "gamepad": "X 또는 Y 단추 (버튼 2 · 3)"
+    },
+    "useItem": {
+      "label": "영약 사용",
+      "keyboardCodes": [
+        "KeyQ"
+      ],
+      "keyboardDisplay": "Q",
+      "mouse": "화면 영약 단추",
+      "touch": "화면 영약 단추",
+      "gamepad": "화면 영약 단추"
     },
     "pause": {
       "label": "일시정지 / 재개",

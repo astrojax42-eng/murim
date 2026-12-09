@@ -1,0 +1,143 @@
+{
+  "id": "illusionist_clone",
+  "image": "illusionist_clone.webp",
+  "atlasSize": [
+    694,
+    914
+  ],
+  "cell": [
+    226,
+    178
+  ],
+  "anchor": [
+    0.5,
+    0.9382
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.88,
+  "recommendedHeightMeters": 1.15,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            226,
+            178
+          ],
+          [
+            234,
+            4,
+            226,
+            178
+          ],
+          [
+            464,
+            4,
+            226,
+            178
+          ],
+          [
+            4,
+            186,
+            226,
+            178
+          ],
+          [
+            234,
+            186,
+            226,
+            178
+          ],
+          [
+            464,
+            186,
+            226,
+            178
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            368,
+            226,
+            178
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            234,
+            368,
+            226,
+            178
+          ],
+          [
+            464,
+            368,
+            226,
+            178
+          ],
+          [
+            4,
+            550,
+            226,
+            178
+          ]
+        ]
+      }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            234,
+            550,
+            226,
+            178
+          ],
+          [
+            464,
+            550,
+            226,
+            178
+          ],
+          [
+            4,
+            732,
+            226,
+            178
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "pipelineVersion": "p1_44_atk_die_v1",
+  "baseSprite": "illusionist"
+}

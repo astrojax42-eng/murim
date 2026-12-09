@@ -1,0 +1,144 @@
+{
+  "id": "archer_ch04",
+  "image": "archer_ch04.webp",
+  "atlasSize": [
+    670,
+    934
+  ],
+  "cell": [
+    218,
+    182
+  ],
+  "anchor": [
+    0.5,
+    0.9396
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.85,
+  "recommendedHeightMeters": 1.15,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            218,
+            182
+          ],
+          [
+            226,
+            4,
+            218,
+            182
+          ],
+          [
+            448,
+            4,
+            218,
+            182
+          ],
+          [
+            4,
+            190,
+            218,
+            182
+          ],
+          [
+            226,
+            190,
+            218,
+            182
+          ],
+          [
+            448,
+            190,
+            218,
+            182
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            376,
+            218,
+            182
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            226,
+            376,
+            218,
+            182
+          ],
+          [
+            448,
+            376,
+            218,
+            182
+          ],
+          [
+            4,
+            562,
+            218,
+            182
+          ]
+        ]
+      }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            226,
+            562,
+            218,
+            182
+          ],
+          [
+            448,
+            562,
+            218,
+            182
+          ],
+          [
+            4,
+            748,
+            218,
+            182
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "stage": "ch04",
+  "baseSprite": "archer",
+  "pipelineVersion": "p1_44_atk_die_v1"
+}

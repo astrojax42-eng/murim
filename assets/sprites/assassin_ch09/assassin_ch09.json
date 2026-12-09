@@ -1,0 +1,144 @@
+{
+  "id": "assassin_ch09",
+  "image": "assassin_ch09.webp",
+  "atlasSize": [
+    682,
+    924
+  ],
+  "cell": [
+    222,
+    180
+  ],
+  "anchor": [
+    0.5,
+    0.9444
+  ],
+  "dirs": [
+    "E"
+  ],
+  "mirror": {
+    "W": "E"
+  },
+  "sourceType": "gemini_strip",
+  "filter": "linear_mipmap",
+  "targetHeightPx": 160,
+  "recommendedHeightRatio": 0.85,
+  "recommendedHeightMeters": 1.15,
+  "anims": {
+    "run": {
+      "fps": 10,
+      "loop": true,
+      "frames": {
+        "E": [
+          [
+            4,
+            4,
+            222,
+            180
+          ],
+          [
+            230,
+            4,
+            222,
+            180
+          ],
+          [
+            456,
+            4,
+            222,
+            180
+          ],
+          [
+            4,
+            188,
+            222,
+            180
+          ],
+          [
+            230,
+            188,
+            222,
+            180
+          ],
+          [
+            456,
+            188,
+            222,
+            180
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            4,
+            372,
+            222,
+            180
+          ]
+        ]
+      }
+    },
+    "die": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            230,
+            372,
+            222,
+            180
+          ],
+          [
+            456,
+            372,
+            222,
+            180
+          ],
+          [
+            4,
+            556,
+            222,
+            180
+          ]
+        ]
+      }
+    },
+    "attack": {
+      "fps": 12,
+      "loop": false,
+      "frames": {
+        "E": [
+          [
+            230,
+            556,
+            222,
+            180
+          ],
+          [
+            456,
+            556,
+            222,
+            180
+          ],
+          [
+            4,
+            740,
+            222,
+            180
+          ]
+        ]
+      }
+    }
+  },
+  "tier": "enemy",
+  "priority": "lazy",
+  "stage": "ch09",
+  "baseSprite": "assassin",
+  "pipelineVersion": "p1_44_atk_die_v1"
+}

@@ -65,6 +65,7 @@
     "earlyChapterDefeatFloorV1": true,
     "ultFormsV1": true
   },
+  "firstRunUltGaugePct": 45,
   "upgrades": [
     {
       "id": "hp",
@@ -2903,7 +2904,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261211-002826-258705",
+  "build": "20261211-020825-d9bf3c",
   "hitFeelKnockback": {
     "tiers": {
       "none": {

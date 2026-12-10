@@ -1239,7 +1239,7 @@
           0.24
         ]
       },
-      "firstClearBonusSilver": 650,
+      "firstClearBonusSilver": 150,
       "repeatClearSilverMult": 0.6,
       "freeRevivals": 0,
       "freeReviveHpPercent": 0.48,
@@ -1762,7 +1762,8 @@
           ],
           "intensity": 1.02
         }
-      ]
+      ],
+      "introBonusSilver": 500
     },
     {
       "id": "ch01_n2",
@@ -2211,7 +2212,7 @@
           0.24
         ]
       },
-      "firstClearBonusSilver": 650,
+      "firstClearBonusSilver": 175,
       "repeatClearSilverMult": 0.6,
       "freeRevivals": 0,
       "freeReviveHpPercent": 0.48,
@@ -2734,7 +2735,8 @@
           ],
           "intensity": 1.02
         }
-      ]
+      ],
+      "introBonusSilver": 475
     },
     {
       "id": "ch01_n3",
@@ -3183,7 +3185,7 @@
           0.24
         ]
       },
-      "firstClearBonusSilver": 650,
+      "firstClearBonusSilver": 200,
       "repeatClearSilverMult": 0.6,
       "freeRevivals": 0,
       "freeReviveHpPercent": 0.48,
@@ -3706,7 +3708,8 @@
           ],
           "intensity": 1.02
         }
-      ]
+      ],
+      "introBonusSilver": 450
     }
   ]
 }

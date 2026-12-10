@@ -2905,7 +2905,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261211-043327-01fca7",
+  "build": "20261211-055825-321085",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -10745,5 +10745,12 @@
     "diancang": "낙일보",
     "kunlun": "운룡보",
     "kongtong": "패왕보"
-  }
+  },
+  "recommendedCombatUpgrades": [
+    "hp",
+    "might",
+    "armor",
+    "cooldown",
+    "crit"
+  ]
 }

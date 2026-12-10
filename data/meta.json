@@ -14,7 +14,7 @@
     "bossEnrage": true,
     "newEnemies": true,
     "antiKiteGate": true,
-    "newEnemiesBatch2": false,
+    "newEnemiesBatch2": true,
     "hitFeelKnockback": true,
     "armorRatio": true,
     "antiKite": true,
@@ -2739,15 +2739,17 @@
     "entries": {
       "spearman": {
         "chapters": [
+          "ch01",
+          "ch02",
           "ch03",
-          "ch08",
+          "ch07",
           "ch11"
         ],
         "bands": {
           "early": 0,
-          "mid1": 0.12,
-          "mid2": 0.16,
-          "late": 0.14
+          "mid1": 0,
+          "mid2": 0,
+          "late": 0
         },
         "cap": 16,
         "hpNorm": 1.05
@@ -2756,29 +2758,28 @@
         "chapters": [
           "ch03",
           "ch09",
-          "ch10",
           "ch11"
         ],
         "bands": {
           "early": 0,
           "mid1": 0,
-          "mid2": 0.1,
-          "late": 0.1
+          "mid2": 0,
+          "late": 0
         },
         "cap": 10,
         "hpNorm": 1.05
       },
       "netter": {
         "chapters": [
-          "ch02",
           "ch07",
-          "ch08"
+          "ch08",
+          "ch11"
         ],
         "bands": {
           "early": 0,
           "mid1": 0,
-          "mid2": 0.08,
-          "late": 0.08
+          "mid2": 0,
+          "late": 0
         },
         "cap": 5,
         "maxActiveZones": 2,
@@ -2787,14 +2788,13 @@
       "swarm_bug": {
         "chapters": [
           "ch05",
-          "ch06",
-          "ch07"
+          "ch11"
         ],
         "bands": {
-          "early": 0.2,
-          "mid1": 0.22,
-          "mid2": 0.2,
-          "late": 0.2
+          "early": 0,
+          "mid1": 0,
+          "mid2": 0,
+          "late": 0
         },
         "cap": 36,
         "hpNorm": 0.7,
@@ -2808,21 +2808,51 @@
     "entries": {
       "charger": {
         "chapters": [
-          "ch03",
-          "ch06",
+          "ch08",
           "ch09",
+          "ch10",
           "ch11"
         ],
         "bands": {
           "early": 0,
-          "mid1": 0.08,
-          "mid2": 0.12,
-          "late": 0.12
+          "mid1": 0,
+          "mid2": 0,
+          "late": 0
         },
         "cap": 6,
         "hpNorm": 1.2
       },
       "dancer": {
+        "chapters": [
+          "ch02",
+          "ch05",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0,
+          "mid2": 0,
+          "late": 0
+        },
+        "cap": 10,
+        "hpNorm": 0.9
+      },
+      "illusionist": {
+        "chapters": [
+          "ch04",
+          "ch06",
+          "ch11"
+        ],
+        "bands": {
+          "early": 0,
+          "mid1": 0,
+          "mid2": 0,
+          "late": 0
+        },
+        "cap": 4,
+        "hpNorm": 1
+      },
+      "hawk": {
         "chapters": [
           "ch04",
           "ch07",
@@ -2831,42 +2861,9 @@
         ],
         "bands": {
           "early": 0,
-          "mid1": 0.1,
-          "mid2": 0.14,
-          "late": 0.14
-        },
-        "cap": 10,
-        "hpNorm": 0.9
-      },
-      "illusionist": {
-        "chapters": [
-          "ch05",
-          "ch08",
-          "ch10",
-          "ch11"
-        ],
-        "bands": {
-          "early": 0,
           "mid1": 0,
-          "mid2": 0.07,
-          "late": 0.08
-        },
-        "cap": 4,
-        "hpNorm": 1
-      },
-      "hawk": {
-        "chapters": [
-          "ch02",
-          "ch06",
-          "ch08",
-          "ch10",
-          "ch11"
-        ],
-        "bands": {
-          "early": 0,
-          "mid1": 0,
-          "mid2": 0.1,
-          "late": 0.12
+          "mid2": 0,
+          "late": 0
         },
         "cap": 8,
         "hpNorm": 0.8
@@ -2905,7 +2902,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261210-102625-945838",
+  "build": "20261210-161911-07cc52",
   "hitFeelKnockback": {
     "tiers": {
       "none": {

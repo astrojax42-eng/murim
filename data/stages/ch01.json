@@ -251,9 +251,9 @@
       "spawns": [
         {
           "enemy": "grunt",
-          "perSec": 30.03,
+          "perSec": 24.51,
           "hpMult": 3.65,
-          "cap": 52
+          "cap": 41
         },
         {
           "enemy": "wolf",
@@ -272,6 +272,12 @@
           "perSec": 4.9,
           "hpMult": 2.93,
           "cap": 12
+        },
+        {
+          "enemy": "spearman",
+          "perSec": 5.52,
+          "hpMult": 3.28,
+          "cap": 11
         }
       ]
     }
@@ -1102,9 +1108,9 @@
           "spawns": [
             {
               "enemy": "grunt",
-              "perSec": 30.03,
+              "perSec": 24.51,
               "hpMult": 3.65,
-              "cap": 52
+              "cap": 41
             },
             {
               "enemy": "wolf",
@@ -1123,6 +1129,12 @@
               "perSec": 4.9,
               "hpMult": 2.93,
               "cap": 12
+            },
+            {
+              "enemy": "spearman",
+              "perSec": 5.52,
+              "hpMult": 3.28,
+              "cap": 11
             }
           ]
         }
@@ -2068,9 +2080,9 @@
           "spawns": [
             {
               "enemy": "grunt",
-              "perSec": 31.53,
+              "perSec": 25.73,
               "hpMult": 3.83,
-              "cap": 52
+              "cap": 41
             },
             {
               "enemy": "wolf",
@@ -2089,6 +2101,12 @@
               "perSec": 5.14,
               "hpMult": 3.07,
               "cap": 12
+            },
+            {
+              "enemy": "spearman",
+              "perSec": 5.8,
+              "hpMult": 3.44,
+              "cap": 11
             }
           ]
         }
@@ -3034,9 +3052,9 @@
           "spawns": [
             {
               "enemy": "grunt",
-              "perSec": 33.03,
+              "perSec": 26.96,
               "hpMult": 4,
-              "cap": 52
+              "cap": 41
             },
             {
               "enemy": "wolf",
@@ -3055,6 +3073,12 @@
               "perSec": 5.39,
               "hpMult": 3.22,
               "cap": 12
+            },
+            {
+              "enemy": "spearman",
+              "perSec": 6.07,
+              "hpMult": 3.59,
+              "cap": 11
             }
           ]
         }

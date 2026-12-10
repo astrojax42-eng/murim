@@ -209,9 +209,21 @@
         },
         {
           "enemy": "grunt",
-          "perSec": 8.211,
+          "perSec": 5.81,
           "hpMult": 2.67,
-          "cap": 53
+          "cap": 38
+        },
+        {
+          "enemy": "spearman",
+          "perSec": 1.5,
+          "hpMult": 2.49,
+          "cap": 6
+        },
+        {
+          "enemy": "drummer",
+          "perSec": 0.9,
+          "hpMult": 2.36,
+          "cap": 4
         }
       ]
     },
@@ -232,39 +244,51 @@
       "spawns": [
         {
           "enemy": "shield",
-          "perSec": 16.84,
+          "perSec": 14.06,
           "hpMult": 0.54,
-          "cap": 30
+          "cap": 102
         },
         {
           "enemy": "jiangshi",
-          "perSec": 13.56,
+          "perSec": 13.45,
           "hpMult": 0.69,
-          "cap": 50
+          "cap": 90
         },
         {
-          "enemy": "wolf",
-          "perSec": 8.91,
-          "hpMult": 3.81,
-          "cap": 35
+          "enemy": "spearman",
+          "perSec": 11.62,
+          "hpMult": 3.4,
+          "cap": 12
         },
         {
-          "enemy": "grunt",
-          "perSec": 9.69,
-          "hpMult": 3.64,
-          "cap": 35
+          "enemy": "drummer",
+          "perSec": 4.89,
+          "hpMult": 3.22,
+          "cap": 6
         },
         {
           "enemy": "archer",
-          "perSec": 6.3,
+          "perSec": 6.12,
           "hpMult": 3.71,
-          "cap": 96
+          "cap": 39
         },
         {
           "enemy": "assassin",
-          "perSec": 5.85,
+          "perSec": 4.89,
           "hpMult": 3.35,
-          "cap": 96
+          "cap": 30
+        },
+        {
+          "enemy": "grunt",
+          "perSec": 3.67,
+          "hpMult": 3.64,
+          "cap": 23
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 2.45,
+          "hpMult": 3.81,
+          "cap": 40
         }
       ]
     },
@@ -283,40 +307,52 @@
       },
       "spawns": [
         {
-          "enemy": "jiangshi",
-          "perSec": 20.85,
-          "hpMult": 0.96,
-          "cap": 57
-        },
-        {
           "enemy": "shield",
-          "perSec": 21.04,
+          "perSec": 25.42,
           "hpMult": 0.76,
-          "cap": 30
+          "cap": 85
         },
         {
-          "enemy": "grunt",
-          "perSec": 16.38,
-          "hpMult": 5.06,
-          "cap": 45
+          "enemy": "jiangshi",
+          "perSec": 24.31,
+          "hpMult": 0.96,
+          "cap": 75
         },
         {
-          "enemy": "wolf",
-          "perSec": 9.59,
-          "hpMult": 5.3,
-          "cap": 29
+          "enemy": "spearman",
+          "perSec": 21,
+          "hpMult": 4.73,
+          "cap": 12
+        },
+        {
+          "enemy": "drummer",
+          "perSec": 8.84,
+          "hpMult": 4.47,
+          "cap": 6
         },
         {
           "enemy": "archer",
-          "perSec": 21.84,
+          "perSec": 11.05,
           "hpMult": 5.1,
-          "cap": 16
+          "cap": 33
         },
         {
           "enemy": "assassin",
-          "perSec": 20.8,
+          "perSec": 8.84,
           "hpMult": 4.61,
-          "cap": 110
+          "cap": 26
+        },
+        {
+          "enemy": "grunt",
+          "perSec": 6.63,
+          "hpMult": 5.06,
+          "cap": 19
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 4.41,
+          "hpMult": 5.3,
+          "cap": 31
         }
       ]
     },
@@ -336,40 +372,52 @@
       },
       "spawns": [
         {
-          "enemy": "jiangshi",
-          "perSec": 28.04,
-          "hpMult": 1.187,
-          "cap": 69
-        },
-        {
           "enemy": "shield",
-          "perSec": 28.3,
+          "perSec": 34.15,
           "hpMult": 0.922,
-          "cap": 30
+          "cap": 96
         },
         {
-          "enemy": "grunt",
-          "perSec": 22.03,
-          "hpMult": 6.222,
-          "cap": 59
+          "enemy": "jiangshi",
+          "perSec": 32.66,
+          "hpMult": 1.187,
+          "cap": 85
         },
         {
-          "enemy": "wolf",
-          "perSec": 12.9,
-          "hpMult": 6.54,
-          "cap": 38
+          "enemy": "spearman",
+          "perSec": 28.21,
+          "hpMult": 5.81,
+          "cap": 12
+        },
+        {
+          "enemy": "drummer",
+          "perSec": 11.88,
+          "hpMult": 5.5,
+          "cap": 6
         },
         {
           "enemy": "archer",
-          "perSec": 29.12,
+          "perSec": 14.85,
           "hpMult": 6.233,
-          "cap": 16
+          "cap": 37
         },
         {
           "enemy": "assassin",
-          "perSec": 28.08,
+          "perSec": 11.88,
           "hpMult": 5.713,
-          "cap": 110
+          "cap": 29
+        },
+        {
+          "enemy": "grunt",
+          "perSec": 8.91,
+          "hpMult": 6.222,
+          "cap": 21
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 5.93,
+          "hpMult": 6.54,
+          "cap": 36
         }
       ]
     },
@@ -389,40 +437,52 @@
       },
       "spawns": [
         {
-          "enemy": "jiangshi",
-          "perSec": 39.87,
-          "hpMult": 1.314,
-          "cap": 69
-        },
-        {
           "enemy": "shield",
-          "perSec": 40.25,
+          "perSec": 46.83,
           "hpMult": 1.049,
-          "cap": 30
+          "cap": 97
         },
         {
-          "enemy": "grunt",
-          "perSec": 31.33,
-          "hpMult": 6.964,
-          "cap": 61
+          "enemy": "jiangshi",
+          "perSec": 44.8,
+          "hpMult": 1.314,
+          "cap": 86
         },
         {
-          "enemy": "wolf",
-          "perSec": 18.34,
-          "hpMult": 7.303,
-          "cap": 39
+          "enemy": "spearman",
+          "perSec": 38.69,
+          "hpMult": 6.5,
+          "cap": 12
+        },
+        {
+          "enemy": "drummer",
+          "perSec": 16.29,
+          "hpMult": 6.16,
+          "cap": 6
         },
         {
           "enemy": "archer",
-          "perSec": 37.44,
+          "perSec": 20.36,
           "hpMult": 7.06,
-          "cap": 16
+          "cap": 37
         },
         {
           "enemy": "assassin",
-          "perSec": 36.4,
+          "perSec": 16.29,
           "hpMult": 6.445,
-          "cap": 110
+          "cap": 29
+        },
+        {
+          "enemy": "grunt",
+          "perSec": 12.22,
+          "hpMult": 6.964,
+          "cap": 22
+        },
+        {
+          "enemy": "wolf",
+          "perSec": 8.15,
+          "hpMult": 7.303,
+          "cap": 36
         }
       ]
     }
@@ -1109,9 +1169,21 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 8.211,
+              "perSec": 5.81,
               "hpMult": 2.67,
-              "cap": 53
+              "cap": 38
+            },
+            {
+              "enemy": "spearman",
+              "perSec": 1.5,
+              "hpMult": 2.49,
+              "cap": 6
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 0.9,
+              "hpMult": 2.36,
+              "cap": 4
             }
           ]
         },
@@ -1132,39 +1204,51 @@
           "spawns": [
             {
               "enemy": "shield",
-              "perSec": 16.84,
+              "perSec": 14.06,
               "hpMult": 0.54,
-              "cap": 30
+              "cap": 102
             },
             {
               "enemy": "jiangshi",
-              "perSec": 13.56,
+              "perSec": 13.45,
               "hpMult": 0.69,
-              "cap": 50
+              "cap": 90
             },
             {
-              "enemy": "wolf",
-              "perSec": 8.91,
-              "hpMult": 3.81,
-              "cap": 35
+              "enemy": "spearman",
+              "perSec": 11.62,
+              "hpMult": 3.4,
+              "cap": 12
             },
             {
-              "enemy": "grunt",
-              "perSec": 9.69,
-              "hpMult": 3.64,
-              "cap": 35
+              "enemy": "drummer",
+              "perSec": 4.89,
+              "hpMult": 3.22,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 6.3,
+              "perSec": 6.12,
               "hpMult": 3.71,
-              "cap": 96
+              "cap": 39
             },
             {
               "enemy": "assassin",
-              "perSec": 5.85,
+              "perSec": 4.89,
               "hpMult": 3.35,
-              "cap": 96
+              "cap": 30
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 3.67,
+              "hpMult": 3.64,
+              "cap": 23
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 2.45,
+              "hpMult": 3.81,
+              "cap": 40
             }
           ]
         },
@@ -1183,40 +1267,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 20.85,
-              "hpMult": 0.96,
-              "cap": 57
-            },
-            {
               "enemy": "shield",
-              "perSec": 21.04,
+              "perSec": 25.42,
               "hpMult": 0.76,
-              "cap": 30
+              "cap": 85
             },
             {
-              "enemy": "grunt",
-              "perSec": 16.38,
-              "hpMult": 5.06,
-              "cap": 45
+              "enemy": "jiangshi",
+              "perSec": 24.31,
+              "hpMult": 0.96,
+              "cap": 75
             },
             {
-              "enemy": "wolf",
-              "perSec": 9.59,
-              "hpMult": 5.3,
-              "cap": 29
+              "enemy": "spearman",
+              "perSec": 21,
+              "hpMult": 4.73,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 8.84,
+              "hpMult": 4.47,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 21.84,
+              "perSec": 11.05,
               "hpMult": 5.1,
-              "cap": 16
+              "cap": 33
             },
             {
               "enemy": "assassin",
-              "perSec": 20.8,
+              "perSec": 8.84,
               "hpMult": 4.61,
-              "cap": 110
+              "cap": 26
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 6.63,
+              "hpMult": 5.06,
+              "cap": 19
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 4.41,
+              "hpMult": 5.3,
+              "cap": 31
             }
           ]
         },
@@ -1236,40 +1332,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 28.04,
-              "hpMult": 1.187,
-              "cap": 69
-            },
-            {
               "enemy": "shield",
-              "perSec": 28.3,
+              "perSec": 34.15,
               "hpMult": 0.922,
-              "cap": 30
+              "cap": 96
             },
             {
-              "enemy": "grunt",
-              "perSec": 22.03,
-              "hpMult": 6.222,
-              "cap": 59
+              "enemy": "jiangshi",
+              "perSec": 32.66,
+              "hpMult": 1.187,
+              "cap": 85
             },
             {
-              "enemy": "wolf",
-              "perSec": 12.9,
-              "hpMult": 6.54,
-              "cap": 38
+              "enemy": "spearman",
+              "perSec": 28.21,
+              "hpMult": 5.81,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 11.88,
+              "hpMult": 5.5,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 29.12,
+              "perSec": 14.85,
               "hpMult": 6.233,
-              "cap": 16
+              "cap": 37
             },
             {
               "enemy": "assassin",
-              "perSec": 28.08,
+              "perSec": 11.88,
               "hpMult": 5.713,
-              "cap": 110
+              "cap": 29
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 8.91,
+              "hpMult": 6.222,
+              "cap": 21
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 5.93,
+              "hpMult": 6.54,
+              "cap": 36
             }
           ]
         },
@@ -1289,40 +1397,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 39.87,
-              "hpMult": 1.314,
-              "cap": 69
-            },
-            {
               "enemy": "shield",
-              "perSec": 40.25,
+              "perSec": 46.83,
               "hpMult": 1.049,
-              "cap": 30
+              "cap": 97
             },
             {
-              "enemy": "grunt",
-              "perSec": 31.33,
-              "hpMult": 6.964,
-              "cap": 61
+              "enemy": "jiangshi",
+              "perSec": 44.8,
+              "hpMult": 1.314,
+              "cap": 86
             },
             {
-              "enemy": "wolf",
-              "perSec": 18.34,
-              "hpMult": 7.303,
-              "cap": 39
+              "enemy": "spearman",
+              "perSec": 38.69,
+              "hpMult": 6.5,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 16.29,
+              "hpMult": 6.16,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 37.44,
+              "perSec": 20.36,
               "hpMult": 7.06,
-              "cap": 16
+              "cap": 37
             },
             {
               "enemy": "assassin",
-              "perSec": 36.4,
+              "perSec": 16.29,
               "hpMult": 6.445,
-              "cap": 110
+              "cap": 29
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 12.22,
+              "hpMult": 6.964,
+              "cap": 22
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 8.15,
+              "hpMult": 7.303,
+              "cap": 36
             }
           ]
         }
@@ -1678,7 +1798,7 @@
             },
             {
               "enemy": "shield",
-              "perSec": 11.399,
+              "perSec": 11.41,
               "hpMult": 0.47,
               "cap": 58
             },
@@ -1690,9 +1810,21 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 8.517,
+              "perSec": 6.03,
               "hpMult": 3.12,
-              "cap": 53
+              "cap": 38
+            },
+            {
+              "enemy": "spearman",
+              "perSec": 1.55,
+              "hpMult": 2.91,
+              "cap": 6
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 0.93,
+              "hpMult": 2.76,
+              "cap": 4
             }
           ]
         },
@@ -1713,27 +1845,51 @@
           "spawns": [
             {
               "enemy": "shield",
-              "perSec": 17.49,
+              "perSec": 11.89,
               "hpMult": 0.66,
-              "cap": 30
+              "cap": 42
             },
             {
               "enemy": "jiangshi",
-              "perSec": 14.08,
+              "perSec": 11.37,
               "hpMult": 0.83,
-              "cap": 50
+              "cap": 38
             },
             {
-              "enemy": "wolf",
-              "perSec": 10.06,
-              "hpMult": 4.63,
-              "cap": 35
+              "enemy": "spearman",
+              "perSec": 9.82,
+              "hpMult": 4.12,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 4.14,
+              "hpMult": 3.9,
+              "cap": 6
+            },
+            {
+              "enemy": "archer",
+              "perSec": 5.17,
+              "hpMult": 4.21,
+              "cap": 16
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 4.14,
+              "hpMult": 3.66,
+              "cap": 13
             },
             {
               "enemy": "grunt",
-              "perSec": 10.06,
+              "perSec": 3.1,
               "hpMult": 4.41,
-              "cap": 35
+              "cap": 10
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 2.06,
+              "hpMult": 4.63,
+              "cap": 13
             }
           ]
         },
@@ -1752,34 +1908,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 21.64,
-              "hpMult": 1.06,
-              "cap": 57
-            },
-            {
               "enemy": "shield",
-              "perSec": 21.84,
+              "perSec": 20.42,
               "hpMult": 0.82,
-              "cap": 30
+              "cap": 50
             },
             {
-              "enemy": "grunt",
-              "perSec": 17,
-              "hpMult": 5.53,
+              "enemy": "jiangshi",
+              "perSec": 19.53,
+              "hpMult": 1.06,
               "cap": 45
             },
             {
-              "enemy": "wolf",
-              "perSec": 10.82,
-              "hpMult": 5.79,
-              "cap": 29
+              "enemy": "spearman",
+              "perSec": 16.87,
+              "hpMult": 5.16,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 7.1,
+              "hpMult": 4.89,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 17.47,
+              "perSec": 8.88,
               "hpMult": 4.97,
-              "cap": 16
+              "cap": 20
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 7.1,
+              "hpMult": 4.59,
+              "cap": 15
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 5.33,
+              "hpMult": 5.53,
+              "cap": 12
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 3.54,
+              "hpMult": 5.79,
+              "cap": 17
             }
           ]
         },
@@ -1799,34 +1973,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 29.12,
-              "hpMult": 1.304,
-              "cap": 69
-            },
-            {
               "enemy": "shield",
-              "perSec": 29.39,
+              "perSec": 27.47,
               "hpMult": 1.018,
-              "cap": 30
+              "cap": 61
             },
             {
-              "enemy": "grunt",
-              "perSec": 22.88,
-              "hpMult": 6.805,
-              "cap": 59
+              "enemy": "jiangshi",
+              "perSec": 26.28,
+              "hpMult": 1.304,
+              "cap": 55
             },
             {
-              "enemy": "wolf",
-              "perSec": 14.56,
-              "hpMult": 7.134,
-              "cap": 38
+              "enemy": "spearman",
+              "perSec": 22.7,
+              "hpMult": 6.35,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 9.56,
+              "hpMult": 6.02,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 23.5,
+              "perSec": 11.95,
               "hpMult": 6.116,
-              "cap": 16
+              "cap": 24
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 9.56,
+              "hpMult": 5.65,
+              "cap": 19
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 7.17,
+              "hpMult": 6.805,
+              "cap": 14
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 4.76,
+              "hpMult": 7.134,
+              "cap": 21
             }
           ]
         },
@@ -1846,34 +2038,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 41.41,
-              "hpMult": 1.442,
-              "cap": 69
-            },
-            {
               "enemy": "shield",
-              "perSec": 41.8,
+              "perSec": 39.07,
               "hpMult": 1.134,
-              "cap": 30
+              "cap": 62
             },
             {
-              "enemy": "grunt",
-              "perSec": 32.54,
-              "hpMult": 7.6,
-              "cap": 61
+              "enemy": "jiangshi",
+              "perSec": 37.38,
+              "hpMult": 1.442,
+              "cap": 55
             },
             {
-              "enemy": "wolf",
-              "perSec": 20.71,
-              "hpMult": 7.982,
-              "cap": 39
+              "enemy": "spearman",
+              "perSec": 32.28,
+              "hpMult": 7.1,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 13.59,
+              "hpMult": 6.72,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 33.43,
+              "perSec": 16.99,
               "hpMult": 6.848,
-              "cap": 16
+              "cap": 25
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 13.59,
+              "hpMult": 6.31,
+              "cap": 19
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 10.19,
+              "hpMult": 7.6,
+              "cap": 14
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 6.8,
+              "hpMult": 7.982,
+              "cap": 22
             }
           ]
         }
@@ -2241,9 +2451,21 @@
             },
             {
               "enemy": "grunt",
-              "perSec": 8.823,
+              "perSec": 6.25,
               "hpMult": 3.12,
-              "cap": 53
+              "cap": 38
+            },
+            {
+              "enemy": "spearman",
+              "perSec": 1.61,
+              "hpMult": 2.91,
+              "cap": 6
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 0.96,
+              "hpMult": 2.76,
+              "cap": 4
             }
           ]
         },
@@ -2264,27 +2486,51 @@
           "spawns": [
             {
               "enemy": "shield",
-              "perSec": 18.13,
+              "perSec": 12.32,
               "hpMult": 0.66,
-              "cap": 30
+              "cap": 41
             },
             {
               "enemy": "jiangshi",
-              "perSec": 14.6,
+              "perSec": 11.79,
               "hpMult": 0.83,
-              "cap": 50
+              "cap": 38
             },
             {
-              "enemy": "wolf",
-              "perSec": 10.42,
-              "hpMult": 4.63,
-              "cap": 35
+              "enemy": "spearman",
+              "perSec": 10.18,
+              "hpMult": 4.12,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 4.29,
+              "hpMult": 3.9,
+              "cap": 6
+            },
+            {
+              "enemy": "archer",
+              "perSec": 5.36,
+              "hpMult": 4.21,
+              "cap": 17
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 4.29,
+              "hpMult": 3.66,
+              "cap": 13
             },
             {
               "enemy": "grunt",
-              "perSec": 10.42,
+              "perSec": 3.21,
               "hpMult": 4.41,
-              "cap": 35
+              "cap": 10
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 2.13,
+              "hpMult": 4.63,
+              "cap": 13
             }
           ]
         },
@@ -2303,34 +2549,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 22.44,
-              "hpMult": 1.06,
-              "cap": 57
-            },
-            {
               "enemy": "shield",
-              "perSec": 22.64,
+              "perSec": 21.17,
               "hpMult": 0.82,
-              "cap": 30
+              "cap": 50
             },
             {
-              "enemy": "grunt",
-              "perSec": 17.63,
-              "hpMult": 5.53,
+              "enemy": "jiangshi",
+              "perSec": 20.25,
+              "hpMult": 1.06,
               "cap": 45
             },
             {
-              "enemy": "wolf",
-              "perSec": 11.21,
-              "hpMult": 5.79,
-              "cap": 29
+              "enemy": "spearman",
+              "perSec": 17.49,
+              "hpMult": 5.16,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 7.36,
+              "hpMult": 4.89,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 18.12,
+              "perSec": 9.2,
               "hpMult": 4.97,
-              "cap": 16
+              "cap": 20
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 7.36,
+              "hpMult": 4.59,
+              "cap": 15
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 5.52,
+              "hpMult": 5.53,
+              "cap": 12
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 3.69,
+              "hpMult": 5.79,
+              "cap": 17
             }
           ]
         },
@@ -2350,34 +2614,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 30.2,
-              "hpMult": 1.304,
-              "cap": 69
-            },
-            {
               "enemy": "shield",
-              "perSec": 30.48,
+              "perSec": 28.49,
               "hpMult": 1.018,
-              "cap": 30
+              "cap": 61
             },
             {
-              "enemy": "grunt",
-              "perSec": 23.73,
-              "hpMult": 6.805,
-              "cap": 59
+              "enemy": "jiangshi",
+              "perSec": 27.26,
+              "hpMult": 1.304,
+              "cap": 55
             },
             {
-              "enemy": "wolf",
-              "perSec": 15.1,
-              "hpMult": 7.134,
-              "cap": 38
+              "enemy": "spearman",
+              "perSec": 23.54,
+              "hpMult": 6.35,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 9.91,
+              "hpMult": 6.02,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 24.38,
+              "perSec": 12.39,
               "hpMult": 6.116,
-              "cap": 16
+              "cap": 24
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 9.91,
+              "hpMult": 5.65,
+              "cap": 19
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 7.43,
+              "hpMult": 6.805,
+              "cap": 14
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 4.96,
+              "hpMult": 7.134,
+              "cap": 21
             }
           ]
         },
@@ -2397,34 +2679,52 @@
           },
           "spawns": [
             {
-              "enemy": "jiangshi",
-              "perSec": 42.94,
-              "hpMult": 1.442,
-              "cap": 69
-            },
-            {
               "enemy": "shield",
-              "perSec": 43.34,
+              "perSec": 40.52,
               "hpMult": 1.134,
-              "cap": 30
+              "cap": 62
             },
             {
-              "enemy": "grunt",
-              "perSec": 33.74,
-              "hpMult": 7.6,
-              "cap": 61
+              "enemy": "jiangshi",
+              "perSec": 38.76,
+              "hpMult": 1.442,
+              "cap": 55
             },
             {
-              "enemy": "wolf",
-              "perSec": 21.47,
-              "hpMult": 7.982,
-              "cap": 39
+              "enemy": "spearman",
+              "perSec": 33.47,
+              "hpMult": 7.1,
+              "cap": 12
+            },
+            {
+              "enemy": "drummer",
+              "perSec": 14.09,
+              "hpMult": 6.72,
+              "cap": 6
             },
             {
               "enemy": "archer",
-              "perSec": 34.67,
+              "perSec": 17.62,
               "hpMult": 6.848,
-              "cap": 16
+              "cap": 25
+            },
+            {
+              "enemy": "assassin",
+              "perSec": 14.09,
+              "hpMult": 6.31,
+              "cap": 19
+            },
+            {
+              "enemy": "grunt",
+              "perSec": 10.57,
+              "hpMult": 7.6,
+              "cap": 14
+            },
+            {
+              "enemy": "wolf",
+              "perSec": 7.04,
+              "hpMult": 7.982,
+              "cap": 22
             }
           ]
         }

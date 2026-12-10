@@ -63,9 +63,9 @@
     "telegraphCrowdCapV1": true,
     "chapterTuningV1": true,
     "earlyChapterDefeatFloorV1": true,
-    "ultFormsV1": true
+    "ultFormsV1": true,
+    "sectDashLookV1": true
   },
-  "firstRunUltGaugePct": 45,
   "upgrades": [
     {
       "id": "hp",
@@ -816,6 +816,7 @@
     "perNormalKill": 0.007,
     "perEliteKill": 3.2,
     "minIntervalSec": 32,
+    "firstRunInitialUltGaugePct": 90,
     "threeBar": {
       "maxBars": 3,
       "maxBarsWithTraining": 7,
@@ -2904,7 +2905,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261211-020825-d9bf3c",
+  "build": "20261211-043327-01fca7",
   "hitFeelKnockback": {
     "tiers": {
       "none": {
@@ -10732,5 +10733,17 @@
         "oneLineFeel": "체력을 조금 소모해 적 한복판으로 뛰어들어 착지 폭발로 무리를 갈아엎는다"
       }
     }
+  },
+  "sectDashLookNames": {
+    "huashan": "매화보",
+    "shaolin": "금강보",
+    "wudang": "태극보",
+    "zhongnan": "축지보",
+    "emei": "연화보",
+    "gaibang": "취보",
+    "qingcheng": "질풍보",
+    "diancang": "낙일보",
+    "kunlun": "운룡보",
+    "kongtong": "패왕보"
   }
 }

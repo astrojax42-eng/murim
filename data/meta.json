@@ -64,7 +64,9 @@
     "chapterTuningV1": true,
     "earlyChapterDefeatFloorV1": true,
     "ultFormsV1": true,
-    "sectDashLookV1": true
+    "sectDashLookV1": true,
+    "bodyBlockV1": false,
+    "dummySandboxV2": true
   },
   "upgrades": [
     {
@@ -2905,7 +2907,7 @@
     "ultCircleDamageMult": 0.58,
     "ultCircleChargeMult": 0.42
   },
-  "build": "20261211-171530-932566",
+  "build": "20261211-183322-24ed89",
   "hitFeelKnockback": {
     "tiers": {
       "none": {

@@ -444,7 +444,7 @@
     "id": "ach_clear_lethal_any",
     "category": "stage",
     "name": "생사결 돌파",
-    "desc": "생사결 난이도 1번 돌파",
+    "desc": "생사 난이도 1번 돌파",
     "condition": {
       "type": "clearDifficulty",
       "difficulty": "lethal"
@@ -454,13 +454,13 @@
       "amount": 600
     },
     "storyLine": "목숨을 건 밤을 끝내 넘어서다",
-    "detailDesc": "목숨을 건 밤을 끝내 넘어서다\n달성 조건: 생사결 난이도 1번 돌파."
+    "detailDesc": "목숨을 건 밤을 끝내 넘어서다\n달성 조건: 생사 난이도 1번 돌파."
   },
   {
     "id": "ach_clear_lethal_ch11",
     "category": "stage",
     "name": "절대 봉인자",
-    "desc": "11장 생사결 돌파",
+    "desc": "11장 생사 돌파",
     "condition": {
       "type": "clearStageDifficulty",
       "stage": "ch11",
@@ -471,7 +471,7 @@
       "amount": 1500
     },
     "storyLine": "가장 깊은 어둠마저 무릎 꿇리다",
-    "detailDesc": "가장 깊은 어둠마저 무릎 꿇리다\n달성 조건: 11장 생사결 돌파."
+    "detailDesc": "가장 깊은 어둠마저 무릎 꿇리다\n달성 조건: 11장 생사 돌파."
   },
   {
     "id": "ach_sect_huashan",
@@ -703,7 +703,7 @@
     "id": "ach_evolve_all22",
     "category": "build",
     "name": "천하 무공 통달",
-    "desc": "오의 22종 모두 각성",
+    "desc": "오의 22종 각성",
     "condition": {
       "type": "uniqueEvolutions",
       "target": 22
@@ -712,8 +712,8 @@
       "type": "gold",
       "amount": 1000
     },
-    "storyLine": "강호의 모든 오의를 손에 익히다",
-    "detailDesc": "강호의 모든 오의를 손에 익히다\n달성 조건: 오의 22종 모두 각성."
+    "storyLine": "강호의 수많은 오의를 손에 익히다",
+    "detailDesc": "강호의 수많은 오의를 손에 익히다\n달성 조건: 오의 22종 각성."
   },
   {
     "id": "ach_level_30",
@@ -767,7 +767,7 @@
     "id": "ach_event_beacon",
     "category": "event",
     "name": "꺼지지 않는 불꽃",
-    "desc": "봉화대 방어 1번 성공",
+    "desc": "봉화대 지키기 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "beacon",
@@ -778,13 +778,13 @@
       "amount": 140
     },
     "storyLine": "어둠 속 신호불을 끝까지 지켜라",
-    "detailDesc": "어둠 속 신호불을 끝까지 지켜라\n달성 조건: 봉화대 방어 1번 성공."
+    "detailDesc": "어둠 속 신호불을 끝까지 지켜라\n달성 조건: 봉화대 지키기 1번 성공."
   },
   {
     "id": "ach_event_ally",
     "category": "event",
     "name": "동문의 의리",
-    "desc": "사형 구원 사건 1번 성공",
+    "desc": "사형제 구하기 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "ally",
@@ -795,13 +795,13 @@
       "amount": 140
     },
     "storyLine": "다친 사형의 곁을 끝까지 지키다",
-    "detailDesc": "다친 사형의 곁을 끝까지 지키다\n달성 조건: 사형 구원 사건 1번 성공."
+    "detailDesc": "다친 사형의 곁을 끝까지 지키다\n달성 조건: 사형제 구하기 1번 성공."
   },
   {
     "id": "ach_event_plaque",
     "category": "event",
     "name": "산문의 자존심",
-    "desc": "현판 탈환 사건 1번 성공",
+    "desc": "현판 되찾기 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "plaque",
@@ -812,13 +812,13 @@
       "amount": 140
     },
     "storyLine": "빼앗긴 현판을 어둠에서 되찾다",
-    "detailDesc": "빼앗긴 현판을 어둠에서 되찾다\n달성 조건: 현판 탈환 사건 1번 성공."
+    "detailDesc": "빼앗긴 현판을 어둠에서 되찾다\n달성 조건: 현판 되찾기 1번 성공."
   },
   {
     "id": "ach_event_ward",
     "category": "event",
     "name": "삼재 결계",
-    "desc": "삼재 결계 사건 1번 성공",
+    "desc": "결계석 세우기 1번 성공",
     "condition": {
       "type": "eventSuccess",
       "event": "ward",
@@ -829,13 +829,13 @@
       "amount": 140
     },
     "storyLine": "세 결계석에 산문의 기운을 깨우다",
-    "detailDesc": "세 결계석에 산문의 기운을 깨우다\n달성 조건: 삼재 결계 사건 1번 성공."
+    "detailDesc": "세 결계석에 산문의 기운을 깨우다\n달성 조건: 결계석 세우기 1번 성공."
   },
   {
     "id": "ach_event_total_20",
     "category": "event",
     "name": "흔들리지 않는 방패",
-    "desc": "방어 사건 총 20번 성공",
+    "desc": "수호 사건 총 20번 성공",
     "condition": {
       "type": "eventSuccessTotal",
       "target": 20
@@ -845,7 +845,7 @@
       "amount": 420
     },
     "storyLine": "스무 번의 위기에도 산문은 섰다",
-    "detailDesc": "스무 번의 위기에도 산문은 섰다\n달성 조건: 방어 사건 총 20번 성공."
+    "detailDesc": "스무 번의 위기에도 산문은 섰다\n달성 조건: 수호 사건 총 20번 성공."
   },
   {
     "id": "ach_train_first",
@@ -1027,7 +1027,7 @@
     "id": "ach_clears_25",
     "category": "survival",
     "name": "백전 노장",
-    "desc": "누적 25회 장 완주하기",
+    "desc": "밤 총 25번 돌파",
     "condition": {
       "type": "totalClears",
       "target": 25
@@ -1037,6 +1037,6 @@
       "amount": 450
     },
     "storyLine": "스물다섯 번의 혈월을 베고 살아 돌아오다",
-    "detailDesc": "스물다섯 번의 혈월을 베고 살아 돌아오다\n달성 조건: 누적 25회 장 완주하기."
+    "detailDesc": "스물다섯 번의 혈월을 베고 살아 돌아오다\n달성 조건: 밤 총 25번 돌파."
   }
 ]

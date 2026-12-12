@@ -1727,7 +1727,7 @@
       },
       {
         "id": "venomMist",
-        "name": "독무 장판",
+        "name": "독 안개",
         "type": "poisonPool",
         "cooldown": 3,
         "telegraph": 0.78,
@@ -2949,7 +2949,7 @@
       },
       {
         "id": "pm_p1_pool",
-        "name": "다섯 지점 독장판",
+        "name": "다섯 지점 독안개",
         "type": "poisonPool",
         "phase": 1,
         "minPhase": 1,

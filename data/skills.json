@@ -283,7 +283,7 @@
     "owner": "gaibang",
     "name": "취타봉",
     "roleTag": "광역",
-    "desc": "연타 후 2.4초 불장판·피해 30.5",
+    "desc": "연타 후 2.4초 불길·피해 30.5",
     "icon": "drunkStaff",
     "behavior": "comboZone",
     "maxLevel": 4,
@@ -331,7 +331,7 @@
     "evolvePartnerName": "천기결",
     "evolveIntoName": "취팔선",
     "evolveDisplay": "취타봉 4성 + 천기결 → 오의 취팔선",
-    "descTemplate": "연타 후 {base.comboZoneDuration:sec} 불장판·피해 {base.damage}",
+    "descTemplate": "연타 후 {base.comboZoneDuration:sec} 불길·피해 {base.damage}",
     "sect": "gaibang",
     "ownSectBonus": 0.5,
     "crossDraftable": true,
@@ -346,12 +346,12 @@
           {
             "id": "drunk_lv3_fire",
             "name": "만취대화",
-            "desc": "불장판 +0.65m · 지속 +0.9초",
+            "desc": "불길 +0.65m · 지속 +0.9초",
             "patch": {
               "comboZoneRadius": 0.65,
               "comboZoneDuration": 0.9
             },
-            "detailDesc": "불장판 +0.65m · 지속 +0.9초.\n술병 불장판의 넓이와 유지 시간을 크게 늘립니다."
+            "detailDesc": "불길 +0.65m · 지속 +0.9초.\n술병 불길의 넓이와 유지 시간을 크게 늘립니다."
           },
           {
             "id": "drunk_lv3_strike",
@@ -371,22 +371,22 @@
           {
             "id": "drunk_lv6_triple",
             "name": "삼연주병",
-            "desc": "불장판 피해 +8 · 1타 앞당김",
+            "desc": "불길 피해 +8 · 1타 앞당김",
             "patch": {
               "comboEvery": -1,
               "comboZoneDps": 8
             },
-            "detailDesc": "불장판 피해 +8 · 1타 앞당김.\n불장판이 1타 더 빨리 터지고 피해가 +8 오릅니다."
+            "detailDesc": "불길 피해 +8 · 1타 앞당김.\n불길이 1타 더 빨리 터지고 피해가 +8 오릅니다."
           },
           {
             "id": "drunk_lv6_heat",
             "name": "취룡열파",
-            "desc": "불장판 피해 +12 · 범위 +0.45m",
+            "desc": "불길 피해 +12 · 범위 +0.45m",
             "patch": {
               "comboZoneDps": 12,
               "range": 0.45
             },
-            "detailDesc": "불장판 피해 +12 · 범위 +0.45m.\n불장판 피해와 봉 타격 범위를 함께 강화합니다."
+            "detailDesc": "불길 피해 +12 · 범위 +0.45m.\n불길 피해와 봉 타격 범위를 함께 강화합니다."
           }
         ]
       }
@@ -398,11 +398,11 @@
       },
       {
         "stat": "위력 52.5",
-        "desc": "위력 30.5 → 52.5 · 불 장판 2.45→2.7m · 지속 2.4→2.75초"
+        "desc": "위력 30.5 → 52.5 · 불길 2.45→2.7m · 지속 2.4→2.75초"
       },
       {
         "stat": "위력 62.5",
-        "desc": "위력 52.5 → 62.5 · 불 장판 2.7→3.05m · 연타 가속"
+        "desc": "위력 52.5 → 62.5 · 불길 2.7→3.05m · 연타 가속"
       },
       {
         "stat": "위력 71.5",
@@ -414,7 +414,7 @@
       "distanceM": 0.36,
       "impulse": 0.44
     },
-    "detailDesc": "기본 피해 30.5 · 재사용 0.55초 · 범위 3.75m.\n봉 3연타 뒤 4타마다 술병 투척. 적중 위치에 2.4초 불 장판 생성"
+    "detailDesc": "기본 피해 30.5 · 재사용 0.55초 · 범위 3.75m.\n봉 3연타 뒤 4타마다 술병 투척. 적중 위치에 2.4초 불길 생성"
   },
   "taijiSword": {
     "id": "taijiSword",
@@ -1571,7 +1571,7 @@
     "owner": "wudang",
     "name": "양의진",
     "roleTag": "생존",
-    "desc": "2.5초 장판·둔화 45%·반사",
+    "desc": "2.5초 태극진·둔화 45%·반사",
     "icon": "yinYangField",
     "unlockLevel": 4,
     "trigger": "periodicZone",
@@ -1611,7 +1611,7 @@
         "value": 0.3
       }
     ],
-    "descTemplate": "{base.duration:sec} 장판·둔화 {base.slowFactor:pct}·반사",
+    "descTemplate": "{base.duration:sec} 태극진·둔화 {base.slowFactor:pct}·반사",
     "affinityStats": [
       "damage",
       "duration"
@@ -1647,7 +1647,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "4초마다 2.85m 태극 장판 전개(2.5초).\n피해 26 · 적 이동 둔화 45% · 투사체 반사."
+    "detailDesc": "4초마다 2.85m 태극진 전개(2.5초).\n피해 26 · 적 이동 둔화 45% · 투사체 반사."
   },
   "buddhaLight": {
     "id": "buddhaLight",
@@ -2503,7 +2503,7 @@
     "kind": "weapon",
     "name": "화탄",
     "roleTag": "광역",
-    "desc": "2.5초 화염 장판 · 피해 10.4",
+    "desc": "2.5초 불길 · 피해 10.4",
     "icon": "fireBomb",
     "behavior": "zone",
     "maxLevel": 4,
@@ -2543,7 +2543,7 @@
     "evolvePartnerName": "장생결",
     "evolveIntoName": "업화",
     "evolveDisplay": "화탄 4성 + 장생결 → 오의 업화",
-    "descTemplate": "{base.duration:sec} 화염 장판 · 피해 {base.damage}",
+    "descTemplate": "{base.duration:sec} 불길 · 피해 {base.damage}",
     "sect": null,
     "role": "attack",
     "levelSteps": [
@@ -2559,7 +2559,7 @@
         "level": 2,
         "powerValue": 160,
         "powerLabel": "위력 13.7",
-        "changeLine": "위력 10.4 → 13.7 · 장판 1.9→2.2m · 지속 2.5→2.9초",
+        "changeLine": "위력 10.4 → 13.7 · 지대 1.9→2.2m · 지속 2.5→2.9초",
         "isEvoMaterial": true,
         "evoHint": "화탄 4성 + 장생결 → 오의 업화"
       },
@@ -2567,7 +2567,7 @@
         "level": 3,
         "powerValue": 260,
         "powerLabel": "위력 19.7",
-        "changeLine": "위력 13.7 → 19.7 · 장판 2.2→2.5m · 배치 가속",
+        "changeLine": "위력 13.7 → 19.7 · 지대 2.2→2.5m · 배치 가속",
         "isEvoMaterial": true,
         "evoHint": "화탄 4성 + 장생결 → 오의 업화"
       },
@@ -2575,7 +2575,7 @@
         "level": 4,
         "powerValue": 420,
         "powerLabel": "총 위력 39.4",
-        "changeLine": "총 위력 19.7 → 39.4 · 장판 수 1→2개 · 대형 지대 2.9m",
+        "changeLine": "총 위력 19.7 → 39.4 · 지대 수 1→2개 · 대형 지대 2.9m",
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 장생결과 오의 각성 가능"
       }
@@ -2585,7 +2585,7 @@
       "distanceM": 0.45,
       "impulse": 0.55
     },
-    "detailDesc": "기본 피해 10.4 · 재사용 1.48초 · 범위 1.94m · 지속 2.5초.\n적에게 화탄을 던져 2.5초 동안 타오르는 불 장판을 만듭니다."
+    "detailDesc": "기본 피해 10.4 · 재사용 1.48초 · 범위 1.94m · 지속 2.5초.\n적에게 화탄을 던져 2.5초 동안 타오르는 불길을 만듭니다."
   },
   "chainDart": {
     "id": "chainDart",
@@ -2852,7 +2852,7 @@
         "level": 2,
         "powerValue": 160,
         "powerLabel": "위력 11.2",
-        "changeLine": "위력 8.5 → 11.2 · 장판 2.2→2.4m · 지속 2.6→3초",
+        "changeLine": "위력 8.5 → 11.2 · 지대 2.2→2.4m · 지속 2.6→3초",
         "isEvoMaterial": true,
         "evoHint": "독무 4성 + 흡성결 → 오의 만독 장기"
       },
@@ -2860,7 +2860,7 @@
         "level": 3,
         "powerValue": 260,
         "powerLabel": "위력 15.9",
-        "changeLine": "위력 11.2 → 15.9 · 장판 2.4→2.7m · 배치 가속",
+        "changeLine": "위력 11.2 → 15.9 · 지대 2.4→2.7m · 배치 가속",
         "isEvoMaterial": true,
         "evoHint": "독무 4성 + 흡성결 → 오의 만독 장기"
       },
@@ -2868,7 +2868,7 @@
         "level": 4,
         "powerValue": 420,
         "powerLabel": "위력 24.4",
-        "changeLine": "위력 15.9 → 24.4 · 대장판 3.2m · 고속 연소",
+        "changeLine": "위력 15.9 → 24.4 · 대형 지대 3.2m · 고속 연소",
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 흡성결과 오의 각성 가능"
       }
@@ -3662,7 +3662,7 @@
         "evoHint": "오의 재료 (검진 + 장생결 → 북두 칠성진 / 화탄 + 장생결 → 업화 외 1종)"
       }
     ],
-    "detailDesc": "1단계 기준 최대 체력 +18, 장판·소환·상태 지속 시간 +16.1%.\n생존력과 장판·소환 무공 유지에 유리합니다."
+    "detailDesc": "1단계 기준 최대 체력 +18, 지대·소환·상태 지속 시간 +16.1%.\n생존력과 지대·소환 무공 유지에 유리합니다."
   },
   "fate": {
     "id": "fate",
@@ -3731,7 +3731,7 @@
     "owner": "huashan",
     "name": "이십사수 매화검",
     "roleTag": "광역",
-    "desc": "전방위 베기·2.4초 장판·피해 77",
+    "desc": "전방위 베기·2.4초 꽃잎진·피해 77",
     "icon": "plum24",
     "behavior": "fan",
     "fromWeapon": "plumSword",
@@ -3761,7 +3761,7 @@
         "dps": 7
       }
     ],
-    "descTemplate": "전방위 베기·{base.comboZoneDuration:sec} 장판·피해 {base.damage}",
+    "descTemplate": "전방위 베기·{base.comboZoneDuration:sec} 꽃잎진·피해 {base.damage}",
     "sect": "huashan",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -3774,7 +3774,7 @@
       "distanceM": 0,
       "impulse": 0
     },
-    "detailDesc": "기본 피해 77 · 재사용 0.21초 · 범위 3.85m.\n360도 연속 매화검격으로 난도질. 2.4초 동안 꽃잎 장판 잔류"
+    "detailDesc": "기본 피해 77 · 재사용 0.21초 · 범위 3.85m.\n360도 연속 매화검격으로 난도질. 2.4초 동안 꽃잎진 잔류"
   },
   "dharma18": {
     "id": "dharma18",
@@ -3828,7 +3828,7 @@
     "owner": "gaibang",
     "name": "취팔선",
     "roleTag": "광역",
-    "desc": "매 타격 3초 불장판·피해 152",
+    "desc": "매 타격 3초 불길·피해 152",
     "icon": "drunk8",
     "behavior": "comboZone",
     "fromWeapon": "drunkStaff",
@@ -3849,7 +3849,7 @@
       "hitstop": 0.048,
       "vsBossMult": 0.46
     },
-    "descTemplate": "매 타격 {base.comboZoneDuration:sec} 불장판·피해 {base.damage}",
+    "descTemplate": "매 타격 {base.comboZoneDuration:sec} 불길·피해 {base.damage}",
     "sect": "gaibang",
     "ownSectBonus": 0.5,
     "crossDraftable": false,
@@ -3862,7 +3862,7 @@
       "distanceM": 0.9,
       "impulse": 1.05
     },
-    "detailDesc": "기본 피해 152 · 재사용 0.37초 · 범위 2.95m.\n매 타격마다 술병이 날아가며 3초 불길 장판이 넓게 타오릅니다."
+    "detailDesc": "기본 피해 152 · 재사용 0.37초 · 범위 2.95m.\n매 타격마다 술병이 날아가며 3초 불길이 넓게 타오릅니다."
   },
   "taijiComet": {
     "id": "taijiComet",
@@ -4329,7 +4329,7 @@
     "kind": "evolution",
     "name": "업화",
     "roleTag": "광역",
-    "desc": "2.8초 번지는 불장판·피해 34",
+    "desc": "2.8초 번지는 불길·피해 34",
     "icon": "karmaFire",
     "behavior": "zone",
     "fromWeapon": "fireBomb",
@@ -4346,14 +4346,14 @@
       "hitstop": 0.03,
       "knockback": 0.45
     },
-    "descTemplate": "{base.duration:sec} 번지는 불장판·피해 {base.damage}",
+    "descTemplate": "{base.duration:sec} 번지는 불길·피해 {base.damage}",
     "sect": null,
     "hitFeelKnockback": {
       "tier": "light",
       "distanceM": 0.45,
       "impulse": 0.55
     },
-    "detailDesc": "기본 피해 34 · 재사용 1.25초 · 2회 · 범위 2.15m · 지속 2.8초.\n꺼지지 않는 업화 장판 2개가 2.8초 동안 주위로 번져 나갑니다."
+    "detailDesc": "기본 피해 34 · 재사용 1.25초 · 2회 · 범위 2.15m · 지속 2.8초.\n꺼지지 않는 업화 불길 2개가 2.8초 동안 주위로 번져 나갑니다."
   },
   "skyNet": {
     "id": "skyNet",
@@ -4913,7 +4913,7 @@
       "distanceM": 1.45,
       "impulse": 1.65
     },
-    "detailDesc": "화룡 장풍 3줄기를 날려 각 피해 640 관통.\n지나간 자리에 4.5초 불길 장판을 남깁니다."
+    "detailDesc": "화룡 장풍 3줄기를 날려 각 피해 640 관통.\n지나간 자리에 4.5초 불길을 남깁니다."
   },
   "wujiVortex": {
     "id": "wujiVortex",
@@ -6323,21 +6323,21 @@
         "level": 2,
         "powerValue": 160,
         "powerLabel": "위력 9.9",
-        "changeLine": "위력 7.5 → 9.9 · 장판 2→2.2m · 지속 2.6→3초",
+        "changeLine": "위력 7.5 → 9.9 · 지대 2→2.2m · 지속 2.6→3초",
         "isEvoMaterial": false
       },
       {
         "level": 3,
         "powerValue": 260,
         "powerLabel": "위력 14.3",
-        "changeLine": "위력 9.9 → 14.3 · 장판 2.2→2.5m · 배치 가속",
+        "changeLine": "위력 9.9 → 14.3 · 지대 2.2→2.5m · 배치 가속",
         "isEvoMaterial": false
       },
       {
         "level": 4,
         "powerValue": 420,
         "powerLabel": "총 위력 28.6",
-        "changeLine": "총 위력 14.3 → 28.6 · 장판 수 1→2개 · 대형 지대 2.9m",
+        "changeLine": "총 위력 14.3 → 28.6 · 지대 수 1→2개 · 대형 지대 2.9m",
         "isEvoMaterial": false
       }
     ],
@@ -7195,21 +7195,21 @@
         "level": 2,
         "powerValue": 160,
         "powerLabel": "위력 8.6",
-        "changeLine": "위력 6.5 → 8.6 · 장판 2.3→2.6m · 지속 3.2→3.6초",
+        "changeLine": "위력 6.5 → 8.6 · 지대 2.3→2.6m · 지속 3.2→3.6초",
         "isEvoMaterial": false
       },
       {
         "level": 3,
         "powerValue": 260,
         "powerLabel": "위력 12.4",
-        "changeLine": "위력 8.6 → 12.4 · 장판 2.6→2.9m · 배치 가속",
+        "changeLine": "위력 8.6 → 12.4 · 지대 2.6→2.9m · 배치 가속",
         "isEvoMaterial": false
       },
       {
         "level": 4,
         "powerValue": 420,
         "powerLabel": "총 위력 24.8",
-        "changeLine": "총 위력 12.4 → 24.8 · 장판 수 1→2개 · 대형 지대 3.2m",
+        "changeLine": "총 위력 12.4 → 24.8 · 지대 수 1→2개 · 대형 지대 3.2m",
         "isEvoMaterial": false
       }
     ],
@@ -8943,7 +8943,7 @@
         "level": 2,
         "powerValue": 160,
         "powerLabel": "위력 9",
-        "changeLine": "위력 6.8 → 9 · 장판 2.3→2.6m · 지속 2.6→3초",
+        "changeLine": "위력 6.8 → 9 · 지대 2.3→2.6m · 지속 2.6→3초",
         "isEvoMaterial": true,
         "evoHint": "선풍선 4성 + 흡성결 → 오의 대선풍진"
       },
@@ -8951,7 +8951,7 @@
         "level": 3,
         "powerValue": 260,
         "powerLabel": "위력 12.9",
-        "changeLine": "위력 9 → 12.9 · 장판 2.6→2.9m · 배치 가속",
+        "changeLine": "위력 9 → 12.9 · 지대 2.6→2.9m · 배치 가속",
         "isEvoMaterial": true,
         "evoHint": "선풍선 4성 + 흡성결 → 오의 대선풍진"
       },
@@ -8959,7 +8959,7 @@
         "level": 4,
         "powerValue": 420,
         "powerLabel": "총 위력 25.8",
-        "changeLine": "총 위력 12.9 → 25.8 · 장판 수 1→2개 · 대형 지대 3.2m",
+        "changeLine": "총 위력 12.9 → 25.8 · 지대 수 1→2개 · 대형 지대 3.2m",
         "isEvoMaterial": true,
         "evoHint": "4성 완성 · 흡성결과 오의 각성 가능"
       }

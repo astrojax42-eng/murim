@@ -231,7 +231,7 @@
     "title": "취걸",
     "gender": "m",
     "weaponName": "대나무봉·술병",
-    "playstyle": "불 장판·행운·은자",
+    "playstyle": "불길·행운·은자",
     "difficulty": 1,
     "color": "#7ab356",
     "secondaryColor": "#7a5a3a",
@@ -264,7 +264,7 @@
       "rank2": {
         "rank": "이류",
         "name": "취보 열기",
-        "desc": "불 장판 위에서 이동 +15%",
+        "desc": "불길 위에서 이동 +15%",
         "effect": {
           "type": "zoneMoveSpeedBonus",
           "add": 0.15
@@ -291,7 +291,7 @@
       "rank5": {
         "rank": "초절정",
         "name": "만리 취화",
-        "desc": "불 장판 지속 +1초, 은자 획득 +10%",
+        "desc": "불길 지속 +1초, 은자 획득 +10%",
         "effect": {
           "type": "zoneDurationAndGreed",
           "durationAdd": 1,
@@ -339,7 +339,7 @@
     "title": "도사",
     "gender": "m",
     "weaponName": "태극 장검",
-    "playstyle": "느리지만 오래 가는 도는 검기·태극 장판",
+    "playstyle": "느리지만 오래 가는 도는 검기·태극진",
     "difficulty": 2,
     "color": "#e8eef5",
     "secondaryColor": "#2c4875",
@@ -373,7 +373,7 @@
       "rank2": {
         "rank": "이류",
         "name": "음양 양생",
-        "desc": "태극 장판 안에서 초당 체력 0.4 회복",
+        "desc": "태극진 안에서 초당 체력 0.4 회복",
         "effect": {
           "type": "zoneRegen",
           "regen": 0.4
@@ -1098,7 +1098,7 @@
       "costumeId": "kunlun_alt",
       "name": "빙설 운의"
     },
-    "companionDesc": "경공으로 스쳐 간 자리에 60% 위력 빙결 뇌전 장판을 남긴다",
+    "companionDesc": "경공으로 스쳐 간 자리에 60% 위력 빙결 뇌전 지대를 남긴다",
     "displayBars": {
       "hp": 66,
       "bossDps": 96,

@@ -424,7 +424,7 @@
     {
       "from": 210,
       "to": 300,
-      "theme": "3:30~5:00 정예 러시 · 대군 포위",
+      "theme": "3:30~5:00 정예 총공세 · 대군 포위",
       "spawnPattern": "allAround",
       "formationChance": 1,
       "formation": {
@@ -1384,7 +1384,7 @@
         {
           "from": 210,
           "to": 300,
-          "theme": "3:30~5:00 정예 러시 · 대군 포위",
+          "theme": "3:30~5:00 정예 총공세 · 대군 포위",
           "spawnPattern": "allAround",
           "formationChance": 1,
           "formation": {
@@ -2025,7 +2025,7 @@
         {
           "from": 210,
           "to": 300,
-          "theme": "3:30~5:00 정예 러시 · 대군 포위",
+          "theme": "3:30~5:00 정예 총공세 · 대군 포위",
           "spawnPattern": "allAround",
           "formationChance": 1,
           "formation": {
@@ -2666,7 +2666,7 @@
         {
           "from": 210,
           "to": 300,
-          "theme": "3:30~5:00 정예 러시 · 대군 포위",
+          "theme": "3:30~5:00 정예 총공세 · 대군 포위",
           "spawnPattern": "allAround",
           "formationChance": 1,
           "formation": {

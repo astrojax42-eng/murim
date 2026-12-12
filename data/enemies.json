@@ -843,7 +843,7 @@
       },
       {
         "id": "orbFan",
-        "name": "원령 탄막 일곱 갈래",
+        "name": "원령 기운 일곱 갈래",
         "type": "bladeFan",
         "cooldown": 2.52,
         "telegraph": 0.78,
@@ -1207,7 +1207,7 @@
       },
       {
         "id": "tf_p2_ring",
-        "name": "사방 비도 탄막",
+        "name": "사방 비도 세례",
         "type": "ringBarrage",
         "phase": 2,
         "minPhase": 2,
@@ -1572,7 +1572,7 @@
       },
       {
         "id": "yy_p2_spiral",
-        "name": "음양 회전 나선 탄막",
+        "name": "음양 회전 나선 세례",
         "type": "spiralBarrage",
         "phase": 2,
         "minPhase": 2,
@@ -3376,7 +3376,7 @@
       },
       {
         "id": "bb_p1_ring",
-        "name": "원형 혈린 탄막",
+        "name": "원형 혈린 세례",
         "type": "ringBarrage",
         "phase": 1,
         "minPhase": 1,
@@ -3407,7 +3407,7 @@
       },
       {
         "id": "bb_p2_spiral",
-        "name": "혈접 회전 나선 탄막",
+        "name": "혈접 회전 나선 세례",
         "type": "spiralBarrage",
         "phase": 2,
         "minPhase": 2,
@@ -5154,7 +5154,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 200,
-    "introLine": "뜨거운 불길로 태극의 균형째 녹여 버려 주마.",
+    "introLine": "뜨거운 불길로 태극의 균형째 녹여 주마.",
     "patterns": [
       {
         "id": "miniboss_ch04_b_p1",
@@ -6841,7 +6841,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "흑도 부관: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "흑도 부관: \"도객님께 닿기 전에 내 철도부터 부러뜨려라.\""
     },
     "portraitKey": "miniboss_ch01_b_face"
   },
@@ -7096,7 +7096,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "화약 총관: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "화약 총관: \"불붙은 폭탄을 안고 저잣거리째 날아올라 보거라.\""
     },
     "portraitKey": "miniboss_ch02_b_face"
   },
@@ -7347,7 +7347,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "혈철 수문장: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "혈철 수문장: \"무쇠 빗장 앞에서 아무리 발버둥 쳐도 틈은 없다.\""
     },
     "portraitKey": "miniboss_ch03_b_face"
   },
@@ -7504,7 +7504,7 @@
     "shape": "hex",
     "goldChance": 1,
     "goldAmount": 200,
-    "introLine": "뜨거운 불길로 태극의 균형째 녹여 버려 주마.",
+    "introLine": "뜨거운 불길로 태극의 균형째 녹여 주마.",
     "patterns": [
       {
         "id": "miniboss_ch04_b_p1",
@@ -7603,14 +7603,14 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "양염 호법: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "양염 호법: \"뜨거운 불길로 해검지의 물과 검을 함께 녹여 주마.\""
     },
     "portraitKey": "miniboss_ch04_b_face"
   },
   "boss_ch05_n1": {
     "id": "boss_ch05_n1",
-    "name": "녹독 제독사",
-    "title": "금정 첫밤 독무 총책",
+    "name": "녹독 독술사",
+    "title": "금정 첫밤 독안개 총책",
     "hp": 228000,
     "speed": 2.92,
     "damage": 73,
@@ -7708,7 +7708,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "녹독 제독사: \"이 독을 견디며 끝까지 버티다니.\"",
+    "deathLine": "녹독 독술사: \"이 독을 견디며 끝까지 버티다니.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -7732,7 +7732,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "녹독 제독사: \"숨결마다 독기가 번진다. 어서 무릎을 꿇거라.\""
+      "line": "녹독 독술사: \"숨결마다 독기가 번진다. 어서 무릎을 꿇거라.\""
     },
     "portraitKey": "miniboss_ch05_b_face"
   },
@@ -7857,7 +7857,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "만독 총독: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "만독 총독: \"금정 전체가 내 독항아리가 되는 꼴을 지켜보아라.\""
     },
     "portraitKey": "miniboss_ch05_b_face"
   },
@@ -7979,7 +7979,7 @@
       }
     ],
     "armor": 5,
-    "deathLine": "석관 수릉장: \"천 년 잠든 무덤이 또다시 고요해지는가.\"",
+    "deathLine": "석관 수릉장: \"백 년 잠든 무덤이 또다시 고요해지는가.\"",
     "enrageStartSec": 60,
     "noRepeatLast": 2,
     "idleActions": {
@@ -8148,7 +8148,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "음혼 부적사: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "음혼 부적사: \"부적 한 장이면 쓰러진 수백이 다시 일어난다.\""
     },
     "portraitKey": "miniboss_ch06_b_face"
   },
@@ -8435,7 +8435,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "적접 호위장: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "적접 호위장: \"부인의 길 앞에 붉은 가루를 뿌려 자취를 지워 주마.\""
     },
     "portraitKey": "miniboss_ch07_b_face"
   },
@@ -8694,7 +8694,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "철시 총대장: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "철시 총대장: \"무거운 쇠화살 비로 창산호 나무다리째 끊어 주마.\""
     },
     "portraitKey": "miniboss_ch08_b_face"
   },
@@ -8967,7 +8967,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "균열 거한: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "균열 거한: \"땅이 갈라지는 소리를 들어라. 봉인의 틈이 벌어진다.\""
     },
     "portraitKey": "miniboss_ch09_b_face"
   },
@@ -9260,7 +9260,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "설풍 호법장: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "설풍 호법장: \"눈보라 속에서 동문도 잃고 길도 잃어 보거라.\""
     },
     "portraitKey": "miniboss_ch10_b_face"
   },
@@ -9541,7 +9541,7 @@
       "speedMult": 1.2,
       "cooldownMult": 0.78,
       "extraProjectiles": 2,
-      "line": "혈천 친위총장: \"제법 버티는군. 이제부터가 진짜다.\""
+      "line": "혈천 친위총장: \"열두 살 소년이 백 년을 버텼다. 교주 앞은 못 온다.\""
     },
     "portraitKey": "miniboss_ch11_b_face"
   },

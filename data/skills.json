@@ -647,7 +647,7 @@
               "damage": 10,
               "speed": 3
             },
-            "detailDesc": "피해 +10 · 날아가는 속도 증가.\n피해와 투사체 속도를 높여 연쇄 타격을 빠르게 넣습니다."
+            "detailDesc": "피해 +10 · 날아가는 속도 증가.\n피해와 날아가는 속도를 높여 연쇄 타격을 빠르게 넣습니다."
           }
         ]
       }
@@ -1049,7 +1049,7 @@
               "damage": 14,
               "speed": 4
             },
-            "detailDesc": "피해 +14 · 관통 속도 빨라짐.\n관통 피해와 투사체 속도를 크게 끌어올립니다."
+            "detailDesc": "피해 +14 · 관통 속도 빨라짐.\n관통 피해와 날아가는 속도를 크게 끌어올립니다."
           }
         ]
       }
@@ -1334,7 +1334,7 @@
               "speed": 3.5,
               "bossDamageMult": 0.25
             },
-            "detailDesc": "보스 피해 +25% · 속도 빨라짐.\n투사체 속도와 보스 추가 피해를 크게 높입니다."
+            "detailDesc": "보스 피해 +25% · 속도 빨라짐.\n날아가는 속도와 보스 추가 피해를 크게 높입니다."
           }
         ]
       }
@@ -3389,7 +3389,7 @@
     "kind": "passive",
     "name": "흡성결",
     "roleTag": "이동",
-    "desc": "구슬 자석 범위 +44.7%",
+    "desc": "줍는 범위 +44.7%",
     "icon": "absorb",
     "maxLevel": 3,
     "evolvesWith": [
@@ -3398,7 +3398,7 @@
       "vortexFan"
     ],
     "evolveDisplay": "오의 재료: 청풍인 · 독무 · 선풍선",
-    "descTemplate": "구슬 자석 범위 +{levels.0.pickup:pctBase:1.2}",
+    "descTemplate": "줍는 범위 +{levels.0.pickup:pctBase:1.2}",
     "sect": null,
     "levels": [
       {
@@ -3415,29 +3415,29 @@
       {
         "level": 1,
         "powerValue": 100,
-        "powerLabel": "흡수 범위 +0.5m",
-        "changeLine": "흡수 범위 +0.5m",
+        "powerLabel": "줍는 범위 +0.5m",
+        "changeLine": "줍는 범위 +0.5m",
         "isEvoMaterial": true,
         "evoHint": "오의 재료 (청풍인 + 흡성결 → 대선풍 / 독무 + 흡성결 → 만독 장기 외 1종)"
       },
       {
         "level": 2,
         "powerValue": 170,
-        "powerLabel": "흡수 범위 +0.9m",
-        "changeLine": "흡수 범위 +0.5m → +0.9m",
+        "powerLabel": "줍는 범위 +0.9m",
+        "changeLine": "줍는 범위 +0.5m → +0.9m",
         "isEvoMaterial": true,
         "evoHint": "오의 재료 (청풍인 + 흡성결 → 대선풍 / 독무 + 흡성결 → 만독 장기 외 1종)"
       },
       {
         "level": 3,
         "powerValue": 280,
-        "powerLabel": "흡수 범위 +1.5m",
-        "changeLine": "흡수 범위 +0.9m → +1.5m",
+        "powerLabel": "줍는 범위 +1.5m",
+        "changeLine": "줍는 범위 +0.9m → +1.5m",
         "isEvoMaterial": true,
         "evoHint": "오의 재료 (청풍인 + 흡성결 → 대선풍 / 독무 + 흡성결 → 만독 장기 외 1종)"
       }
     ],
-    "detailDesc": "1단계 기준 구슬 자석 범위 +44.7%.\n넓은 구역의 경험 구슬을 한 번에 회수."
+    "detailDesc": "1단계 기준 줍는 범위 +44.7%.\n넓은 구역의 경험 구슬을 한 번에 회수."
   },
   "swiftBlade": {
     "id": "swiftBlade",
@@ -3583,7 +3583,7 @@
         "level": 1,
         "powerValue": 100,
         "powerLabel": "탄속 +12%",
-        "changeLine": "투사체 속도 +12%",
+        "changeLine": "날아가는 속도 +12%",
         "isEvoMaterial": true,
         "evoHint": "오의 재료 (금정자 + 연환결 → 천수 금정자 / 비도 + 연환결 → 만천비도)"
       },
@@ -3604,7 +3604,7 @@
         "evoHint": "오의 재료 (금정자 + 연환결 → 천수 금정자 / 비도 + 연환결 → 만천비도)"
       }
     ],
-    "detailDesc": "2·3단계 투사체 +1, 그 외 투사체 속도 +12%.\n다수 투사체 무공의 핵심 심법."
+    "detailDesc": "2·3단계 투사체 +1, 그 외 날아가는 속도 +12%.\n다수 투사체 무공의 핵심 심법."
   },
   "longevity": {
     "id": "longevity",

@@ -693,7 +693,7 @@
       "rank1": {
         "rank": "삼류",
         "name": "청풍 보법",
-        "desc": "투사체 속도 +5%",
+        "desc": "날아가는 속도 +5%",
         "effect": {
           "type": "statAdd",
           "stat": "projSpeed",
@@ -731,7 +731,7 @@
       "rank5": {
         "rank": "초절정",
         "name": "질풍 가속",
-        "desc": "투사체 속도 +15%, 이동 속도 +6%",
+        "desc": "날아가는 속도 +15%, 이동 속도 +6%",
         "effect": {
           "type": "projAndMove",
           "projSpeedAdd": 0.15,
